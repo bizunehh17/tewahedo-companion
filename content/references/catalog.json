@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "books": [
+    {
+      "id": "ref-de906d3dcc8b",
+      "title": "Colossians, 1–2 Thessalonians, 1–2 Timothy, Titus, Philemon — Ancient Christian Commentary on Scripture",
+      "author": "Edited by Peter J. Gorday",
+      "pages": 423,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-a2c1ed744453",
+      "title": "ሁለተኛ ዙር የጥያቄዎች መልስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 60,
+      "candidateQuestions": 218,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-58c6c1e74554",
+      "title": "ሃይማኖታዊ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው",
+      "pages": 74,
+      "candidateQuestions": 233,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-afcae0c1c80a",
+      "title": "ትምህርተ ልሳነ ግእዝ",
+      "author": "በትረ ማርያም አበባው",
+      "pages": 121,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-39c195a0acfd",
+      "title": "ልሳነ ግእዝ — Sunday school",
+      "author": "በትረ ማርያም አበባው",
+      "pages": 77,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-8408d34f1fc8",
+      "title": "መልክአ ጉባኤ ላይ የተጠየቁ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 13,
+      "candidateQuestions": 46,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-fc9f4a67fa04",
+      "title": "መልክአ ጉባኤ በግእዝና በአማርኛ ማስታዎሻ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 13,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-3b3a2daf19a3",
+      "title": "መንፈሳዊ የምክክር አገልግሎት ኮርስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 4,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-a400dce932c4",
+      "title": "መጽሐፈ መሳፍንት ላይ የተጠየቁ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው",
+      "pages": 26,
+      "candidateQuestions": 88,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-5ab7ee0e27dd",
+      "title": "መጽሐፈ ሩት ላይ የተጠየቁ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው",
+      "pages": 5,
+      "candidateQuestions": 10,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-89876ed99b6f",
+      "title": "መጽሐፈ ሰዓታት ምስለ ጸዋትዊሁ ላይ የተጠየቁ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 9,
+      "candidateQuestions": 31,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-f3517e13a064",
+      "title": "መጽሐፈ ሰዓታት በግእዝና በአማርኛ ማስታዎሻ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 7,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-6b5c347cb3cd",
+      "title": "መጽሐፈ ኢያሱ ላይ የተጠየቁ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው",
+      "pages": 16,
+      "candidateQuestions": 47,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-58d373e115b3",
+      "title": "መጽሐፈ ጥበብ ላይ የተጠየቁ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው",
+      "pages": 13,
+      "candidateQuestions": 47,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-0a65ced10b4d",
+      "title": "ምዕራፍ ዘቅዱስ ያሬድ ላይ የተጠየቁ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 6,
+      "candidateQuestions": 19,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-984df8c4077e",
+      "title": "ሦስተኛ ዙር የጥያቄዎች መልስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 41,
+      "candidateQuestions": 130,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-6850bc207b7e",
+      "title": "የቀኖና ቤተክርስቲያን ኮርስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 12,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-2e0e0cc35178",
+      "title": "የባሕረ ሐሳብ ትምህርት",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 14,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-aabb806a72dc",
+      "title": "ትንቢተ ሐጌ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 3,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-29e72ada01ed",
+      "title": "ትንቢተ ሚክያስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 8,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-789a9cedd548",
+      "title": "የነገረ ክርስቶስ ትምህርት",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 10,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-047eff0eeead",
+      "title": "የነገረ ድኅነት ትምህርት",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 5,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-342302fcb280",
+      "title": "አራተኛ ዙር የጥያቄዎች መልስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 17,
+      "candidateQuestions": 50,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-6e9cd008a91b",
+      "title": "ኦሪት ዘሌዋውያን ላይ የተነሡ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 22,
+      "candidateQuestions": 82,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-11f553abb763",
+      "title": "ኦሪት ዘኍልቊ ላይ የተነሡ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 38,
+      "candidateQuestions": 128,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-7756ebac354d",
+      "title": "ኦሪት ዘዳግም ላይ የጠየቃችኋቸው ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 38,
+      "candidateQuestions": 119,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-03d27b27cf6c",
+      "title": "ኦሪት ዘፀአት ላይ የተነሡ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 43,
+      "candidateQuestions": 158,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-c5a02a0658bd",
+      "title": "ኦሪት ዘፍጥረት ላይ የተነሡ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው",
+      "pages": 52,
+      "candidateQuestions": 220,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-7da6dcfc10b8",
+      "title": "የኦርቶዶክሳዊ ሕይወት ኮርስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 18,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-fffa4629650c",
+      "title": "ውጤታማ የጊዜ አጠቃቀምና የንባብ ክህሎት ኮርስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 6,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-339e183a218b",
+      "title": "የዕቅበተ እምነት ትምህርት",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 11,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-95f5bf2ab10e",
+      "title": "ዝክረ ቃል ላይ የተጠየቁ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 12,
+      "candidateQuestions": 40,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-762b34469502",
+      "title": "ዝክረ ቃል [መጽሐፈ ዚቅ] በግእዝና በአማርኛ ማስታዎሻ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 15,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-6e6b4a4e2c15",
+      "title": "የሐዋርያዊ አገልግሎት ኮርስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 7,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-547cde5a1203",
+      "title": "የመጽሐፍ ቅዱስ አረዳድ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 11,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-98abdbe16983",
+      "title": "የምሥጢራተ ቤተክርስቲያን ኮርስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 6,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-9a09d950fade",
+      "title": "የቅዱስ ጳውሎስ መልእክት ክፍል ፫ — ገላትያ፣ ኤፌሶን፣ ፊልጵስዩስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 19,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-24b3f7e07b71",
+      "title": "የቤተክርስቲያን ታሪክ ኮርስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 10,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-f132004f617f",
+      "title": "የነገረ ማርያም ኮርስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 10,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-653e65f64996",
+      "title": "የነገረ ቅዱሳን ኮርስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 8,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-f732e01361a4",
+      "title": "የነገረ አበው ኮርስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 8,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-f4aa8fb32e67",
+      "title": "የክብረ ክህነትና የትምህርተ ኖሎት ኮርስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 8,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-8a794b69da84",
+      "title": "የግእዝ ቋንቋ ትምህርት ክፍል 1",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 84,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-8378e30880ba",
+      "title": "የግእዝ ቋንቋ ትምህርት",
+      "author": "በትረ ማርያም አበባው",
+      "pages": 104,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-ce951d6a44e7",
+      "title": "የቅዱስ ጳውሎስ መልእክት ወደ ፊልጵስዩስ፣ ገላትያ እና ኤፌሶን ላይ የተጠየቁ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 13,
+      "candidateQuestions": 46,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-58c2abf4866f",
+      "title": "ግሦች በግእዝ፣ በአማርኛና በእንግሊዘኛ",
+      "author": "መ/ር በትረ ማርያም አበባው፤ ዲ/ን ዶ/ር ይታገሡ ሰይፉ",
+      "pages": 95,
+      "candidateQuestions": 0,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "ref-98596111d88c",
+      "title": "ጾመ ድጓ ላይ የተጠየቁ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 21,
+      "candidateQuestions": 82,
+      "availability": "catalog-only",
+      "rightsStatus": "pending"
+    }
+  ]
+}

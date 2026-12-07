@@ -587,7 +587,7 @@ function renderQuizMenu() {
         </button>`;
       }).join('');
     const info=document.createElement('p');info.textContent='Bible verse identification exercises are generated from the local Amharic Bible. Doctrine questions await editorial review.'+(data.failedBooks?.length?' Unavailable books: '+data.failedBooks.join(', '):'');menu.prepend(info);const label=document.createElement('label');label.textContent='Session length · ';const select=document.createElement('select');select.id='quizSessionLength';for(const size of [10,20,50]){const o=document.createElement('option');o.value=size;o.textContent=size+' questions';select.append(o);}label.append(select);menu.prepend(label);
-    window.installReferenceQuizImport(menu,renderQuizMenu);
+    const privateTools=document.createElement('div');window.installReferenceQuizImport(privateTools,renderQuizMenu);menu.append(privateTools);
     menu.querySelectorAll('.quiz-topic-btn').forEach(btn => {
       btn.onclick = () => startQuiz(btn.dataset.id);
     });
