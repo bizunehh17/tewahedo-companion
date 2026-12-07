@@ -6,8 +6,8 @@ const I18N = {
     mon:'Mon', tue:'Tue', wed:'Wed', thu:'Thu', fri:'Fri', sat:'Sat', sun:'Sun',
     bahireTitle:'ባሕረ ሐሳብ · Movable Feasts', ethYear:'Ethiopian Year', calculate:'Calculate',
     bibleTitle:'Bible Lookup', search:'Search',
-    bibleNote:'Try “John 3:16” or “Ps 23”. Full EOTC 81-book via BibleAPI.',
-    navToday:'Today', navWudase:'Wudase', navFeasts:'Feasts', navBible:'Bible', navChat:'Ask',
+    bibleNote:'Try “John 3:16” or “Ps 23”. Local Amharic Bible collection.',
+    navToday:'Today', navWudase:'Wudase', navFeasts:'Feasts', navBible:'Bible', navChat:'Ask', navKidase:'Kidase',
     commemoration:'Commemoration', matins:'ዘነግህ · Matins', liturgy:'ዘቅዳሴ · Divine Liturgy', vespers:'ዘሠርክ · Vespers',
     noEntry:'No Gitsawe entry found for this date.'
   },
@@ -18,7 +18,7 @@ const I18N = {
     bahireTitle:'ባሕረ ሐሳብ · ተንቀሳቃሽ በዓላት', ethYear:'የኢትዮጵያ ዓመት', calculate:'አስላ',
     bibleTitle:'መጽሐፍ ቅዱስ ፍለጋ', search:'ፈልግ',
     bibleNote:'“ዮሐ 3:16” ወይም “መዝ 23” ይሞክሩ።',
-    navToday:'ዛሬ', navWudase:'ውዳሴ', navFeasts:'በዓላት', navBible:'መጽሐፍ', navChat:'ጠይቅ',
+    navToday:'ዛሬ', navWudase:'ውዳሴ', navFeasts:'በዓላት', navBible:'መጽሐፍ', navChat:'ጠይቅ', navKidase:'ቅዳሴ',
     commemoration:'መታሰቢያ', matins:'ዘነግህ', liturgy:'ዘቅዳሴ', vespers:'ዘሠርክ',
     noEntry:'ለዚህ ቀን የግጻዌ መረጃ አልተገኘም።'
   }
@@ -98,7 +98,7 @@ function bahireHasab(year){
 
 let gitsaweByDate = {};
 let currentDate = new Date();
-let currentWudaseDay = 1;
+let currentWudaseDay = new Date().getDay() || 7;
 let wudaseTextLang = 'en';
 const wudaseCache = {};
 let deferredPrompt = null;
@@ -111,7 +111,7 @@ document.getElementById('bottomNav').addEventListener('click', e => {
   const panelId = 'panel-' + btn.dataset.panel;
   const panel = document.getElementById(panelId);
   if (panel) panel.classList.add('active');
-  if (btn.dataset.panel === 'wudase') loadWudase();
+  if (btn.dataset.panel === 'wudase') { document.querySelectorAll('#weekdayTabs button').forEach(b=>b.classList.toggle('active', +b.dataset.day===currentWudaseDay)); loadWudase(); }
   if (btn.dataset.panel === 'feasts') {
     const y = document.getElementById('ethYearInput');
     if (y) y.value = toEth(new Date()).year;
@@ -134,7 +134,7 @@ document.getElementById('gregPicker').onchange = e => {
 async function loadGitsawe() {
   const el = document.getElementById('gitsaweContent');
   try {
-    let res = await fetch('./daily-gitsawe.json');
+    let res = await fetch('./content/gitsawe/daily-gitsawe.json');
     if (!res.ok) res = await fetch('https://raw.githubusercontent.com/EOTCOpenSource/store/main/lectionary/gitsawe/daily-gitsawe.json');
     if (!res.ok) throw new Error('Failed to load');
     const data = await res.json();
@@ -201,9 +201,9 @@ function renderService(svc) {
     items.forEach((item,i) => {
       const label = items.length>1 ? `${sec.label} (${i+1})` : sec.label;
       let text='', citation='';
-      if (item.text) text = item.text.geez || item.text.amharic || item.text.english || '';
+      if (item.text) text = typeof item.text === 'string' ? item.text : (uiLang==='am' ? item.text.amharic || item.text.geez || item.text.english : item.text.english || item.text.geez || item.text.amharic) || '';
       else if (typeof item === 'string') text = item;
-      if (item.verse) citation = item.verse.citation || `${item.verse.bookTitle||''} ${item.verse.chapter||''}`;
+      if (item.verse) citation = [item.verse.bookTitle, item.verse.citation || item.verse.chapter].filter(Boolean).join(' ');
       else if (item.citation) citation = item.citation;
       if (text || citation) {
         html += `<div class="reading-block"><div class="reading-label">${label}</div>
@@ -234,11 +234,11 @@ async function loadWudase() {
   el.innerHTML = '<div class="loading"><div class="spinner"></div></div>';
   try {
     const url = `https://raw.githubusercontent.com/EOTCOpenSource/store/main/prayers/wudasie-maryam/${wudaseTextLang}/${DAY_FILES[currentWudaseDay]}.json`;
-    const res = await fetch(url);
+    const res = await fetch(key === 'en-01-monday' ? './content/prayers/wudase-monday-en.json' : url);
     if (!res.ok) throw new Error('Not found');
     const data = await res.json();
     wudaseCache[key] = data;
-    renderWudase(data);
+    if (key === `${wudaseTextLang}-${DAY_FILES[currentWudaseDay]}`) renderWudase(data);
   } catch(err) {
     el.innerHTML = `<div class="error">Could not load.<br><small>${err.message}</small></div>`;
   }
@@ -274,84 +274,6 @@ function calcFeasts() {
   el.innerHTML = html;
 }
 
-document.getElementById('bibleSearch_removed').onclick = doBibleSearch;
-document.getElementById('bibleRef_removed').addEventListener('keydown', e => { if (e.key==='Enter') doBibleSearch(); });
-async function doBibleSearch() {
-  const raw = document.getElementById('bibleRef_removed').value.trim();
-  const el = document.getElementById('bibleResult_removed');
-  if (!raw) return;
-  el.innerHTML = '<div class="loading"><div class="spinner"></div></div>';
-  try {
-    const res = await fetch('https://bible-api.com/' + encodeURIComponent(raw));
-    if (res.ok) {
-      const data = await res.json();
-      if (data.text) {
-        el.innerHTML = `<div class="verse-result"><div class="ref">${esc(data.reference||raw)}</div>${esc(data.text.trim())}</div>
-          <p style="font-size:0.75rem;color:var(--muted);margin-top:0.5rem;">bible-api.com</p>`;
-        return;
-      }
-    }
-  } catch(_){}
-  el.innerHTML = `<div class="error">Could not find “${esc(raw)}”. Try John 3:16 or Ps 23:1.<br>
-    For full EOTC canon see <a href="https://github.com/EOTCOpenSource/BibleAPI" target="_blank" style="color:var(--accent)">BibleAPI</a>.</div>`;
-}
-
-let chatReady = false;
-function initChat() {
-  if (chatReady) return; chatReady = true;
-  addBot('Selam! Ask about today’s readings, Fasika, Wudase Mariam, or a Bible verse.');
-}
-function addBot(text) {
-  const div = document.createElement('div'); div.className = 'msg bot'; div.textContent = text;
-  document.getElementById('chatMessages_removed').appendChild(div); div.scrollIntoView({behavior:'smooth'});
-}
-function addUser(text) {
-  const div = document.createElement('div'); div.className = 'msg user'; div.textContent = text;
-  document.getElementById('chatMessages_removed').appendChild(div); div.scrollIntoView({behavior:'smooth'});
-}
-document.getElementById('chatSend_removed').onclick = sendChat;
-document.getElementById('chatInput_removed').addEventListener('keydown', e => { if (e.key==='Enter') sendChat(); });
-document.getElementById('quickChips_removed').addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
-  document.getElementById('chatInput_removed').value = b.textContent; sendChat();
-});
-function sendChat() {
-  const input = document.getElementById('chatInput_removed');
-  const q = input.value.trim(); if (!q) return;
-  addUser(q); input.value = ''; handleChat(q.toLowerCase());
-}
-function handleChat(q) {
-  const eth = toEth(new Date());
-  const day = gitsaweByDate[ethKey(eth)];
-  if (q.includes('today') || q.includes('reading') || q.includes('gitsawe') || q.includes('ዛሬ')) {
-    if (day) addBot(`Today (${ETH_MONTHS_EN[eth.month]} ${eth.day}): ${day.title||'—'}\nOpen the Today tab for full readings.`);
-    else addBot('No Gitsawe entry found for today.');
-    return;
-  }
-  if (q.includes('fasika') || q.includes('easter') || q.includes('tinsae') || q.includes('ፋሲካ')) {
-    const r = bahireHasab(eth.year);
-    const f = r.feasts.find(x => x.key==='fasika');
-    addBot(`Fasika for ${eth.year} E.C. ≈ ${ETH_MONTHS_EN[f.month]} ${f.day}. See Feasts tab for full list.`);
-    return;
-  }
-  if (q.includes('wudase') || q.includes('mary') || q.includes('ውዳሴ')) {
-    addBot('Open the Wudase tab → pick day + language (English / Amharic / Ge’ez).');
-    return;
-  }
-  if (q.includes('help')) {
-    addBot('I can show today’s readings, calculate Fasika & movable feasts, guide you to Wudase Mariam, or look up Bible verses.');
-    return;
-  }
-  if (/\d+:\d+/.test(q) || /psalm|john|genesis|matthew|ps\s/i.test(q)) {
-    document.getElementById('bibleRef_removed').value = q;
-    document.querySelector('[data-panel="bible"]').click();
-    doBibleSearch();
-    addBot('Opened Bible tab with your reference.');
-    return;
-  }
-  addBot('Try “today’s readings”, “when is Fasika?”, “Wudase Mariam”, or a verse like “John 3:16”.');
-}
-
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('./sw.js').catch(()=>{});
 }
@@ -382,7 +304,7 @@ async function loadBibleIndex() {
   const view = document.getElementById('bibleView');
   if (view) view.innerHTML = '<div class="loading"><div class="spinner"></div><span>Loading books… መጻሕፍት በመጫን ላይ…</span></div>';
   try {
-    const res = await fetch('./bible/all_books.json');
+    const res = await fetch('./content/bible/all_books.json');
     if (!res.ok) throw new Error('HTTP ' + res.status + ' – is the bible folder uploaded?');
     bibleBooks = await res.json();
     if (!Array.isArray(bibleBooks) || !bibleBooks.length) throw new Error('Empty book list');
@@ -391,7 +313,7 @@ async function loadBibleIndex() {
     if (view) {
       view.innerHTML = '<div style="padding:1rem;color:#e74c3c;">'
         + '<p><strong>Could not load Bible.</strong></p>'
-        + '<p style="color:var(--muted);font-size:0.9rem;">Make sure the whole <code>bible</code> folder (with all_books.json and am2000/) was uploaded to GitHub.</p>'
+        + '<p style="color:var(--muted);font-size:0.9rem;">Check the local all_books.json index and book files.</p>'
         + '<p style="color:var(--muted);font-size:0.8rem;">' + esc(String(e.message || e)) + '</p>'
         + '<button onclick="bibleBooks=[];loadBibleIndex().then(()=>renderBibleBooks())" style="margin-top:0.75rem;background:var(--accent);color:#0f1419;border:none;padding:0.5rem 1rem;border-radius:8px;cursor:pointer;">Retry</button>'
         + '</div>';
@@ -403,7 +325,7 @@ async function loadBibleIndex() {
 
 async function loadBibleBook(file) {
   try {
-    const res = await fetch('./bible/' + file);
+    const res = await fetch('./content/bible/books/' + encodeURIComponent(file.split('/').pop()));
     if (!res.ok) throw new Error('HTTP ' + res.status);
     return await res.json();
   } catch (e) {
@@ -421,7 +343,7 @@ function renderBibleBooks(filter) {
   bibleState.view = 'books';
 
   if (!bibleBooks.length) {
-    loadBibleIndex().then(function() { renderBibleBooks(filter); });
+    return;
     return;
   }
 
@@ -583,7 +505,7 @@ let kidaseData = null;
 async function loadKidase() {
   if (kidaseData) return kidaseData;
   try {
-    const res = await fetch('./kidase-data.json');
+    const res = await fetch('./content/kidase/kidase-data.json');
     kidaseData = await res.json();
   } catch (e) {
     kidaseData = { anaphoras: [] };
@@ -600,9 +522,10 @@ function renderKidase() {
     // Today's appointed from gitsawe if available
     let todayText = '<div style="font-size:0.8rem;color:var(--muted);margin-bottom:0.35rem;">Today\'s appointed Anaphora</div>';
     try {
-      if (typeof currentDayData !== 'undefined' && currentDayData && currentDayData.kidassie && currentDayData.kidassie.anaphora) {
+      const currentDayData = gitsaweByDate[ethKey(toEth(new Date()))];
+      if (currentDayData?.kidassie?.anaphora?.length) {
         const a = currentDayData.kidassie.anaphora;
-        const name = (a[0] && (a[0].text?.geez || a[0].text?.amharic || a[0].verse)) || JSON.stringify(a).slice(0, 80);
+        const name = a.map(x=>typeof x==='string'?x:(x.text?.geez || x.text?.amharic || x.text?.english || '')).filter(Boolean).join(' · ');
         todayText += `<div class="geez" style="font-size:1.1rem;font-weight:700;color:var(--accent);">${esc(String(name))}</div>`;
       } else {
         todayText += '<div style="color:var(--muted);">Open the Today tab first to see today’s appointed Kidase from Gitsawe.</div>';
@@ -628,32 +551,6 @@ function renderKidase() {
   });
 }
 
-// Hook panel switching
-const origNavHandler = (function() {
-  const nav = document.getElementById('bottomNav');
-  if (!nav) return;
-  nav.addEventListener('click', e => {
-    const btn = e.target.closest('button[data-panel]');
-    if (!btn) return;
-    const panel = btn.dataset.panel;
-    if (panel === 'bible') {
-      loadBibleIndex().then(() => {
-        if (bibleState.view === 'books') renderBibleBooks(document.getElementById('bibleSearchBox')?.value || '');
-      });
-    }
-    if (panel === 'kidase') renderKidase();
-  });
-})();
-
-// Initialize when DOM ready
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', () => { initBible(); });
-} else {
-  initBible();
-}
-
-
-
 /* ========== BIBLE QUIZ ========== */
 let quizData = null;
 let quizState = { quizId: null, index: 0, score: 0, answered: false };
@@ -661,7 +558,7 @@ let quizState = { quizId: null, index: 0, score: 0, answered: false };
 async function loadQuizData() {
   if (quizData) return quizData;
   try {
-    const res = await fetch('./quiz-data.json');
+    const res = await fetch('./content/quizzes/quiz-data.json');
     quizData = await res.json();
   } catch (e) {
     quizData = { quizzes: [] };
@@ -785,12 +682,3 @@ function selectQuizAnswer(chosen) {
   fb.appendChild(nextBtn);
 }
 
-// Hook into nav
-(function() {
-  const nav = document.getElementById('bottomNav');
-  if (!nav) return;
-  nav.addEventListener('click', e => {
-    const btn = e.target.closest('button[data-panel]');
-    if (btn && btn.dataset.panel === 'quiz') renderQuizMenu();
-  });
-})();

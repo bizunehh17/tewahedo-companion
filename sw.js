@@ -1,47 +1,124 @@
-const CACHE_NAME = 'tewahedo-v7';
+const CACHE_NAME = 'tewahedo-v10';
 const ASSETS = [
-  './',
-  './index.html',
-  './app.js',
-  './manifest.json',
-  './daily-gitsawe.json',
-  './kidase-data.json',
-  './bible/all_books.json',
-  './quiz-data.json',
-  './icon-192.png',
-  './icon-512.png'
+  "./",
+  "./index.html",
+  "./content/textbooks/catalog.json",
+  "./app.js",
+  "./library.js",
+  "./manifest.json",
+  "./content/gitsawe/daily-gitsawe.json",
+  "./content/kidase/kidase-data.json",
+  "./content/bible/all_books.json",
+  "./content/quizzes/quiz-data.json",
+  "./assets/icons/icon-192.png",
+  "./assets/icons/icon-512.png",
+  "./content/prayers/wudase-monday-en.json",
+  "./content/bible/books/Genesis.json",
+  "./content/bible/books/Exodus.json",
+  "./content/bible/books/Leviticus.json",
+  "./content/bible/books/Numbers.json",
+  "./content/bible/books/Deuteronomy.json",
+  "./content/bible/books/Joshua.json",
+  "./content/bible/books/Judges.json",
+  "./content/bible/books/Ruth.json",
+  "./content/bible/books/1_Samuel.json",
+  "./content/bible/books/2_Samuel.json",
+  "./content/bible/books/1_Kings.json",
+  "./content/bible/books/2_Kings.json",
+  "./content/bible/books/1_Chronicles.json",
+  "./content/bible/books/2_Chronicles.json",
+  "./content/bible/books/Ezra.json",
+  "./content/bible/books/Nehemiah.json",
+  "./content/bible/books/Esther.json",
+  "./content/bible/books/Job.json",
+  "./content/bible/books/Psalms.json",
+  "./content/bible/books/Proverbs.json",
+  "./content/bible/books/Ecclesiastes.json",
+  "./content/bible/books/Song_of_Solomon.json",
+  "./content/bible/books/Isaiah.json",
+  "./content/bible/books/Jeremiah.json",
+  "./content/bible/books/Lamentations.json",
+  "./content/bible/books/Ezekiel.json",
+  "./content/bible/books/Daniel.json",
+  "./content/bible/books/Hosea.json",
+  "./content/bible/books/Joel.json",
+  "./content/bible/books/Amos.json",
+  "./content/bible/books/Obadiah.json",
+  "./content/bible/books/Jonah.json",
+  "./content/bible/books/Micah.json",
+  "./content/bible/books/Nahum.json",
+  "./content/bible/books/Habakkuk.json",
+  "./content/bible/books/Zephaniah.json",
+  "./content/bible/books/Haggai.json",
+  "./content/bible/books/Zechariah.json",
+  "./content/bible/books/Malachi.json",
+  "./content/bible/books/Matthew.json",
+  "./content/bible/books/Mark.json",
+  "./content/bible/books/Luke.json",
+  "./content/bible/books/John.json",
+  "./content/bible/books/Acts.json",
+  "./content/bible/books/Romans.json",
+  "./content/bible/books/1_Corinthians.json",
+  "./content/bible/books/2_Corinthians.json",
+  "./content/bible/books/Galatians.json",
+  "./content/bible/books/Ephesians.json",
+  "./content/bible/books/Philippians.json",
+  "./content/bible/books/Colossians.json",
+  "./content/bible/books/1_Thessalonians.json",
+  "./content/bible/books/2_Thessalonians.json",
+  "./content/bible/books/1_Timothy.json",
+  "./content/bible/books/2_Timothy.json",
+  "./content/bible/books/Titus.json",
+  "./content/bible/books/Philemon.json",
+  "./content/bible/books/Hebrews.json",
+  "./content/bible/books/James.json",
+  "./content/bible/books/1_Peter.json",
+  "./content/bible/books/2_Peter.json",
+  "./content/bible/books/1_John.json",
+  "./content/bible/books/2_John.json",
+  "./content/bible/books/3_John.json",
+  "./content/bible/books/Jude.json",
+  "./content/bible/books/Revelation.json",
+  "./content/bible/books/1_Esdras.json",
+  "./content/bible/books/2_Esdras.json",
+  "./content/bible/books/Tobit.json",
+  "./content/bible/books/Judith.json",
+  "./content/bible/books/Jubilees.json",
+  "./content/bible/books/Enoch.json",
+  "./content/bible/books/1_Maccabees.json",
+  "./content/bible/books/2_Maccabees.json",
+  "./content/bible/books/3_Maccabees.json",
+  "./content/bible/books/Book_of_Admonition.json",
+  "./content/bible/books/Wisdom_of_Solomon.json",
+  "./content/bible/books/Sirach.json",
+  "./content/bible/books/Baruch.json",
+  "./content/bible/books/Letter_of_Jeremiah.json",
+  "./content/bible/books/Rest_of_Baruch.json"
 ];
-
-self.addEventListener('install', (event) => {
-  event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(ASSETS)).then(() => self.skipWaiting())
-  );
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
-
-self.addEventListener('activate', (event) => {
-  event.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
-    ).then(() => self.clients.claim())
-  );
+self.addEventListener('activate', event => {
+  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('tewahedo-') && k !== CACHE_NAME).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
-
-self.addEventListener('fetch', (event) => {
-  const url = new URL(event.request.url);
-  if (url.origin === self.location.origin) {
-    event.respondWith(
-      caches.match(event.request).then((cached) => {
-        if (cached) return cached;
-        return fetch(event.request).then((res) => {
-          if (res && res.status === 200 && event.request.method === 'GET') {
-            const clone = res.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
-          }
-          return res;
-        }).catch(() => caches.match('./index.html'));
-      })
-    );
-    return;
-  }
-  event.respondWith(fetch(event.request).catch(() => caches.match(event.request)));
+self.addEventListener('fetch', event => {
+  const req = event.request;
+  const url = new URL(req.url);
+  if (req.method !== 'GET') return;
+  const local = url.origin === self.location.origin && url.href.startsWith(self.registration.scope);
+  const prayers = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/EOTCOpenSource/store/main/prayers/wudasie-maryam/');
+  if (!local && !prayers) return;
+  event.respondWith((async () => {
+    const cache = await caches.open(CACHE_NAME);
+    const cached = await cache.match(req);
+    if (cached) return cached;
+    try {
+      const response = await fetch(req);
+      if (response.ok) await cache.put(req, response.clone());
+      return response;
+    } catch (_) {
+      if (local && req.mode === 'navigate') return (await cache.match('./index.html')) || Response.error();
+      return new Response('Resource unavailable offline', {status:503});
+    }
+  })());
 });

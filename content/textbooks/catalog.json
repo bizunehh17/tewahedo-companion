@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "books": [
+    {
+      "id": "five-pillars",
+      "title": {
+        "en": "Five Pillars of Mystery",
+        "am": "አምስቱ አዕማደ ምሥጢር"
+      },
+      "category": "theology",
+      "status": "draft",
+      "languages": [],
+      "chapters": [],
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "seven-sacraments",
+      "title": {
+        "en": "Seven Sacraments",
+        "am": "ሰባቱ ምሥጢራት"
+      },
+      "category": "theology",
+      "status": "draft",
+      "languages": [],
+      "chapters": [],
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "children-bible-stories",
+      "title": {
+        "en": "Children's Bible Stories",
+        "am": "የልጆች መጽሐፍ ቅዱስ ታሪኮች"
+      },
+      "category": "children",
+      "status": "draft",
+      "languages": [],
+      "chapters": [],
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "christian-marriage",
+      "title": {
+        "en": "The Crown We Carry Together",
+        "am": null
+      },
+      "category": "family",
+      "status": "draft",
+      "languages": [],
+      "chapters": [],
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "marriage-counseling",
+      "title": {
+        "en": "Marriage and Family Counseling",
+        "am": null
+      },
+      "category": "family",
+      "status": "draft",
+      "languages": [],
+      "chapters": [],
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "comparative-theology",
+      "title": {
+        "en": "Orthodox Comparative Theology",
+        "am": null
+      },
+      "category": "theology",
+      "status": "draft",
+      "languages": [],
+      "chapters": [],
+      "rightsStatus": "pending"
+    }
+  ]
+}
