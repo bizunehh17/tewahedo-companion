@@ -560,49 +560,75 @@ function renderKidase() {
 let quizData = null;
 let quizState = { quizId: null, index: 0, score: 0, answered: false };
 
-async function loadQuizData() {
-  if (quizData) return quizData;
-  try {
-    const res = await fetch('./content/quizzes/quiz-data.json');
-    if (!res.ok) throw Error('HTTP '+res.status);
-    const data=await res.json(); if(!Array.isArray(data.quizzes)||!data.quizzes.length) throw Error('Missing quizzes');
-    quizData=await window.buildExpandedQuizBank(data.quizzes,(done,total)=>{const menu=document.getElementById('quizMenu');if(menu)menu.textContent='Preparing Bible questions: '+done+' / '+total+' books';});
-    try{const response=await fetch('./content/quizzes/reference-quizzes.json');if(response.ok){const pack=await response.json();const groupIds=new Set(quizData.quizzes.map(g=>g.id)),questionIds=new Set();if(pack.schemaVersion!==1||!Array.isArray(pack.quizzes))throw Error('Invalid reference pack');const groups=[];for(const g of pack.quizzes){if(typeof g.id!=='string'||!g.id.startsWith('ref-')||groupIds.has(g.id)||!Array.isArray(g.questions))continue;const qs=g.questions.filter(q=>q.type==='reference-study'&&typeof q.id==='string'&&typeof q.q_am==='string'&&q.q_am.trim()&&typeof q.sourceAnswer==='string'&&q.sourceAnswer.trim()&&typeof q.sourceAuthor==='string'&&Number.isInteger(q.sourcePage)&&!questionIds.has(q.id)&&questionIds.add(q.id));if(qs.length){groupIds.add(g.id);groups.push({...g,questions:qs});}}quizData.quizzes.push(...groups);quizData.referenceCount=groups.reduce((n,g)=>n+g.questions.length,0);}}catch(e){console.warn('Reference quizzes unavailable',e);quizData.referenceCount=0;}
-  } catch(e) { console.error(e); throw e; }
-  return quizData;
+let quizLoadPromise=null;
+async function loadQuizData(){
+ if(quizData)return quizData;
+ if(quizLoadPromise)return quizLoadPromise;
+ quizLoadPromise=(async()=>{
+ const errors=[],groups=[],groupIds=new Set(),questionIds=new Set(),questionTexts=new Set();
+ const norm=s=>s.normalize('NFC').replace(/\s+/g,' ').trim();
+ let referenceCount=0,failedBooks=[];
+ try{
+ const response=await fetch('./content/quizzes/reference-quizzes.json');
+ if(!response.ok)throw Error('HTTP '+response.status);
+ const pack=await response.json();
+ if(pack.schemaVersion!==1||!Array.isArray(pack.quizzes))throw Error('Invalid reference pack');
+ for(const g of pack.quizzes){
+ if(typeof g.id!=='string'||!g.id.startsWith('ref-')||groupIds.has(g.id)||!Array.isArray(g.questions))continue;
+ const qs=g.questions.filter(q=>{
+ if(q.type!=='reference-study'||typeof q.id!=='string'||typeof q.q_am!=='string'||!q.q_am.trim()||typeof q.sourceAnswer!=='string'||!q.sourceAnswer.trim()||typeof q.sourceAuthor!=='string'||!Number.isInteger(q.sourcePage))return false;
+ const key=norm(q.q_am);if(questionIds.has(q.id)||questionTexts.has(key))return false;
+ questionIds.add(q.id);questionTexts.add(key);return true;});
+ if(qs.length){groupIds.add(g.id);groups.push({...g,questions:qs});referenceCount+=qs.length;}
+ }
+ }catch(e){errors.push('Reference quizzes: '+e.message);}
+ // Reference questions are available independently of Bible expansion.
+ let original=[];
+ try{const res=await fetch('./content/quizzes/quiz-data.json');if(!res.ok)throw Error('HTTP '+res.status);const data=await res.json();if(!Array.isArray(data.quizzes))throw Error('Missing quizzes');original=data.quizzes;}catch(e){errors.push('Standard quizzes: '+e.message);}
+ let expanded=original;
+ try{const bank=await window.buildExpandedQuizBank(original,(done,total)=>{const menu=document.getElementById('quizMenu');if(menu&&menu.dataset.loading==='true')menu.textContent='Preparing Bible questions: '+done+' / '+total+' books';});expanded=bank.quizzes||original;failedBooks=bank.failedBooks||[];}catch(e){errors.push('Bible expansion: '+e.message);}
+ for(const g of expanded)if(!groupIds.has(g.id)&&Array.isArray(g.questions)&&g.questions.length){groupIds.add(g.id);groups.push(g);}
+ if(!groups.length)throw Error(errors.join('; ')||'No quiz questions');
+ quizData={quizzes:groups,referenceCount,failedBooks,errors};return quizData;
+ })();
+ try{return await quizLoadPromise;}finally{quizLoadPromise=null;}
 }
-
-function renderQuizMenu() {
-  const menu = document.getElementById('quizMenu');
-  const play = document.getElementById('quizPlay');
-  if (!menu) return;
-  play.style.display = 'none';
-  menu.style.display = 'block';
-  menu.textContent=t('loading');
-  loadQuizData().then(data => {
-    const quizzes = [...(data.quizzes || []),...window.referenceQuizGroups.filter(g=>!(data.quizzes||[]).some(x=>x.id===g.id))];
-    menu.innerHTML = '<p style="color:var(--muted);margin-bottom:0.85rem;font-size:0.9rem;">Choose a topic · ርዕስ ምረጥ</p><p style="color:var(--muted)">'+quizzes.length+' topics · '+quizzes.reduce((n,q)=>n+q.questions.length,0)+' questions</p>' +
-      quizzes.map(q => {
-        const n = (q.questions || []).length;
-        return `<button class="quiz-topic-btn" data-id="${esc(q.id)}" style="display:block;width:100%;text-align:left;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:0.85rem 1rem;border-radius:10px;margin-bottom:0.5rem;cursor:pointer;">
-          <span class="geez" style="font-weight:700;color:var(--accent);">${esc(q.title_am)}</span>
-          <span style="color:var(--muted);"> · ${esc(q.title_en)}</span>
-          <span style="float:right;font-size:0.8rem;color:var(--muted);">${n} Q</span>
-        </button>`;
-      }).join('');
-    const info=document.createElement('p');info.textContent='Bible verse identification exercises are generated from the local Amharic Bible. Doctrine questions await editorial review.'+(data.failedBooks?.length?' Unavailable books: '+data.failedBooks.join(', '):'');menu.prepend(info);const label=document.createElement('label');label.textContent='Session length · ';const select=document.createElement('select');select.id='quizSessionLength';for(const size of [10,20,50]){const o=document.createElement('option');o.value=size;o.textContent=size+' questions';select.append(o);}label.append(select);menu.prepend(label);
-    const refInfo=document.createElement('p');refInfo.textContent=data.referenceCount?data.referenceCount+' reference-book study questions available automatically · Original source answers · Review pending':'Reference-book questions have not yet been deployed.';menu.prepend(refInfo);
-    menu.querySelectorAll('.quiz-topic-btn').forEach(btn => {
-      btn.onclick = () => startQuiz(btn.dataset.id);
-    });
-  }).catch(e=>showLoadError(menu,e,renderQuizMenu));
+let quizCategory='references',quizMenuGeneration=0;
+function renderQuizMenu(){
+ const menu=document.getElementById('quizMenu'),play=document.getElementById('quizPlay');if(!menu||!play)return;
+ const ticket=++quizMenuGeneration;play.style.display='none';menu.style.display='block';menu.dataset.loading='true';menu.textContent=t('loading');
+ loadQuizData().then(data=>{
+ if(ticket!==quizMenuGeneration)return;menu.dataset.loading='false';menu.replaceChildren();
+ const add=(tag,txt,parent=menu)=>{const el=document.createElement(tag);if(txt!=null)el.textContent=txt;parent.append(el);return el;};
+ const quizzes=[...data.quizzes,...(window.referenceQuizGroups||[]).filter(g=>!data.quizzes.some(x=>x.id===g.id))];
+ const refs=quizzes.filter(g=>g.id.startsWith('ref-')),standard=quizzes.filter(g=>!g.id.startsWith('ref-'));
+ add('p',quizzes.reduce((n,g)=>n+g.questions.length,0)+' total questions · '+refs.reduce((n,g)=>n+g.questions.length,0)+' reference-book questions');
+ if(data.errors.length)add('p','Some content could not load: '+data.errors.join('; '));
+ const tabs=add('div',null);tabs.className='tabs';
+ for(const [id,label] of [['references','Reference books · የማጣቀሻ መጻሕፍት'],['standard','Bible & doctrine · መጽሐፍ ቅዱስ'],['all','All topics · ሁሉም']]){
+ const btn=add('button',label,tabs);btn.type='button';btn.classList.toggle('active',quizCategory===id);btn.setAttribute('aria-pressed',String(quizCategory===id));btn.onclick=()=>{quizCategory=id;renderQuizMenu();};
+ }
+ const label=add('label','Session length · '),select=add('select',null,label);select.id='quizSessionLength';for(const size of [10,20,50,0]){const o=add('option',size?size+' questions':'All questions in selected topic',select);o.value=size;}
+ const search=add('input',null);search.type='search';search.placeholder='Search quiz topics · ርዕስ ፈልግ';search.setAttribute('aria-label','Search quiz topics');
+ const list=add('div',null);
+ function render(){list.replaceChildren();const q=search.value.normalize('NFC').toLowerCase().trim();const selected=quizCategory==='references'?refs:quizCategory==='standard'?standard:quizzes;
+ for(const g of selected.filter(g=>[g.title_am,g.title_en].filter(Boolean).join(' ').normalize('NFC').toLowerCase().includes(q))){
+ const btn=add('button',null,list);btn.type='button';btn.className='quiz-topic-btn';btn.style.cssText='display:block;width:100%;text-align:left;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:.85rem 1rem;border-radius:10px;margin-bottom:.5rem;cursor:pointer';
+ const title=add('strong',g.title_am||g.title_en,btn);title.className='geez';add('span',' · '+g.questions.length+' Q',btn);if(g.title_en)add('p',g.title_en,btn);
+ if(g.id.startsWith('ref-'))add('small','Original source answers · Extraction review pending',btn);
+ btn.onclick=()=>startQuiz(g.id);}
+ if(!list.children.length)add('p','No matching topics · ርዕስ አልተገኘም',list);}
+ search.oninput=render;render();
+ add('p','Reference questions are self-assessed study questions. Source answers are shown after your attempt; they are not independently verified official doctrine.');
+ if(window.installReferenceQuizImport)window.installReferenceQuizImport(menu,renderQuizMenu);
+ }).catch(e=>{if(ticket===quizMenuGeneration){menu.dataset.loading='false';showLoadError(menu,e,renderQuizMenu);}});
 }
 
 function startQuiz(id) {
   loadQuizData().then(data => {
     const quiz = [...(data.quizzes || []),...window.referenceQuizGroups.filter(g=>!(data.quizzes||[]).some(x=>x.id===g.id))].find(q => q.id === id);
     if (!quiz) return;
-    const size=Number(document.getElementById('quizSessionLength')?.value||10);const shuffled=quiz.questions.slice();for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}quizState = { quizId: id, quiz:{...quiz,questions:shuffled.slice(0,size)}, index: 0, score: 0, answered: false };
+    const size=Number(document.getElementById('quizSessionLength')?.value??10);const shuffled=quiz.questions.slice();for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}quizState = { quizId: id, quiz:{...quiz,questions:size===0?shuffled:shuffled.slice(0,size)}, index: 0, score: 0, answered: false };
     document.getElementById('quizMenu').style.display = 'none';
     document.getElementById('quizPlay').style.display = 'block';
     showQuizQuestion();
@@ -696,4 +722,4 @@ function selectQuizAnswer(chosen) {
 
 function showLoadError(el,error,retry){el.replaceChildren();const p=document.createElement('p');p.textContent='Unable to load content · መረጃውን መጫን አልተቻለም። ('+error.message+')';const b=document.createElement('button');b.textContent='Retry · እንደገና ሞክር';b.onclick=retry;el.append(p,b);}
 
-function showReferenceStudy(play,q,index,total){play.replaceChildren();const el=(tag,t)=>{const x=document.createElement(tag);x.textContent=t;play.append(x);return x;};const back=el('button','← Topics');back.onclick=renderQuizMenu;el('p',(index+1)+' / '+total+' · Source study · Review pending');el('h3',q.q_am);const attempt=el('textarea','');attempt.placeholder='Your answer · መልስዎ';attempt.setAttribute('aria-label','Your answer');attempt.style.width='100%';const reveal=el('button','Reveal original answer · መልስ');reveal.onclick=()=>{reveal.disabled=true;el('p',q.sourceAnswer);el('p',q.sourceTitle+' — '+q.sourceAuthor+' · PDF p. '+q.sourcePage+(q.sourceEndPage>q.sourcePage?'–'+q.sourceEndPage:''));const yes=el('button','I knew the answer');const no=el('button','Study again');const advance=(correct)=>{if(correct)quizState.score++;quizState.index++;showQuizQuestion();};yes.onclick=()=>advance(true);no.onclick=()=>advance(false);};}
+function showReferenceStudy(play,q,index,total){play.replaceChildren();const el=(tag,t)=>{const x=document.createElement(tag);x.textContent=t;play.append(x);return x;};const back=el('button','← Topics');back.onclick=renderQuizMenu;el('p',(index+1)+' / '+total+' · Self-assessed source study · Review pending');el('h3',q.q_am);const attempt=el('textarea','');attempt.placeholder='Your answer · መልስዎ';attempt.setAttribute('aria-label','Your answer');attempt.style.width='100%';const reveal=el('button','Reveal original answer · መልስ');reveal.onclick=()=>{reveal.disabled=true;el('p','Original author’s answer · የደራሲው መልስ');el('p',q.sourceAnswer);el('p',q.sourceTitle+' — '+q.sourceAuthor+' · PDF p. '+q.sourcePage+(q.sourceEndPage>q.sourcePage?'–'+q.sourceEndPage:''));const yes=el('button','I knew the answer');const no=el('button','Study again');const advance=(correct)=>{if(correct)quizState.score++;quizState.index++;showQuizQuestion();};yes.onclick=()=>advance(true);no.onclick=()=>advance(false);};}
