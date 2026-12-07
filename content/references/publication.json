@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "books": [
+    {
+      "id": "ref-58c2abf4866f",
+      "title": "ግእዝ፣ አማርኛ፣ እንግሊዘኛ",
+      "author": "መ/ር በትረ ማርያም አበባው፤ ዲ/ን ዶ/ር ይታገሡ ሰይፉ",
+      "pages": 95,
+      "pdfPath": "pdf/ref-58c2abf4866f.pdf",
+      "originalFilename": "ግእዝ፣ አማርኛ፣ እንግሊዘኛ (1).pdf",
+      "sha256": "58c2abf4866fc37582f8489d0d3fb3ee20316810c23173e9e8377603251d8c2b",
+      "questionCount": 0
+    }
+  ],
+  "rightsNotice": "Original authors, editors and publishers retain their rights. Public distribution authorized by the requesting site owner; underlying rights-holder permissions are not independently verified. Do not distribute any edition without the applicable permission."
+}
