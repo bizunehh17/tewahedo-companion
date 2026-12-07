@@ -2,6 +2,176 @@
   "schemaVersion": 1,
   "books": [
     {
+      "id": "ref-de906d3dcc8b",
+      "title": "Colossians, 1 2 Thessalonians, 1 2 Timothy, Titus, Philemon, Ancient",
+      "author": "Edited by Peter J. Gorday",
+      "pages": 423,
+      "pdfPath": "pdf/ref-de906d3dcc8b.pdf",
+      "originalFilename": "Colossians,_1_2_Thessalonians,_1_2_Timothy,_Titus,_Philemon,_Ancient.pdf",
+      "sha256": "de906d3dcc8b3a397ff8e65d93974e0d720c5846d32c1012bbb13a596ce5c59b",
+      "questionCount": 0
+    },
+    {
+      "id": "ref-a2c1ed744453",
+      "title": "ሁለተኛ ዙር የጥያቄዎች መልስ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 60,
+      "pdfPath": "pdf/ref-a2c1ed744453.pdf",
+      "originalFilename": "ሁለተኛ ዙር የጥያቄዎች መልስ.pdf",
+      "sha256": "a2c1ed744453416ff909044c1a112d5c698696ec49b7ff0e6f51be80345d771b",
+      "questionCount": 218
+    },
+    {
+      "id": "ref-afcae0c1c80a",
+      "title": "ልሳነ ግእዝ",
+      "author": "በትረ ማርያም አበባው ትምህርተ ልሳነ ግእዝ",
+      "pages": 121,
+      "pdfPath": "pdf/ref-afcae0c1c80a.pdf",
+      "originalFilename": "ልሳነ ግእዝ .pdf",
+      "sha256": "afcae0c1c80a2e3f1d833c3cc7fe2499bffbcc6a9173d6932a95c485b2758a29",
+      "questionCount": 0
+    },
+    {
+      "id": "ref-8408d34f1fc8",
+      "title": "መልክአ ጉባኤ ላይ የተጠየቁ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 13,
+      "pdfPath": "pdf/ref-8408d34f1fc8.pdf",
+      "originalFilename": "መልክአ_ጉባኤ_ላይ_የተጠየቁ_ጥያቄዎችና_መልሶቻቸው - Copy.pdf",
+      "sha256": "8408d34f1fc8bb07b103fe7ca18b5b36113af480276d7862c3bf76f3334ee8c1",
+      "questionCount": 46
+    },
+    {
+      "id": "ref-fc9f4a67fa04",
+      "title": "መልክአ ጉባኤ በግእዝና በአማርኛ ማስታዎሻ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 13,
+      "pdfPath": "pdf/ref-fc9f4a67fa04.pdf",
+      "originalFilename": "መልክአ_ጉባኤ_በግእዝና_በአማርኛ_ማስታዎሻ.pdf",
+      "sha256": "fc9f4a67fa04ce87087d732f31dfa8bd95aabc75285b3a327c06968917a39411",
+      "questionCount": 0
+    },
+    {
+      "id": "ref-a400dce932c4",
+      "title": "መጽሐፈ መሳፍንት ላይ የተጠየቁ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው",
+      "pages": 26,
+      "pdfPath": "pdf/ref-a400dce932c4.pdf",
+      "originalFilename": "መጽሐፈ_መሳፍንት_ላይ_የተጠየቁ_ጥያቄዎችና_መልሶቻቸው.pdf",
+      "sha256": "a400dce932c41776417fa11e4297f15cf194197e9a71b40460b0d11674cd0d44",
+      "questionCount": 88
+    },
+    {
+      "id": "ref-89876ed99b6f",
+      "title": "መጽሐፈ ሰዓታት ላይ የተጠየቁ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 9,
+      "pdfPath": "pdf/ref-89876ed99b6f.pdf",
+      "originalFilename": "መጽሐፈ_ሰዓታት_ላይ_የተጠየቁ_ጥያቄዎችና_መልሶቻቸው - Copy.pdf",
+      "sha256": "89876ed99b6ff28379bcf18cccccd28e79f3293e7ff1c8ad13c8e9f21a67a492",
+      "questionCount": 31
+    },
+    {
+      "id": "ref-f3517e13a064",
+      "title": "መጽሐፈ ሰዓታት በግእዝና በአማርኛ ማስታዎሻ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 7,
+      "pdfPath": "pdf/ref-f3517e13a064.pdf",
+      "originalFilename": "መጽሐፈ_ሰዓታት_በግእዝና_በአማርኛ_ማስታዎሻ - Copy.pdf",
+      "sha256": "f3517e13a0645c7862e4bdea3ba40fe7fa0388e8e14a1133d766f2bc6e3c14a0",
+      "questionCount": 0
+    },
+    {
+      "id": "ref-6850bc207b7e",
+      "title": "ቀኖና ቤተክርስቲያን ኮርስ",
+      "author": "በትረማርያም አበባው ካሣ",
+      "pages": 12,
+      "pdfPath": "pdf/ref-6850bc207b7e.pdf",
+      "originalFilename": "ቀኖና ቤተክርስቲያን ኮርስ.pdf",
+      "sha256": "6850bc207b7ed65de7fda299397427cfb15a874125ade630697dcf812d86380d",
+      "questionCount": 0
+    },
+    {
+      "id": "ref-aabb806a72dc",
+      "title": "ትንቢተ ሐጌ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 3,
+      "pdfPath": "pdf/ref-aabb806a72dc.pdf",
+      "originalFilename": "ትንቢተ ሐጌ.pdf",
+      "sha256": "aabb806a72dce7772c4dd43a2bc3a96da1acbfabbcd4ea582ea078d8b74eb12c",
+      "questionCount": 0
+    },
+    {
+      "id": "ref-342302fcb280",
+      "title": "አራተኛ ዙር የጥያቄዎ",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 17,
+      "pdfPath": "pdf/ref-342302fcb280.pdf",
+      "originalFilename": "አራተኛ ዙር የጥያቄዎ.pdf",
+      "sha256": "342302fcb280d17faa493c066ca51fbbc8bd72070a0ab0afe5d12980920f4a30",
+      "questionCount": 50
+    },
+    {
+      "id": "ref-c5a02a0658bd",
+      "title": "ኦሪት ዘፍጥረት ላይ የተነሡ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው",
+      "pages": 52,
+      "pdfPath": "pdf/ref-c5a02a0658bd.pdf",
+      "originalFilename": "ኦሪት_ዘፍጥረት_ላይ_የተነሡ_ጥያቄዎችና_መልሶቻቸው.pdf",
+      "sha256": "c5a02a0658bd6f2a6f5fe8dfa47c6c22c08edd21b9e45d62fe99eb06af886c7e",
+      "questionCount": 220
+    },
+    {
+      "id": "ref-7da6dcfc10b8",
+      "title": "ኦርቶዶክሳዊ ሕይወት",
+      "author": "በትረማርያም አበባው ካሣ",
+      "pages": 18,
+      "pdfPath": "pdf/ref-7da6dcfc10b8.pdf",
+      "originalFilename": "ኦርቶዶክሳዊ ሕይወት.pdf",
+      "sha256": "7da6dcfc10b81116692bb70f7221e375ba76942344b5cdc451ba189baa724c64",
+      "questionCount": 0
+    },
+    {
+      "id": "ref-fffa4629650c",
+      "title": "ውጤታማ የጊዜ አጠቃቀምና የንባብ ክህሎት ኮርስ",
+      "author": "በትረማርያም አበባው ካሣ",
+      "pages": 6,
+      "pdfPath": "pdf/ref-fffa4629650c.pdf",
+      "originalFilename": "ውጤታማ_የጊዜ_አጠቃቀምና_የንባብ_ክህሎት_ኮርስ.pdf",
+      "sha256": "fffa4629650c5589ca42cafda1e4c5c4501e7a3959ec64ec44ea77cf12f49594",
+      "questionCount": 0
+    },
+    {
+      "id": "ref-f132004f617f",
+      "title": "የነገረ ማርያም ኮርስ",
+      "author": "በትረማርያም አበባው ካሣ",
+      "pages": 10,
+      "pdfPath": "pdf/ref-f132004f617f.pdf",
+      "originalFilename": "የነገረ ማርያም ኮርስ (1).pdf",
+      "sha256": "f132004f617ff90190da03a2c826b27f41d2fd8394b1a79cb7c87327b26fb34c",
+      "questionCount": 0
+    },
+    {
+      "id": "ref-f732e01361a4",
+      "title": "የነገረ አበው ኮርስ",
+      "author": "በትረማርያም አበባው ካሣ",
+      "pages": 8,
+      "pdfPath": "pdf/ref-f732e01361a4.pdf",
+      "originalFilename": "የነገረ አበው ኮርስ.pdf",
+      "sha256": "f732e01361a42eaea7f91165865f2c11dcb063b8697de10a85fafb0cf91706a9",
+      "questionCount": 0
+    },
+    {
+      "id": "ref-f4aa8fb32e67",
+      "title": "የክብረ ክህነትና የትምህርተ ኖሎት ኮርስ",
+      "author": "በትረማርያም አበባው ካሣ",
+      "pages": 8,
+      "pdfPath": "pdf/ref-f4aa8fb32e67.pdf",
+      "originalFilename": "የክብረ_ክህነትና_የትምህርተ_ኖሎት_ኮርስ.pdf",
+      "sha256": "f4aa8fb32e67c5e92629e687c5a5d2b8627fc4616c41c7d9b86339c6199510cd",
+      "questionCount": 0
+    },
+    {
       "id": "ref-58c2abf4866f",
       "title": "ግእዝ፣ አማርኛ፣ እንግሊዘኛ",
       "author": "መ/ር በትረ ማርያም አበባው፤ ዲ/ን ዶ/ር ይታገሡ ሰይፉ",
