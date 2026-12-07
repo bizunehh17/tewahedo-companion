@@ -567,6 +567,7 @@ async function loadQuizData() {
     if (!res.ok) throw Error('HTTP '+res.status);
     const data=await res.json(); if(!Array.isArray(data.quizzes)||!data.quizzes.length) throw Error('Missing quizzes');
     quizData=await window.buildExpandedQuizBank(data.quizzes,(done,total)=>{const menu=document.getElementById('quizMenu');if(menu)menu.textContent='Preparing Bible questions: '+done+' / '+total+' books';});
+    try{const response=await fetch('./content/quizzes/reference-quizzes.json');if(response.ok){const pack=await response.json();const groupIds=new Set(quizData.quizzes.map(g=>g.id)),questionIds=new Set();if(pack.schemaVersion!==1||!Array.isArray(pack.quizzes))throw Error('Invalid reference pack');const groups=[];for(const g of pack.quizzes){if(typeof g.id!=='string'||!g.id.startsWith('ref-')||groupIds.has(g.id)||!Array.isArray(g.questions))continue;const qs=g.questions.filter(q=>q.type==='reference-study'&&typeof q.id==='string'&&typeof q.q_am==='string'&&q.q_am.trim()&&typeof q.sourceAnswer==='string'&&q.sourceAnswer.trim()&&typeof q.sourceAuthor==='string'&&Number.isInteger(q.sourcePage)&&!questionIds.has(q.id)&&questionIds.add(q.id));if(qs.length){groupIds.add(g.id);groups.push({...g,questions:qs});}}quizData.quizzes.push(...groups);quizData.referenceCount=groups.reduce((n,g)=>n+g.questions.length,0);}}catch(e){console.warn('Reference quizzes unavailable',e);quizData.referenceCount=0;}
   } catch(e) { console.error(e); throw e; }
   return quizData;
 }
@@ -579,7 +580,7 @@ function renderQuizMenu() {
   menu.style.display = 'block';
   menu.textContent=t('loading');
   loadQuizData().then(data => {
-    const quizzes = [...(data.quizzes || []),...window.referenceQuizGroups];
+    const quizzes = [...(data.quizzes || []),...window.referenceQuizGroups.filter(g=>!(data.quizzes||[]).some(x=>x.id===g.id))];
     menu.innerHTML = '<p style="color:var(--muted);margin-bottom:0.85rem;font-size:0.9rem;">Choose a topic · ርዕስ ምረጥ</p><p style="color:var(--muted)">'+quizzes.length+' topics · '+quizzes.reduce((n,q)=>n+q.questions.length,0)+' questions</p>' +
       quizzes.map(q => {
         const n = (q.questions || []).length;
@@ -590,7 +591,7 @@ function renderQuizMenu() {
         </button>`;
       }).join('');
     const info=document.createElement('p');info.textContent='Bible verse identification exercises are generated from the local Amharic Bible. Doctrine questions await editorial review.'+(data.failedBooks?.length?' Unavailable books: '+data.failedBooks.join(', '):'');menu.prepend(info);const label=document.createElement('label');label.textContent='Session length · ';const select=document.createElement('select');select.id='quizSessionLength';for(const size of [10,20,50]){const o=document.createElement('option');o.value=size;o.textContent=size+' questions';select.append(o);}label.append(select);menu.prepend(label);
-    const privateTools=document.createElement('div');window.installReferenceQuizImport(privateTools,renderQuizMenu);menu.append(privateTools);
+    const refInfo=document.createElement('p');refInfo.textContent=data.referenceCount?data.referenceCount+' reference-book study questions available automatically · Original source answers · Review pending':'Reference-book questions have not yet been deployed.';menu.prepend(refInfo);
     menu.querySelectorAll('.quiz-topic-btn').forEach(btn => {
       btn.onclick = () => startQuiz(btn.dataset.id);
     });
@@ -599,7 +600,7 @@ function renderQuizMenu() {
 
 function startQuiz(id) {
   loadQuizData().then(data => {
-    const quiz = [...(data.quizzes || []),...window.referenceQuizGroups].find(q => q.id === id);
+    const quiz = [...(data.quizzes || []),...window.referenceQuizGroups.filter(g=>!(data.quizzes||[]).some(x=>x.id===g.id))].find(q => q.id === id);
     if (!quiz) return;
     const size=Number(document.getElementById('quizSessionLength')?.value||10);const shuffled=quiz.questions.slice();for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}quizState = { quizId: id, quiz:{...quiz,questions:shuffled.slice(0,size)}, index: 0, score: 0, answered: false };
     document.getElementById('quizMenu').style.display = 'none';
