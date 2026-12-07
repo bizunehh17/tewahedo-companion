@@ -1,0 +1,13 @@
+/* Verse identification exercises use the app's existing Bible text; no invented translations. */
+window.buildExpandedQuizBank=async function(original,onProgress){
+const doctrine=await fetch('./content/quizzes/doctrine.json').then(r=>{if(!r.ok)throw Error('Doctrine HTTP '+r.status);return r.json();});
+const index=await fetch('./content/bible/all_books.json').then(r=>{if(!r.ok)throw Error('Bible index HTTP '+r.status);return r.json();});
+const groups=[], failures=[];let done=0;
+function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619);}return h>>>0;}
+for(let i=0;i<index.length;i+=6){await Promise.all(index.slice(i,i+6).map(async b=>{try{const res=await fetch('./content/bible/books/'+encodeURIComponent(b.file.split('/').pop()));if(!res.ok)throw Error('HTTP '+res.status);const d=await res.json();const seen=new Set(),verses=[];for(const ch of d.chapters||[]){for(const [v,text] of Object.entries(ch.verses||{})){if(typeof text!=='string'||text.trim().length<25||!/^\d+$/.test(v)||!Number.isInteger(Number(ch.chapter)))continue;const norm=text.trim().normalize('NFC');if(seen.has(norm))continue;seen.add(norm);verses.push({ref:b.name+' '+ch.chapter+':'+v,amref:(b.amharic_name||b.name)+' '+ch.chapter+':'+v,text:norm});}}if(verses.length>=4){verses.sort((a,z)=>hash(a.ref)-hash(z.ref)||a.ref.localeCompare(z.ref));groups.push({b,verses,questions:[]});}else failures.push(b.name);}catch(e){failures.push(b.name);}finally{done++;onProgress?.(done,index.length);}}));}
+groups.sort((a,b)=>a.b.number-b.b.number);
+const budget=Math.max(0,10000-original.reduce((n,q)=>n+q.questions.length,0)-doctrine.reduce((n,q)=>n+q.questions.length,0));
+let total=0,round=0;const seenRefs=new Set();
+while(total<budget){let added=0;for(const g of groups){if(total>=budget)break;if(round>=g.verses.length)continue;const v=g.verses[round];if(seenRefs.has(v.ref))continue;seenRefs.add(v.ref);const n=g.verses.length;const choices=[v,g.verses[(round+1)%n],g.verses[(round+2)%n],g.verses[(round+3)%n]];const answer=hash(v.ref)%4;const ordered=choices.slice(4-answer).concat(choices.slice(0,4-answer));g.questions.push({q_en:'Which reference matches this Amharic Bible passage?',q_am:'ይህ የመጽሐፍ ቅዱስ ጥቅስ የትኛው ነው? '+v.text,options_en:ordered.map(x=>x.ref),options_am:ordered.map(x=>x.amref),answer,reference:v.ref,excerpt:v.text,type:'scripture-reference'});added++;total++;}if(!added)break;round++;}
+return {quizzes:[...original,...doctrine,...groups.filter(g=>g.questions.length).map(g=>({id:'verse-'+g.b.id,title_en:g.b.name+' — verse identification',title_am:(g.b.amharic_name||g.b.name)+' — ጥቅስ ለይ',questions:g.questions}))],generatedCount:total,failedBooks:failures,target:10000};
+};

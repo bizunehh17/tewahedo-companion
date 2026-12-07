@@ -563,7 +563,7 @@ async function loadQuizData() {
     const res = await fetch('./content/quizzes/quiz-data.json');
     if (!res.ok) throw Error('HTTP '+res.status);
     const data=await res.json(); if(!Array.isArray(data.quizzes)||!data.quizzes.length) throw Error('Missing quizzes');
-    quizData=data;
+    quizData=await window.buildExpandedQuizBank(data.quizzes,(done,total)=>{const menu=document.getElementById('quizMenu');if(menu)menu.textContent='Preparing Bible questions: '+done+' / '+total+' books';});
   } catch(e) { console.error(e); throw e; }
   return quizData;
 }
@@ -586,6 +586,7 @@ function renderQuizMenu() {
           <span style="float:right;font-size:0.8rem;color:var(--muted);">${n} Q</span>
         </button>`;
       }).join('');
+    const info=document.createElement('p');info.textContent='Bible verse identification exercises are generated from the local Amharic Bible. Doctrine questions await editorial review.'+(data.failedBooks?.length?' Unavailable books: '+data.failedBooks.join(', '):'');menu.prepend(info);const label=document.createElement('label');label.textContent='Session length · ';const select=document.createElement('select');select.id='quizSessionLength';for(const size of [10,20,50]){const o=document.createElement('option');o.value=size;o.textContent=size+' questions';select.append(o);}label.append(select);menu.prepend(label);
     menu.querySelectorAll('.quiz-topic-btn').forEach(btn => {
       btn.onclick = () => startQuiz(btn.dataset.id);
     });
@@ -596,7 +597,7 @@ function startQuiz(id) {
   loadQuizData().then(data => {
     const quiz = (data.quizzes || []).find(q => q.id === id);
     if (!quiz) return;
-    quizState = { quizId: id, quiz, index: 0, score: 0, answered: false };
+    const size=Number(document.getElementById('quizSessionLength')?.value||10);const shuffled=quiz.questions.slice();for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}quizState = { quizId: id, quiz:{...quiz,questions:shuffled.slice(0,size)}, index: 0, score: 0, answered: false };
     document.getElementById('quizMenu').style.display = 'none';
     document.getElementById('quizPlay').style.display = 'block';
     showQuizQuestion();
@@ -621,7 +622,7 @@ function showQuizQuestion() {
     return;
   }
   const q = questions[index];
-  const langIsAm = (localStorage.getItem('tewahedo-lang') === 'am') || false;
+  
   // Use both languages for clarity
   const qText = `<div class="geez" style="font-size:1.1rem;font-weight:600;margin-bottom:0.35rem;">${esc(q.q_am)}</div>
     <div style="color:var(--muted);font-size:0.9rem;margin-bottom:1rem;">${esc(q.q_en)}</div>`;
@@ -674,6 +675,7 @@ function selectQuizAnswer(chosen) {
     fb.innerHTML = `<div style="color:#e74c3c;font-weight:600;">✗ Wrong. ትክክለኛው መልስ:</div>
       <div class="geez" style="margin-top:0.25rem;">${esc(rightAm)}${rightEn ? ' (' + esc(rightEn) + ')' : ''}</div>`;
   }
+  if(q.reference){const ref=document.createElement('p');ref.textContent='Reference: '+q.reference;fb.append(ref);}
   fb.style.display = 'block';
   const nextBtn = document.createElement('button');
   nextBtn.textContent = index + 1 >= quiz.questions.length ? 'See result' : 'Next →';
