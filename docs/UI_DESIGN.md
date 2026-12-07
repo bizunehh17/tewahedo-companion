@@ -1,0 +1,2 @@
+# Tewahedo One responsive redesign
+Navy and gold interface inspired by the supplied mockup. Desktop sticky navigation, mobile bottom navigation, theme preference, quick links, parchment date card and existing readers. This is a working web/PWA redesign, not a native app build. No mockup example dates, fabricated book covers or unverified scripture added. UI localization remains English/Amharic; Ge'ez is a content language where supplied. Device and accessibility testing pending.

@@ -4,9 +4,9 @@
   "description": "EOTC Daily Liturgical Guide — Gitsawe, Wudase Mariam, Bahire Hasab & Bible",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#0f1419",
-  "theme_color": "#c9a227",
-  "orientation": "portrait-primary",
+  "background_color": "#0b121d",
+  "theme_color": "#101925",
+  "orientation": "any",
   "icons": [
     {
       "src": "assets/icons/icon-192.png",
@@ -26,5 +26,7 @@
     "lifestyle",
     "education",
     "reference"
-  ]
+  ],
+  "scope": "./",
+  "id": "./"
 }

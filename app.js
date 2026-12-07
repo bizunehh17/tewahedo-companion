@@ -12,7 +12,7 @@ const I18N = {
     noEntry:'No Gitsawe entry found for this date.'
   },
   am: {
-    appName:'ተዋሕዶ መመሪያ', appTagline:'የኢትዮጵያ ኦርቶዶክስ መመሪያ',
+    appName:'Tewahedo One', appTagline:'የኢትዮጵያ ኦርቶዶክስ መመሪያ',
     installText:'ከመስመር ውጭ ለመጠቀም ይጫኑ', installBtn:'ጫን', today:'ዛሬ', loading:'በመጫን ላይ…',
     mon:'ሰኞ', tue:'ማክሰኞ', wed:'ረቡዕ', thu:'ሐሙስ', fri:'አርብ', sat:'ቅዳሜ', sun:'እሁድ',
     bahireTitle:'ባሕረ ሐሳብ · ተንቀሳቃሽ በዓላት', ethYear:'የኢትዮጵያ ዓመት', calculate:'አስላ',
