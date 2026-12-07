@@ -1,0 +1,2 @@
+# Approved navigation
+Four bilingual home groups, sixteen destinations, five visible mobile/desktop nav items. Existing readers retain their original navigation events through hidden route buttons. Seven new resource pages provide external source links, not local full texts. Saved uses existing local chapter study data; no account synchronization. Melkiat opens the existing reader. Original Bible and uploaded reference content unchanged. Browser/device testing pending.

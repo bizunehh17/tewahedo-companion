@@ -104,7 +104,7 @@ const wudaseCache = {};
 let deferredPrompt = null;
 
 document.getElementById('bottomNav').addEventListener('click', e => {
-  const btn = e.target.closest('button'); if (!btn) return;
+  const btn = e.target.closest('button[data-panel]'); if (!btn) return;
   document.querySelectorAll('#bottomNav button').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
   document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
