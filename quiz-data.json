@@ -1,0 +1,921 @@
+{
+  "quizzes": [
+    {
+      "id": "genesis",
+      "title_en": "Genesis",
+      "title_am": "ዘፍጥረት",
+      "questions": [
+        {
+          "q_en": "Who created the heavens and the earth?",
+          "q_am": "ሰማይንና ምድርን የፈጠረ ማን ነው?",
+          "options_en": [
+            "Adam",
+            "God",
+            "Moses",
+            "Abraham"
+          ],
+          "options_am": [
+            "አዳም",
+            "እግዚአብሔር",
+            "ሙሴ",
+            "አብርሃም"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "How many days did God take to create the world?",
+          "q_am": "እግዚአብሔር ዓለምን ለመፍጠር ስንት ቀን ፈጀ?",
+          "options_en": [
+            "3 days",
+            "6 days",
+            "7 days",
+            "40 days"
+          ],
+          "options_am": [
+            "3 ቀን",
+            "6 ቀን",
+            "7 ቀን",
+            "40 ቀን"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "Who was the first man?",
+          "q_am": "የመጀመሪያው ሰው ማን ነበር?",
+          "options_en": [
+            "Noah",
+            "Adam",
+            "Cain",
+            "Abel"
+          ],
+          "options_am": [
+            "ኖኅ",
+            "አዳም",
+            "ቃየን",
+            "አቤል"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "What did God create on the seventh day?",
+          "q_am": "እግዚአብሔር በሰባተኛው ቀን ምን ፈጠረ?",
+          "options_en": [
+            "Animals",
+            "Man",
+            "He rested",
+            "Light"
+          ],
+          "options_am": [
+            "እንስሳት",
+            "ሰው",
+            "ዐረፈ",
+            "ብርሃን"
+          ],
+          "answer": 2
+        },
+        {
+          "q_en": "Who built the ark?",
+          "q_am": "መርከቡን የሠራ ማን ነው?",
+          "options_en": [
+            "Abraham",
+            "Noah",
+            "Moses",
+            "David"
+          ],
+          "options_am": [
+            "አብርሃም",
+            "ኖኅ",
+            "ሙሴ",
+            "ዳዊት"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "gospels",
+      "title_en": "Gospels",
+      "title_am": "ወንጌላት",
+      "questions": [
+        {
+          "q_en": "Where was Jesus born?",
+          "q_am": "ኢየሱስ የተወለደው የት ነው?",
+          "options_en": [
+            "Nazareth",
+            "Jerusalem",
+            "Bethlehem",
+            "Galilee"
+          ],
+          "options_am": [
+            "ናዝሬት",
+            "ኢየሩሳሌም",
+            "ቤተልሔም",
+            "ገሊላ"
+          ],
+          "answer": 2
+        },
+        {
+          "q_en": "Who baptized Jesus?",
+          "q_am": "ኢየሱስን ያጠመቀ ማን ነው?",
+          "options_en": [
+            "Peter",
+            "John the Baptist",
+            "Paul",
+            "Andrew"
+          ],
+          "options_am": [
+            "ጴጥሮስ",
+            "ዮሐንስ መጥምቅ",
+            "ጳውሎስ",
+            "አንድርያስ"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "How many disciples did Jesus choose?",
+          "q_am": "ኢየሱስ ስንት ደቀ መዛሙርት መረጠ?",
+          "options_en": [
+            "7",
+            "10",
+            "12",
+            "40"
+          ],
+          "options_am": [
+            "7",
+            "10",
+            "12",
+            "40"
+          ],
+          "answer": 2
+        },
+        {
+          "q_en": "What is the greatest commandment according to Jesus?",
+          "q_am": "እንደ ኢየሱስ ትልቁ ትእዛዝ ምንድን ነው?",
+          "options_en": [
+            "Do not steal",
+            "Love God",
+            "Keep the Sabbath",
+            "Give alms"
+          ],
+          "options_am": [
+            "አትስረቅ",
+            "እግዚአብሔርን ውደድ",
+            "ሰንበትን ጠብቅ",
+            "ምጽዋት ስጥ"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "Who denied Jesus three times?",
+          "q_am": "ኢየሱስን ሦስት ጊዜ የካደ ማን ነው?",
+          "options_en": [
+            "Judas",
+            "Peter",
+            "Thomas",
+            "John"
+          ],
+          "options_am": [
+            "ይሁዳ",
+            "ጴጥሮስ",
+            "ቶማስ",
+            "ዮሐንስ"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "psalms",
+      "title_en": "Psalms",
+      "title_am": "መዝሙረ ዳዊት",
+      "questions": [
+        {
+          "q_en": "Who wrote most of the Psalms?",
+          "q_am": "አብዛኛውን መዝሙር የጻፈ ማን ነው?",
+          "options_en": [
+            "Solomon",
+            "Moses",
+            "David",
+            "Isaiah"
+          ],
+          "options_am": [
+            "ሰሎሞን",
+            "ሙሴ",
+            "ዳዊት",
+            "ኢሳይያስ"
+          ],
+          "answer": 2
+        },
+        {
+          "q_en": "Psalm 23 begins with…",
+          "q_am": "መዝሙር 23 የሚጀምረው…",
+          "options_en": [
+            "The Lord is my light",
+            "The Lord is my shepherd",
+            "Praise the Lord",
+            "Create in me a clean heart"
+          ],
+          "options_am": [
+            "እግዚአብሔር ብርሃኔ ነው",
+            "እግዚአብሔር እረኛዬ ነው",
+            "እግዚአብሔርን አመስግኑ",
+            "ንጹሕ ልብ ፍጠርልኝ"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "How many Psalms are in the book of Psalms?",
+          "q_am": "በመዝሙረ ዳዊት ስንት መዝሙር አሉ?",
+          "options_en": [
+            "100",
+            "150",
+            "151",
+            "120"
+          ],
+          "options_am": [
+            "100",
+            "150",
+            "151",
+            "120"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "eotc",
+      "title_en": "EOTC Faith",
+      "title_am": "የኢትዮጵያ ኦርቶዶክስ እምነት",
+      "questions": [
+        {
+          "q_en": "How many books are in the EOTC Biblical canon?",
+          "q_am": "በኢትዮጵያ ኦርቶዶክስ መጽሐፍ ቅዱስ ስንት መጻሕፍት አሉ?",
+          "options_en": [
+            "66",
+            "73",
+            "81",
+            "27"
+          ],
+          "options_am": [
+            "66",
+            "73",
+            "81",
+            "27"
+          ],
+          "answer": 2
+        },
+        {
+          "q_en": "What does 'Tewahedo' mean?",
+          "q_am": "ተዋሕዶ ማለት ምን ማለት ነው?",
+          "options_en": [
+            "Trinity",
+            "Being made one",
+            "Resurrection",
+            "Baptism"
+          ],
+          "options_am": [
+            "ሥላሴ",
+            "አንድ መሆን",
+            "ትንሣኤ",
+            "ጥምቀት"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "Which book unique to the EOTC canon is about Enoch?",
+          "q_am": "በኢትዮጵያ ኦርቶዶክስ ብቻ የሚገኘው የሄኖክ መጽሐፍ?",
+          "options_en": [
+            "Jubilees",
+            "1 Enoch",
+            "Sirach",
+            "Tobit"
+          ],
+          "options_am": [
+            "ኩፋሌ",
+            "ሄኖክ",
+            "ስራቅ",
+            "ቶቢት"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "The Ethiopian calendar has how many months?",
+          "q_am": "የኢትዮጵያ ዘመን አቆጣጠር ስንት ወር አለው?",
+          "options_en": [
+            "12",
+            "13",
+            "10",
+            "11"
+          ],
+          "options_am": [
+            "12",
+            "13",
+            "10",
+            "11"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "acts",
+      "title_en": "Acts & Apostles",
+      "title_am": "ሥራ ሐዋርያት",
+      "questions": [
+        {
+          "q_en": "Who wrote the book of Acts?",
+          "q_am": "የሥራ ሐዋርያትን የጻፈ ማን ነው?",
+          "options_en": [
+            "Paul",
+            "Peter",
+            "Luke",
+            "John"
+          ],
+          "options_am": [
+            "ጳውሎስ",
+            "ጴጥሮስ",
+            "ሉቃስ",
+            "ዮሐንስ"
+          ],
+          "answer": 2
+        },
+        {
+          "q_en": "On which day did the Holy Spirit come upon the apostles?",
+          "q_am": "መንፈስ ቅዱስ በሐዋርያት ላይ የወረደበት ቀን?",
+          "options_en": [
+            "Passover",
+            "Pentecost",
+            "Ascension",
+            "Christmas"
+          ],
+          "options_am": [
+            "ፋሲካ",
+            "በዓለ ኃምሳ / ጰንጠቆስጤ",
+            "ዕርገት",
+            "ገና"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "Who was the first Christian martyr?",
+          "q_am": "የመጀመሪያው ክርስቲያን ሰማዕት ማን ነው?",
+          "options_en": [
+            "Peter",
+            "Stephen",
+            "James",
+            "Paul"
+          ],
+          "options_am": [
+            "ጴጥሮስ",
+            "እስጢፋኖስ",
+            "ያዕቆብ",
+            "ጳውሎስ"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "exodus",
+      "title_en": "Exodus",
+      "title_am": "ዘጸአት",
+      "questions": [
+        {
+          "q_en": "Who led Israel out of Egypt?",
+          "q_am": "እስራኤልን ከግብጽ ያወጣ ማን ነው?",
+          "options_en": [
+            "Aaron",
+            "Moses",
+            "Joshua",
+            "Joseph"
+          ],
+          "options_am": [
+            "አሮን",
+            "ሙሴ",
+            "ኢያሱ",
+            "ዮሴፍ"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "How many plagues fell on Egypt?",
+          "q_am": "በግብጽ ላይ ስንት መቅሰፍት ወረደ?",
+          "options_en": [
+            "7",
+            "10",
+            "12",
+            "3"
+          ],
+          "options_am": [
+            "7",
+            "10",
+            "12",
+            "3"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "What sea did Israel cross?",
+          "q_am": "እስራኤል ያለፈበት ባሕር?",
+          "options_en": [
+            "Dead Sea",
+            "Red Sea",
+            "Mediterranean",
+            "Jordan"
+          ],
+          "options_am": [
+            "ሙት ባሕር",
+            "ቀይ ባሕር",
+            "ሜድትራንያን",
+            "ዮርዳኖስ"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "Where did God give the Ten Commandments?",
+          "q_am": "እግዚአብሔር አሥሩን ትእዛዛት የሰጠበት?",
+          "options_en": [
+            "Mount Carmel",
+            "Mount Sinai",
+            "Mount Zion",
+            "Mount of Olives"
+          ],
+          "options_am": [
+            "ቀርሜሎስ ተራራ",
+            "ሲና ተራራ",
+            "ጽዮን ተራራ",
+            "ዘይት ተራራ"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "What did God provide as food in the wilderness?",
+          "q_am": "እግዚአብሔር በምድረ በዳ እንደ ምግብ የሰጠው?",
+          "options_en": [
+            "Bread from Egypt",
+            "Manna",
+            "Fish",
+            "Fruit"
+          ],
+          "options_am": [
+            "ከግብጽ እንጀራ",
+            "መና",
+            "ዓሳ",
+            "ፍሬ"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "prophets",
+      "title_en": "Prophets",
+      "title_am": "ነቢያት",
+      "questions": [
+        {
+          "q_en": "Who was swallowed by a great fish?",
+          "q_am": "በትልቅ ዓሳ የተዋጠ ማን ነው?",
+          "options_en": [
+            "Daniel",
+            "Jonah",
+            "Elijah",
+            "Isaiah"
+          ],
+          "options_am": [
+            "ዳንኤል",
+            "ዮናስ",
+            "ኤልያስ",
+            "ኢሳይያስ"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "Who was thrown into the lions’ den?",
+          "q_am": "ወደ አንበሶች ጉድጓድ የተጣለ ማን ነው?",
+          "options_en": [
+            "David",
+            "Daniel",
+            "Joseph",
+            "Samson"
+          ],
+          "options_am": [
+            "ዳዊት",
+            "ዳንኤል",
+            "ዮሴፍ",
+            "ሳምሶን"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "Which prophet was taken up to heaven in a chariot of fire?",
+          "q_am": "በእሳት ሰረገላ ወደ ሰማይ የወጣ ነቢይ?",
+          "options_en": [
+            "Elisha",
+            "Elijah",
+            "Moses",
+            "Isaiah"
+          ],
+          "options_am": [
+            "ኤልሳዕ",
+            "ኤልያስ",
+            "ሙሴ",
+            "ኢሳይያስ"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "Who prophesied about the virgin birth?",
+          "q_am": "ስለ ድንግል ልደት የተነበየ ማን ነው?",
+          "options_en": [
+            "Jeremiah",
+            "Isaiah",
+            "Ezekiel",
+            "Amos"
+          ],
+          "options_am": [
+            "ኤርምያስ",
+            "ኢሳይያስ",
+            "ሕዝቅኤል",
+            "አሞጽ"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "Where was the prophet Amos from?",
+          "q_am": "ነቢዩ አሞጽ ከየት ነው?",
+          "options_en": [
+            "Jerusalem",
+            "Tekoa",
+            "Samaria",
+            "Bethel"
+          ],
+          "options_am": [
+            "ኢየሩሳሌም",
+            "ቴቁሔ",
+            "ሰማርያ",
+            "ቤቴል"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "paul",
+      "title_en": "Paul & Letters",
+      "title_am": "ጳውሎስና መልእክቶቹ",
+      "questions": [
+        {
+          "q_en": "What was Paul’s name before conversion?",
+          "q_am": "ጳውሎስ ከመመለሱ በፊት ስሙ ማን ነበር?",
+          "options_en": [
+            "Simon",
+            "Saul",
+            "Stephen",
+            "Barnabas"
+          ],
+          "options_am": [
+            "ስምዖን",
+            "ሳውል",
+            "እስጢፋኖስ",
+            "በርናባስ"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "On the road to which city was Paul converted?",
+          "q_am": "ጳውሎስ በየትኛው ከተማ መንገድ ተመለሰ?",
+          "options_en": [
+            "Jerusalem",
+            "Damascus",
+            "Antioch",
+            "Rome"
+          ],
+          "options_am": [
+            "ኢየሩሳሌም",
+            "ደማስቆ",
+            "አንጾኪያ",
+            "ሮም"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "Which fruit of the Spirit is listed first in Galatians 5?",
+          "q_am": "በገላትያ 5 የመንፈስ ፍሬ መጀመሪያ የተጠቀሰው?",
+          "options_en": [
+            "Joy",
+            "Love",
+            "Peace",
+            "Patience"
+          ],
+          "options_am": [
+            "ደስታ",
+            "ፍቅር",
+            "ሰላም",
+            "ትዕግሥት"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "Who was Paul’s young companion and mentee?",
+          "q_am": "የጳውሎስ ወጣት ረዳትና ደቀ መዝሙር?",
+          "options_en": [
+            "Titus",
+            "Timothy",
+            "Luke",
+            "Mark"
+          ],
+          "options_am": [
+            "ቲቶ",
+            "ጢሞቴዎስ",
+            "ሉቃስ",
+            "ማርቆስ"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "jesus_miracles",
+      "title_en": "Miracles of Jesus",
+      "title_am": "ተአምራተ ኢየሱስ",
+      "questions": [
+        {
+          "q_en": "What was Jesus’ first miracle?",
+          "q_am": "የኢየሱስ የመጀመሪያ ተአምር ምን ነበር?",
+          "options_en": [
+            "Healing a blind man",
+            "Walking on water",
+            "Water into wine",
+            "Feeding 5000"
+          ],
+          "options_am": [
+            "የዓይነ ስውር ፈውስ",
+            "በውኃ ላይ መራመድ",
+            "ውኃን ወደ የወይን ጠጅ መለወጥ",
+            "5000 ማብላት"
+          ],
+          "answer": 2
+        },
+        {
+          "q_en": "How many loaves fed the 5000?",
+          "q_am": "አምስት ሺህ የበሉት በስንት እንጀራ ነው?",
+          "options_en": [
+            "3",
+            "5",
+            "7",
+            "12"
+          ],
+          "options_am": [
+            "3",
+            "5",
+            "7",
+            "12"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "Who did Jesus raise from the dead in Bethany?",
+          "q_am": "ኢየሱስ በቢታንያ ከሙታን ያስነሣው ማን ነው?",
+          "options_en": [
+            "Jairus’ daughter",
+            "The widow’s son",
+            "Lazarus",
+            "Tabitha"
+          ],
+          "options_am": [
+            "የኢያኢሮስ ልጅ",
+            "የመበለቲቱ ልጅ",
+            "አልዓዛር",
+            "ጣቢታ"
+          ],
+          "answer": 2
+        },
+        {
+          "q_en": "How many days was Lazarus in the tomb?",
+          "q_am": "አልዓዛር በመቃብር ስንት ቀን ቆየ?",
+          "options_en": [
+            "1",
+            "3",
+            "4",
+            "7"
+          ],
+          "options_am": [
+            "1",
+            "3",
+            "4",
+            "7"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "revelation",
+      "title_en": "Revelation",
+      "title_am": "ራእይ ዮሐንስ",
+      "questions": [
+        {
+          "q_en": "Who wrote the book of Revelation?",
+          "q_am": "የራእይ መጽሐፍን የጻፈ ማን ነው?",
+          "options_en": [
+            "Peter",
+            "Paul",
+            "John",
+            "James"
+          ],
+          "options_am": [
+            "ጴጥሮስ",
+            "ጳውሎስ",
+            "ዮሐንስ",
+            "ያዕቆብ"
+          ],
+          "answer": 2
+        },
+        {
+          "q_en": "Where was John when he received the Revelation?",
+          "q_am": "ዮሐንስ ራእዩን የተቀበለበት ቦታ?",
+          "options_en": [
+            "Jerusalem",
+            "Patmos",
+            "Ephesus",
+            "Rome"
+          ],
+          "options_am": [
+            "ኢየሩሳሌም",
+            "ጳጥሞስ",
+            "ኤፌሶን",
+            "ሮም"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "How many churches are addressed in Revelation 2–3?",
+          "q_am": "በራእይ 2–3 የተነገረላቸው አብያተ ክርስቲያናት ስንት ናቸው?",
+          "options_en": [
+            "5",
+            "7",
+            "10",
+            "12"
+          ],
+          "options_am": [
+            "5",
+            "7",
+            "10",
+            "12"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "mary_saints",
+      "title_en": "St. Mary & Saints",
+      "title_am": "ቅድስት ማርያምና ቅዱሳን",
+      "questions": [
+        {
+          "q_en": "Who is the mother of Jesus?",
+          "q_am": "የኢየሱስ እናት ማን ናት?",
+          "options_en": [
+            "Elizabeth",
+            "Mary",
+            "Anna",
+            "Martha"
+          ],
+          "options_am": [
+            "ኤልሳቤጥ",
+            "ማርያም",
+            "ሐና",
+            "ማርታ"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "What does the angel Gabriel say to Mary?",
+          "q_am": "መልአኩ ገብርኤል ለማርያም ምን አላት?",
+          "options_en": [
+            "Fear not, Zechariah",
+            "Hail, full of grace",
+            "Rise and eat",
+            "Go to Egypt"
+          ],
+          "options_am": [
+            "አትፍሪ ዘካርያስ",
+            "ሰላም ለኪ ሞልተ ጸጋ",
+            "ተነሺ ብዪ",
+            "ወደ ግብጽ ሂጂ"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "Who is called the Forerunner of Christ?",
+          "q_am": "የክርስቶስ ቀዳሚ / መጥምቅ የተባለ ማን ነው?",
+          "options_en": [
+            "Peter",
+            "John the Baptist",
+            "Paul",
+            "Stephen"
+          ],
+          "options_am": [
+            "ጴጥሮስ",
+            "ዮሐንስ መጥምቅ",
+            "ጳውሎስ",
+            "እስጢፋኖስ"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "St. George is often shown fighting what?",
+          "q_am": "ቅዱስ ጊዮርጊስ ብዙ ጊዜ ሲታይ የሚዋጋው?",
+          "options_en": [
+            "A lion",
+            "A dragon",
+            "A giant",
+            "An army"
+          ],
+          "options_am": [
+            "አንበሳ",
+            "ዘንዶ",
+            "ግዙፍ",
+            "ሠራዊት"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "liturgy",
+      "title_en": "Liturgy & Church",
+      "title_am": "ቅዳሴና ቤተ ክርስቲያን",
+      "questions": [
+        {
+          "q_en": "What is the Divine Liturgy called in the EOTC?",
+          "q_am": "በኢትዮጵያ ኦርቶዶክስ ቅዱስ ቅዳሴ ምን ይባላል?",
+          "options_en": [
+            "Mass",
+            "Kidase",
+            "Service",
+            "Prayer"
+          ],
+          "options_am": [
+            "ማሳ",
+            "ቅዳሴ",
+            "አገልግሎት",
+            "ጸሎት"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "How many main Anaphoras (Kidase) does the EOTC traditionally have?",
+          "q_am": "በኢትዮጵያ ኦርቶዶክስ በባህል ስንት ዋና ቅዳሴዎች አሉ?",
+          "options_en": [
+            "1",
+            "7",
+            "14",
+            "21"
+          ],
+          "options_am": [
+            "1",
+            "7",
+            "14",
+            "21"
+          ],
+          "answer": 2
+        },
+        {
+          "q_en": "What is Wudase Mariam?",
+          "q_am": "ውዳሴ ማርያም ምንድን ነው?",
+          "options_en": [
+            "A fasting season",
+            "Praises of St. Mary",
+            "A book of the Bible",
+            "A feast of the Cross"
+          ],
+          "options_am": [
+            "የጾም ወቅት",
+            "የቅድስት ማርያም ውዳሴ",
+            "የመጽሐፍ ቅዱስ መጽሐፍ",
+            "የመስቀል በዓል"
+          ],
+          "answer": 1
+        },
+        {
+          "q_en": "What is Bahire Hasab used for?",
+          "q_am": "ባሕረ ሐሳብ ለምን ይሠራል?",
+          "options_en": [
+            "Baptism",
+            "Calculating movable feasts",
+            "Ordination",
+            "Building churches"
+          ],
+          "options_am": [
+            "ጥምቀት",
+            "ተንቀሳቃሽ በዓላትን ለማስላት",
+            "ክህነት",
+            "ቤተ ክርስቲያን ለመሥራት"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}

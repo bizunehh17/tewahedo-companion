@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tewahedo-v4';
+const CACHE_NAME = 'tewahedo-v6';
 const ASSETS = [
   './',
   './index.html',
@@ -7,6 +7,7 @@ const ASSETS = [
   './daily-gitsawe.json',
   './kidase-data.json',
   './bible/all_books.json',
+  './quiz-data.json',
   './icon-192.png',
   './icon-512.png'
 ];

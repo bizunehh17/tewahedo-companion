@@ -108,13 +108,20 @@ document.getElementById('bottomNav').addEventListener('click', e => {
   document.querySelectorAll('#bottomNav button').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
   document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
-  document.getElementById('panel-' + btn.dataset.panel).classList.add('active');
+  const panelId = 'panel-' + btn.dataset.panel;
+  const panel = document.getElementById(panelId);
+  if (panel) panel.classList.add('active');
   if (btn.dataset.panel === 'wudase') loadWudase();
   if (btn.dataset.panel === 'feasts') {
-    document.getElementById('ethYearInput').value = toEth(new Date()).year;
+    const y = document.getElementById('ethYearInput');
+    if (y) y.value = toEth(new Date()).year;
     calcFeasts();
   }
-  if (btn.dataset.panel === 'chat') initChat();
+  if (btn.dataset.panel === 'bible') {
+    loadBibleIndex().then(() => renderBibleBooks(document.getElementById('bibleSearchBox')?.value || ''));
+  }
+  if (btn.dataset.panel === 'kidase') renderKidase();
+  if (btn.dataset.panel === 'quiz') renderQuizMenu();
 });
 
 document.getElementById('prevDay').onclick = () => { currentDate.setDate(currentDate.getDate()-1); updateToday(); };
@@ -619,3 +626,146 @@ if (document.readyState === 'loading') {
 } else {
   initBible();
 }
+
+
+
+/* ========== BIBLE QUIZ ========== */
+let quizData = null;
+let quizState = { quizId: null, index: 0, score: 0, answered: false };
+
+async function loadQuizData() {
+  if (quizData) return quizData;
+  try {
+    const res = await fetch('./quiz-data.json');
+    quizData = await res.json();
+  } catch (e) {
+    quizData = { quizzes: [] };
+  }
+  return quizData;
+}
+
+function renderQuizMenu() {
+  const menu = document.getElementById('quizMenu');
+  const play = document.getElementById('quizPlay');
+  if (!menu) return;
+  play.style.display = 'none';
+  menu.style.display = 'block';
+  loadQuizData().then(data => {
+    const quizzes = data.quizzes || [];
+    menu.innerHTML = '<p style="color:var(--muted);margin-bottom:0.85rem;font-size:0.9rem;">Choose a topic · ርዕስ ምረጥ</p>' +
+      quizzes.map(q => {
+        const n = (q.questions || []).length;
+        return `<button class="quiz-topic-btn" data-id="${esc(q.id)}" style="display:block;width:100%;text-align:left;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:0.85rem 1rem;border-radius:10px;margin-bottom:0.5rem;cursor:pointer;">
+          <span class="geez" style="font-weight:700;color:var(--accent);">${esc(q.title_am)}</span>
+          <span style="color:var(--muted);"> · ${esc(q.title_en)}</span>
+          <span style="float:right;font-size:0.8rem;color:var(--muted);">${n} Q</span>
+        </button>`;
+      }).join('');
+    menu.querySelectorAll('.quiz-topic-btn').forEach(btn => {
+      btn.onclick = () => startQuiz(btn.dataset.id);
+    });
+  });
+}
+
+function startQuiz(id) {
+  loadQuizData().then(data => {
+    const quiz = (data.quizzes || []).find(q => q.id === id);
+    if (!quiz) return;
+    quizState = { quizId: id, quiz, index: 0, score: 0, answered: false };
+    document.getElementById('quizMenu').style.display = 'none';
+    document.getElementById('quizPlay').style.display = 'block';
+    showQuizQuestion();
+  });
+}
+
+function showQuizQuestion() {
+  const play = document.getElementById('quizPlay');
+  const { quiz, index, score } = quizState;
+  const questions = quiz.questions || [];
+  if (index >= questions.length) {
+    play.innerHTML = `<div style="text-align:center;padding:1.5rem 0;">
+      <div style="font-size:2rem;margin-bottom:0.5rem;">🎉</div>
+      <div class="geez" style="font-size:1.2rem;font-weight:700;color:var(--accent);">ውጤት · Result</div>
+      <div style="font-size:1.5rem;margin:0.75rem 0;font-weight:700;">${score} / ${questions.length}</div>
+      <p style="color:var(--muted);margin-bottom:1.25rem;">${score === questions.length ? 'Perfect! እግዚአብሔር ይመስገን!' : score >= questions.length/2 ? 'Good job! ደህና ሠራህ!' : 'Keep studying Scripture. መጽሐፍ ቅዱስን ተማር!'}</p>
+      <button id="quizAgain" style="background:var(--accent);color:#0f1419;border:none;padding:0.65rem 1.2rem;border-radius:8px;font-weight:600;cursor:pointer;margin-right:0.5rem;">Try again</button>
+      <button id="quizBackMenu" style="background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:0.65rem 1.2rem;border-radius:8px;cursor:pointer;">All topics</button>
+    </div>`;
+    document.getElementById('quizAgain').onclick = () => startQuiz(quizState.quizId);
+    document.getElementById('quizBackMenu').onclick = renderQuizMenu;
+    return;
+  }
+  const q = questions[index];
+  const langIsAm = (localStorage.getItem('tewahedo-lang') === 'am') || false;
+  // Use both languages for clarity
+  const qText = `<div class="geez" style="font-size:1.1rem;font-weight:600;margin-bottom:0.35rem;">${esc(q.q_am)}</div>
+    <div style="color:var(--muted);font-size:0.9rem;margin-bottom:1rem;">${esc(q.q_en)}</div>`;
+  const opts = (q.options_am || q.options_en).map((opt, i) => {
+    const en = (q.options_en || [])[i] || '';
+    return `<button class="quiz-opt" data-i="${i}" style="display:block;width:100%;text-align:left;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:0.75rem 1rem;border-radius:10px;margin-bottom:0.45rem;cursor:pointer;font-size:0.95rem;">
+      <span class="geez">${esc(opt)}</span>${en && en !== opt ? ` <span style="color:var(--muted);font-size:0.85rem;">(${esc(en)})</span>` : ''}
+    </button>`;
+  }).join('');
+  play.innerHTML = `
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.75rem;">
+      <button id="quizExit" style="background:none;border:none;color:var(--muted);cursor:pointer;font-size:0.85rem;">← Topics</button>
+      <span style="font-size:0.8rem;color:var(--muted);">${index + 1} / ${questions.length} · Score: ${score}</span>
+    </div>
+    ${qText}
+    <div id="quizOptions">${opts}</div>
+    <div id="quizFeedback" style="margin-top:0.85rem;display:none;"></div>
+  `;
+  document.getElementById('quizExit').onclick = renderQuizMenu;
+  play.querySelectorAll('.quiz-opt').forEach(btn => {
+    btn.onclick = () => selectQuizAnswer(parseInt(btn.dataset.i, 10));
+  });
+  quizState.answered = false;
+}
+
+function selectQuizAnswer(chosen) {
+  if (quizState.answered) return;
+  quizState.answered = true;
+  const { quiz, index } = quizState;
+  const q = quiz.questions[index];
+  const correct = q.answer;
+  const opts = document.querySelectorAll('.quiz-opt');
+  opts.forEach((btn, i) => {
+    btn.style.pointerEvents = 'none';
+    if (i === correct) {
+      btn.style.borderColor = '#2ecc71';
+      btn.style.background = 'rgba(46,204,113,0.15)';
+    } else if (i === chosen && chosen !== correct) {
+      btn.style.borderColor = '#e74c3c';
+      btn.style.background = 'rgba(231,76,60,0.15)';
+    }
+  });
+  const fb = document.getElementById('quizFeedback');
+  if (chosen === correct) {
+    quizState.score += 1;
+    fb.innerHTML = '<div style="color:#2ecc71;font-weight:600;">✓ Correct! ትክክል!</div>';
+  } else {
+    const rightAm = (q.options_am || q.options_en)[correct];
+    const rightEn = (q.options_en || [])[correct] || '';
+    fb.innerHTML = `<div style="color:#e74c3c;font-weight:600;">✗ Wrong. ትክክለኛው መልስ:</div>
+      <div class="geez" style="margin-top:0.25rem;">${esc(rightAm)}${rightEn ? ' (' + esc(rightEn) + ')' : ''}</div>`;
+  }
+  fb.style.display = 'block';
+  const nextBtn = document.createElement('button');
+  nextBtn.textContent = index + 1 >= quiz.questions.length ? 'See result' : 'Next →';
+  nextBtn.style.cssText = 'margin-top:1rem;width:100%;background:var(--accent);color:#0f1419;border:none;padding:0.7rem;border-radius:8px;font-weight:600;cursor:pointer;';
+  nextBtn.onclick = () => {
+    quizState.index += 1;
+    showQuizQuestion();
+  };
+  fb.appendChild(nextBtn);
+}
+
+// Hook into nav
+(function() {
+  const nav = document.getElementById('bottomNav');
+  if (!nav) return;
+  nav.addEventListener('click', e => {
+    const btn = e.target.closest('button[data-panel]');
+    if (btn && btn.dataset.panel === 'quiz') renderQuizMenu();
+  });
+})();

@@ -190,13 +190,21 @@
         <div id="kidaseList"></div>
       </div>
     </section>
+    <section id="panel-quiz" class="panel">
+      <div class="card">
+        <h2>📖 Bible Quiz · የመጽሐፍ ቅዱስ ጥያቄ</h2>
+        <div id="quizMenu"></div>
+        <div id="quizPlay" style="display:none;"></div>
+      </div>
+    </section>
   </main>
-  <nav class="bottom-nav" id="bottomNav">
+  <nav class="bottom-nav" id="bottomNav" style="flex-wrap:wrap;">
     <button class="active" data-panel="today"><span class="icon">📅</span><span data-i18n="navToday">Today</span></button>
     <button data-panel="wudase"><span class="icon">🙏</span><span data-i18n="navWudase">Wudase</span></button>
-    <button data-panel="feasts"><span class="icon">✝️</span><span data-i18n="navFeasts">Feasts</span></button>
     <button data-panel="bible"><span class="icon">📖</span><span data-i18n="navBible">Bible</span></button>
-    <button data-panel="kidase"><span class="icon">✝️</span><span data-i18n="navKidase">Kidase</span></button>
+    <button data-panel="kidase"><span class="icon">⛪</span><span data-i18n="navKidase">Kidase</span></button>
+    <button data-panel="quiz"><span class="icon">❓</span><span>Quiz</span></button>
+    <button data-panel="feasts"><span class="icon">✝️</span><span data-i18n="navFeasts">Feasts</span></button>
   </nav>
   <footer>Data from <a href="https://github.com/EOTCOpenSource" target="_blank" rel="noopener">EOTCOpenSource</a> · For the glory of God</footer>
   <script src="app.js"></script>
