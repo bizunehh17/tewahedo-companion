@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "rotation": "Local calendar day since 2026-12-07; repeats after 7 entries",
+  "translations": {
+    "en": "King James Version (public domain in the United States)",
+    "am": "Existing app Bible edition (am2000)"
+  },
+  "verses": [
+    {
+      "book": "Matthew",
+      "bookAm": "ማቴዎስ",
+      "chapter": 6,
+      "verse": 11,
+      "en": "Give us this day our daily bread.",
+      "am": "የዕለት እንጀራችንን ዛሬ ስጠን፤"
+    },
+    {
+      "book": "John",
+      "bookAm": "ዮሐንስ",
+      "chapter": 6,
+      "verse": 35,
+      "en": "And Jesus said unto them, I am the bread of life: he that cometh to me shall never hunger; and he that believeth on me shall never thirst.",
+      "am": "ጌታችን ኢየሱስም እንዲህ አላቸው፥ “የሕይወት እንጀራ እኔ ነኝ፤ ወደ እኔ የሚመጣ ከቶ አይራብም፤ በእኔ የሚያምንም ለዘለዓለም አይጠማም።"
+    },
+    {
+      "book": "Philippians",
+      "bookAm": "ፊልጵስዩስ",
+      "chapter": 4,
+      "verse": 13,
+      "en": "I can do all things through Christ which strengtheneth me.",
+      "am": "በሚያስችለኝ በክርስቶስ ሁሉን እችላለሁ።"
+    },
+    {
+      "book": "John",
+      "bookAm": "ዮሐንስ",
+      "chapter": 14,
+      "verse": 27,
+      "en": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.",
+      "am": "“ሰላምን እተውላችኋለሁ፥ ሰላሜንም እሰጣችኋለሁ፤ እኔ የምሰጣችሁ ዓለም እንደሚሰጠው አይደለም፤ ልባችሁ አይደንግጥ፤ አትፍሩም።"
+    },
+    {
+      "book": "Matthew",
+      "bookAm": "ማቴዎስ",
+      "chapter": 5,
+      "verse": 16,
+      "en": "Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.",
+      "am": "መልካሙን ሥራችሁን አይተው በሰማያት ያለውን አባታችሁን እንዲያከብሩ ብርሃናችሁ እንዲሁ በሰው ፊት ይብራ።"
+    },
+    {
+      "book": "Romans",
+      "bookAm": "ሮሜ",
+      "chapter": 12,
+      "verse": 12,
+      "en": "Rejoicing in hope; patient in tribulation; continuing instant in prayer.",
+      "am": "በተስፋ ደስ ይበላችሁ፤ በመከራ ታገሡ፤ ለጸሎት ትጉ።"
+    },
+    {
+      "book": "1 Thessalonians",
+      "bookAm": "1 ተሰሎንቄ",
+      "chapter": 5,
+      "verse": 17,
+      "en": "Pray without ceasing.",
+      "am": "ሳታቋርጡ ጸልዩ፤ በሁሉ አመስግኑ፤ ይህ የእግዚአብሔር ፈቃድ በክርስቶስ ኢየሱስ ወደ እናንተ ነውና።"
+    }
+  ]
+}
