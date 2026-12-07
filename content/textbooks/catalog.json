@@ -4,38 +4,62 @@
     {
       "id": "five-pillars",
       "title": {
-        "en": "Five Pillars of Mystery",
-        "am": "አምስቱ አዕማደ ምሥጢር"
+        "en": "5 Pillars and the 7 Sacraments of the Ethiopian Orthodox Tewahedo Church",
+        "am": "አምስቱ አዕማደ ምሥጢርና ሰባቱ ምሥጢራት"
       },
       "category": "theology",
-      "status": "draft",
-      "languages": [],
+      "status": "catalog-only",
+      "languages": [
+        "en"
+      ],
       "chapters": [],
-      "rightsStatus": "pending"
+      "rightsStatus": "pending",
+      "description": {
+        "en": "A study of the foundational mysteries and sacraments of the Ethiopian Orthodox Tewahedo Church."
+      },
+      "author": "Deacon Ezra Bizuneh",
+      "publicationStatus": "published",
+      "storeSearchUrl": "https://www.amazon.com/s?k=5%20Pillars%20and%20the%207%20Sacraments%20of%20the%20Ethiopian%20Orthodox%20Tewahedo%20Church%20Ezra%20Bizuneh"
     },
     {
       "id": "seven-sacraments",
       "title": {
-        "en": "Seven Sacraments",
+        "en": "The Seven Sacraments",
         "am": "ሰባቱ ምሥጢራት"
       },
       "category": "theology",
-      "status": "draft",
-      "languages": [],
+      "status": "catalog-only",
+      "languages": [
+        "en"
+      ],
       "chapters": [],
-      "rightsStatus": "pending"
+      "rightsStatus": "pending",
+      "description": {
+        "en": "Biblical foundations and Orthodox sacramental life."
+      },
+      "author": "Deacon Ezra Bizuneh",
+      "publicationStatus": "published",
+      "storeSearchUrl": "https://www.amazon.com/s?k=The%20Seven%20Sacraments%20Ezra%20Bizuneh"
     },
     {
       "id": "children-bible-stories",
       "title": {
-        "en": "Children's Bible Stories",
-        "am": "የልጆች መጽሐፍ ቅዱስ ታሪኮች"
+        "en": "Bible Adventures for Growing Hearts",
+        "am": null
       },
       "category": "children",
-      "status": "draft",
-      "languages": [],
+      "status": "catalog-only",
+      "languages": [
+        "en"
+      ],
       "chapters": [],
-      "rightsStatus": "pending"
+      "rightsStatus": "pending",
+      "description": {
+        "en": "Bible stories and faith activities for children and families."
+      },
+      "author": "Deacon Ezra Bizuneh",
+      "publicationStatus": "published",
+      "storeSearchUrl": "https://www.amazon.com/s?k=Bible%20Adventures%20for%20Growing%20Hearts%20Ezra%20Bizuneh"
     },
     {
       "id": "christian-marriage",
@@ -44,34 +68,58 @@
         "am": null
       },
       "category": "family",
-      "status": "draft",
-      "languages": [],
+      "status": "catalog-only",
+      "languages": [
+        "en"
+      ],
       "chapters": [],
-      "rightsStatus": "pending"
+      "rightsStatus": "pending",
+      "description": {
+        "en": "Faith, Love, Responsibility, and the Lifelong Journey of Marriage."
+      },
+      "author": "Deacon Ezra Bizuneh",
+      "publicationStatus": "published",
+      "storeSearchUrl": "https://www.amazon.com/s?k=The%20Crown%20We%20Carry%20Together%20Ezra%20Bizuneh"
     },
     {
       "id": "marriage-counseling",
       "title": {
-        "en": "Marriage and Family Counseling",
+        "en": "Restoring the Christian Family",
         "am": null
       },
       "category": "family",
-      "status": "draft",
-      "languages": [],
+      "status": "catalog-only",
+      "languages": [
+        "en"
+      ],
       "chapters": [],
-      "rightsStatus": "pending"
+      "rightsStatus": "pending",
+      "description": {
+        "en": "Biblical guidance for marriage, parenting and family restoration."
+      },
+      "author": "Deacon Ezra Bizuneh",
+      "publicationStatus": "published",
+      "storeSearchUrl": "https://www.amazon.com/s?k=Restoring%20the%20Christian%20Family%20Ezra%20Bizuneh"
     },
     {
       "id": "comparative-theology",
       "title": {
-        "en": "Orthodox Comparative Theology",
+        "en": "Christian Faith, Halloween, and Cultural Discernment",
         "am": null
       },
       "category": "theology",
-      "status": "draft",
-      "languages": [],
+      "status": "catalog-only",
+      "languages": [
+        "en"
+      ],
       "chapters": [],
-      "rightsStatus": "pending"
+      "rightsStatus": "pending",
+      "description": {
+        "en": "Comparative Orthodox theology and Christian discernment."
+      },
+      "author": "Deacon Ezra Bizuneh",
+      "publicationStatus": "published",
+      "storeSearchUrl": "https://www.amazon.com/s?k=Christian%20Faith%2C%20Halloween%2C%20and%20Cultural%20Discernment%20Ezra%20Bizuneh"
     }
   ]
 }

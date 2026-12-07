@@ -1,10 +1,10 @@
-const CACHE_NAME = 'tewahedo-v11';
+const CACHE_NAME = 'tewahedo-v12';
 const ASSETS = [
   "./",
   "./index.html",
   "./content/textbooks/catalog.json",
-  "./app.js?v=11",
-  "./library.js?v=11",
+  "./app.js?v=12",
+  "./library.js?v=12",
   "./manifest.json",
   "./content/gitsawe/daily-gitsawe.json",
   "./content/kidase/kidase-data.json",
