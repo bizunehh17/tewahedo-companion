@@ -218,23 +218,24 @@ function renderService(svc) {
 document.getElementById('weekdayTabs').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   document.querySelectorAll('#weekdayTabs button').forEach(x=>x.classList.remove('active'));
-  b.classList.add('active'); currentWudaseDay = +b.dataset.day; loadWudase();
+  b.classList.add('active'); currentWudaseDay = +b.dataset.day; if(currentWudaseDay>=8&&wudaseTextLang==='en'){wudaseTextLang='geez';document.querySelectorAll('#wudaseLang button').forEach(x=>x.classList.toggle('active',x.dataset.lang==='geez'));} loadWudase();
 });
 document.getElementById('wudaseLang').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
   document.querySelectorAll('#wudaseLang button').forEach(x=>x.classList.remove('active'));
   b.classList.add('active'); wudaseTextLang = b.dataset.lang; loadWudase();
 });
-const DAY_FILES = {1:'01-monday',2:'02-tuesday',3:'03-wednesday',4:'04-thursday',5:'05-friday',6:'06-saturday',7:'07-sunday'};
+const DAY_FILES = {1:'01-monday',2:'02-tuesday',3:'03-wednesday',4:'04-thursday',5:'05-friday',6:'06-saturday',7:'07-sunday',8:'08-yiwedswea',9:'09-anqetse-birhan'};
 
 async function loadWudase() {
   const el = document.getElementById('wudaseContent');
   const key = `${wudaseTextLang}-${DAY_FILES[currentWudaseDay]}`;
+  if(currentWudaseDay>=8&&wudaseTextLang==='en'){el.innerHTML='<p>English translation is not available in this source. Select ግዕዝ or አማርኛ.</p>';return;}
   if (wudaseCache[key]) { renderWudase(wudaseCache[key]); return; }
   el.innerHTML = '<div class="loading"><div class="spinner"></div></div>';
   try {
     const url = `https://raw.githubusercontent.com/EOTCOpenSource/store/main/prayers/wudasie-maryam/${wudaseTextLang}/${DAY_FILES[currentWudaseDay]}.json`;
-    const res = await fetch(key === 'en-01-monday' ? './content/prayers/wudase-monday-en.json' : url);
+    const res = await fetch(currentWudaseDay>=8 ? './content/prayers/'+DAY_FILES[currentWudaseDay]+'-'+wudaseTextLang+'.json' : key === 'en-01-monday' ? './content/prayers/wudase-monday-en.json' : url);
     if (!res.ok) throw new Error('Not found');
     const data = await res.json();
     wudaseCache[key] = data;
@@ -247,6 +248,7 @@ function renderWudase(data) {
   const el = document.getElementById('wudaseContent');
   let html = '<div class="prayer-content">';
   if (data.title) html += `<h3 style="color:var(--accent);margin-bottom:1rem;font-size:1rem;">${esc(data.title)}</h3>`;
+  if(data.totalSections&&data.availableSections<data.totalSections)html+='<p class="citation">Source contains '+data.availableSections+' of '+data.totalSections+' sections in this language; missing passages are not supplied.</p>';
   const content = data.content || data;
   if (typeof content === 'object') {
     Object.keys(content).sort((a,b)=>+a-+b).forEach(k => {
@@ -254,6 +256,7 @@ function renderWudase(data) {
         html += `<div class="verse"><span class="verse-num">${k}.</span>${esc(content[k])}</div>`;
     });
   }
+  if(data.source)html+='<p class="citation">Source: <a href="'+esc(data.source)+'" target="_blank" rel="noopener noreferrer">Widase Mariam Data</a> · Source transcription; review pending.</p>';
   html += '</div>';
   el.innerHTML = html;
 }
