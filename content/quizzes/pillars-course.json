@@ -251,6 +251,214 @@
           "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
           "reviewStatus": "source-adapted-review-pending",
           "type": "course-study"
+        },
+        {
+          "id": "course-pillars-homiletics-extra-10",
+          "q_en": "What does the course say the selected Scripture determines?",
+          "options_en": [
+            "The preacher's clothing",
+            "The parameters of the sermon",
+            "The church calendar",
+            "The number of clergy"
+          ],
+          "answer": 1,
+          "reference": "Week 5 Homiletics, p. 2",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-homiletics-extra-11",
+          "q_en": "How long is the objective in the suggested 30-minute sermon outline?",
+          "options_en": [
+            "5 minutes",
+            "20 minutes",
+            "2 minutes",
+            "10 minutes"
+          ],
+          "answer": 2,
+          "reference": "Week 5 Homiletics, p. 2",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-homiletics-extra-12",
+          "q_en": "How long is the introduction in the suggested sermon outline?",
+          "options_en": [
+            "2 minutes",
+            "20 minutes",
+            "15 minutes",
+            "5 minutes"
+          ],
+          "answer": 3,
+          "reference": "Week 5 Homiletics, p. 2",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-homiletics-extra-13",
+          "q_en": "How long is the body in the suggested sermon outline?",
+          "options_en": [
+            "20 minutes",
+            "2 minutes",
+            "5 minutes",
+            "3 minutes"
+          ],
+          "answer": 0,
+          "reference": "Week 5 Homiletics, p. 3",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-homiletics-extra-14",
+          "q_en": "How long is the conclusion in the suggested sermon outline?",
+          "options_en": [
+            "2 minutes",
+            "3 minutes",
+            "10 minutes",
+            "20 minutes"
+          ],
+          "answer": 1,
+          "reference": "Week 5 Homiletics, p. 3",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-homiletics-extra-15",
+          "q_en": "What should the conclusion do in the course's sermon model?",
+          "options_en": [
+            "Merely repeat every sentence",
+            "Introduce unrelated topics",
+            "Tie everything together with a final main point",
+            "Avoid the practical purpose"
+          ],
+          "answer": 2,
+          "reference": "Week 5 Homiletics, p. 3",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-homiletics-extra-16",
+          "q_en": "Which sermon type analyzes a biblical event, story or parable?",
+          "options_en": [
+            "Biographical sermon",
+            "Comparative sermon",
+            "Topical sermon",
+            "Textual sermon"
+          ],
+          "answer": 3,
+          "reference": "Week 5 Homiletics, pp. 3–4",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-homiletics-extra-17",
+          "q_en": "Which sermon type explains a teaching passage verse by verse?",
+          "options_en": [
+            "Expository preaching",
+            "Biographical preaching",
+            "Comparative preaching",
+            "Missionary preaching"
+          ],
+          "answer": 0,
+          "reference": "Week 5 Homiletics, p. 4",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-homiletics-extra-18",
+          "q_en": "Which sermon type examines the life of a biblical character?",
+          "options_en": [
+            "Expository sermon",
+            "Biographical sermon",
+            "Comparative sermon",
+            "Topical sermon"
+          ],
+          "answer": 1,
+          "reference": "Week 5 Homiletics, p. 5",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-homiletics-extra-19",
+          "q_en": "Which sermon type compares two biblical characters?",
+          "options_en": [
+            "Textual sermon",
+            "Biographical sermon",
+            "Comparative sermon",
+            "Topical sermon"
+          ],
+          "answer": 2,
+          "reference": "Week 5 Homiletics, p. 5",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-homiletics-extra-20",
+          "q_en": "What does the course recommend when preaching on Abraham's life?",
+          "options_en": [
+            "Only repeat the story",
+            "Avoid practical application",
+            "Avoid biblical references",
+            "Relate his life to the congregation"
+          ],
+          "answer": 3,
+          "reference": "Week 5 Homiletics, p. 5",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-homiletics-extra-21",
+          "q_en": "Which pair is used as an example of comparative preaching?",
+          "options_en": [
+            "Peter and Judas",
+            "Moses and Aaron",
+            "Adam and Noah",
+            "David and Solomon"
+          ],
+          "answer": 0,
+          "reference": "Week 5 Homiletics, p. 5",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-homiletics-extra-22",
+          "q_en": "How many verses does the course recommend at most for a 30-minute sermon?",
+          "options_en": [
+            "Ten",
+            "Three",
+            "Twenty",
+            "Thirty"
+          ],
+          "answer": 1,
+          "reference": "Week 5 Homiletics, p. 3",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
         }
       ]
     },
@@ -408,6 +616,102 @@
           "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
           "reviewStatus": "source-adapted-review-pending",
           "type": "course-study"
+        },
+        {
+          "id": "course-pillars-trinity-extra-11",
+          "q_en": "Which Hebrew word does the midterm key associate with a unified one?",
+          "options_en": [
+            "Yahid",
+            "Ousia",
+            "Echad",
+            "Hypostasis"
+          ],
+          "answer": 2,
+          "reference": "Midterm answer key Q33",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-trinity-extra-12",
+          "q_en": "Which Hebrew word does the midterm key associate with a single number?",
+          "options_en": [
+            "Echad",
+            "Filioque",
+            "Myron",
+            "Yahid"
+          ],
+          "answer": 3,
+          "reference": "Midterm answer key Q33",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-trinity-extra-13",
+          "q_en": "What does the course say about subordination among the three divine persons?",
+          "options_en": [
+            "There is no subordination",
+            "The Son is less divine",
+            "The Spirit is a created angel",
+            "Only the Father is worshiped"
+          ],
+          "answer": 0,
+          "reference": "Midterm answer key Q36",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-trinity-extra-14",
+          "q_en": "Which passage is cited for the Holy Spirit proceeding from the Father?",
+          "options_en": [
+            "Genesis 4:9",
+            "John 15:26",
+            "Luke 15:24",
+            "Matthew 5:23"
+          ],
+          "answer": 1,
+          "reference": "Midterm answer key Q36",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-trinity-extra-15",
+          "q_en": "What image identifies the Holy Spirit at Christ's baptism?",
+          "options_en": [
+            "A lion",
+            "A lamp",
+            "A dove",
+            "A crown"
+          ],
+          "answer": 2,
+          "reference": "Matthew 3:16–17; Midterm answer key Q35",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-trinity-extra-16",
+          "q_en": "What teaching is described in the answer key as one divine personality manifested in different ways?",
+          "options_en": [
+            "Tewahedo",
+            "Macedonianism",
+            "Monotheism in general",
+            "Sabellianism"
+          ],
+          "answer": 3,
+          "reference": "Midterm answer key Q44",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
         }
       ]
     },
@@ -591,6 +895,100 @@
           "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
           "reviewStatus": "source-adapted-review-pending",
           "type": "course-study"
+        },
+        {
+          "id": "course-pillars-incarnation-extra-13",
+          "q_en": "Which council does the midterm bonus answer identify with the formula two natures in one person?",
+          "options_en": [
+            "Chalcedon",
+            "Nicaea",
+            "Constantinople",
+            "None of these"
+          ],
+          "answer": 0,
+          "reference": "Midterm answer key Q41",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-incarnation-extra-14",
+          "q_en": "Which reason for the Incarnation is listed in the midterm answer key?",
+          "options_en": [
+            "Humanity needed political power",
+            "Humanity needed a divine teacher",
+            "God needed material wealth",
+            "Humanity needed another earthly kingdom"
+          ],
+          "answer": 1,
+          "reference": "Midterm answer key Q42",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-incarnation-extra-15",
+          "q_en": "What question to Adam is cited in the key as an illustration of God seeking humanity?",
+          "options_en": [
+            "Where is Abel?",
+            "Who is my neighbor?",
+            "Where are you?",
+            "What is truth?"
+          ],
+          "answer": 2,
+          "reference": "Genesis 3:9; Midterm answer key Q42",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-incarnation-extra-16",
+          "q_en": "Which offering is listed as a reason for the Incarnation?",
+          "options_en": [
+            "An offering of incense alone",
+            "A civil tax",
+            "A marriage offering",
+            "The ultimate sin offering"
+          ],
+          "answer": 3,
+          "reference": "Midterm answer key Q42",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-incarnation-extra-17",
+          "q_en": "How does the midterm key describe our relationship to God the Father?",
+          "options_en": [
+            "Father by grace",
+            "Father by eternal begetting",
+            "Father by physical descent",
+            "Father by political election"
+          ],
+          "answer": 0,
+          "reference": "Midterm answer key Q24; John 20:17",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-incarnation-extra-18",
+          "q_en": "According to the course's answer to Matthew 12:32, is the Son lower than the Holy Spirit?",
+          "options_en": [
+            "Yes",
+            "No"
+          ],
+          "answer": 1,
+          "reference": "Midterm answer key Q37",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
         }
       ]
     },
@@ -950,6 +1348,228 @@
           "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
           "reviewStatus": "source-adapted-review-pending",
           "type": "course-study"
+        },
+        {
+          "id": "course-pillars-communion-extra-19",
+          "q_en": "Which preparation involves studying the liturgy and its readings before church?",
+          "options_en": [
+            "Physical preparation",
+            "Financial preparation",
+            "Intellectual preparation",
+            "Political preparation"
+          ],
+          "answer": 2,
+          "reference": "Final answer key Q32",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-communion-extra-20",
+          "q_en": "Which preparation includes clearing one's mind and silencing one's phone?",
+          "options_en": [
+            "Physical preparation",
+            "Financial preparation",
+            "Historical preparation",
+            "Mental preparation"
+          ],
+          "answer": 3,
+          "reference": "Final answer key Q32",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-communion-extra-21",
+          "q_en": "Which preparation includes speaking with one's confession father?",
+          "options_en": [
+            "Spiritual preparation",
+            "Physical preparation",
+            "Financial preparation",
+            "Historical preparation"
+          ],
+          "answer": 0,
+          "reference": "Final answer key Q32",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-communion-extra-22",
+          "q_en": "Which book does the final key recommend reading before attending liturgy?",
+          "options_en": [
+            "A civil register",
+            "Gitsawe",
+            "A geography atlas",
+            "An accounting ledger"
+          ],
+          "answer": 1,
+          "reference": "Final answer key Q32",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-communion-extra-23",
+          "q_en": "According to the final key, may a person who cannot stand throughout Liturgy sit down?",
+          "options_en": [
+            "Yes",
+            "No"
+          ],
+          "answer": 0,
+          "reference": "Final answer key Q32",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-communion-extra-24",
+          "q_en": "Which direction does the main priest face before Ahadu Ab in the described symbolism?",
+          "options_en": [
+            "West",
+            "North",
+            "South",
+            "East"
+          ],
+          "answer": 3,
+          "reference": "Final answer key Q33",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-communion-extra-25",
+          "q_en": "Which direction does the main deacon face before Ahadu Ab in the described symbolism?",
+          "options_en": [
+            "West",
+            "East",
+            "North",
+            "South"
+          ],
+          "answer": 0,
+          "reference": "Final answer key Q33",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-communion-extra-26",
+          "q_en": "Whom do the priest and deacon symbolize before Ahadu Ab in the course?",
+          "options_en": [
+            "Moses and Aaron",
+            "The two angels at the empty tomb",
+            "Peter and Paul",
+            "Adam and Eve"
+          ],
+          "answer": 1,
+          "reference": "Final answer key Q33",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-communion-extra-27",
+          "q_en": "What does the stone at the tomb symbolize in the course's explanation?",
+          "options_en": [
+            "The church calendar",
+            "The altar vessels",
+            "Burdens such as sin and grief",
+            "The ranks of clergy"
+          ],
+          "answer": 2,
+          "reference": "Final answer key Q33",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-communion-extra-28",
+          "q_en": "Who reads the Gospel in the order described in the final key?",
+          "options_en": [
+            "The assistant deacon",
+            "The chief deacon",
+            "The assistant priest",
+            "The main priest"
+          ],
+          "answer": 3,
+          "reference": "Final answer key Q34",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-communion-extra-29",
+          "q_en": "Which direction does the main priest face for the Gospel reading?",
+          "options_en": [
+            "East",
+            "West",
+            "North",
+            "South"
+          ],
+          "answer": 0,
+          "reference": "Final answer key Q34",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-communion-extra-30",
+          "q_en": "What is chanted before the chief priest reads the Gospel?",
+          "options_en": [
+            "Ahadu Ab",
+            "Mesbak",
+            "Habene",
+            "A marriage hymn"
+          ],
+          "answer": 1,
+          "reference": "Final answer key Q34",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-communion-extra-31",
+          "q_en": "What do the four directions of the readings symbolize in the final key?",
+          "options_en": [
+            "The four fasting seasons",
+            "Four ranks of priesthood",
+            "Preaching Christianity throughout the world",
+            "Four sacraments"
+          ],
+          "answer": 2,
+          "reference": "Final answer key Q34",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-communion-extra-32",
+          "q_en": "What other symbolism is associated with the four directions?",
+          "options_en": [
+            "The seven lamps",
+            "The twelve apostles",
+            "The three holy youths",
+            "The four rivers of Eden"
+          ],
+          "answer": 3,
+          "reference": "Final answer key Q34",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
         }
       ]
     },
@@ -1107,6 +1727,102 @@
           "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
           "reviewStatus": "source-adapted-review-pending",
           "type": "course-study"
+        },
+        {
+          "id": "course-pillars-resurrection-extra-11",
+          "q_en": "Which passage warns that not everyone saying Lord, Lord will enter the Kingdom?",
+          "options_en": [
+            "John 2:1–11",
+            "Genesis 17:10",
+            "Matthew 7:21",
+            "Acts 8:36–39"
+          ],
+          "answer": 2,
+          "reference": "Final answer key Q35",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-resurrection-extra-12",
+          "q_en": "Which passage compares faith without works to something dead?",
+          "options_en": [
+            "Matthew 3:13",
+            "Genesis 4:16",
+            "John 14:26",
+            "James 2:14–17"
+          ],
+          "answer": 3,
+          "reference": "Final answer key Q35",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-resurrection-extra-13",
+          "q_en": "Which action of the repentant thief is listed in the final key?",
+          "options_en": [
+            "He defended Christ",
+            "He fled from the cross",
+            "He denied Christ",
+            "He demanded earthly wealth"
+          ],
+          "answer": 0,
+          "reference": "Final answer key Q36",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-resurrection-extra-14",
+          "q_en": "What did the repentant thief acknowledge about his own punishment?",
+          "options_en": [
+            "That he had never sinned",
+            "That he received the due reward of his deeds",
+            "That Christ deserved punishment",
+            "That he was a king"
+          ],
+          "answer": 1,
+          "reference": "Final answer key Q36",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-resurrection-extra-15",
+          "q_en": "What did the repentant thief ask Christ to do?",
+          "options_en": [
+            "Give him earthly wealth",
+            "Make him a priest",
+            "Remember him in His Kingdom",
+            "Send him to Jerusalem"
+          ],
+          "answer": 2,
+          "reference": "Final answer key Q36",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-pillars-resurrection-extra-16",
+          "q_en": "Which virtue is attributed to the repentant thief despite his previous life?",
+          "options_en": [
+            "Greed",
+            "Pride",
+            "Envy",
+            "Hope"
+          ],
+          "answer": 3,
+          "reference": "Final answer key Q36",
+          "sourceAuthor": "The Pillars of Our Faith — supplied course and examination key",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
         }
       ]
     }
