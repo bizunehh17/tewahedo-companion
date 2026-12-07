@@ -8,7 +8,8 @@
       "category": "feasts",
       "author": "User-supplied liturgical text and icon; original attribution retained",
       "presentation": "./content/mahlet/ppt/Tekle_Haymanot_Mahlet_Tahsas_24.pptx",
-      "rights": "User supplied presentation; icon rights not independently verified"
+      "rights": "User supplied presentation; icon rights not independently verified",
+      "availability": "installed-presentation"
     },
     {
       "id": "gabriel-tahsas",
@@ -18,7 +19,8 @@
       "author": "Original presentation; PDF metadata: ismail - [2010]",
       "pages": 67,
       "url": "./content/mahlet/pdf/gabriel-tahsas.pdf",
-      "rights": "User supplied original; publication permission represented by user, not independently verified"
+      "rights": "User supplied original; publication permission represented by user, not independently verified",
+      "availability": "installed-pdf"
     },
     {
       "id": "gabriel-hamle",
@@ -28,7 +30,8 @@
       "author": "Al Ain Debre Bisrat St. Gabriel and St. Mary Nativity Church; PDF metadata: SOLAB",
       "pages": 63,
       "url": "./content/mahlet/pdf/gabriel-hamle.pdf",
-      "rights": "User supplied original; publication permission represented by user, not independently verified"
+      "rights": "User supplied original; publication permission represented by user, not independently verified",
+      "availability": "installed-pdf"
     },
     {
       "id": "mahlet-tsige",
@@ -37,7 +40,8 @@
       "category": "feasts",
       "author": "Original Ethiopian Orthodox source edition",
       "source": "https://www.ethiopianorthodox.org/amharic/holybooks/mahlete%20Tsige.pdf",
-      "rights": "Redistribution not independently verified"
+      "rights": "PDF listed on source website; local acquisition and edition verification pending",
+      "availability": "source-only"
     },
     {
       "id": "mawaset-w931",
@@ -45,8 +49,9 @@
       "english": "Mawaseet",
       "category": "books",
       "author": "Historical anonymous manuscript · Walters Art Museum W.931",
-      "source": "https://web.thedigitalwalters.org/Data/WaltersManuscripts/html/W931/",
-      "rights": "CC0 manuscript images; acquisition pending"
+      "source": "https://mongo.thedigitalwalters.org/Data/0020/Data/WaltersManuscripts/html/W931/",
+      "rights": "CC0 manuscript images; local acquisition pending",
+      "availability": "source-only"
     },
     {
       "id": "deggwa-or584",
@@ -55,7 +60,8 @@
       "category": "books",
       "author": "British Library Or 584",
       "source": "https://searcharchives.bl.uk/catalog/032-003346656",
-      "rights": "Check reproduction terms"
+      "rights": "Check reproduction terms",
+      "availability": "source-only"
     },
     {
       "id": "tsome-deggwa",
@@ -64,7 +70,8 @@
       "category": "books",
       "author": "HMML manuscript collection",
       "source": "https://www.vhmml.org/readingRoom/view/203042",
-      "rights": "Check reproduction terms"
+      "rights": "Check reproduction terms",
+      "availability": "source-only"
     },
     {
       "id": "deggwa-emda",
@@ -73,7 +80,8 @@
       "category": "books",
       "author": "HMML manuscript collection",
       "source": "https://www.vhmml.org/readingRoom/view/500115",
-      "rights": "Check reproduction terms"
+      "rights": "Check reproduction terms",
+      "availability": "source-only"
     },
     {
       "id": "zemmari-mawaseet",
@@ -82,7 +90,8 @@
       "category": "books",
       "author": "British Library manuscript collection",
       "source": "https://searcharchives.bl.uk/catalog/040-002901902",
-      "rights": "Check reproduction terms"
+      "rights": "Check reproduction terms",
+      "availability": "source-only"
     },
     {
       "id": "mahlet-yared",
@@ -91,7 +100,8 @@
       "category": "education",
       "author": "Ethiopian Orthodox Zema School",
       "source": "https://www.ethiopianorthodox.org/churchmusic/zema%20timehert%20bet/mahlet%20yared/11%20aququam%20zewerha%20beal/zewerha%20beal.html",
-      "rights": "Check redistribution terms"
+      "rights": "Check redistribution terms",
+      "availability": "source-only"
     },
     {
       "id": "mahlet-esubalew",
@@ -100,7 +110,8 @@
       "category": "feasts",
       "author": "Esubalew Chekol digital books",
       "source": "https://esubalew.et/metsehaf/mahlet/",
-      "rights": "Check redistribution terms"
+      "rights": "Online text located; local edition and redistribution terms not verified",
+      "availability": "source-only"
     },
     {
       "id": "lidet-mahlet",
@@ -109,7 +120,8 @@
       "category": "feasts",
       "author": "Esubalew Chekol digital books",
       "source": "https://esubalew.et/metsehaf/yelidet-mahlet/",
-      "rights": "Check redistribution terms"
+      "rights": "Online text located; local edition and redistribution terms not verified",
+      "availability": "source-only"
     },
     {
       "id": "chant-transmission",
@@ -118,7 +130,8 @@
       "category": "study",
       "author": "Harvard research repository",
       "source": "https://dash.harvard.edu/entities/publication/73120378-871c-6bd4-e053-0100007fdf3b",
-      "rights": "Check individual publication terms"
+      "rights": "Check individual publication terms",
+      "availability": "source-only"
     }
   ]
 }
