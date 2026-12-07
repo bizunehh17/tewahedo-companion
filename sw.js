@@ -1,42 +1,42 @@
-const CACHE_NAME = 'tewahedo-v48';
+const CACHE_NAME = 'tewahedo-v49';
 const ASSETS = [
   "./",
   "./index.html",
-  "./assistant.js?v=48",
+  "./assistant.js?v=49",
   "./content/quizzes/sacrament-course.json",
   "./content/quizzes/pillars-course.json",
-  "./daily-welcome.js?v=48",
+  "./daily-welcome.js?v=49",
   "./content/bible/daily-bread.json",
   "./content/calendar/assistant-feasts.json",
-  "./daily-reader.js?v=48",
+  "./daily-reader.js?v=49",
   "./content/prayers/daily.json",
-  "./heritage-pdf.js?v=48",
+  "./heritage-pdf.js?v=49",
   "./content/mahlet/catalog.json",
   "./content/mahlet/ppt/Tekle_Haymanot_Mahlet_Tahsas_24.pptx",
-  "./theology-reader.js?v=48",
+  "./theology-reader.js?v=49",
   "./content/heritage/theology.json",
-  "./synax-reader.js?v=48",
+  "./synax-reader.js?v=49",
   "./content/heritage/synaxarium.json",
-  "./seatat-reader.js?v=48",
+  "./seatat-reader.js?v=49",
   "./content/heritage/seatat.json",
-  "./architecture.js?v=48",
+  "./architecture.js?v=49",
   "./content/prayers/melkiat/mariam.json",
   "./content/prayers/melkiat/eyesus.json",
   "./content/prayers/melkiat/catalog.json",
-  "./melkiat-reader.js?v=48",
-  "./ui.css?v=48",
-  "./ui.js?v=48",
+  "./melkiat-reader.js?v=49",
+  "./ui.css?v=49",
+  "./ui.js?v=49",
   "./content/textbooks/catalog.json",
   "./content/references/catalog.json",
   "./content/references/eotc-sources.json",
-  "./app.js?v=48",
-  "./quiz-bank.js?v=48",
-  "./reference-quiz.js?v=48",
+  "./app.js?v=49",
+  "./quiz-bank.js?v=49",
+  "./reference-quiz.js?v=49",
   "./content/quizzes/doctrine.json",
   "./content/quizzes/reference-quizzes.json",
   "./content/quizzes/open-bible-quizzes.json",
-  "./library.js?v=48",
-  "./kidase-reader.js?v=48",
+  "./library.js?v=49",
+  "./kidase-reader.js?v=49",
   "./content/kidase/catalog.json",
   "./content/kidase/divisions/d01.json",
   "./content/kidase/divisions/d02.json",
@@ -150,7 +150,10 @@ const ASSETS = [
   "./content/bible/books/Rest_of_Baruch.json"
 ];
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
+    await cache.addAll(["./index.html","./assistant.js?v=49","./app.js?v=49","./architecture.js?v=49","./ui.css?v=49"]);
+    await Promise.allSettled(ASSETS.map(async path=>{if(!await cache.match(path))await cache.add(path);}));
+  }).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('tewahedo-') && k !== CACHE_NAME).map(k => caches.delete(k)))).then(() => self.clients.claim()));
