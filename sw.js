@@ -1,24 +1,26 @@
-const CACHE_NAME = 'tewahedo-v24';
+const CACHE_NAME = 'tewahedo-v25';
 const ASSETS = [
   "./",
   "./index.html",
-  "./seatat-reader.js?v=24",
+  "./synax-reader.js?v=25",
+  "./content/heritage/synaxarium.json",
+  "./seatat-reader.js?v=25",
   "./content/heritage/seatat.json",
-  "./architecture.js?v=24",
+  "./architecture.js?v=25",
   "./content/prayers/melkiat/mariam.json",
   "./content/prayers/melkiat/eyesus.json",
   "./content/prayers/melkiat/catalog.json",
-  "./melkiat-reader.js?v=24",
-  "./ui.css?v=24",
-  "./ui.js?v=24",
+  "./melkiat-reader.js?v=25",
+  "./ui.css?v=25",
+  "./ui.js?v=25",
   "./content/textbooks/catalog.json",
   "./content/references/catalog.json",
-  "./app.js?v=24",
-  "./quiz-bank.js?v=24",
-  "./reference-quiz.js?v=24",
+  "./app.js?v=25",
+  "./quiz-bank.js?v=25",
+  "./reference-quiz.js?v=25",
   "./content/quizzes/doctrine.json",
-  "./library.js?v=24",
-  "./kidase-reader.js?v=24",
+  "./library.js?v=25",
+  "./kidase-reader.js?v=25",
   "./content/kidase/catalog.json",
   "./content/kidase/divisions/d01.json",
   "./content/kidase/divisions/d02.json",
@@ -144,7 +146,8 @@ self.addEventListener('fetch', event => {
   const local = url.origin === self.location.origin && url.href.startsWith(self.registration.scope);
   const prayers = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/EOTCOpenSource/store/main/prayers/wudasie-maryam/');
   const seatat = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Seatat/app_json_plain/');
-  if (!local && !prayers && !seatat) return;
+  const synax = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Sinkisar/');
+  if (!local && !prayers && !seatat && !synax) return;
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);
     const cached = await cache.match(req);
