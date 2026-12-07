@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    "https://www.ethiopianorthodox.org/english/calendar.html",
+    "https://ethiocal.com/holidays?type=religious",
+    "https://ethiopiancalendar.info/learn/fasting"
+  ],
+  "reviewStatus": "Editorial review pending; biblical references distinguish scripture from tradition",
+  "events": [
+    {
+      "id": "nebiyat",
+      "am": "ጾመ ነቢያት",
+      "en": "Fast of the Prophets (Advent)",
+      "start": [
+        3,
+        15
+      ],
+      "end": [
+        4,
+        28
+      ],
+      "answerEn": "A season of fasting, prayer and preparation for the Nativity of Christ.",
+      "answerAm": "የጌታችንን ልደት ለመቀበል የምንዘጋጅበት የጾምና የጸሎት ወቅት ነው።",
+      "reference": "Isaiah 7:14; Luke 1:26–38"
+    },
+    {
+      "id": "gabriel",
+      "am": "ቅዱስ ገብርኤል",
+      "en": "St. Gabriel (Tahsas feast)",
+      "start": [
+        4,
+        19
+      ],
+      "end": null,
+      "answerEn": "The annual Tahsas commemoration honors Gabriel the Archangel, the messenger who announced Christ's birth to Mary. Ethiopian Orthodox tradition also associates him with the three holy youths' deliverance.",
+      "answerAm": "በታኅሣሥ ፲፱ የቅዱስ ገብርኤል ዓመታዊ በዓል ይከበራል። መልአኩ ለእመቤታችን ማርያም የጌታችንን ልደት አብስሯል።",
+      "reference": "Luke 1:19, 26–38; Daniel 3 (church tradition)",
+      "feastId": "gabriel-tahsas"
+    },
+    {
+      "id": "tekle",
+      "am": "አቡነ ተክለ ሃይማኖት",
+      "en": "Birth of Abune Tekle Haymanot",
+      "start": [
+        4,
+        24
+      ],
+      "end": null,
+      "answerEn": "Tahsas 24 commemorates the birth of Abune Tekle Haymanot. The app's feast Mahlet contains Melkiat, Ziq, Negs and Wereb.",
+      "answerAm": "ታኅሣሥ ፳፬ የአቡነ ተክለ ሃይማኖት ልደት በዓል ነው። የበዓሉ ማኅሌት በመተግበሪያው ይገኛል።",
+      "reference": "Tahsas 24 Mahlet, app collection",
+      "feastId": "tekle-tahsas"
+    },
+    {
+      "id": "genna",
+      "am": "ልደት / ገና",
+      "en": "Genna (Nativity)",
+      "start": [
+        4,
+        29
+      ],
+      "end": null,
+      "answerEn": "Celebrates the birth of Jesus Christ, following the Fast of the Prophets.",
+      "answerAm": "የጌታችንና የመድኃኒታችን የኢየሱስ ክርስቶስ ልደት በዓል ነው።",
+      "reference": "Matthew 1:18–25; Luke 2:1–20"
+    },
+    {
+      "id": "ketera",
+      "am": "ከተራ",
+      "en": "Ketera (Timket eve)",
+      "start": [
+        5,
+        10
+      ],
+      "end": null,
+      "answerEn": "On the eve of Timket, tabots are carried in procession for the celebration of Christ's baptism.",
+      "answerAm": "የጥምቀት ዋዜማ ሲሆን ታቦታት በክብር ወደ ጥምቀተ ባሕር ይወጣሉ።",
+      "reference": "Matthew 3:13–17; Ethiopian Orthodox calendar"
+    },
+    {
+      "id": "timket",
+      "am": "ጥምቀት",
+      "en": "Timket (Epiphany)",
+      "start": [
+        5,
+        11
+      ],
+      "end": null,
+      "answerEn": "Commemorates Jesus Christ's baptism in the Jordan by John the Baptist and the revelation of the Trinity.",
+      "answerAm": "ጌታችን በዮሐንስ መጥምቅ በዮርዳኖስ የተጠመቀበትና ምሥጢረ ሥላሴ የተገለጠበት በዓል ነው።",
+      "reference": "Matthew 3:13–17; Luke 3:21–22"
+    },
+    {
+      "id": "cana",
+      "am": "ቃና ዘገሊላ",
+      "en": "Wedding at Cana",
+      "start": [
+        5,
+        12
+      ],
+      "end": null,
+      "answerEn": "Remembers Christ's first sign at the wedding in Cana, turning water into wine.",
+      "answerAm": "ጌታችን በቃና ዘገሊላ ውኃን ወደ ወይን የለወጠበትን ተአምር እናስባለን።",
+      "reference": "John 2:1–11"
+    },
+    {
+      "id": "nineveh",
+      "am": "ጾመ ነነዌ",
+      "en": "Fast of Nineveh",
+      "start": -69,
+      "end": -67,
+      "answerEn": "A three-day fast of repentance recalling the people of Nineveh and Jonah's preaching.",
+      "answerAm": "የነነዌ ሰዎችን ንስሐና የነቢዩ ዮናስን ስብከት የምናስብበት የሦስት ቀን ጾም ነው።",
+      "reference": "Jonah 3"
+    },
+    {
+      "id": "lent",
+      "am": "ዓቢይ ጾም",
+      "en": "Great Lent",
+      "start": -55,
+      "end": -1,
+      "answerEn": "A 55-day fasting season preparing for the Resurrection through prayer, repentance and self-discipline.",
+      "answerAm": "ለትንሣኤ የምንዘጋጅበት የ55 ቀናት የጾም፣ የጸሎትና የንስሐ ወቅት ነው።",
+      "reference": "Matthew 4:1–11; Matthew 6:16–18"
+    },
+    {
+      "id": "debrezeit",
+      "am": "ደብረ ዘይት",
+      "en": "Debre Zeit",
+      "start": -28,
+      "end": null,
+      "answerEn": "A Lenten Sunday associated with Christ's teaching on the Mount of Olives and the last things.",
+      "answerAm": "ጌታችን በደብረ ዘይት ስለ ዓለም ፍጻሜ ያስተማረበትን የምናስብበት የዓቢይ ጾም እሑድ ነው።",
+      "reference": "Matthew 24"
+    },
+    {
+      "id": "hosanna",
+      "am": "ሆሣዕና",
+      "en": "Hosanna (Palm Sunday)",
+      "start": -7,
+      "end": null,
+      "answerEn": "Remembers Christ's entry into Jerusalem, when the crowds welcomed him.",
+      "answerAm": "ጌታችን ወደ ኢየሩሳሌም በክብር የገባበትን እናስባለን።",
+      "reference": "Matthew 21:1–11; John 12:12–19"
+    },
+    {
+      "id": "siklet",
+      "am": "ስቅለት",
+      "en": "Siklet (Good Friday)",
+      "start": -2,
+      "end": null,
+      "answerEn": "Commemorates the crucifixion and death of Jesus Christ.",
+      "answerAm": "የጌታችንን ስቅለትና ሞት የምናስብበት ቀን ነው።",
+      "reference": "Matthew 27; John 19"
+    },
+    {
+      "id": "fasika",
+      "am": "ትንሣኤ / ፋሲካ",
+      "en": "Fasika (Resurrection)",
+      "start": 0,
+      "end": null,
+      "answerEn": "Celebrates the Resurrection of Jesus Christ from the dead.",
+      "answerAm": "ጌታችን ከሙታን የተነሣበት የትንሣኤ በዓል ነው።",
+      "reference": "Matthew 28; 1 Corinthians 15"
+    },
+    {
+      "id": "erget",
+      "am": "ዕርገት",
+      "en": "Ascension",
+      "start": 39,
+      "end": null,
+      "answerEn": "Commemorates Christ's ascension into heaven.",
+      "answerAm": "ጌታችን ወደ ሰማይ ያረገበት በዓል ነው።",
+      "reference": "Acts 1:1–11"
+    },
+    {
+      "id": "pentecost",
+      "am": "ጰራቅሊጦስ",
+      "en": "Pentecost",
+      "start": 49,
+      "end": null,
+      "answerEn": "Commemorates the descent of the Holy Spirit upon the disciples.",
+      "answerAm": "መንፈስ ቅዱስ በሐዋርያት ላይ የወረደበት በዓል ነው።",
+      "reference": "Acts 2"
+    },
+    {
+      "id": "apostles",
+      "am": "ጾመ ሐዋርያት",
+      "en": "Fast of the Apostles",
+      "start": 50,
+      "end": [
+        11,
+        4
+      ],
+      "answerEn": "Begins after Pentecost and commemorates the apostolic ministry through fasting and prayer.",
+      "answerAm": "ከጰራቅሊጦስ ቀጥሎ የሚጀምር የሐዋርያት ጾም ነው።",
+      "reference": "Acts 13:2–3; Ethiopian Orthodox fasting calendar"
+    },
+    {
+      "id": "hamle-gabriel",
+      "am": "ሐምሌ ገብርኤል",
+      "en": "St. Gabriel (Hamle feast)",
+      "start": [
+        11,
+        19
+      ],
+      "end": null,
+      "answerEn": "The Hamle 19 celebration honors St. Gabriel. The original feast Mahlet is available in the app.",
+      "answerAm": "ሐምሌ ፲፱ የቅዱስ ገብርኤል በዓል ነው። ማኅሌቱ በመተግበሪያው ይገኛል።",
+      "reference": "Hamle Gabriel Mahlet, app collection",
+      "feastId": "gabriel-hamle"
+    },
+    {
+      "id": "filseta",
+      "am": "ጾመ ፍልሰታ",
+      "en": "Fast of Filseta",
+      "start": [
+        12,
+        1
+      ],
+      "end": [
+        12,
+        15
+      ],
+      "answerEn": "A fasting season in honor of the Virgin Mary preceding the feast of Filseta.",
+      "answerAm": "የእመቤታችንን ፍልሰታ ለማክበር የምንዘጋጅበት ጾም ነው።",
+      "reference": "Ethiopian Orthodox calendar; church tradition"
+    },
+    {
+      "id": "buhe",
+      "am": "ደብረ ታቦር / ቡሄ",
+      "en": "Transfiguration",
+      "start": [
+        12,
+        13
+      ],
+      "end": null,
+      "answerEn": "Commemorates Christ's Transfiguration on the mountain.",
+      "answerAm": "ጌታችን በደብረ ታቦር ክብሩን የገለጠበት በዓል ነው።",
+      "reference": "Matthew 17:1–9"
+    },
+    {
+      "id": "assumption",
+      "am": "ፍልሰታ ማርያም",
+      "en": "Filseta feast",
+      "start": [
+        12,
+        16
+      ],
+      "end": null,
+      "answerEn": "Celebrates the Assumption of the Virgin Mary according to church tradition.",
+      "answerAm": "የእመቤታችን ማርያም ፍልሰታ በዓል ነው።",
+      "reference": "Ethiopian Orthodox calendar; church tradition"
+    },
+    {
+      "id": "newyear",
+      "am": "ቅዱስ ዮሐንስ",
+      "en": "Ethiopian New Year",
+      "start": [
+        1,
+        1
+      ],
+      "end": null,
+      "answerEn": "Marks the beginning of the Ethiopian year and the commemoration of St. John the Baptist.",
+      "answerAm": "የኢትዮጵያ ዘመን መለወጫና የቅዱስ ዮሐንስ በዓል ነው።",
+      "reference": "Ethiopian Orthodox calendar"
+    },
+    {
+      "id": "meskel",
+      "am": "መስቀል",
+      "en": "Meskel",
+      "start": [
+        1,
+        17
+      ],
+      "end": null,
+      "answerEn": "Celebrates the finding of the True Cross according to church tradition.",
+      "answerAm": "የጌታችን መስቀል መገኘትን የምናስብበት በዓል ነው።",
+      "reference": "Ethiopian Orthodox calendar; church tradition"
+    },
+    {
+      "id": "tsige",
+      "am": "ዘመነ ጽጌ",
+      "en": "Season of Tsige",
+      "start": [
+        1,
+        26
+      ],
+      "end": [
+        3,
+        5
+      ],
+      "answerEn": "A season of hymns honoring the Virgin Mary and recalling the Holy Family's flight into Egypt.",
+      "answerAm": "የእመቤታችንን ክብርና ስደተ ቅዱስ ቤተሰብን የምናስብበት ዘመን ነው።",
+      "reference": "Matthew 2:13–15; Ethiopian Orthodox calendar"
+    }
+  ]
+}
