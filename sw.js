@@ -1,49 +1,50 @@
-const CACHE_NAME = 'tewahedo-v54';
+const CACHE_NAME = 'tewahedo-v55';
 const ASSETS = [
   "./",
   "./index.html",
-  "./assistant.js?v=54",
-  "./courses.js?v=54",
-  "./feedback.js?v=54",
+  "./assistant.js?v=55",
+  "./courses.js?v=55",
+  "./feedback.js?v=55",
   "./content/courses/pillars.json",
   "./content/courses/sacraments.json",
   "./content/courses/pillars-assessments.json",
   "./content/quizzes/sacrament-course.json",
   "./content/quizzes/pillars-course.json",
-  "./daily-welcome.js?v=54",
+  "./daily-welcome.js?v=55",
   "./content/bible/daily-bread.json",
   "./content/calendar/assistant-feasts.json",
-  "./daily-reader.js?v=54",
+  "./daily-reader.js?v=55",
   "./content/prayers/daily.json",
-  "./heritage-pdf.js?v=54",
+  "./heritage-pdf.js?v=55",
   "./content/mahlet/catalog.json",
   "./content/mahlet/ppt/Tekle_Haymanot_Mahlet_Tahsas_24.pptx",
-  "./theology-reader.js?v=54",
+  "./theology-reader.js?v=55",
   "./content/heritage/theology.json",
-  "./synax-reader.js?v=54",
+  "./synax-reader.js?v=55",
   "./content/heritage/synaxarium.json",
-  "./seatat-reader.js?v=54",
+  "./seatat-reader.js?v=55",
   "./content/heritage/seatat.json",
-  "./architecture.js?v=54",
+  "./architecture.js?v=55",
   "./content/prayers/melkiat/mariam.json",
   "./content/prayers/melkiat/eyesus.json",
   "./content/prayers/melkiat/catalog.json",
   "./content/prayers/melkiat/open-excerpts.json",
   "./content/prayers/melkiat/open-collection.json",
-  "./melkiat-reader.js?v=54",
-  "./ui.css?v=54",
-  "./ui.js?v=54",
+  "./content/prayers/melkiat/source-index.json",
+  "./melkiat-reader.js?v=55",
+  "./ui.css?v=55",
+  "./ui.js?v=55",
   "./content/textbooks/catalog.json",
   "./content/references/catalog.json",
   "./content/references/eotc-sources.json",
-  "./app.js?v=54",
-  "./quiz-bank.js?v=54",
-  "./reference-quiz.js?v=54",
+  "./app.js?v=55",
+  "./quiz-bank.js?v=55",
+  "./reference-quiz.js?v=55",
   "./content/quizzes/doctrine.json",
   "./content/quizzes/reference-quizzes.json",
   "./content/quizzes/open-bible-quizzes.json",
-  "./library.js?v=54",
-  "./kidase-reader.js?v=54",
+  "./library.js?v=55",
+  "./kidase-reader.js?v=55",
   "./content/kidase/catalog.json",
   "./content/kidase/divisions/d01.json",
   "./content/kidase/divisions/d02.json",
@@ -158,7 +159,7 @@ const ASSETS = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(["./index.html","./assistant.js?v=54","./app.js?v=54","./architecture.js?v=54","./ui.css?v=54"]);
+    await cache.addAll(["./index.html","./assistant.js?v=55","./app.js?v=55","./architecture.js?v=55","./ui.css?v=55"]);
     await Promise.allSettled(ASSETS.map(async path=>{if(!await cache.match(path))await cache.add(path);}));
   }).then(() => self.skipWaiting()));
 });
@@ -174,7 +175,8 @@ self.addEventListener('fetch', event => {
   const seatat = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Seatat/app_json_plain/');
   const synax = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Sinkisar/');
   const theology = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/') && (url.pathname.includes('/Haymanote_Abew/') || url.pathname.includes('/Andimita_JSON/'));
-  if (!local && !prayers && !seatat && !synax && !theology) return;
+  const melkiat = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/smaugustine/Malkea-Gubae/51f24af38930580bb13aebff2f6c0fb6de4ca45f/_works/');
+  if (!local && !prayers && !seatat && !synax && !theology && !melkiat) return;
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);
     const cached = await cache.match(req);
