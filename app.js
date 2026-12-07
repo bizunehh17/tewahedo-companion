@@ -600,6 +600,13 @@ async function loadQuizData(){
  const qs=g.questions.filter(q=>typeof q.id==='string'&&typeof q.q_en==='string'&&q.q_en.trim()&&Array.isArray(q.options_en)&&q.options_en.length>=2&&q.options_en.every(o=>typeof o==='string'&&o.trim())&&Number.isInteger(q.answer)&&q.answer>=0&&q.answer<q.options_en.length&&typeof q.reference==='string'&&!questionIds.has(q.id)&&questionIds.add(q.id));
  if(qs.length){groupIds.add(g.id);groups.push({...g,questions:qs});}}
  }catch(e){errors.push('Sacrament course: '+e.message);}
+ try{
+ const res=await fetch('./content/quizzes/pillars-course.json');if(!res.ok)throw Error('HTTP '+res.status);
+ const pack=await res.json();if(pack.schemaVersion!==1||!Array.isArray(pack.quizzes))throw Error('Invalid pillars pack');
+ for(const g of pack.quizzes){if(typeof g.id!=='string'||groupIds.has(g.id)||!Array.isArray(g.questions))continue;
+ const qs=g.questions.filter(q=>typeof q.id==='string'&&typeof q.q_en==='string'&&q.q_en.trim()&&Array.isArray(q.options_en)&&q.options_en.length>=2&&q.options_en.every(o=>typeof o==='string'&&o.trim())&&Number.isInteger(q.answer)&&q.answer>=0&&q.answer<q.options_en.length&&typeof q.reference==='string'&&!questionIds.has(q.id)&&questionIds.add(q.id));
+ if(qs.length){groupIds.add(g.id);groups.push({...g,questions:qs});}}
+ }catch(e){errors.push('Five Pillars course: '+e.message);}
  // Reference questions are available independently of Bible expansion.
  let original=[];
  try{const res=await fetch('./content/quizzes/quiz-data.json');if(!res.ok)throw Error('HTTP '+res.status);const data=await res.json();if(!Array.isArray(data.quizzes))throw Error('Missing quizzes');original=data.quizzes;}catch(e){errors.push('Standard quizzes: '+e.message);}
@@ -619,22 +626,22 @@ function renderQuizMenu(){
  if(ticket!==quizMenuGeneration)return;menu.dataset.loading='false';menu.replaceChildren();
  const add=(tag,txt,parent=menu)=>{const el=document.createElement(tag);if(txt!=null)el.textContent=txt;parent.append(el);return el;};
  const quizzes=[...data.quizzes,...(window.referenceQuizGroups||[]).filter(g=>!data.quizzes.some(x=>x.id===g.id))];
- const refs=quizzes.filter(g=>g.id.startsWith('ref-')),standard=quizzes.filter(g=>!g.id.startsWith('ref-')&&!g.id.startsWith('open-')),comprehension=quizzes.filter(g=>g.id.startsWith('open-')),course=quizzes.filter(g=>g.id.startsWith('course-sacraments-'));
+ const refs=quizzes.filter(g=>g.id.startsWith('ref-')),standard=quizzes.filter(g=>!g.id.startsWith('ref-')&&!g.id.startsWith('open-')),comprehension=quizzes.filter(g=>g.id.startsWith('open-')),course=quizzes.filter(g=>g.id.startsWith('course-sacraments-')),pillars=quizzes.filter(g=>g.id.startsWith('course-pillars-'));
  add('p',quizzes.reduce((n,g)=>n+g.questions.length,0)+' total questions · '+refs.reduce((n,g)=>n+g.questions.length,0)+' reference-book questions');
  if(data.errors.length)add('p','Some content could not load: '+data.errors.join('; '));
  const tabs=add('div',null);tabs.className='tabs';
- for(const [id,label] of [['comprehension','Bible comprehension · የመጽሐፍ ቅዱስ ጥያቄዎች'],['course','Sacraments course · ሰባቱ ምሥጢራት'],['references','Reference books · የማጣቀሻ መጻሕፍት'],['standard','Bible & doctrine · መጽሐፍ ቅዱስ'],['all','All topics · ሁሉም']]){
+ for(const [id,label] of [['comprehension','Bible comprehension · የመጽሐፍ ቅዱስ ጥያቄዎች'],['course','Sacraments course · ሰባቱ ምሥጢራት'],['pillars','Five Pillars · አምስቱ አዕማደ ምሥጢራት'],['references','Reference books · የማጣቀሻ መጻሕፍት'],['standard','Bible & doctrine · መጽሐፍ ቅዱስ'],['all','All topics · ሁሉም']]){
  const btn=add('button',label,tabs);btn.type='button';btn.classList.toggle('active',quizCategory===id);btn.setAttribute('aria-pressed',String(quizCategory===id));btn.onclick=()=>{quizCategory=id;renderQuizMenu();};
  }
  const label=add('label','Session length · '),select=add('select',null,label);select.id='quizSessionLength';for(const size of [10,20,50,0]){const o=add('option',size?size+' questions':'All questions in selected topic',select);o.value=size;}
  const search=add('input',null);search.type='search';search.placeholder='Search quiz topics · ርዕስ ፈልግ';search.setAttribute('aria-label','Search quiz topics');
  const list=add('div',null);
- function render(){list.replaceChildren();const q=search.value.normalize('NFC').toLowerCase().trim();const selected=quizCategory==='course'?course:quizCategory==='references'?refs:quizCategory==='standard'?standard:quizCategory==='comprehension'?comprehension:quizzes;
+ function render(){list.replaceChildren();const q=search.value.normalize('NFC').toLowerCase().trim();const selected=quizCategory==='pillars'?pillars:quizCategory==='course'?course:quizCategory==='references'?refs:quizCategory==='standard'?standard:quizCategory==='comprehension'?comprehension:quizzes;
  for(const g of selected.filter(g=>[g.title_am,g.title_en].filter(Boolean).join(' ').normalize('NFC').toLowerCase().includes(q))){
  const btn=add('button',null,list);btn.type='button';btn.className='quiz-topic-btn';btn.style.cssText='display:block;width:100%;text-align:left;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:.85rem 1rem;border-radius:10px;margin-bottom:.5rem;cursor:pointer';
  const title=add('strong',g.title_am||g.title_en,btn);title.className='geez';add('span',' · '+g.questions.length+' Q',btn);if(g.title_en)add('p',g.title_en,btn);
  if(g.id.startsWith('open-'))add('small','Bilingual questions · CC BY-SA 4.0 · Translation review pending');
- if(g.id.startsWith('course-sacraments-'))add('small','English · Course notes · Review pending',btn);
+ if(g.id.startsWith('course-'))add('small','English · Course notes · Review pending',btn);
  if(g.id.startsWith('ref-'))add('small','Original source answers · Extraction review pending',btn);
  btn.onclick=()=>startQuiz(g.id);}
  if(!list.children.length)add('p','No matching topics · ርዕስ አልተገኘም',list);}
