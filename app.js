@@ -619,9 +619,18 @@ async function loadQuizData(){
  try{return await quizLoadPromise;}finally{quizLoadPromise=null;}
 }
 let quizCategory='comprehension',quizMenuGeneration=0;
+let gameMode='practice',gameLength=10,gameTimer=null,gameGeneration=0;
+function stopGameTimer(){clearInterval(gameTimer);gameTimer=null;}
+function gameStats(){try{return JSON.parse(localStorage.getItem('tewahedo.quiz.stats.v1')||'{}')||{};}catch{return {};}}
+function gameSave(){if(quizState.saved)return;quizState.saved=true;const stats=gameStats();stats.sessions=(Number(stats.sessions)||0)+1;stats.correct=(Number(stats.correct)||0)+quizState.score;stats.attempted=(Number(stats.attempted)||0)+quizState.quiz.questions.length;stats.bestStreak=Math.max(Number(stats.bestStreak)||0,quizState.bestStreak||0);try{localStorage.setItem('tewahedo.quiz.stats.v1',JSON.stringify(stats));}catch{}}
+function gameShuffle(items){const a=items.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function gameQuestion(q){if(q.type==='reference-study')return q;const options=q.options_am||q.options_en;if(!Array.isArray(options)||!Number.isInteger(q.answer)||q.answer<0||q.answer>=options.length)return null;const order=gameShuffle(options.map((_,i)=>i));return {...q,options_am:q.options_am?order.map(i=>q.options_am[i]):undefined,options_en:q.options_en?order.map(i=>q.options_en[i]):undefined,answer:order.indexOf(q.answer)};}
+function launchGame(quiz,questions,mode){stopGameTimer();++gameGeneration;const prepared=questions.map(gameQuestion).filter(Boolean);if(!prepared.length)return;quizState={quizId:quiz.id,quiz:{...quiz,questions:prepared},index:0,score:0,answered:false,mode,streak:0,bestStreak:0,points:0,missed:[],saved:false};document.getElementById('quizMenu').style.display='none';document.getElementById('quizPlay').style.display='block';showQuizQuestion();}
+function gameRecord(correct,q){if(correct){quizState.score++;quizState.streak=(quizState.streak||0)+1;quizState.bestStreak=Math.max(quizState.bestStreak||0,quizState.streak);quizState.points=(quizState.points||0)+100+Math.min(quizState.streak-1,5)*20;}else{quizState.streak=0;(quizState.missed||(quizState.missed=[])).push(q);}}
+
 function renderQuizMenu(){
  const menu=document.getElementById('quizMenu'),play=document.getElementById('quizPlay');if(!menu||!play)return;
- const ticket=++quizMenuGeneration;play.style.display='none';menu.style.display='block';menu.dataset.loading='true';menu.textContent=t('loading');
+ stopGameTimer();++gameGeneration;const ticket=++quizMenuGeneration;play.style.display='none';menu.style.display='block';menu.dataset.loading='true';menu.textContent=t('loading');
  loadQuizData().then(data=>{
  if(ticket!==quizMenuGeneration)return;menu.dataset.loading='false';menu.replaceChildren();
  const add=(tag,txt,parent=menu)=>{const el=document.createElement(tag);if(txt!=null)el.textContent=txt;parent.append(el);return el;};
@@ -633,7 +642,9 @@ function renderQuizMenu(){
  for(const [id,label] of [['comprehension','Bible comprehension · የመጽሐፍ ቅዱስ ጥያቄዎች'],['course','Sacraments course · ሰባቱ ምሥጢራት'],['pillars','Five Pillars · አምስቱ አዕማደ ምሥጢራት'],['references','Reference books · የማጣቀሻ መጻሕፍት'],['standard','Bible & doctrine · መጽሐፍ ቅዱስ'],['all','All topics · ሁሉም']]){
  const btn=add('button',label,tabs);btn.type='button';btn.classList.toggle('active',quizCategory===id);btn.setAttribute('aria-pressed',String(quizCategory===id));btn.onclick=()=>{quizCategory=id;renderQuizMenu();};
  }
- const label=add('label','Session length · '),select=add('select',null,label);select.id='quizSessionLength';for(const size of [10,20,50,0]){const o=add('option',size?size+' questions':'All questions in selected topic',select);o.value=size;}
+ const hero=add('section',null);hero.className='quiz-game-hero';add('h3','Choose your challenge · የጥያቄ ጨዋታ',hero);const stats=gameStats();add('p','Completed: '+(stats.sessions||0)+' · Best streak: '+(stats.bestStreak||0),hero);const modes=add('div',null,hero);modes.className='quiz-mode-grid';for(const [id,title,desc] of [['practice','🌱 Learn','No timer · learn at your pace'],['challenge','⚡ Challenge','30 seconds per multiple-choice question'],['family','🤝 Family','Discuss together · no timer']]){const b=add('button',null,modes);b.type='button';b.className='quiz-mode';b.setAttribute('aria-pressed',String(gameMode===id));add('strong',title,b);add('small',desc,b);b.onclick=()=>{gameMode=id;for(const x of modes.children)x.setAttribute('aria-pressed',String(x===b));};}
+ const quick=add('button','▶ Quick mixed quiz · ፈጣን ጥያቄ',hero);quick.type='button';quick.className='quiz-quick';quick.onclick=()=>{const pool=quizzes.flatMap(g=>g.questions).filter(q=>q.type!=='reference-study'&&Array.isArray(q.options_en||q.options_am));launchGame({id:'mixed',title_en:'Mixed quiz'},gameShuffle(pool).slice(0,gameLength||20),gameMode);};
+ const label=add('label','Session length · '),select=add('select',null,label);select.id='quizSessionLength';for(const size of [5,10,20,50,0]){const o=add('option',size?size+' questions':'All questions in selected topic',select);o.value=size;}select.value=String(gameLength);select.onchange=()=>{gameLength=Number(select.value);};
  const search=add('input',null);search.type='search';search.placeholder='Search quiz topics · ርዕስ ፈልግ';search.setAttribute('aria-label','Search quiz topics');
  const list=add('div',null);
  function render(){list.replaceChildren();const q=search.value.normalize('NFC').toLowerCase().trim();const selected=quizCategory==='pillars'?pillars:quizCategory==='course'?course:quizCategory==='references'?refs:quizCategory==='standard'?standard:quizCategory==='comprehension'?comprehension:quizzes;
@@ -652,32 +663,17 @@ function renderQuizMenu(){
 }
 
 function startQuiz(id) {
-  loadQuizData().then(data => {
-    const quiz = [...(data.quizzes || []),...window.referenceQuizGroups.filter(g=>!(data.quizzes||[]).some(x=>x.id===g.id))].find(q => q.id === id);
-    if (!quiz) return;
-    const size=Number(document.getElementById('quizSessionLength')?.value??10);const shuffled=quiz.questions.slice();for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}quizState = { quizId: id, quiz:{...quiz,questions:size===0?shuffled:shuffled.slice(0,size)}, index: 0, score: 0, answered: false };
-    document.getElementById('quizMenu').style.display = 'none';
-    document.getElementById('quizPlay').style.display = 'block';
-    showQuizQuestion();
-  }).catch(()=>renderQuizMenu());
+ const ticket=++gameGeneration;loadQuizData().then(data=>{if(ticket!==gameGeneration)return;const quiz=[...data.quizzes,...(window.referenceQuizGroups||[])].find(g=>g.id===id);if(!quiz)return;const shuffled=gameShuffle(quiz.questions);launchGame(quiz,gameLength?shuffled.slice(0,gameLength):shuffled,gameMode);}).catch(()=>renderQuizMenu());
 }
 
 function showQuizQuestion() {
   const play = document.getElementById('quizPlay');
   const { quiz, index, score } = quizState;
   const questions = quiz.questions || [];
-  if (index >= questions.length) {
-    play.innerHTML = `<div style="text-align:center;padding:1.5rem 0;">
-      <div style="font-size:2rem;margin-bottom:0.5rem;">🎉</div>
-      <div class="geez" style="font-size:1.2rem;font-weight:700;color:var(--accent);">ውጤት · Result</div>
-      <div style="font-size:1.5rem;margin:0.75rem 0;font-weight:700;">${score} / ${questions.length}</div>
-      <p style="color:var(--muted);margin-bottom:1.25rem;">${score === questions.length ? 'Perfect! እግዚአብሔር ይመስገን!' : score >= questions.length/2 ? 'Good job! ደህና ሠራህ!' : 'Keep studying Scripture. መጽሐፍ ቅዱስን ተማር!'}</p>
-      <button id="quizAgain" style="background:var(--accent);color:#0f1419;border:none;padding:0.65rem 1.2rem;border-radius:8px;font-weight:600;cursor:pointer;margin-right:0.5rem;">Try again</button>
-      <button id="quizBackMenu" style="background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:0.65rem 1.2rem;border-radius:8px;cursor:pointer;">All topics</button>
-    </div>`;
-    document.getElementById('quizAgain').onclick = () => startQuiz(quizState.quizId);
-    document.getElementById('quizBackMenu').onclick = renderQuizMenu;
-    return;
+  stopGameTimer();
+  if(index>=questions.length){
+    gameSave();play.replaceChildren();const add=(tag,txt,parent=play)=>{const e=document.createElement(tag);if(txt!=null)e.textContent=txt;parent.append(e);return e;};const result=add('section',null);result.className='quiz-result';add('h2',score===questions.length?'🏆 Wonderful work!':'🌟 Great effort!',result);add('p','Every question is a chance to learn. · በርቱ!',result);add('h3',score+' / '+questions.length,result);add('p','Points: '+(quizState.points||0)+' · Best streak: '+(quizState.bestStreak||0),result);const missed=quizState.missed||[],original=questions.slice(),topic=quizState.quiz,mode=quizState.mode;
+    for(const [label,fn] of [['Review missed questions ('+missed.length+')',()=>launchGame(topic,missed,'practice')],['Play again',()=>launchGame(topic,gameShuffle(original),mode)],['All topics',renderQuizMenu]]){const btn=add('button',label,result);btn.type='button';btn.disabled=label.startsWith('Review')&&!missed.length;btn.onclick=fn;}return;
   }
   const q = questions[index];
   if(q.type==='reference-study'){showReferenceStudy(play,q,index,questions.length);return;}
@@ -696,22 +692,24 @@ function showQuizQuestion() {
       <button id="quizExit" style="background:none;border:none;color:var(--muted);cursor:pointer;font-size:0.85rem;">← Topics</button>
       <span style="font-size:0.8rem;color:var(--muted);">${index + 1} / ${questions.length} · Score: ${score}</span>
     </div>
+    <div class="quiz-game-status"><span id="gamePoints">⭐ ${quizState.points||0} points</span><span id="gameStreak">🔥 ${quizState.streak||0} streak</span><span id="gameClock"></span></div>
     ${qText}
     <progress aria-label="Quiz progress" value="${index}" max="${questions.length}" style="width:100%;margin-bottom:1rem"></progress>
     ${q.difficulty?`<p style="color:var(--muted)">Level: ${esc(q.difficulty)}</p>`:''}
     <div id="quizOptions" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;">${opts}</div>
-    <div id="quizFeedback" style="margin-top:0.85rem;display:none;"></div>
+    <div id="quizFeedback" role="status" aria-live="polite" style="margin-top:0.85rem;display:none;"></div>
   `;
   document.getElementById('quizExit').onclick = renderQuizMenu;
   play.querySelectorAll('.quiz-opt').forEach(btn => {
     btn.onclick = () => selectQuizAnswer(parseInt(btn.dataset.i, 10));
   });
   quizState.answered = false;
+  if(quizState.mode==='challenge'){const clock=document.getElementById('gameClock');const deadline=Date.now()+30000;clock.textContent='⏱ 30s';gameTimer=setInterval(()=>{if(quizState.answered||!document.getElementById('panel-quiz')?.classList.contains('active')){stopGameTimer();return;}const remaining=Math.max(0,Math.ceil((deadline-Date.now())/1000));clock.textContent='⏱ '+remaining+'s';if(!remaining)selectQuizAnswer(-1);},250);}
 }
 
 function selectQuizAnswer(chosen) {
   if (quizState.answered) return;
-  quizState.answered = true;
+  quizState.answered = true;stopGameTimer();
   const { quiz, index } = quizState;
   const q = quiz.questions[index];
   const correct = q.answer;
@@ -728,17 +726,19 @@ function selectQuizAnswer(chosen) {
   });
   const fb = document.getElementById('quizFeedback');
   if (chosen === correct) {
-    quizState.score += 1;
+    gameRecord(true,q);
     fb.innerHTML = '<div style="color:#2ecc71;font-weight:600;">✓ Correct! ትክክል!</div>';
   } else {
+    gameRecord(false,q);
     const rightAm = (q.options_am || q.options_en)[correct];
     const rightEn = (q.options_en || [])[correct] || '';
-    fb.innerHTML = `<div style="color:#e74c3c;font-weight:600;">✗ Wrong. ትክክለኛው መልስ:</div>
+    fb.innerHTML = `<div style="color:#e74c3c;font-weight:600;">Keep learning! ትክክለኛው መልስ:</div>
       <div class="geez" style="margin-top:0.25rem;">${esc(rightAm)}${rightEn ? ' (' + esc(rightEn) + ')' : ''}</div>`;
   }
   if(q.reviewStatus==='source-adapted-review-pending'){const note=document.createElement('p');note.textContent='Adapted from supplied course notes; theological review pending.';fb.append(note);}
   if(q.reference){const ref=document.createElement('p');ref.textContent='Reference: '+q.reference;fb.append(ref);}
   if(q.sourceAuthor){const credit=document.createElement('p');credit.textContent='Source: '+q.sourceAuthor+' · '+(q.license||'');fb.append(credit);if(q.sourceUrl?.startsWith('https://github.com/uberspot/OpenTriviaQA/')){const link=document.createElement('a');link.href=q.sourceUrl;link.textContent='Original source';link.target='_blank';link.rel='noopener noreferrer';fb.append(link);}}
+  document.getElementById('gamePoints').textContent='⭐ '+quizState.points+' points';document.getElementById('gameStreak').textContent='🔥 '+quizState.streak+' streak';
   fb.style.display = 'block';
   const nextBtn = document.createElement('button');
   nextBtn.textContent = index + 1 >= quiz.questions.length ? 'See result' : 'Next →';
@@ -753,4 +753,4 @@ function selectQuizAnswer(chosen) {
 
 function showLoadError(el,error,retry){el.replaceChildren();const p=document.createElement('p');p.textContent='Unable to load content · መረጃውን መጫን አልተቻለም። ('+error.message+')';const b=document.createElement('button');b.textContent='Retry · እንደገና ሞክር';b.onclick=retry;el.append(p,b);}
 
-function showReferenceStudy(play,q,index,total){play.replaceChildren();const el=(tag,t)=>{const x=document.createElement(tag);x.textContent=t;play.append(x);return x;};const back=el('button','← Topics');back.onclick=renderQuizMenu;el('p',(index+1)+' / '+total+' · Self-assessed source study · Review pending');el('h3',q.q_am);const attempt=el('textarea','');attempt.placeholder='Your answer · መልስዎ';attempt.setAttribute('aria-label','Your answer');attempt.style.width='100%';const reveal=el('button','Reveal original answer · መልስ');reveal.onclick=()=>{reveal.disabled=true;el('p','Original author’s answer · የደራሲው መልስ');el('p',q.sourceAnswer);el('p',q.sourceTitle+' — '+q.sourceAuthor+' · PDF p. '+q.sourcePage+(q.sourceEndPage>q.sourcePage?'–'+q.sourceEndPage:''));const yes=el('button','I knew the answer');const no=el('button','Study again');const advance=(correct)=>{if(correct)quizState.score++;quizState.index++;showQuizQuestion();};yes.onclick=()=>advance(true);no.onclick=()=>advance(false);};}
+function showReferenceStudy(play,q,index,total){play.replaceChildren();const el=(tag,t)=>{const x=document.createElement(tag);x.textContent=t;play.append(x);return x;};const back=el('button','← Topics');back.onclick=renderQuizMenu;el('p',(index+1)+' / '+total+' · Self-assessed source study · Review pending');el('h3',q.q_am);const attempt=el('textarea','');attempt.placeholder='Your answer · መልስዎ';attempt.setAttribute('aria-label','Your answer');attempt.style.width='100%';const reveal=el('button','Reveal original answer · መልስ');reveal.onclick=()=>{reveal.disabled=true;el('p','Original author’s answer · የደራሲው መልስ');el('p',q.sourceAnswer);el('p',q.sourceTitle+' — '+q.sourceAuthor+' · PDF p. '+q.sourcePage+(q.sourceEndPage>q.sourcePage?'–'+q.sourceEndPage:''));const yes=el('button','I knew the answer');const no=el('button','Study again');const advance=(correct)=>{gameRecord(correct,q);quizState.index++;showQuizQuestion();};yes.onclick=()=>advance(true);no.onclick=()=>advance(false);};}
