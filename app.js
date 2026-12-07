@@ -375,15 +375,27 @@ loadGitsawe();
 
 /* ========== FULL BIBLE READER (offline) ========== */
 let bibleBooks = [];
-let bibleState = { view: 'books', book: null, chapter: 1, data: null };
+let bibleState = { view: 'books', book: null, chapter: 1, data: null, file: null };
 
 async function loadBibleIndex() {
   if (bibleBooks.length) return bibleBooks;
+  const view = document.getElementById('bibleView');
+  if (view) view.innerHTML = '<div class="loading"><div class="spinner"></div><span>Loading books… መጻሕፍት በመጫን ላይ…</span></div>';
   try {
     const res = await fetch('./bible/all_books.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status + ' – is the bible folder uploaded?');
     bibleBooks = await res.json();
+    if (!Array.isArray(bibleBooks) || !bibleBooks.length) throw new Error('Empty book list');
   } catch (e) {
     console.error('Bible index load failed', e);
+    if (view) {
+      view.innerHTML = '<div style="padding:1rem;color:#e74c3c;">'
+        + '<p><strong>Could not load Bible.</strong></p>'
+        + '<p style="color:var(--muted);font-size:0.9rem;">Make sure the whole <code>bible</code> folder (with all_books.json and am2000/) was uploaded to GitHub.</p>'
+        + '<p style="color:var(--muted);font-size:0.8rem;">' + esc(String(e.message || e)) + '</p>'
+        + '<button onclick="bibleBooks=[];loadBibleIndex().then(()=>renderBibleBooks())" style="margin-top:0.75rem;background:var(--accent);color:#0f1419;border:none;padding:0.5rem 1rem;border-radius:8px;cursor:pointer;">Retry</button>'
+        + '</div>';
+    }
     bibleBooks = [];
   }
   return bibleBooks;
@@ -392,164 +404,177 @@ async function loadBibleIndex() {
 async function loadBibleBook(file) {
   try {
     const res = await fetch('./bible/' + file);
+    if (!res.ok) throw new Error('HTTP ' + res.status);
     return await res.json();
   } catch (e) {
-    console.error('Book load failed', e);
+    console.error('Book load failed', file, e);
     return null;
   }
 }
 
-function renderBibleBooks(filter = '') {
+function renderBibleBooks(filter) {
+  filter = filter || '';
   const view = document.getElementById('bibleView');
   const back = document.getElementById('bibleBack');
   if (!view) return;
-  back.style.display = 'none';
+  if (back) back.style.display = 'none';
   bibleState.view = 'books';
-  const q = (filter || '').trim().toLowerCase();
+
+  if (!bibleBooks.length) {
+    loadBibleIndex().then(function() { renderBibleBooks(filter); });
+    return;
+  }
+
+  const q = filter.trim().toLowerCase();
   let list = bibleBooks;
   if (q) {
-    list = bibleBooks.filter(b =>
-      (b.name || '').toLowerCase().includes(q) ||
-      (b.amharic_name || '').includes(filter) ||
-      (b.usfm || '').toLowerCase().includes(q)
-    );
+    list = bibleBooks.filter(function(b) {
+      return (b.name || '').toLowerCase().indexOf(q) >= 0
+        || (b.amharic_name || '').indexOf(filter) >= 0
+        || (b.usfm || '').toLowerCase().indexOf(q) >= 0
+        || (b.id || '').toLowerCase().indexOf(q) >= 0;
+    });
   }
-  const ot = list.filter(b => b.testament === 'old' || !b.testament);
-  const nt = list.filter(b => b.testament === 'new');
-  const other = list.filter(b => b.testament !== 'old' && b.testament !== 'new' && b.testament);
+
+  const ot = list.filter(function(b) { return b.testament === 'old'; });
+  const nt = list.filter(function(b) { return b.testament === 'new'; });
+  const other = list.filter(function(b) { return b.testament !== 'old' && b.testament !== 'new'; });
+
+  function bookBtn(b) {
+    return '<button class="bible-book-btn" data-id="' + esc(b.id) + '" data-file="' + esc(b.file) + '" style="text-align:left;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:0.55rem 0.7rem;border-radius:8px;cursor:pointer;font-size:0.85rem;">'
+      + '<span class="geez">' + esc(b.amharic_name || b.name) + '</span><br>'
+      + '<span style="font-size:0.72rem;color:var(--muted);">' + esc(b.name) + '</span></button>';
+  }
 
   let html = '';
   if (ot.length) {
-    html += '<div style="font-size:0.75rem;color:var(--muted);margin:0.5rem 0 0.35rem;font-weight:600;">OLD TESTAMENT / ዘአተ ብሉይ</div>';
-    html += '<div style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem;">' +
-      ot.map(b => `<button class="bible-book-btn" data-id="${esc(b.id)}" data-file="${esc(b.file)}" style="text-align:left;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:0.55rem 0.7rem;border-radius:8px;cursor:pointer;font-size:0.85rem;">
-        <span class="geez">${esc(b.amharic_name || b.name)}</span><br><span style="font-size:0.72rem;color:var(--muted);">${esc(b.name)}</span>
-      </button>`).join('') + '</div>';
+    html += '<div style="font-size:0.75rem;color:var(--muted);margin:0.5rem 0 0.35rem;font-weight:600;">OLD TESTAMENT · ዘአተ ብሉይ</div>';
+    html += '<div style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem;">' + ot.map(bookBtn).join('') + '</div>';
   }
   if (nt.length) {
-    html += '<div style="font-size:0.75rem;color:var(--muted);margin:1rem 0 0.35rem;font-weight:600;">NEW TESTAMENT / ዘአተ ሐዲስ</div>';
-    html += '<div style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem;">' +
-      nt.map(b => `<button class="bible-book-btn" data-id="${esc(b.id)}" data-file="${esc(b.file)}" style="text-align:left;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:0.55rem 0.7rem;border-radius:8px;cursor:pointer;font-size:0.85rem;">
-        <span class="geez">${esc(b.amharic_name || b.name)}</span><br><span style="font-size:0.72rem;color:var(--muted);">${esc(b.name)}</span>
-      </button>`).join('') + '</div>';
+    html += '<div style="font-size:0.75rem;color:var(--muted);margin:1rem 0 0.35rem;font-weight:600;">NEW TESTAMENT · ዘአተ ሐዲስ</div>';
+    html += '<div style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem;">' + nt.map(bookBtn).join('') + '</div>';
   }
   if (other.length) {
-    html += '<div style="font-size:0.75rem;color:var(--muted);margin:1rem 0 0.35rem;font-weight:600;">DEUTEROCANONICAL / ተጨማሪ</div>';
-    html += '<div style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem;">' +
-      other.map(b => `<button class="bible-book-btn" data-id="${esc(b.id)}" data-file="${esc(b.file)}" style="text-align:left;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:0.55rem 0.7rem;border-radius:8px;cursor:pointer;font-size:0.85rem;">
-        <span class="geez">${esc(b.amharic_name || b.name)}</span><br><span style="font-size:0.72rem;color:var(--muted);">${esc(b.name)}</span>
-      </button>`).join('') + '</div>';
+    html += '<div style="font-size:0.75rem;color:var(--muted);margin:1rem 0 0.35rem;font-weight:600;">DEUTEROCANONICAL · ተጨማሪ</div>';
+    html += '<div style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem;">' + other.map(bookBtn).join('') + '</div>';
   }
   if (!list.length) html = '<p style="color:var(--muted);">No books found.</p>';
+
   view.innerHTML = html;
-  view.querySelectorAll('.bible-book-btn').forEach(btn => {
-    btn.onclick = () => openBibleBook(btn.dataset.id, btn.dataset.file);
+  view.querySelectorAll('.bible-book-btn').forEach(function(btn) {
+    btn.onclick = function() { openBibleBook(btn.dataset.id, btn.dataset.file); };
   });
 }
 
 async function openBibleBook(id, file) {
   const view = document.getElementById('bibleView');
   const back = document.getElementById('bibleBack');
-  view.innerHTML = '<div class="loading"><div class="spinner"></div></div>';
+  if (!view) return;
+  view.innerHTML = '<div class="loading"><div class="spinner"></div><span>Loading…</span></div>';
   const data = await loadBibleBook(file);
   if (!data) {
-    view.innerHTML = '<p style="color:var(--muted);">Could not load book.</p>';
+    view.innerHTML = '<p style="color:#e74c3c;">Could not load this book. File may be missing on the server.</p>'
+      + '<button onclick="renderBibleBooks()" style="margin-top:0.5rem;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:0.5rem 1rem;border-radius:8px;cursor:pointer;">← Back to books</button>';
     return;
   }
-  bibleState = { view: 'chapters', book: id, file, data, chapter: 1 };
-  back.style.display = 'inline-block';
-  const meta = bibleBooks.find(b => b.id === id) || {};
+  bibleState = { view: 'chapters', book: id, file: file, data: data, chapter: 1 };
+  if (back) back.style.display = 'inline-block';
+  const meta = bibleBooks.find(function(b) { return b.id === id; }) || {};
   const chapters = data.chapters || [];
-  let html = `<div style="margin-bottom:0.75rem;">
-    <div class="geez" style="font-size:1.15rem;font-weight:700;color:var(--accent);">${esc(meta.amharic_name || data.book || id)}</div>
-    <div style="font-size:0.85rem;color:var(--muted);">${esc(meta.name || data.book || '')} · ${chapters.length} chapters</div>
-  </div>
-  <div style="display:flex;flex-wrap:wrap;gap:0.35rem;">`;
-  chapters.forEach((ch, i) => {
+  let html = '<div style="margin-bottom:0.75rem;">'
+    + '<div class="geez" style="font-size:1.15rem;font-weight:700;color:var(--accent);">' + esc(meta.amharic_name || data.book || id) + '</div>'
+    + '<div style="font-size:0.85rem;color:var(--muted);">' + esc(meta.name || data.book || '') + ' · ' + chapters.length + ' chapters</div></div>';
+  html += '<div style="display:flex;flex-wrap:wrap;gap:0.35rem;">';
+  chapters.forEach(function(ch, i) {
     const num = ch.chapter || (i + 1);
-    html += `<button class="ch-btn" data-ch="${num}" style="width:42px;height:42px;background:var(--surface2);border:1px solid var(--border);color:var(--text);border-radius:8px;cursor:pointer;font-weight:600;">${num}</button>`;
+    html += '<button class="ch-btn" data-ch="' + num + '" style="width:42px;height:42px;background:var(--surface2);border:1px solid var(--border);color:var(--text);border-radius:8px;cursor:pointer;font-weight:600;">' + num + '</button>';
   });
   html += '</div>';
   view.innerHTML = html;
-  view.querySelectorAll('.ch-btn').forEach(btn => {
-    btn.onclick = () => openBibleChapter(parseInt(btn.dataset.ch, 10));
+  view.querySelectorAll('.ch-btn').forEach(function(btn) {
+    btn.onclick = function() { openBibleChapter(parseInt(btn.dataset.ch, 10)); };
   });
 }
 
 function openBibleChapter(chNum) {
-  const { data, book } = bibleState;
+  const data = bibleState.data;
+  const book = bibleState.book;
   if (!data) return;
   const view = document.getElementById('bibleView');
   const back = document.getElementById('bibleBack');
-  back.style.display = 'inline-block';
+  if (back) back.style.display = 'inline-block';
   bibleState.view = 'verses';
   bibleState.chapter = chNum;
-  const ch = (data.chapters || []).find(c => (c.chapter || 0) == chNum) || data.chapters[chNum - 1];
+  const ch = (data.chapters || []).find(function(c) { return (c.chapter || 0) == chNum; }) || data.chapters[chNum - 1];
   if (!ch) {
     view.innerHTML = '<p>Chapter not found.</p>';
     return;
   }
-  const meta = bibleBooks.find(b => b.id === book) || {};
+  const meta = bibleBooks.find(function(b) { return b.id === book; }) || {};
   const verses = ch.verses || {};
-  const keys = Object.keys(verses).sort((a, b) => parseInt(a) - parseInt(b));
-  let html = `<div style="margin-bottom:0.75rem;">
-    <div class="geez" style="font-size:1.05rem;font-weight:700;color:var(--accent);">${esc(meta.amharic_name || book)} ${chNum}</div>
-  </div>`;
-  keys.forEach(v => {
-    html += `<div style="margin-bottom:0.85rem;line-height:1.75;">
-      <span style="color:var(--accent);font-weight:700;font-size:0.8rem;margin-right:0.35rem;">${v}</span>
-      <span class="geez" style="font-size:1.05rem;">${esc(verses[v])}</span>
-    </div>`;
+  const keys = Object.keys(verses).sort(function(a, b) { return parseInt(a, 10) - parseInt(b, 10); });
+  let html = '<div style="margin-bottom:0.75rem;">'
+    + '<div class="geez" style="font-size:1.05rem;font-weight:700;color:var(--accent);">' + esc(meta.amharic_name || book) + ' ' + chNum + '</div></div>';
+  keys.forEach(function(v) {
+    html += '<div style="margin-bottom:0.85rem;line-height:1.75;">'
+      + '<span style="color:var(--accent);font-weight:700;font-size:0.8rem;margin-right:0.35rem;">' + v + '</span>'
+      + '<span class="geez" style="font-size:1.05rem;">' + esc(verses[v]) + '</span></div>';
   });
-  // prev/next chapter
   const maxCh = (data.chapters || []).length;
-  html += `<div style="display:flex;gap:0.5rem;margin-top:1.25rem;">
-    <button id="prevCh" ${chNum <= 1 ? 'disabled' : ''} style="flex:1;padding:0.6rem;background:var(--surface2);border:1px solid var(--border);color:var(--text);border-radius:8px;cursor:pointer;">← Prev</button>
-    <button id="nextCh" ${chNum >= maxCh ? 'disabled' : ''} style="flex:1;padding:0.6rem;background:var(--surface2);border:1px solid var(--border);color:var(--text);border-radius:8px;cursor:pointer;">Next →</button>
-  </div>`;
+  html += '<div style="display:flex;gap:0.5rem;margin-top:1.25rem;">'
+    + '<button id="prevCh" ' + (chNum <= 1 ? 'disabled' : '') + ' style="flex:1;padding:0.6rem;background:var(--surface2);border:1px solid var(--border);color:var(--text);border-radius:8px;cursor:pointer;">← Prev</button>'
+    + '<button id="nextCh" ' + (chNum >= maxCh ? 'disabled' : '') + ' style="flex:1;padding:0.6rem;background:var(--surface2);border:1px solid var(--border);color:var(--text);border-radius:8px;cursor:pointer;">Next →</button></div>';
   view.innerHTML = html;
   const prev = document.getElementById('prevCh');
   const next = document.getElementById('nextCh');
-  if (prev) prev.onclick = () => openBibleChapter(chNum - 1);
-  if (next) next.onclick = () => openBibleChapter(chNum + 1);
+  if (prev) prev.onclick = function() { openBibleChapter(chNum - 1); };
+  if (next) next.onclick = function() { openBibleChapter(chNum + 1); };
 }
 
 function initBible() {
   const back = document.getElementById('bibleBack');
   const search = document.getElementById('bibleSearchBox');
   if (back) {
-    back.onclick = () => {
+    back.onclick = function() {
       if (bibleState.view === 'verses') openBibleBook(bibleState.book, bibleState.file);
       else renderBibleBooks(search ? search.value : '');
     };
   }
   if (search) {
-    search.addEventListener('input', () => {
+    search.addEventListener('input', function() {
       if (bibleState.view === 'books') renderBibleBooks(search.value);
     });
-    search.addEventListener('keydown', e => {
-      if (e.key === 'Enter') {
-        const q = search.value.trim();
-        // simple ref parse: Book Chapter:Verse
-        const m = q.match(/^(.+?)\s+(\d+)(?::(\d+))?$/);
-        if (m) {
-          const name = m[1].toLowerCase();
-          const book = bibleBooks.find(b =>
-            (b.name || '').toLowerCase() === name ||
-            (b.name || '').toLowerCase().startsWith(name) ||
-            (b.amharic_name || '') === m[1] ||
-            (b.usfm || '').toLowerCase() === name
-          );
-          if (book) {
-            openBibleBook(book.id, book.file).then(() => {
-              openBibleChapter(parseInt(m[2], 10));
-            });
-          }
-        }
+    search.addEventListener('keydown', function(e) {
+      if (e.key !== 'Enter') return;
+      const q = search.value.trim();
+      const m = q.match(/^(.+?)\s+(\d+)(?::(\d+))?$/);
+      if (!m) return;
+      const name = m[1].toLowerCase();
+      const book = bibleBooks.find(function(b) {
+        return (b.name || '').toLowerCase() === name
+          || (b.name || '').toLowerCase().indexOf(name) === 0
+          || (b.amharic_name || '') === m[1]
+          || (b.usfm || '').toLowerCase() === name;
+      });
+      if (book) {
+        openBibleBook(book.id, book.file).then(function() {
+          openBibleChapter(parseInt(m[2], 10));
+        });
       }
     });
   }
-  loadBibleIndex().then(() => renderBibleBooks());
+  // Preload index so first open is fast
+  loadBibleIndex().then(function() {
+    const view = document.getElementById('bibleView');
+    if (view && !view.innerHTML.trim()) renderBibleBooks();
+  });
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initBible);
+} else {
+  initBible();
 }
 
 /* ========== KIDASE ========== */

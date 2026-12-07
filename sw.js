@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tewahedo-v6';
+const CACHE_NAME = 'tewahedo-v7';
 const ASSETS = [
   './',
   './index.html',
