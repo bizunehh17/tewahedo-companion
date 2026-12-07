@@ -82,6 +82,16 @@
       "questionCount": 0
     },
     {
+      "id": "ref-0a65ced10b4d",
+      "title": "ምዕራፍ ዘቅዱስ ያሬድ ላይ የተጠየቁ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 6,
+      "pdfPath": "pdf/ref-0a65ced10b4d.pdf",
+      "originalFilename": "ምዕራፍ_ዘቅዱስ_ያሬድ_ላይ_የተጠየቁ_ጥያቄዎችና_መልሶቻቸው.pdf",
+      "sha256": "0a65ced10b4def70a0db3ccaff0146c3c4e5b806ffe1ba7b8169c4ce5cbe139d",
+      "questionCount": 19
+    },
+    {
       "id": "ref-6850bc207b7e",
       "title": "ቀኖና ቤተክርስቲያን ኮርስ",
       "author": "በትረማርያም አበባው ካሣ",
@@ -89,6 +99,16 @@
       "pdfPath": "pdf/ref-6850bc207b7e.pdf",
       "originalFilename": "ቀኖና ቤተክርስቲያን ኮርስ.pdf",
       "sha256": "6850bc207b7ed65de7fda299397427cfb15a874125ade630697dcf812d86380d",
+      "questionCount": 0
+    },
+    {
+      "id": "ref-2e0e0cc35178",
+      "title": "ባሕረ ሐሳብ",
+      "author": "በትረማርያም አበባው ካሣ",
+      "pages": 14,
+      "pdfPath": "pdf/ref-2e0e0cc35178.pdf",
+      "originalFilename": "ባሕረ ሐሳብ.pdf",
+      "sha256": "2e0e0cc35178e6aede527dd62a64f889921a54405cc3b920141b70283b526d04",
       "questionCount": 0
     },
     {
@@ -102,6 +122,26 @@
       "questionCount": 0
     },
     {
+      "id": "ref-29e72ada01ed",
+      "title": "ትንቢተ ሚክያስ(1)",
+      "author": "በትረማርያም አበባው ካሣ",
+      "pages": 8,
+      "pdfPath": "pdf/ref-29e72ada01ed.pdf",
+      "originalFilename": "ትንቢተ ሚክያስ(1).pdf",
+      "sha256": "29e72ada01ed71cfc7d250e845fd64f1c7b24fecc4beb55e9284e174004b8b37",
+      "questionCount": 0
+    },
+    {
+      "id": "ref-047eff0eeead",
+      "title": "ነገረ ድኅነት",
+      "author": "በትረማርያም አበባው ካሣ",
+      "pages": 5,
+      "pdfPath": "pdf/ref-047eff0eeead.pdf",
+      "originalFilename": "ነገረ ድኅነት.pdf",
+      "sha256": "047eff0eeead60002cda48af0b76201bc94ad4f2257c4498bbe02838c11171f6",
+      "questionCount": 0
+    },
+    {
       "id": "ref-342302fcb280",
       "title": "አራተኛ ዙር የጥያቄዎ",
       "author": "በትረ ማርያም አበባው ካሣ",
@@ -110,6 +150,26 @@
       "originalFilename": "አራተኛ ዙር የጥያቄዎ.pdf",
       "sha256": "342302fcb280d17faa493c066ca51fbbc8bd72070a0ab0afe5d12980920f4a30",
       "questionCount": 50
+    },
+    {
+      "id": "ref-11f553abb763",
+      "title": "ኦሪት ዘኍልቊ ላይ ለጠየቃችሁኝ ጥያቄዎች መልሶቻቸው",
+      "author": "በትረ ማርያም አበባው ካሣ",
+      "pages": 38,
+      "pdfPath": "pdf/ref-11f553abb763.pdf",
+      "originalFilename": "ኦሪት_ዘኍልቊ_ላይ_ለጠየቃችሁኝ_ጥያቄዎች_መልሶቻቸው.pdf",
+      "sha256": "11f553abb763ae4aea573c316d2dc1e5005aae6854ef6b8cacb56f663c4e4f3b",
+      "questionCount": 128
+    },
+    {
+      "id": "ref-03d27b27cf6c",
+      "title": "ኦሪት ዘፀአት ላይ የተነሡ ጥያቄዎችና መልሶቻቸው",
+      "author": "በትረማርያምአበባውካሣ",
+      "pages": 43,
+      "pdfPath": "pdf/ref-03d27b27cf6c.pdf",
+      "originalFilename": "ኦሪት_ዘፀአት_ላይ_የተነሡ_ጥያቄዎችና_መልሶቻቸው.pdf",
+      "sha256": "03d27b27cf6cf92b52c53ad14bfe71b0ed9f194b17e14f480625864c2f3b679f",
+      "questionCount": 158
     },
     {
       "id": "ref-c5a02a0658bd",
@@ -139,6 +199,26 @@
       "pdfPath": "pdf/ref-fffa4629650c.pdf",
       "originalFilename": "ውጤታማ_የጊዜ_አጠቃቀምና_የንባብ_ክህሎት_ኮርስ.pdf",
       "sha256": "fffa4629650c5589ca42cafda1e4c5c4501e7a3959ec64ec44ea77cf12f49594",
+      "questionCount": 0
+    },
+    {
+      "id": "ref-339e183a218b",
+      "title": "ዕቅበተ እምነት",
+      "author": "በትረማርያም አበባው ካሣ",
+      "pages": 11,
+      "pdfPath": "pdf/ref-339e183a218b.pdf",
+      "originalFilename": "ዕቅበተ እምነት.pdf",
+      "sha256": "339e183a218b85983d31f2a567734648e5b888ff4168f6b1e569d4b947ce01f4",
+      "questionCount": 0
+    },
+    {
+      "id": "ref-24b3f7e07b71",
+      "title": "የቤተክርስቲያን ታሪክ ኮርስ",
+      "author": "በትረማርያም አበባው ካሣ",
+      "pages": 10,
+      "pdfPath": "pdf/ref-24b3f7e07b71.pdf",
+      "originalFilename": "የቤተክርስቲያን ታሪክ ኮርስ.pdf",
+      "sha256": "24b3f7e07b71cde2b9087d1232ee96b5ca1ea2ccf8100f92f4b604cb3942cfc7",
       "questionCount": 0
     },
     {
