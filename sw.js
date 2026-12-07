@@ -1,22 +1,24 @@
-const CACHE_NAME = 'tewahedo-v23';
+const CACHE_NAME = 'tewahedo-v24';
 const ASSETS = [
   "./",
   "./index.html",
-  "./architecture.js?v=23",
+  "./seatat-reader.js?v=24",
+  "./content/heritage/seatat.json",
+  "./architecture.js?v=24",
   "./content/prayers/melkiat/mariam.json",
   "./content/prayers/melkiat/eyesus.json",
   "./content/prayers/melkiat/catalog.json",
-  "./melkiat-reader.js?v=23",
-  "./ui.css?v=23",
-  "./ui.js?v=23",
+  "./melkiat-reader.js?v=24",
+  "./ui.css?v=24",
+  "./ui.js?v=24",
   "./content/textbooks/catalog.json",
   "./content/references/catalog.json",
-  "./app.js?v=23",
-  "./quiz-bank.js?v=23",
-  "./reference-quiz.js?v=23",
+  "./app.js?v=24",
+  "./quiz-bank.js?v=24",
+  "./reference-quiz.js?v=24",
   "./content/quizzes/doctrine.json",
-  "./library.js?v=23",
-  "./kidase-reader.js?v=23",
+  "./library.js?v=24",
+  "./kidase-reader.js?v=24",
   "./content/kidase/catalog.json",
   "./content/kidase/divisions/d01.json",
   "./content/kidase/divisions/d02.json",
@@ -141,7 +143,8 @@ self.addEventListener('fetch', event => {
   if (req.method !== 'GET') return;
   const local = url.origin === self.location.origin && url.href.startsWith(self.registration.scope);
   const prayers = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/EOTCOpenSource/store/main/prayers/wudasie-maryam/');
-  if (!local && !prayers) return;
+  const seatat = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Seatat/app_json_plain/');
+  if (!local && !prayers && !seatat) return;
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);
     const cached = await cache.match(req);
