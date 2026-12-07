@@ -15,11 +15,14 @@
       "chapters": [],
       "rightsStatus": "pending",
       "description": {
-        "en": "A study of the foundational mysteries and sacraments of the Ethiopian Orthodox Tewahedo Church."
+        "en": "A structured study of the five pillars of mystery and seven sacraments, with biblical evidence, doctrinal synthesis, study questions and reference material."
       },
       "author": "Deacon Ezra Bizuneh",
       "publicationStatus": "published",
-      "storeSearchUrl": "https://www.amazon.com/s?k=5%20Pillars%20and%20the%207%20Sacraments%20of%20the%20Ethiopian%20Orthodox%20Tewahedo%20Church%20Ezra%20Bizuneh"
+      "storeSearchUrl": "https://www.amazon.com/s?k=5%20Pillars%20and%20the%207%20Sacraments%20of%20the%20Ethiopian%20Orthodox%20Tewahedo%20Church%20Ezra%20Bizuneh",
+      "subtitle": "A Comprehensive Theology Textbook and Guided Study",
+      "audience": "Students, Sunday school teachers and adult learners",
+      "editionLanguage": "English"
     },
     {
       "id": "seven-sacraments",
@@ -35,11 +38,14 @@
       "chapters": [],
       "rightsStatus": "pending",
       "description": {
-        "en": "Biblical foundations and Orthodox sacramental life."
+        "en": "An introduction to Orthodox sacramental theology, biblical foundations, liturgical practice and spiritual formation."
       },
       "author": "Deacon Ezra Bizuneh",
       "publicationStatus": "published",
-      "storeSearchUrl": "https://www.amazon.com/s?k=The%20Seven%20Sacraments%20Ezra%20Bizuneh"
+      "storeSearchUrl": "https://www.amazon.com/s?k=The%20Seven%20Sacraments%20Ezra%20Bizuneh",
+      "subtitle": "",
+      "audience": "Sunday school students and adult learners",
+      "editionLanguage": "English"
     },
     {
       "id": "children-bible-stories",
@@ -55,11 +61,14 @@
       "chapters": [],
       "rightsStatus": "pending",
       "description": {
-        "en": "Bible stories and faith activities for children and families."
+        "en": "Fifty-six Bible stories with accessible retellings, illustrations, discussion questions, prayers and family activities, from creation to the early Church."
       },
       "author": "Deacon Ezra Bizuneh",
       "publicationStatus": "published",
-      "storeSearchUrl": "https://www.amazon.com/s?k=Bible%20Adventures%20for%20Growing%20Hearts%20Ezra%20Bizuneh"
+      "storeSearchUrl": "https://www.amazon.com/s?k=Bible%20Adventures%20for%20Growing%20Hearts%20Ezra%20Bizuneh",
+      "subtitle": "56 Stories, Coloring Pages, and Family Faith Activities",
+      "audience": "Children, parents and Sunday school teachers",
+      "editionLanguage": "English"
     },
     {
       "id": "christian-marriage",
@@ -75,11 +84,14 @@
       "chapters": [],
       "rightsStatus": "pending",
       "description": {
-        "en": "Faith, Love, Responsibility, and the Lifelong Journey of Marriage."
+        "en": "Explores Christian marriage as a lifelong covenant, with faith, mutual responsibility, love and practical reflection."
       },
       "author": "Deacon Ezra Bizuneh",
       "publicationStatus": "published",
-      "storeSearchUrl": "https://www.amazon.com/s?k=The%20Crown%20We%20Carry%20Together%20Ezra%20Bizuneh"
+      "storeSearchUrl": "https://www.amazon.com/s?k=The%20Crown%20We%20Carry%20Together%20Ezra%20Bizuneh",
+      "subtitle": "Faith, Love, Responsibility, and the Lifelong Journey of Marriage",
+      "audience": "Couples and marriage preparation groups",
+      "editionLanguage": "English"
     },
     {
       "id": "marriage-counseling",
@@ -95,11 +107,14 @@
       "chapters": [],
       "rightsStatus": "pending",
       "description": {
-        "en": "Biblical guidance for marriage, parenting and family restoration."
+        "en": "A biblical counseling textbook and practical family restoration workbook addressing marriage, parenting and emotional healing."
       },
       "author": "Deacon Ezra Bizuneh",
       "publicationStatus": "published",
-      "storeSearchUrl": "https://www.amazon.com/s?k=Restoring%20the%20Christian%20Family%20Ezra%20Bizuneh"
+      "storeSearchUrl": "https://www.amazon.com/s?k=Restoring%20the%20Christian%20Family%20Ezra%20Bizuneh",
+      "subtitle": "",
+      "audience": "Families, couples and pastoral education groups",
+      "editionLanguage": "English"
     },
     {
       "id": "comparative-theology",
@@ -115,11 +130,14 @@
       "chapters": [],
       "rightsStatus": "pending",
       "description": {
-        "en": "Comparative Orthodox theology and Christian discernment."
+        "en": "A twelve-chapter study of Halloween, cultural discernment, Christian ethics and the historical and liturgical inheritance of the two Orthodox traditions."
       },
       "author": "Deacon Ezra Bizuneh",
       "publicationStatus": "published",
-      "storeSearchUrl": "https://www.amazon.com/s?k=Christian%20Faith%2C%20Halloween%2C%20and%20Cultural%20Discernment%20Ezra%20Bizuneh"
+      "storeSearchUrl": "https://www.amazon.com/s?k=Christian%20Faith%2C%20Halloween%2C%20and%20Cultural%20Discernment%20Ezra%20Bizuneh",
+      "subtitle": "A Comparative Textbook of Ethiopian Orthodox Tewahedo and Coptic Orthodox Traditions Through Pauline Ethics",
+      "audience": "Adult learners, teachers and theology students",
+      "editionLanguage": "English"
     }
   ]
 }
