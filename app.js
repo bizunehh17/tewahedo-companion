@@ -626,7 +626,7 @@ function renderQuizMenu(){
  for(const g of selected.filter(g=>[g.title_am,g.title_en].filter(Boolean).join(' ').normalize('NFC').toLowerCase().includes(q))){
  const btn=add('button',null,list);btn.type='button';btn.className='quiz-topic-btn';btn.style.cssText='display:block;width:100%;text-align:left;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:.85rem 1rem;border-radius:10px;margin-bottom:.5rem;cursor:pointer';
  const title=add('strong',g.title_am||g.title_en,btn);title.className='geez';add('span',' · '+g.questions.length+' Q',btn);if(g.title_en)add('p',g.title_en,btn);
- if(g.id.startsWith('open-'))add('small','English source questions · CC BY-SA 4.0');
+ if(g.id.startsWith('open-'))add('small','Bilingual questions · CC BY-SA 4.0 · Translation review pending');
  if(g.id.startsWith('ref-'))add('small','Original source answers · Extraction review pending',btn);
  btn.onclick=()=>startQuiz(g.id);}
  if(!list.children.length)add('p','No matching topics · ርዕስ አልተገኘም',list);}
@@ -672,8 +672,8 @@ function showQuizQuestion() {
     <div style="color:var(--muted);font-size:0.9rem;margin-bottom:1rem;">${esc(q.q_am?q.q_en||'':'')}</div>`;
   const opts = (q.options_am || q.options_en).map((opt, i) => {
     const en = (q.options_en || [])[i] || '';
-    return `<button class="quiz-opt" data-i="${i}" style="display:block;width:100%;text-align:left;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:0.75rem 1rem;border-radius:10px;margin-bottom:0.45rem;cursor:pointer;font-size:0.95rem;">
-      <span class="geez">${esc(opt)}</span>${en && en !== opt ? ` <span style="color:var(--muted);font-size:0.85rem;">(${esc(en)})</span>` : ''}
+    return `<button class="quiz-opt" data-i="${i}" style="display:block;width:100%;min-height:100px;overflow-wrap:anywhere;text-align:center;background:${['#a52b40','#23528f','#8a5b0b','#246e49'][i%4]};border:2px solid transparent;color:#fff;padding:0.85rem .5rem;border-radius:12px;cursor:pointer;font-size:0.95rem;">
+      <span aria-hidden="true" style="display:block;font-size:1.35rem">${['▲','◆','●','■'][i%4]}</span><span class="geez">${esc(opt)}</span>${en && en !== opt ? ` <span style="display:block;color:#fff;font-size:0.85rem;">(${esc(en)})</span>` : ''}
     </button>`;
   }).join('');
   play.innerHTML = `
@@ -682,7 +682,9 @@ function showQuizQuestion() {
       <span style="font-size:0.8rem;color:var(--muted);">${index + 1} / ${questions.length} · Score: ${score}</span>
     </div>
     ${qText}
-    <div id="quizOptions">${opts}</div>
+    <progress aria-label="Quiz progress" value="${index}" max="${questions.length}" style="width:100%;margin-bottom:1rem"></progress>
+    ${q.difficulty?`<p style="color:var(--muted)">Level: ${esc(q.difficulty)}</p>`:''}
+    <div id="quizOptions" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;">${opts}</div>
     <div id="quizFeedback" style="margin-top:0.85rem;display:none;"></div>
   `;
   document.getElementById('quizExit').onclick = renderQuizMenu;
@@ -700,13 +702,13 @@ function selectQuizAnswer(chosen) {
   const correct = q.answer;
   const opts = document.querySelectorAll('.quiz-opt');
   opts.forEach((btn, i) => {
-    btn.style.pointerEvents = 'none';
+    btn.disabled = true;
     if (i === correct) {
       btn.style.borderColor = '#2ecc71';
-      btn.style.background = 'rgba(46,204,113,0.15)';
+      btn.style.background = '#17633d';btn.append(document.createTextNode(' ✓'));
     } else if (i === chosen && chosen !== correct) {
       btn.style.borderColor = '#e74c3c';
-      btn.style.background = 'rgba(231,76,60,0.15)';
+      btn.style.background = '#8b2530';btn.append(document.createTextNode(' ✗'));
     }
   });
   const fb = document.getElementById('quizFeedback');
