@@ -267,11 +267,11 @@ function calcFeasts() {
   el.innerHTML = html;
 }
 
-document.getElementById('bibleSearch').onclick = doBibleSearch;
-document.getElementById('bibleRef').addEventListener('keydown', e => { if (e.key==='Enter') doBibleSearch(); });
+document.getElementById('bibleSearch_removed').onclick = doBibleSearch;
+document.getElementById('bibleRef_removed').addEventListener('keydown', e => { if (e.key==='Enter') doBibleSearch(); });
 async function doBibleSearch() {
-  const raw = document.getElementById('bibleRef').value.trim();
-  const el = document.getElementById('bibleResult');
+  const raw = document.getElementById('bibleRef_removed').value.trim();
+  const el = document.getElementById('bibleResult_removed');
   if (!raw) return;
   el.innerHTML = '<div class="loading"><div class="spinner"></div></div>';
   try {
@@ -296,20 +296,20 @@ function initChat() {
 }
 function addBot(text) {
   const div = document.createElement('div'); div.className = 'msg bot'; div.textContent = text;
-  document.getElementById('chatMessages').appendChild(div); div.scrollIntoView({behavior:'smooth'});
+  document.getElementById('chatMessages_removed').appendChild(div); div.scrollIntoView({behavior:'smooth'});
 }
 function addUser(text) {
   const div = document.createElement('div'); div.className = 'msg user'; div.textContent = text;
-  document.getElementById('chatMessages').appendChild(div); div.scrollIntoView({behavior:'smooth'});
+  document.getElementById('chatMessages_removed').appendChild(div); div.scrollIntoView({behavior:'smooth'});
 }
-document.getElementById('chatSend').onclick = sendChat;
-document.getElementById('chatInput').addEventListener('keydown', e => { if (e.key==='Enter') sendChat(); });
-document.getElementById('quickChips').addEventListener('click', e => {
+document.getElementById('chatSend_removed').onclick = sendChat;
+document.getElementById('chatInput_removed').addEventListener('keydown', e => { if (e.key==='Enter') sendChat(); });
+document.getElementById('quickChips_removed').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
-  document.getElementById('chatInput').value = b.textContent; sendChat();
+  document.getElementById('chatInput_removed').value = b.textContent; sendChat();
 });
 function sendChat() {
-  const input = document.getElementById('chatInput');
+  const input = document.getElementById('chatInput_removed');
   const q = input.value.trim(); if (!q) return;
   addUser(q); input.value = ''; handleChat(q.toLowerCase());
 }
@@ -336,7 +336,7 @@ function handleChat(q) {
     return;
   }
   if (/\d+:\d+/.test(q) || /psalm|john|genesis|matthew|ps\s/i.test(q)) {
-    document.getElementById('bibleRef').value = q;
+    document.getElementById('bibleRef_removed').value = q;
     document.querySelector('[data-panel="bible"]').click();
     doBibleSearch();
     addBot('Opened Bible tab with your reference.');
@@ -363,3 +363,259 @@ function esc(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')
 
 applyI18n();
 loadGitsawe();
+
+
+
+/* ========== FULL BIBLE READER (offline) ========== */
+let bibleBooks = [];
+let bibleState = { view: 'books', book: null, chapter: 1, data: null };
+
+async function loadBibleIndex() {
+  if (bibleBooks.length) return bibleBooks;
+  try {
+    const res = await fetch('./bible/all_books.json');
+    bibleBooks = await res.json();
+  } catch (e) {
+    console.error('Bible index load failed', e);
+    bibleBooks = [];
+  }
+  return bibleBooks;
+}
+
+async function loadBibleBook(file) {
+  try {
+    const res = await fetch('./bible/' + file);
+    return await res.json();
+  } catch (e) {
+    console.error('Book load failed', e);
+    return null;
+  }
+}
+
+function renderBibleBooks(filter = '') {
+  const view = document.getElementById('bibleView');
+  const back = document.getElementById('bibleBack');
+  if (!view) return;
+  back.style.display = 'none';
+  bibleState.view = 'books';
+  const q = (filter || '').trim().toLowerCase();
+  let list = bibleBooks;
+  if (q) {
+    list = bibleBooks.filter(b =>
+      (b.name || '').toLowerCase().includes(q) ||
+      (b.amharic_name || '').includes(filter) ||
+      (b.usfm || '').toLowerCase().includes(q)
+    );
+  }
+  const ot = list.filter(b => b.testament === 'old' || !b.testament);
+  const nt = list.filter(b => b.testament === 'new');
+  const other = list.filter(b => b.testament !== 'old' && b.testament !== 'new' && b.testament);
+
+  let html = '';
+  if (ot.length) {
+    html += '<div style="font-size:0.75rem;color:var(--muted);margin:0.5rem 0 0.35rem;font-weight:600;">OLD TESTAMENT / ዘአተ ብሉይ</div>';
+    html += '<div style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem;">' +
+      ot.map(b => `<button class="bible-book-btn" data-id="${esc(b.id)}" data-file="${esc(b.file)}" style="text-align:left;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:0.55rem 0.7rem;border-radius:8px;cursor:pointer;font-size:0.85rem;">
+        <span class="geez">${esc(b.amharic_name || b.name)}</span><br><span style="font-size:0.72rem;color:var(--muted);">${esc(b.name)}</span>
+      </button>`).join('') + '</div>';
+  }
+  if (nt.length) {
+    html += '<div style="font-size:0.75rem;color:var(--muted);margin:1rem 0 0.35rem;font-weight:600;">NEW TESTAMENT / ዘአተ ሐዲስ</div>';
+    html += '<div style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem;">' +
+      nt.map(b => `<button class="bible-book-btn" data-id="${esc(b.id)}" data-file="${esc(b.file)}" style="text-align:left;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:0.55rem 0.7rem;border-radius:8px;cursor:pointer;font-size:0.85rem;">
+        <span class="geez">${esc(b.amharic_name || b.name)}</span><br><span style="font-size:0.72rem;color:var(--muted);">${esc(b.name)}</span>
+      </button>`).join('') + '</div>';
+  }
+  if (other.length) {
+    html += '<div style="font-size:0.75rem;color:var(--muted);margin:1rem 0 0.35rem;font-weight:600;">DEUTEROCANONICAL / ተጨማሪ</div>';
+    html += '<div style="display:grid;grid-template-columns:1fr 1fr;gap:0.4rem;">' +
+      other.map(b => `<button class="bible-book-btn" data-id="${esc(b.id)}" data-file="${esc(b.file)}" style="text-align:left;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:0.55rem 0.7rem;border-radius:8px;cursor:pointer;font-size:0.85rem;">
+        <span class="geez">${esc(b.amharic_name || b.name)}</span><br><span style="font-size:0.72rem;color:var(--muted);">${esc(b.name)}</span>
+      </button>`).join('') + '</div>';
+  }
+  if (!list.length) html = '<p style="color:var(--muted);">No books found.</p>';
+  view.innerHTML = html;
+  view.querySelectorAll('.bible-book-btn').forEach(btn => {
+    btn.onclick = () => openBibleBook(btn.dataset.id, btn.dataset.file);
+  });
+}
+
+async function openBibleBook(id, file) {
+  const view = document.getElementById('bibleView');
+  const back = document.getElementById('bibleBack');
+  view.innerHTML = '<div class="loading"><div class="spinner"></div></div>';
+  const data = await loadBibleBook(file);
+  if (!data) {
+    view.innerHTML = '<p style="color:var(--muted);">Could not load book.</p>';
+    return;
+  }
+  bibleState = { view: 'chapters', book: id, file, data, chapter: 1 };
+  back.style.display = 'inline-block';
+  const meta = bibleBooks.find(b => b.id === id) || {};
+  const chapters = data.chapters || [];
+  let html = `<div style="margin-bottom:0.75rem;">
+    <div class="geez" style="font-size:1.15rem;font-weight:700;color:var(--accent);">${esc(meta.amharic_name || data.book || id)}</div>
+    <div style="font-size:0.85rem;color:var(--muted);">${esc(meta.name || data.book || '')} · ${chapters.length} chapters</div>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:0.35rem;">`;
+  chapters.forEach((ch, i) => {
+    const num = ch.chapter || (i + 1);
+    html += `<button class="ch-btn" data-ch="${num}" style="width:42px;height:42px;background:var(--surface2);border:1px solid var(--border);color:var(--text);border-radius:8px;cursor:pointer;font-weight:600;">${num}</button>`;
+  });
+  html += '</div>';
+  view.innerHTML = html;
+  view.querySelectorAll('.ch-btn').forEach(btn => {
+    btn.onclick = () => openBibleChapter(parseInt(btn.dataset.ch, 10));
+  });
+}
+
+function openBibleChapter(chNum) {
+  const { data, book } = bibleState;
+  if (!data) return;
+  const view = document.getElementById('bibleView');
+  const back = document.getElementById('bibleBack');
+  back.style.display = 'inline-block';
+  bibleState.view = 'verses';
+  bibleState.chapter = chNum;
+  const ch = (data.chapters || []).find(c => (c.chapter || 0) == chNum) || data.chapters[chNum - 1];
+  if (!ch) {
+    view.innerHTML = '<p>Chapter not found.</p>';
+    return;
+  }
+  const meta = bibleBooks.find(b => b.id === book) || {};
+  const verses = ch.verses || {};
+  const keys = Object.keys(verses).sort((a, b) => parseInt(a) - parseInt(b));
+  let html = `<div style="margin-bottom:0.75rem;">
+    <div class="geez" style="font-size:1.05rem;font-weight:700;color:var(--accent);">${esc(meta.amharic_name || book)} ${chNum}</div>
+  </div>`;
+  keys.forEach(v => {
+    html += `<div style="margin-bottom:0.85rem;line-height:1.75;">
+      <span style="color:var(--accent);font-weight:700;font-size:0.8rem;margin-right:0.35rem;">${v}</span>
+      <span class="geez" style="font-size:1.05rem;">${esc(verses[v])}</span>
+    </div>`;
+  });
+  // prev/next chapter
+  const maxCh = (data.chapters || []).length;
+  html += `<div style="display:flex;gap:0.5rem;margin-top:1.25rem;">
+    <button id="prevCh" ${chNum <= 1 ? 'disabled' : ''} style="flex:1;padding:0.6rem;background:var(--surface2);border:1px solid var(--border);color:var(--text);border-radius:8px;cursor:pointer;">← Prev</button>
+    <button id="nextCh" ${chNum >= maxCh ? 'disabled' : ''} style="flex:1;padding:0.6rem;background:var(--surface2);border:1px solid var(--border);color:var(--text);border-radius:8px;cursor:pointer;">Next →</button>
+  </div>`;
+  view.innerHTML = html;
+  const prev = document.getElementById('prevCh');
+  const next = document.getElementById('nextCh');
+  if (prev) prev.onclick = () => openBibleChapter(chNum - 1);
+  if (next) next.onclick = () => openBibleChapter(chNum + 1);
+}
+
+function initBible() {
+  const back = document.getElementById('bibleBack');
+  const search = document.getElementById('bibleSearchBox');
+  if (back) {
+    back.onclick = () => {
+      if (bibleState.view === 'verses') openBibleBook(bibleState.book, bibleState.file);
+      else renderBibleBooks(search ? search.value : '');
+    };
+  }
+  if (search) {
+    search.addEventListener('input', () => {
+      if (bibleState.view === 'books') renderBibleBooks(search.value);
+    });
+    search.addEventListener('keydown', e => {
+      if (e.key === 'Enter') {
+        const q = search.value.trim();
+        // simple ref parse: Book Chapter:Verse
+        const m = q.match(/^(.+?)\s+(\d+)(?::(\d+))?$/);
+        if (m) {
+          const name = m[1].toLowerCase();
+          const book = bibleBooks.find(b =>
+            (b.name || '').toLowerCase() === name ||
+            (b.name || '').toLowerCase().startsWith(name) ||
+            (b.amharic_name || '') === m[1] ||
+            (b.usfm || '').toLowerCase() === name
+          );
+          if (book) {
+            openBibleBook(book.id, book.file).then(() => {
+              openBibleChapter(parseInt(m[2], 10));
+            });
+          }
+        }
+      }
+    });
+  }
+  loadBibleIndex().then(() => renderBibleBooks());
+}
+
+/* ========== KIDASE ========== */
+let kidaseData = null;
+
+async function loadKidase() {
+  if (kidaseData) return kidaseData;
+  try {
+    const res = await fetch('./kidase-data.json');
+    kidaseData = await res.json();
+  } catch (e) {
+    kidaseData = { anaphoras: [] };
+  }
+  return kidaseData;
+}
+
+function renderKidase() {
+  const listEl = document.getElementById('kidaseList');
+  const todayEl = document.getElementById('todayKidase');
+  if (!listEl) return;
+  loadKidase().then(data => {
+    const anas = data.anaphoras || [];
+    // Today's appointed from gitsawe if available
+    let todayText = '<div style="font-size:0.8rem;color:var(--muted);margin-bottom:0.35rem;">Today\'s appointed Anaphora</div>';
+    try {
+      if (typeof currentDayData !== 'undefined' && currentDayData && currentDayData.kidassie && currentDayData.kidassie.anaphora) {
+        const a = currentDayData.kidassie.anaphora;
+        const name = (a[0] && (a[0].text?.geez || a[0].text?.amharic || a[0].verse)) || JSON.stringify(a).slice(0, 80);
+        todayText += `<div class="geez" style="font-size:1.1rem;font-weight:700;color:var(--accent);">${esc(String(name))}</div>`;
+      } else {
+        todayText += '<div style="color:var(--muted);">Open the Today tab first to see today’s appointed Kidase from Gitsawe.</div>';
+      }
+    } catch (_) {
+      todayText += '<div style="color:var(--muted);">See Today tab for the appointed Anaphora of the day.</div>';
+    }
+    if (todayEl) todayEl.innerHTML = todayText;
+
+    listEl.innerHTML = anas.map((a, i) => `
+      <div class="service-card" style="margin-bottom:0.65rem;">
+        <div class="service-header" onclick="this.parentElement.classList.toggle('open')">
+          <h3 class="geez" style="font-size:0.95rem;">${esc(a.name_geez)} <span style="color:var(--muted);font-weight:400;font-size:0.8rem;">· ${esc(a.name_en)}</span></h3>
+          <span class="tag">${i + 1}</span>
+        </div>
+        <div class="service-body">
+          <div style="margin-bottom:0.5rem;"><strong>አማርኛ:</strong> <span class="geez">${esc(a.name_am)}</span></div>
+          <div style="margin-bottom:0.5rem;color:var(--muted);font-size:0.9rem;">${esc(a.description_en)}</div>
+          <div class="geez" style="font-size:0.95rem;color:var(--text);">${esc(a.description_am)}</div>
+        </div>
+      </div>
+    `).join('');
+  });
+}
+
+// Hook panel switching
+const origNavHandler = (function() {
+  const nav = document.getElementById('bottomNav');
+  if (!nav) return;
+  nav.addEventListener('click', e => {
+    const btn = e.target.closest('button[data-panel]');
+    if (!btn) return;
+    const panel = btn.dataset.panel;
+    if (panel === 'bible') {
+      loadBibleIndex().then(() => {
+        if (bibleState.view === 'books') renderBibleBooks(document.getElementById('bibleSearchBox')?.value || '');
+      });
+    }
+    if (panel === 'kidase') renderKidase();
+  });
+})();
+
+// Initialize when DOM ready
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', () => { initBible(); });
+} else {
+  initBible();
+}

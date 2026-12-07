@@ -1,10 +1,12 @@
-const CACHE_NAME = 'tewahedo-v2';
+const CACHE_NAME = 'tewahedo-v4';
 const ASSETS = [
   './',
   './index.html',
   './app.js',
   './manifest.json',
   './daily-gitsawe.json',
+  './kidase-data.json',
+  './bible/all_books.json',
   './icon-192.png',
   './icon-512.png'
 ];
@@ -30,21 +32,15 @@ self.addEventListener('fetch', (event) => {
       caches.match(event.request).then((cached) => {
         if (cached) return cached;
         return fetch(event.request).then((res) => {
-          const clone = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+          if (res && res.status === 200 && event.request.method === 'GET') {
+            const clone = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+          }
           return res;
         }).catch(() => caches.match('./index.html'));
       })
     );
     return;
   }
-  event.respondWith(
-    fetch(event.request)
-      .then((res) => {
-        const clone = res.clone();
-        caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
-        return res;
-      })
-      .catch(() => caches.match(event.request))
-  );
+  event.respondWith(fetch(event.request).catch(() => caches.match(event.request)));
 });

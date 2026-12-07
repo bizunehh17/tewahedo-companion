@@ -1,34 +1,24 @@
 # Tewahedo Companion
 
-Interactive Progressive Web App for Ethiopian Orthodox Tewahedo Church (EOTC) followers.
+Offline Progressive Web App for Ethiopian Orthodox Tewahedo Church followers.
 
-**Features:** Daily Gitsawe readings • Wudase Mariam • Bahire Hasab feast calculator • Bible lookup • Amharic/English UI • Offline PWA
+## Features
 
-Built with open data from [EOTCOpenSource](https://github.com/EOTCOpenSource).
+- **Daily Gitsawe** – Full lectionary readings (Matins, Liturgy, Vespers)
+- **Wudase Mariam** – Weekly cycle of praises to St. Mary
+- **Bahire Hasab** – Movable feast & fast calculator
+- **Bible** – Full 81-book Amharic EOTC canon (offline)
+- **Kidase** – 14 Anaphoras list + today’s appointed Anaphora
+- **Amharic / English** UI toggle
+- **Installable PWA** – works offline after first visit
 
-## Live Demo
+## Live
 
-After you deploy to GitHub Pages, your link will look like:
-
-```
-https://YOUR_USERNAME.github.io/tewahedo-companion/
-```
-
-## Run locally
-
-```bash
-python -m http.server 8080
-```
-
-Then open http://localhost:8080
-
-## Deploy to GitHub Pages
-
-See instructions in the conversation or follow the standard GitHub Pages guide for a static site.
+https://bizunehh17.github.io/tewahedo-companion/
 
 ## Data Sources
 
-- [EOTCOpenSource/store](https://github.com/EOTCOpenSource/store) — Gitsawe & Wudase Mariam
-- [EOTCOpenSource/BibleAPI](https://github.com/EOTCOpenSource/BibleAPI)
+- [EOTCOpenSource/store](https://github.com/EOTCOpenSource/store) – Gitsawe & Wudase Mariam
+- [EOTCOpenSource/bible-dataset](https://github.com/EOTCOpenSource/bible-dataset) – Amharic Bible
 
 Glory to God.

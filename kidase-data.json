@@ -1,0 +1,116 @@
+{
+  "anaphoras": [
+    {
+      "id": "apostles",
+      "name_geez": "ቅዳሴ ሐዋርያት",
+      "name_am": "የሐዋርያት ቅዳሴ",
+      "name_en": "Anaphora of the Apostles",
+      "description_en": "The most frequently used Anaphora. Attributed to the Apostles. Used on ordinary days and many feasts.",
+      "description_am": "በብዛት የሚጠቀሙበት ቅዳሴ። ለሐዋርያት ይመሰክራል። በተለመዱ ቀናትና በብዙ በዓላት ይደረጋል።"
+    },
+    {
+      "id": "our_lord",
+      "name_geez": "ቅዳሴ እግዚእ",
+      "name_am": "የእግዚአብሔር ቅዳሴ",
+      "name_en": "Anaphora of Our Lord Jesus Christ",
+      "description_en": "Short and solemn. Often used on Sundays and major feasts.",
+      "description_am": "አጭርና ክብር ያለው። በሰንበትና በታላላቅ በዓላት በብዛት ይደረጋል።"
+    },
+    {
+      "id": "mary",
+      "name_geez": "ቅዳሴ ማርያም",
+      "name_am": "የእመቤታችን ማርያም ቅዳሴ",
+      "name_en": "Anaphora of Our Lady Mary (by Cyriacus of Behnesa)",
+      "description_en": "Dedicated to the Virgin Mary. Used on Marian feasts and many Saturdays.",
+      "description_am": "ለእመቤታችን ማርያም የተወሰነ። በማርያማዊ በዓላትና በብዙ ቅዳሜዎች ይደረጋል።"
+    },
+    {
+      "id": "john",
+      "name_geez": "ቅዳሴ ዮሐንስ",
+      "name_am": "የቅዱስ ዮሐንስ ወልደ ነጎድጓድ ቅዳሴ",
+      "name_en": "Anaphora of St. John the Evangelist (Son of Thunder)",
+      "description_en": "Rich theological content. Used on selected feast days.",
+      "description_am": "ጥልቅ ሥነ-መለኮታዊ ይዘት ያለው። በተመረጡ በዓላት ይደረጋል።"
+    },
+    {
+      "id": "nicaea",
+      "name_geez": "ቅዳሴ ፫፻፲ወ፰",
+      "name_am": "የ፫፻፲ወ፰ቱ አበው ቅዳሴ",
+      "name_en": "Anaphora of the 318 Orthodox Fathers of Nicaea",
+      "description_en": "Commemorates the Fathers of the Council of Nicaea.",
+      "description_am": "የኒቅያ ጉባኤ አበውን የሚያስታውስ።"
+    },
+    {
+      "id": "athanasius",
+      "name_geez": "ቅዳሴ አትናቴዎስ",
+      "name_am": "የቅዱስ አትናቴዎስ ቅዳሴ",
+      "name_en": "Anaphora of St. Athanasius",
+      "description_en": "Attributed to St. Athanasius of Alexandria.",
+      "description_am": "ለቅዱስ አትናቴዎስ የእስክንድርያ ይመሰክራል።"
+    },
+    {
+      "id": "basil",
+      "name_geez": "ቅዳሴ ባስልዮስ",
+      "name_am": "የቅዱስ ባስልዮስ ቅዳሴ",
+      "name_en": "Anaphora of St. Basil",
+      "description_en": "One of the classical Anaphoras shared with other Oriental and Eastern traditions.",
+      "description_am": "ከሌሎች ምሥራቃውያን ቤተክርስቲያናት ጋር የሚጋራ ክላሲካል ቅዳሴ።"
+    },
+    {
+      "id": "gregory",
+      "name_geez": "ቅዳሴ ግሪጎሪዮስ",
+      "name_am": "የቅዱስ ግሪጎሪዮስ ቅዳሴ",
+      "name_en": "Anaphora of St. Gregory",
+      "description_en": "There are two forms attributed to St. Gregory in the Ethiopic tradition.",
+      "description_am": "በኢትዮጵያዊ ወግ ሁለት የቅዱስ ግሪጎሪዮስ ቅዳሴዎች አሉ።"
+    },
+    {
+      "id": "epiphanius",
+      "name_geez": "ቅዳሴ ኤጲፋንዮስ",
+      "name_am": "የቅዱስ ኤጲፋንዮስ ቅዳሴ",
+      "name_en": "Anaphora of St. Epiphanius",
+      "description_en": "Attributed to St. Epiphanius of Cyprus.",
+      "description_am": "ለቅዱስ ኤጲፋንዮስ የቆጵሮስ ይመሰክራል።"
+    },
+    {
+      "id": "dioscorus",
+      "name_geez": "ቅዳሴ ዲዮስቆሮስ",
+      "name_am": "የቅዱስ ዲዮስቆሮስ ቅዳሴ",
+      "name_en": "Anaphora of St. Dioscorus",
+      "description_en": "Attributed to St. Dioscorus of Alexandria.",
+      "description_am": "ለቅዱስ ዲዮስቆሮስ የእስክንድርያ ይመሰክራል።"
+    },
+    {
+      "id": "john_chrysostom",
+      "name_geez": "ቅዳሴ ዮሐንስ አፈወርቅ",
+      "name_am": "የቅዱስ ዮሐንስ አፈወርቅ ቅዳሴ",
+      "name_en": "Anaphora of St. John Chrysostom",
+      "description_en": "Used on certain occasions in the Ethiopic rite.",
+      "description_am": "በኢትዮጵያዊ ሥርዓት በተወሰኑ አጋጣሚዎች ይደረጋል።"
+    },
+    {
+      "id": "cyril",
+      "name_geez": "ቅዳሴ ቄርሎስ",
+      "name_am": "የቅዱስ ቄርሎስ ቅዳሴ",
+      "name_en": "Anaphora of St. Cyril",
+      "description_en": "Attributed to St. Cyril of Alexandria.",
+      "description_am": "ለቅዱስ ቄርሎስ የእስክንድርያ ይመሰክራል።"
+    },
+    {
+      "id": "james",
+      "name_geez": "ቅዳሴ ያዕቆብ",
+      "name_am": "የቅዱስ ያዕቆብ ቅዳሴ",
+      "name_en": "Anaphora of St. James",
+      "description_en": "The Anaphora of St. James the Brother of the Lord.",
+      "description_am": "የጌታ ወንድም ቅዱስ ያዕቆብ ቅዳሴ።"
+    },
+    {
+      "id": "mark",
+      "name_geez": "ቅዳሴ ማርቆስ",
+      "name_am": "የቅዱስ ማርቆስ ቅዳሴ",
+      "name_en": "Anaphora of St. Mark",
+      "description_en": "Linked to the Alexandrian tradition of St. Mark.",
+      "description_am": "ከቅዱስ ማርቆስ የእስክንድርያ ወግ ጋር የተያያዘ።"
+    }
+  ]
+}
