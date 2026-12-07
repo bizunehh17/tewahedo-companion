@@ -1,0 +1,1114 @@
+{
+  "schemaVersion": 1,
+  "reviewStatus": "Adapted study questions, including marked exam answers; course-specific statements and theological review pending",
+  "quizzes": [
+    {
+      "id": "course-pillars-foundation",
+      "title_en": "Foundations of faith",
+      "title_am": "መሠረተ ሃይማኖት",
+      "questions": [
+        {
+          "id": "pillars-foundation-1",
+          "q_en": "Why should we learn about God?",
+          "options_en": [
+            "So we know whom we worship, receive salvation and have confidence in faith",
+            "Only to debate",
+            "Only to learn history",
+            "Only to pass exams"
+          ],
+          "answer": 0,
+          "reference": "Midterm key Q1; Week 1",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-foundation-2",
+          "q_en": "According to the course, what would life lack without God?",
+          "options_en": [
+            "Meaning and beginning only",
+            "Meaning, value and purpose",
+            "Purpose and beginning only",
+            "Value and beginning only"
+          ],
+          "answer": 1,
+          "reference": "Midterm key Q2",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-foundation-3",
+          "q_en": "What is the first premise of the argument called ontological in the course?",
+          "options_en": [
+            "The universe began to exist",
+            "The universe has a cause",
+            "Everything that begins to exist has an explanation (a cause)",
+            "An uncaused Creator exists"
+          ],
+          "answer": 2,
+          "reference": "Midterm key Q3; Final key Q1",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-foundation-4",
+          "q_en": "What is the course's next premise in its argument for a Creator?",
+          "options_en": [
+            "The universe has no cause",
+            "The universe is a person",
+            "Nothing has an explanation",
+            "The universe began to exist"
+          ],
+          "answer": 3,
+          "reference": "Midterm key Q32",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-foundation-5",
+          "q_en": "Which attribute means that God is present everywhere?",
+          "options_en": [
+            "Omnipresence",
+            "Omnipotence",
+            "Omniscience",
+            "Mortality"
+          ],
+          "answer": 0,
+          "reference": "Week 3",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-foundation-6",
+          "q_en": "What choice is central to the lesson's response to the problem of evil?",
+          "options_en": [
+            "Physical strength",
+            "Free will",
+            "Wealth",
+            "Political authority"
+          ],
+          "answer": 1,
+          "reference": "Midterm key Q34; Week 3",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-foundation-7",
+          "q_en": "What are the five pillars listed in the course?",
+          "options_en": [
+            "Prayer, fasting, almsgiving, marriage, ordination",
+            "Faith, hope, love, wisdom, patience",
+            "Trinity, Incarnation, Baptism, Communion, Resurrection",
+            "Creation, Exodus, monarchy, exile, return"
+          ],
+          "answer": 2,
+          "reference": "Midterm key Q31",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        }
+      ]
+    },
+    {
+      "id": "course-pillars-homiletics",
+      "title_en": "Homiletics",
+      "title_am": "ስብከት",
+      "questions": [
+        {
+          "id": "pillars-homiletics-1",
+          "q_en": "What kind of preaching addresses the unconverted?",
+          "options_en": [
+            "Kerygmatic",
+            "Didactic",
+            "Paracletic",
+            "Instructional"
+          ],
+          "answer": 0,
+          "reference": "Midterm key Q4; Week 5",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-homiletics-2",
+          "q_en": "What kind of preaching is instructional?",
+          "options_en": [
+            "Kerygmatic",
+            "Didactic",
+            "Paracletic",
+            "None of these"
+          ],
+          "answer": 1,
+          "reference": "Week 5",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-homiletics-3",
+          "q_en": "What kind of preaching renews and deepens faith?",
+          "options_en": [
+            "Kerygmatic",
+            "Historical",
+            "Paracletic",
+            "None of these"
+          ],
+          "answer": 2,
+          "reference": "Week 5",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-homiletics-4",
+          "q_en": "What is homiletics?",
+          "options_en": [
+            "The study of church buildings",
+            "The study of calendars",
+            "The study of languages alone",
+            "The art and science of effective preaching"
+          ],
+          "answer": 3,
+          "reference": "Week 4",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-homiletics-5",
+          "q_en": "What concerns the substance of preaching?",
+          "options_en": [
+            "Material homiletics",
+            "Formal homiletics",
+            "Chronology",
+            "Liturgical calendar"
+          ],
+          "answer": 0,
+          "reference": "Week 4",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-homiletics-6",
+          "q_en": "What concerns arranging and expressing ideas for preaching?",
+          "options_en": [
+            "Material homiletics",
+            "Formal homiletics",
+            "Calendar calculation",
+            "Church architecture"
+          ],
+          "answer": 1,
+          "reference": "Week 4",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-homiletics-7",
+          "q_en": "Preaching is defined in the lesson as visual proclamation of God's word.",
+          "options_en": [
+            "False",
+            "True"
+          ],
+          "answer": 0,
+          "reference": "Midterm key Q21",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-homiletics-8",
+          "q_en": "What is the golden rule of preaching in Week 5?",
+          "options_en": [
+            "Choose a conclusion before reading Scripture",
+            "Avoid Scripture",
+            "Focus only on performance",
+            "Base the message on Scripture, understand it and preach what it says"
+          ],
+          "answer": 3,
+          "reference": "Week 5",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-homiletics-9",
+          "q_en": "What does the essay rubric emphasize under organization?",
+          "options_en": [
+            "Logical order, introduction and conclusion",
+            "Length alone",
+            "Font choice alone",
+            "Number of illustrations"
+          ],
+          "answer": 0,
+          "reference": "Sermon and essay rubric",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        }
+      ]
+    },
+    {
+      "id": "course-pillars-trinity",
+      "title_en": "Mystery of Trinity",
+      "title_am": "ምሥጢረ ሥላሴ",
+      "questions": [
+        {
+          "id": "pillars-trinity-1",
+          "q_en": "What does the singular expression God said signify in the course's reading of Genesis 1:26?",
+          "options_en": [
+            "A singular Essence (Ousia)",
+            "Three separate gods",
+            "Jesus alone",
+            "Three bodies"
+          ],
+          "answer": 0,
+          "reference": "Midterm key Q5",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-trinity-2",
+          "q_en": "How does the course define a person in its Trinity lesson?",
+          "options_en": [
+            "Someone who must have a physical body",
+            "Someone who can say I",
+            "Someone who sleeps",
+            "Someone who repents"
+          ],
+          "answer": 1,
+          "reference": "Midterm key Q6",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-trinity-3",
+          "q_en": "Which name is identified as a unified divine name?",
+          "options_en": [
+            "Jesus",
+            "Emmanuel",
+            "El-Shaday",
+            "Holy Spirit"
+          ],
+          "answer": 2,
+          "reference": "Midterm key Q7; Final key Q2",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-trinity-4",
+          "q_en": "What meaning does the course associate with Yahweh or Jehovah?",
+          "options_en": [
+            "My Lord",
+            "Creator",
+            "Almighty God",
+            "I am"
+          ],
+          "answer": 3,
+          "reference": "Midterm key Q8",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-trinity-5",
+          "q_en": "From whom is God the Son begotten?",
+          "options_en": [
+            "The Father alone",
+            "The Father and Holy Spirit",
+            "Holy Spirit alone",
+            "Jesus Christ"
+          ],
+          "answer": 0,
+          "reference": "Midterm key Q9",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-trinity-6",
+          "q_en": "In what is God one according to the course?",
+          "options_en": [
+            "Three essences",
+            "Divinity, Essence, Existence and Will",
+            "Three wills",
+            "Three divinities"
+          ],
+          "answer": 1,
+          "reference": "Midterm key Q10",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-trinity-7",
+          "q_en": "Which person is identified with the voice at Jesus' baptism?",
+          "options_en": [
+            "John the Baptist",
+            "An angel",
+            "God the Father",
+            "Moses"
+          ],
+          "answer": 2,
+          "reference": "Midterm key Q35; Matthew 3:16–17",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-trinity-8",
+          "q_en": "What does Filioque mean in Latin?",
+          "options_en": [
+            "One essence",
+            "Three persons",
+            "God with us",
+            "And from the Son"
+          ],
+          "answer": 3,
+          "reference": "Week 10; midterm key discussion",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-trinity-9",
+          "q_en": "Which council addressed Macedonius's teaching about the Holy Spirit?",
+          "options_en": [
+            "Constantinople in 381",
+            "Nicaea in 325",
+            "Chalcedon in 451",
+            "None of these"
+          ],
+          "answer": 0,
+          "reference": "Week 10",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-trinity-10",
+          "q_en": "What formula does the course attribute to the Cappadocian Fathers?",
+          "options_en": [
+            "Three ousiai and one hypostasis",
+            "One ousia and three hypostases",
+            "Three separate gods",
+            "One person and three essences"
+          ],
+          "answer": 1,
+          "reference": "Week 10",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        }
+      ]
+    },
+    {
+      "id": "course-pillars-incarnation",
+      "title_en": "Mystery of Incarnation",
+      "title_am": "ምሥጢረ ሥጋዌ",
+      "questions": [
+        {
+          "id": "pillars-incarnation-1",
+          "q_en": "Who challenged Arius's teachings according to the exam?",
+          "options_en": [
+            "St. Athanasius",
+            "St. Augustine",
+            "St. Cyril",
+            "St. Dioscorus"
+          ],
+          "answer": 0,
+          "reference": "Midterm key Q18; Final key Q3",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-incarnation-2",
+          "q_en": "In what year was the first council held to address Arius?",
+          "options_en": [
+            "318 AD",
+            "325 AD",
+            "381 AD",
+            "418 AD"
+          ],
+          "answer": 1,
+          "reference": "Midterm key Q16",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-incarnation-3",
+          "q_en": "What did Apollinarius teach according to the exam?",
+          "options_en": [
+            "Christ was created",
+            "God the Son did not become man",
+            "God the Son did not need a human soul",
+            "Christ was not God"
+          ],
+          "answer": 2,
+          "reference": "Midterm key Q17",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-incarnation-4",
+          "q_en": "Which term describes one substance partly giving up its nature in the lesson?",
+          "options_en": [
+            "Change",
+            "Separation",
+            "Division",
+            "Confusion"
+          ],
+          "answer": 3,
+          "reference": "Midterm key Q12",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-incarnation-5",
+          "q_en": "What term describes two natures existing without full union in the lesson?",
+          "options_en": [
+            "Division",
+            "Change",
+            "Confusion",
+            "Separation"
+          ],
+          "answer": 0,
+          "reference": "Midterm key Q14",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-incarnation-6",
+          "q_en": "Which view is described as teaching anointing rather than incarnation?",
+          "options_en": [
+            "Tsega",
+            "Kibat",
+            "Tewahido",
+            "Sabellianism"
+          ],
+          "answer": 1,
+          "reference": "Midterm key Q19; Week 17",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-incarnation-7",
+          "q_en": "Which view is described as teaching that Christ received divinity during baptism?",
+          "options_en": [
+            "Kibat",
+            "Tewahido",
+            "Tsega",
+            "Sabellianism"
+          ],
+          "answer": 2,
+          "reference": "Midterm key Q20; Final key Q4",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-incarnation-8",
+          "q_en": "St. Dioscorus opposed the teaching of two natures after the union.",
+          "options_en": [
+            "False",
+            "True"
+          ],
+          "answer": 1,
+          "reference": "Midterm key Q23; Final key Q21",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-incarnation-9",
+          "q_en": "The course states that God the Son took natural soul and flesh from the Virgin Mary.",
+          "options_en": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "reference": "Midterm key Q28",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-incarnation-10",
+          "q_en": "Which reason for the Incarnation appears in the answer key?",
+          "options_en": [
+            "To establish earthly wealth",
+            "To repair the image damaged by original sin",
+            "To avoid humanity",
+            "To abolish love"
+          ],
+          "answer": 1,
+          "reference": "Midterm key Q22",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-incarnation-11",
+          "q_en": "Which tree did Adam and Eve eat from against God's command?",
+          "options_en": [
+            "Tree of life",
+            "Olive tree",
+            "Tree of knowledge of good and evil",
+            "Fig tree"
+          ],
+          "answer": 2,
+          "reference": "Week 11",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-incarnation-12",
+          "q_en": "Who reversed Emperor Susiniyos's religious decree according to the lesson?",
+          "options_en": [
+            "Emperor Geladewos",
+            "Petro Paez",
+            "Alfonso Mendez",
+            "Emperor Fasilides"
+          ],
+          "answer": 3,
+          "reference": "Week 17",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        }
+      ]
+    },
+    {
+      "id": "course-pillars-baptism",
+      "title_en": "Mystery of Baptism",
+      "title_am": "ምሥጢረ ጥምቀት",
+      "questions": [
+        {
+          "id": "pillars-baptism-1",
+          "q_en": "What does the Ark symbolize in the Week 16 interpretation?",
+          "options_en": [
+            "The Church",
+            "The Roman Empire",
+            "The altar vessels",
+            "The priestly crown"
+          ],
+          "answer": 0,
+          "reference": "Week 16; 1 Peter 3:20–21",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-baptism-2",
+          "q_en": "Which passage links Noah's flood with baptism?",
+          "options_en": [
+            "Matthew 5:23",
+            "1 Peter 3:20–21",
+            "John 8:12",
+            "James 2:14–17"
+          ],
+          "answer": 1,
+          "reference": "Week 16",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-baptism-3",
+          "q_en": "What does water reflect according to the Week 15 analogy?",
+          "options_en": [
+            "Sound",
+            "Fire",
+            "Images",
+            "Incense"
+          ],
+          "answer": 2,
+          "reference": "Week 15",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-baptism-4",
+          "q_en": "What does darkness symbolize in the Week 16 interpretation of Genesis 1:2?",
+          "options_en": [
+            "Holy Communion",
+            "Marriage",
+            "Ordination",
+            "Sin"
+          ],
+          "answer": 3,
+          "reference": "Week 16",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-baptism-5",
+          "q_en": "What is the term for rebirth in the Week 15 lesson?",
+          "options_en": [
+            "Holy Baptism",
+            "Holy Matrimony",
+            "Holy Order",
+            "Holy Unction"
+          ],
+          "answer": 0,
+          "reference": "Week 15",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        }
+      ]
+    },
+    {
+      "id": "course-pillars-communion",
+      "title_en": "Mystery of Communion and Kidase",
+      "title_am": "ምሥጢረ ቁርባን",
+      "questions": [
+        {
+          "id": "pillars-communion-1",
+          "q_en": "What meanings does the course give to kedese?",
+          "options_en": [
+            "Separate and praise",
+            "Communion and love",
+            "Praise and love",
+            "Separate and communion"
+          ],
+          "answer": 0,
+          "reference": "Final key Q5; Week 20",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-2",
+          "q_en": "Which vessel holds the precious Blood of Christ?",
+          "options_en": [
+            "Sahil",
+            "Siwa",
+            "Awid",
+            "Mahifedat"
+          ],
+          "answer": 1,
+          "reference": "Final key Q8",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-3",
+          "q_en": "Which item is used during dirget to place the sahil?",
+          "options_en": [
+            "Irfe meskel",
+            "Sahil",
+            "Awid",
+            "Mahifedat"
+          ],
+          "answer": 2,
+          "reference": "Final key Q9",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-4",
+          "q_en": "From where to where do the deacons bring the bread and wine?",
+          "options_en": [
+            "Bete-lihem to debre-tsige",
+            "Bete-tsige to bete-lihem",
+            "Bete-mekdes to bete-lihem",
+            "Bete-lihem to bete-mekdes"
+          ],
+          "answer": 3,
+          "reference": "Final key Q10",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-5",
+          "q_en": "What begins after the supplication prayer?",
+          "options_en": [
+            "First of the seven processions",
+            "First of the five readings",
+            "Prayer of forgiveness",
+            "Another supplication prayer"
+          ],
+          "answer": 0,
+          "reference": "Final key Q11; Week 22",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-6",
+          "q_en": "Whom does the assistant deacon symbolize in the described procession?",
+          "options_en": [
+            "Christ",
+            "John the Baptist",
+            "St. Stephen",
+            "Paul"
+          ],
+          "answer": 1,
+          "reference": "Final key Q12",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-7",
+          "q_en": "What does the chief deacon read facing west?",
+          "options_en": [
+            "A non-Pauline Epistle",
+            "Acts",
+            "A Pauline Epistle",
+            "A Gospel"
+          ],
+          "answer": 2,
+          "reference": "Final key Q13",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-8",
+          "q_en": "What is the last section of Sirate Kidase according to the exam?",
+          "options_en": [
+            "Bowing before the altar",
+            "Saying Amen",
+            "Chanting itiu beslam",
+            "Saluting one another"
+          ],
+          "answer": 3,
+          "reference": "Final key Q14",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-9",
+          "q_en": "What do the closed curtains during habene symbolize according to the course?",
+          "options_en": [
+            "The Old Testament period",
+            "The closing of Eden",
+            "Christ's wilderness temptation",
+            "The New Testament period"
+          ],
+          "answer": 0,
+          "reference": "Final key Q15",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-10",
+          "q_en": "What is offered shortly after igzio maherene kristos?",
+          "options_en": [
+            "Ordinary bread and wine",
+            "Holy Flesh and Blood of Christ",
+            "Prayer of forgiveness",
+            "A crown"
+          ],
+          "answer": 1,
+          "reference": "Final key Q16",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-11",
+          "q_en": "How many canonized anaphoras does Week 21 list?",
+          "options_en": [
+            "7",
+            "12",
+            "14",
+            "20"
+          ],
+          "answer": 2,
+          "reference": "Week 21",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-12",
+          "q_en": "What are the three main parts of Liturgy in Week 21?",
+          "options_en": [
+            "Baptism, marriage and ordination",
+            "Reading, sermon and dismissal only",
+            "Matins, vespers and compline",
+            "Preparatory service, Sirate Kidase and Anaphora"
+          ],
+          "answer": 3,
+          "reference": "Week 21",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-13",
+          "q_en": "What does Matthew 5:23–24 emphasize before offering a gift?",
+          "options_en": [
+            "Reconciliation with one's brother",
+            "Collecting money",
+            "Facing west",
+            "Lighting seven lamps"
+          ],
+          "answer": 0,
+          "reference": "Week 22",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-14",
+          "q_en": "What direction does the deacon ask the congregation to look toward in Week 23?",
+          "options_en": [
+            "West",
+            "East",
+            "North",
+            "South"
+          ],
+          "answer": 1,
+          "reference": "Week 23",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-15",
+          "q_en": "Which passage calls Christ the light of the world?",
+          "options_en": [
+            "Acts 6:6",
+            "Genesis 4:9",
+            "John 8:12",
+            "Romans 5:18"
+          ],
+          "answer": 2,
+          "reference": "Week 23",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-16",
+          "q_en": "What does the final key list as the four kinds of preparation for Liturgy?",
+          "options_en": [
+            "Financial, political, social and legal",
+            "Physical only",
+            "Intellectual only",
+            "Physical, intellectual, mental and spiritual"
+          ],
+          "answer": 3,
+          "reference": "Final key short answer; Week 20",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-17",
+          "q_en": "What does the assistant priest read facing south?",
+          "options_en": [
+            "Acts",
+            "Pauline Epistle",
+            "Gospel",
+            "Psalms"
+          ],
+          "answer": 0,
+          "reference": "Final key short answer",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-communion-18",
+          "q_en": "What does the assistant deacon read facing north?",
+          "options_en": [
+            "Pauline Epistle",
+            "Non-Pauline Epistle",
+            "Acts",
+            "Gospel"
+          ],
+          "answer": 1,
+          "reference": "Final key short answer",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        }
+      ]
+    },
+    {
+      "id": "course-pillars-resurrection",
+      "title_en": "Mystery of Resurrection",
+      "title_am": "ምሥጢረ ትንሣኤ",
+      "questions": [
+        {
+          "id": "pillars-resurrection-1",
+          "q_en": "What is death of the flesh?",
+          "options_en": [
+            "Separation of soul from body",
+            "Death to sin",
+            "Eternal death",
+            "Loss of property"
+          ],
+          "answer": 0,
+          "reference": "Final key Q17; Week 24",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-resurrection-2",
+          "q_en": "What gives believers hope for the second resurrection according to the exam?",
+          "options_en": [
+            "Birth of Jesus Christ",
+            "Resurrection of Jesus Christ",
+            "Death of Jesus Christ",
+            "Ascension alone"
+          ],
+          "answer": 1,
+          "reference": "Final key Q18",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-resurrection-3",
+          "q_en": "What is grace according to the final key?",
+          "options_en": [
+            "A reward from God",
+            "Randomly given",
+            "A gift from God",
+            "Something everyone necessarily receives"
+          ],
+          "answer": 2,
+          "reference": "Final key Q19",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-resurrection-4",
+          "q_en": "How long is the restoration period according to the final key?",
+          "options_en": [
+            "Exactly 1,000 years",
+            "From Christ's death until his second coming",
+            "From Adam's fall until his second coming",
+            "From Christ's Ascension until his second coming"
+          ],
+          "answer": 3,
+          "reference": "Final key Q20; Week 26",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-resurrection-5",
+          "q_en": "What kind of death is described as irreversible in Week 24?",
+          "options_en": [
+            "Eternal death",
+            "Physical death",
+            "Death to sin",
+            "Sleep"
+          ],
+          "answer": 0,
+          "reference": "Week 24",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-resurrection-6",
+          "q_en": "What does the father's statement about the prodigal son illustrate in Week 24?",
+          "options_en": [
+            "Ordination",
+            "Spiritual death and return to life",
+            "Marriage",
+            "Physical resurrection alone"
+          ],
+          "answer": 1,
+          "reference": "Luke 15:24; Week 24",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-resurrection-7",
+          "q_en": "Which passage states that not all will die but all will be transformed?",
+          "options_en": [
+            "Matthew 5:23",
+            "John 2:1–11",
+            "1 Corinthians 15:50–51",
+            "Acts 8:14–17"
+          ],
+          "answer": 2,
+          "reference": "Week 24",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-resurrection-8",
+          "q_en": "What does the lesson say about knowing the exact time of Christ's second coming?",
+          "options_en": [
+            "It is specified by the year",
+            "It is always at noon",
+            "It is known to all believers",
+            "No one knows"
+          ],
+          "answer": 3,
+          "reference": "Week 26",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-resurrection-9",
+          "q_en": "What image describes the faithful looking forward to Christ's return in Week 26?",
+          "options_en": [
+            "Bride awaiting the bridegroom",
+            "Merchant counting money",
+            "Soldier receiving orders",
+            "Farmer buying land"
+          ],
+          "answer": 0,
+          "reference": "Matthew 25:6; Week 26",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        },
+        {
+          "id": "pillars-resurrection-10",
+          "q_en": "According to the final answer key, is faith alone sufficient for salvation?",
+          "options_en": [
+            "Yes, works have no relevance",
+            "No; faith must be accompanied by works",
+            "Only for clergy",
+            "Only during fasting"
+          ],
+          "answer": 1,
+          "reference": "Final key short answer; James 2:14–17",
+          "sourceAuthor": "The Pillars of Our Faith — supplied 2015 course and examination keys",
+          "reviewStatus": "source-adapted-review-pending",
+          "type": "course-study"
+        }
+      ]
+    }
+  ]
+}
