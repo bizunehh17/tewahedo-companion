@@ -1,6 +1,6 @@
 {
-  "name": "Tewahedo Companion",
-  "short_name": "Tewahedo",
+  "name": "Tewahedo One",
+  "short_name": "Tewahedo One",
   "description": "EOTC Daily Liturgical Guide — Gitsawe, Wudase Mariam, Bahire Hasab & Bible",
   "start_url": "./index.html",
   "display": "standalone",

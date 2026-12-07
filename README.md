@@ -1,4 +1,4 @@
-# Tewahedo Companion
+# Tewahedo One
 
 Ethiopian Orthodox spiritual companion and digital library. Existing web/PWA entry: index.html. Native mobile client is planned, not implemented.
 

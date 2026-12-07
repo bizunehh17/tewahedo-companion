@@ -1,7 +1,7 @@
-// Tewahedo Companion - app logic
+// Tewahedo One - app logic
 const I18N = {
   en: {
-    appName:'Tewahedo Companion', appTagline:'EOTC Daily Guide',
+    appName:'Tewahedo One', appTagline:'EOTC Daily Guide',
     installText:'Install for offline use', installBtn:'Install', today:'Today', loading:'Loading…',
     mon:'Mon', tue:'Tue', wed:'Wed', thu:'Thu', fri:'Fri', sat:'Sat', sun:'Sun',
     bahireTitle:'ባሕረ ሐሳብ · Movable Feasts', ethYear:'Ethiopian Year', calculate:'Calculate',
