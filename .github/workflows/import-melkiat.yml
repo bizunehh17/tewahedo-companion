@@ -1,0 +1,37 @@
+name: Import Melkiat archive
+on:
+  push:
+    paths:
+      - '.github/workflows/import-melkiat.yml'
+      - 'scripts/import-melkiat.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: melkiat-archive-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout pinned source
+        uses: actions/checkout@v4
+        with:
+          repository: smaugustine/Malkea-Gubae
+          ref: 51f24af38930580bb13aebff2f6c0fb6de4ca45f
+          path: upstream-melkiat
+          persist-credentials: false
+      - name: Install YAML parser
+        run: python -m pip install PyYAML==6.0.2
+      - name: Import and validate records
+        run: python scripts/import-melkiat.py
+      - name: Save archive
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/prayers/melkiat/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Import complete pinned Melkiat source archive"
+          git pull --rebase origin main
+          git push origin HEAD:main
