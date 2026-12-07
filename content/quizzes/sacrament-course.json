@@ -1,0 +1,1190 @@
+{
+  "schemaVersion": 1,
+  "source": "User-provided Where is that in the bible? Weeks 2–10 lesson documents and final exam",
+  "reviewStatus": "Draft questions adapted from course notes; ecclesiastical and publication-rights review pending",
+  "quizzes": [
+    {
+      "id": "course-sacraments-week-2",
+      "title_en": "Week 2: Baptism",
+      "title_am": "ጥምቀት",
+      "questions": [
+        {
+          "id": "course-w2-1",
+          "q_en": "What is the Greek meaning of baptizo?",
+          "options_en": [
+            "Dip or submerge in water",
+            "Anoint with oil",
+            "Break bread",
+            "Lay on hands"
+          ],
+          "answer": 0,
+          "reference": "Week 2, What is Baptism?",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w2-2",
+          "q_en": "Which sacrament is described as the door to the other sacraments?",
+          "options_en": [
+            "Matrimony",
+            "Baptism",
+            "Penance",
+            "Unction"
+          ],
+          "answer": 1,
+          "reference": "Week 2, What is Baptism?",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w2-3",
+          "q_en": "How many times is the believer fully immersed in holy water?",
+          "options_en": [
+            "Once",
+            "Twice",
+            "Three times",
+            "Seven times"
+          ],
+          "answer": 2,
+          "reference": "Week 2, Visible Sign",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w2-4",
+          "q_en": "What does the threefold immersion symbolize?",
+          "options_en": [
+            "The four Gospels",
+            "The twelve apostles",
+            "The seven sacraments",
+            "The Trinity"
+          ],
+          "answer": 3,
+          "reference": "Week 2, Visible Sign",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w2-5",
+          "q_en": "Through which sacrament do we share Christ's crucifixion according to the lesson?",
+          "options_en": [
+            "Holy Baptism",
+            "Holy Confirmation",
+            "Holy Matrimony",
+            "Holy Ordination"
+          ],
+          "answer": 0,
+          "reference": "Romans 6:3–8; Week 2, Baptism and Salvation",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w2-6",
+          "q_en": "Which passage connects baptism with sharing Christ's death?",
+          "options_en": [
+            "Genesis 4:17–19",
+            "Romans 6:3–8",
+            "James 5:14–15",
+            "John 2:1–11"
+          ],
+          "answer": 1,
+          "reference": "Week 2, Baptism and Salvation",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w2-7",
+          "q_en": "What did Peter instruct his listeners to do after hearing his preaching?",
+          "options_en": [
+            "Build an altar",
+            "Travel to Rome",
+            "Repent and be baptized",
+            "Choose a king"
+          ],
+          "answer": 2,
+          "reference": "Acts 2:37–38; Week 2",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w2-8",
+          "q_en": "Which verse contains the phrase one Lord, one faith, one baptism?",
+          "options_en": [
+            "Genesis 2:18",
+            "Matthew 19:8",
+            "John 14:26",
+            "Ephesians 4:5"
+          ],
+          "answer": 3,
+          "reference": "Week 2, Baptism and Salvation",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "id": "course-sacraments-week-3",
+      "title_en": "Week 3: Types of Baptism",
+      "title_am": "የጥምቀት ዓይነቶች",
+      "questions": [
+        {
+          "id": "course-w3-1",
+          "q_en": "Which Old Testament event is presented as a baptism symbolism?",
+          "options_en": [
+            "Noah's flood",
+            "Lamech's marriage",
+            "Solomon's coronation",
+            "Joseph's dreams"
+          ],
+          "answer": 0,
+          "reference": "Genesis 6–7; Week 3",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w3-2",
+          "q_en": "How many souls were saved in Noah's ark according to the lesson?",
+          "options_en": [
+            "Three",
+            "Eight",
+            "Twelve",
+            "Seventy"
+          ],
+          "answer": 1,
+          "reference": "Week 3, Baptism in the Old Testament",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w3-3",
+          "q_en": "Which sea crossing is used as a baptism symbolism?",
+          "options_en": [
+            "Dead Sea",
+            "Sea of Galilee",
+            "Red Sea",
+            "Mediterranean Sea"
+          ],
+          "answer": 2,
+          "reference": "Exodus 14; 1 Corinthians 10:1–3",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w3-4",
+          "q_en": "Which Old Testament practice is described as a mark of belonging?",
+          "options_en": [
+            "Building a city",
+            "Offering a crown",
+            "Taking a census",
+            "Circumcision"
+          ],
+          "answer": 3,
+          "reference": "Genesis 17:10; Week 3",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w3-5",
+          "q_en": "Which passage describes Jesus welcoming and blessing children?",
+          "options_en": [
+            "Matthew 19:13–15",
+            "Matthew 26:26–28",
+            "John 20:22–23",
+            "James 5:14–15"
+          ],
+          "answer": 0,
+          "reference": "Week 3, Baptism of Infants",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w3-6",
+          "q_en": "What traditional interval is associated with a baby boy in the lesson?",
+          "options_en": [
+            "80 days",
+            "40 days",
+            "14 days",
+            "66 days"
+          ],
+          "answer": 1,
+          "reference": "Leviticus 12; Week 3",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w3-7",
+          "q_en": "What traditional interval is associated with a baby girl in the lesson?",
+          "options_en": [
+            "40 days",
+            "7 days",
+            "80 days",
+            "33 days"
+          ],
+          "answer": 2,
+          "reference": "Leviticus 12; Week 3",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w3-8",
+          "q_en": "Which three forms of baptism are listed in the lesson?",
+          "options_en": [
+            "Oil, bread and wine",
+            "Prayer, fasting and giving",
+            "Faith, hope and love",
+            "Water, fire and blood"
+          ],
+          "answer": 3,
+          "reference": "Week 3, What can be used for Baptism?",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w3-9",
+          "q_en": "How does the lesson describe Old Testament baptism?",
+          "options_en": [
+            "A foreshadowing of New Testament baptism",
+            "The Eucharist",
+            "Ordination to priesthood",
+            "The sacrament of marriage"
+          ],
+          "answer": 0,
+          "reference": "Matthew 3:11; Week 3",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "id": "course-sacraments-week-4",
+      "title_en": "Week 4: Confirmation (Holy Myron)",
+      "title_am": "ሜሮን",
+      "questions": [
+        {
+          "id": "course-w4-1",
+          "q_en": "When is Holy Confirmation administered according to the lesson?",
+          "options_en": [
+            "Directly after baptism",
+            "Before baptism",
+            "Only at marriage",
+            "Only at ordination"
+          ],
+          "answer": 0,
+          "reference": "Week 4, Sacrament of Confirmation",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w4-2",
+          "q_en": "How often can Confirmation be administered according to the lesson?",
+          "options_en": [
+            "Every year",
+            "Once",
+            "Every week",
+            "Three times"
+          ],
+          "answer": 1,
+          "reference": "Week 4, Sacrament of Confirmation",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w4-3",
+          "q_en": "Which sacrament confirms the believer's new birth?",
+          "options_en": [
+            "Holy Matrimony",
+            "Holy Penance",
+            "Holy Confirmation",
+            "Holy Unction"
+          ],
+          "answer": 2,
+          "reference": "Week 4; final exam Q3",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w4-4",
+          "q_en": "How was Confirmation administered in early Church history?",
+          "options_en": [
+            "Offering bread alone",
+            "Exchanging rings",
+            "Lighting lamps only",
+            "Laying on of hands"
+          ],
+          "answer": 3,
+          "reference": "Acts 8:14–17; final exam Q4",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w4-5",
+          "q_en": "Which passage lists love, joy, peace and other fruits of the Spirit?",
+          "options_en": [
+            "Galatians 5:22–23",
+            "Genesis 17:10",
+            "Exodus 14",
+            "Matthew 19:8–9"
+          ],
+          "answer": 0,
+          "reference": "Week 4",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w4-6",
+          "q_en": "Who is the Helper promised in John 14:26?",
+          "options_en": [
+            "John the Baptist",
+            "The Holy Spirit",
+            "Moses",
+            "Melchizedek"
+          ],
+          "answer": 1,
+          "reference": "Week 4, Confirmation in Early Church History",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "id": "course-sacraments-week-5",
+      "title_en": "Week 5: Holy Eucharist",
+      "title_am": "ቅዱስ ቁርባን",
+      "questions": [
+        {
+          "id": "course-w5-1",
+          "q_en": "Which sacrament is called the supreme act of worship?",
+          "options_en": [
+            "Holy Eucharist",
+            "Holy Matrimony",
+            "Holy Ordination",
+            "Holy Unction"
+          ],
+          "answer": 0,
+          "reference": "Week 5; final exam Q5",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w5-2",
+          "q_en": "On which day did Christ institute the Eucharist according to the lesson?",
+          "options_en": [
+            "Palm Sunday",
+            "Holy Thursday",
+            "Good Friday",
+            "Pentecost"
+          ],
+          "answer": 1,
+          "reference": "Matthew 26:26–28; Week 5",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w5-3",
+          "q_en": "Which Old Testament priest offered bread and wine?",
+          "options_en": [
+            "Aaron",
+            "Eli",
+            "Melchizedek",
+            "Zadok"
+          ],
+          "answer": 2,
+          "reference": "Genesis 14; Week 5",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w5-4",
+          "q_en": "Which food from heaven is presented as an Old Testament Eucharistic symbolism?",
+          "options_en": [
+            "Figs",
+            "Lentils",
+            "Fish",
+            "Manna"
+          ],
+          "answer": 3,
+          "reference": "Exodus 16; Week 5",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w5-5",
+          "q_en": "Which sacrament is a prerequisite for Holy Communion?",
+          "options_en": [
+            "Baptism",
+            "Matrimony",
+            "Ordination",
+            "Unction"
+          ],
+          "answer": 0,
+          "reference": "Week 5, Conditions for accepting this Sacrament",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w5-6",
+          "q_en": "What two conditions does the lesson emphasize from 1 Corinthians 11:27–30?",
+          "options_en": [
+            "Travel and give money",
+            "Examine oneself and discern the Lord's body",
+            "Learn Greek and Hebrew",
+            "Marry and have children"
+          ],
+          "answer": 1,
+          "reference": "Week 5",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w5-7",
+          "q_en": "What should a believer first acknowledge when examining oneself?",
+          "options_en": [
+            "That one is already perfect",
+            "That one needs no repentance",
+            "That one is a sinner",
+            "That one has no responsibilities"
+          ],
+          "answer": 2,
+          "reference": "Romans 3:23; Week 5",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w5-8",
+          "q_en": "Which passage describes the early believers' devotion to teaching, fellowship, breaking bread and prayer?",
+          "options_en": [
+            "Genesis 4:16",
+            "Luke 10:8–9",
+            "Matthew 3:11",
+            "Acts 2:42"
+          ],
+          "answer": 3,
+          "reference": "Week 5",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "id": "course-sacraments-week-6",
+      "title_en": "Week 6: Incarnation and Eucharistic presence",
+      "title_am": "ሥጋዌ እና ቁርባን",
+      "questions": [
+        {
+          "id": "course-w6-1",
+          "q_en": "Which analogy does the lesson use for the union of divinity and humanity?",
+          "options_en": [
+            "Iron united with fire",
+            "A ship on water",
+            "A seed in soil",
+            "A lamp on a table"
+          ],
+          "answer": 0,
+          "reference": "Week 6, Mystery of Incarnation",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w6-2",
+          "q_en": "According to the lesson, the union takes place without what?",
+          "options_en": [
+            "Faith or prayer",
+            "Change, confusion, division or separation",
+            "Humanity or divinity",
+            "Time or place"
+          ],
+          "answer": 1,
+          "reference": "Week 6, Mystery of Incarnation",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w6-3",
+          "q_en": "How does the lesson define transubstantiation?",
+          "options_en": [
+            "The elements are only symbols",
+            "The elements are replaced by water",
+            "The bread and wine change to Christ's flesh and blood",
+            "The elements remain alongside a separate substance"
+          ],
+          "answer": 2,
+          "reference": "Week 6, Transubstantiation VS Consubstantiation",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w6-4",
+          "q_en": "How does the lesson describe consubstantiation?",
+          "options_en": [
+            "A purely symbolic meal",
+            "Baptism by immersion",
+            "Ordination by laying on hands",
+            "Simultaneous presence of the substances"
+          ],
+          "answer": 3,
+          "reference": "Week 6, Transubstantiation VS Consubstantiation",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w6-5",
+          "q_en": "Which passage does the lesson cite about hearing, seeing and touching the Word of life?",
+          "options_en": [
+            "1 John 1:1",
+            "Genesis 2:18",
+            "Acts 6:6",
+            "James 5:14"
+          ],
+          "answer": 0,
+          "reference": "Week 6",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w6-6",
+          "q_en": "Which passage says the Word became flesh?",
+          "options_en": [
+            "Romans 12:12",
+            "John 1:14",
+            "Matthew 19:8",
+            "Genesis 17:10"
+          ],
+          "answer": 1,
+          "reference": "Week 6, Mystery of Incarnation",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w6-7",
+          "q_en": "Which passage states that without shedding of blood there is no forgiveness?",
+          "options_en": [
+            "Acts 2:42",
+            "John 14:26",
+            "Hebrews 9:22",
+            "Matthew 19:13"
+          ],
+          "answer": 2,
+          "reference": "Week 6",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "id": "course-sacraments-week-7",
+      "title_en": "Week 7: Holy Order",
+      "title_am": "ክህነት",
+      "questions": [
+        {
+          "id": "course-w7-1",
+          "q_en": "Who lays hands on the elected Christian in Holy Order?",
+          "options_en": [
+            "A bishop",
+            "A reader",
+            "A layperson",
+            "A deacon"
+          ],
+          "answer": 0,
+          "reference": "Week 7, Sacrament of Holy Order",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w7-2",
+          "q_en": "How does the lesson describe progression through the ranks of Holy Order?",
+          "options_en": [
+            "Repeated baptism",
+            "Promotions within the order",
+            "Repeated marriage",
+            "A form of penance"
+          ],
+          "answer": 1,
+          "reference": "Week 7; final exam Q16",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w7-3",
+          "q_en": "Which rank assists priests and recites liturgical responses?",
+          "options_en": [
+            "Patriarch",
+            "Monastic novice",
+            "Deacon",
+            "Lay teacher"
+          ],
+          "answer": 2,
+          "reference": "Week 7; final exam Q6",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w7-4",
+          "q_en": "Can deacons independently administer Church sacraments according to the lesson?",
+          "options_en": [
+            "Yes, all seven",
+            "Yes, ordination",
+            "Yes, sanctifying Myron",
+            "No"
+          ],
+          "answer": 3,
+          "reference": "Week 7, Responsibilities of the Elected",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w7-5",
+          "q_en": "Which two functions are reserved from priests in the lesson?",
+          "options_en": [
+            "Holy Ordination and sanctifying Holy Myron",
+            "Teaching and visiting",
+            "Baptism and Penance",
+            "Eucharist and Matrimony"
+          ],
+          "answer": 0,
+          "reference": "Week 7; final exam Q13",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w7-6",
+          "q_en": "Which is the highest rank listed in priesthood?",
+          "options_en": [
+            "Deacon",
+            "Patriarch",
+            "Reader",
+            "Subdeacon"
+          ],
+          "answer": 1,
+          "reference": "Week 7, Bishop",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w7-7",
+          "q_en": "Which passage lists qualifications for deacons?",
+          "options_en": [
+            "Matthew 26:26–28",
+            "Genesis 17:10",
+            "1 Timothy 3:8–12",
+            "John 2:1–11"
+          ],
+          "answer": 2,
+          "reference": "Week 7",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w7-8",
+          "q_en": "What is the role of a metropolitan according to the lesson?",
+          "options_en": [
+            "Reader",
+            "Hymnist",
+            "Subdeacon",
+            "Bishop of a large city"
+          ],
+          "answer": 3,
+          "reference": "Week 7, Bishop",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "id": "course-sacraments-week-8",
+      "title_en": "Week 8: Penance",
+      "title_am": "ንስሐ",
+      "questions": [
+        {
+          "id": "course-w8-1",
+          "q_en": "Which sacrament addresses sins committed after baptism?",
+          "options_en": [
+            "Penance",
+            "Ordination",
+            "Matrimony",
+            "Confirmation"
+          ],
+          "answer": 0,
+          "reference": "Week 8, Sacrament of Penance",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w8-2",
+          "q_en": "What is the first step in the penance process described in the lesson?",
+          "options_en": [
+            "Receiving kenona",
+            "Repentance",
+            "Final prayer",
+            "Receiving a crown"
+          ],
+          "answer": 1,
+          "reference": "Week 8",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w8-3",
+          "q_en": "To whom does the sinner confess during the sacrament?",
+          "options_en": [
+            "A reader",
+            "A civil judge",
+            "A priest",
+            "A stranger"
+          ],
+          "answer": 2,
+          "reference": "Week 8",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w8-4",
+          "q_en": "What follows forgiveness in the lesson's sequence?",
+          "options_en": [
+            "Receiving ordination",
+            "Receiving baptism again",
+            "Receiving marriage crowns",
+            "Receiving kenona"
+          ],
+          "answer": 3,
+          "reference": "Week 8",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w8-5",
+          "q_en": "Which passage describes Christ entrusting forgiveness of sins to his disciples?",
+          "options_en": [
+            "John 20:22–23",
+            "Genesis 2:18",
+            "Exodus 14",
+            "Matthew 3:13"
+          ],
+          "answer": 0,
+          "reference": "Week 8",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w8-6",
+          "q_en": "Which passage describes the keys of the Kingdom of Heaven?",
+          "options_en": [
+            "Matthew 5:16",
+            "Matthew 16:19",
+            "John 2:1–11",
+            "Acts 2:42"
+          ],
+          "answer": 1,
+          "reference": "Week 8",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w8-7",
+          "q_en": "Which parable is used to illustrate confession to oneself?",
+          "options_en": [
+            "The sower",
+            "The ten virgins",
+            "The prodigal son",
+            "The mustard seed"
+          ],
+          "answer": 2,
+          "reference": "Luke 15:17–19; Week 8",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w8-8",
+          "q_en": "What does James 5:16 encourage?",
+          "options_en": [
+            "Build a temple",
+            "Receive marriage crowns",
+            "Travel to Egypt",
+            "Confess sins and pray for one another"
+          ],
+          "answer": 3,
+          "reference": "Week 8",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "id": "course-sacraments-week-9",
+      "title_en": "Week 9: Unction of the Sick",
+      "title_am": "ቀንዲል",
+      "questions": [
+        {
+          "id": "course-w9-1",
+          "q_en": "Which sacrament is known as the Sacrament of Lamps?",
+          "options_en": [
+            "Unction of the Sick",
+            "Matrimony",
+            "Baptism",
+            "Confirmation"
+          ],
+          "answer": 0,
+          "reference": "Week 9; final exam Q7",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w9-2",
+          "q_en": "What does the priest use to anoint the sick?",
+          "options_en": [
+            "Bread alone",
+            "Holy oil",
+            "A crown",
+            "A ring"
+          ],
+          "answer": 1,
+          "reference": "Week 9, Unction of the Sick",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w9-3",
+          "q_en": "Where can Unction of the Sick be administered according to the lesson?",
+          "options_en": [
+            "Only in a monastery",
+            "Only in Jerusalem",
+            "In the sick person's house",
+            "Only in a cathedral"
+          ],
+          "answer": 2,
+          "reference": "Week 9",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w9-4",
+          "q_en": "What does the lesson recommend before receiving Unction?",
+          "options_en": [
+            "Ordination",
+            "Marriage",
+            "A second baptism",
+            "Confession of sins"
+          ],
+          "answer": 3,
+          "reference": "Week 9",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w9-5",
+          "q_en": "What are the visible signs of Unction?",
+          "options_en": [
+            "Oil and audible priestly prayers",
+            "Rings and crowns",
+            "Bread and wine",
+            "Immersion and a white garment"
+          ],
+          "answer": 0,
+          "reference": "Week 9, Visible and Invisible Sign",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w9-6",
+          "q_en": "Does the lesson approve of medical healing?",
+          "options_en": [
+            "No",
+            "Yes",
+            "Only for priests",
+            "Only during fasting"
+          ],
+          "answer": 1,
+          "reference": "Week 9; final exam Q15",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w9-7",
+          "q_en": "Which passage tells the elders to pray over the sick and anoint them?",
+          "options_en": [
+            "Genesis 4:9",
+            "Matthew 19:8–9",
+            "James 5:14–15",
+            "Romans 6:3–8"
+          ],
+          "answer": 2,
+          "reference": "Week 9",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w9-8",
+          "q_en": "What is the invisible sign described in the lesson?",
+          "options_en": [
+            "Promotion to priesthood",
+            "Marriage unity",
+            "A new civil identity",
+            "Healing of body and soul"
+          ],
+          "answer": 3,
+          "reference": "Week 9",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
+      "id": "course-sacraments-week-10",
+      "title_en": "Week 10: Matrimony",
+      "title_am": "ተክሊል",
+      "questions": [
+        {
+          "id": "course-w10-1",
+          "q_en": "What are the three purposes of marriage listed in the lesson?",
+          "options_en": [
+            "Cooperation, procreation and protection against adultery and fornication",
+            "Economic stability, wealth and status",
+            "Ordination, fasting and pilgrimage",
+            "Education, travel and employment"
+          ],
+          "answer": 0,
+          "reference": "Week 10; final exam Q8",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w10-2",
+          "q_en": "Which passage describes God making a helper for Adam?",
+          "options_en": [
+            "Acts 2:42",
+            "Genesis 2:18",
+            "John 14:26",
+            "James 5:16"
+          ],
+          "answer": 1,
+          "reference": "Week 10",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w10-3",
+          "q_en": "Which descendant of Cain married two women?",
+          "options_en": [
+            "Mehujael",
+            "Methushael",
+            "Lamech",
+            "Moses"
+          ],
+          "answer": 2,
+          "reference": "Genesis 4:17–19; final exam Q9",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w10-4",
+          "q_en": "What do both monkhood and marriage require according to the lesson?",
+          "options_en": [
+            "Wealth",
+            "Ordination",
+            "Political authority",
+            "Commitment to Christ"
+          ],
+          "answer": 3,
+          "reference": "Week 10, Things to consider before the sacrament",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w10-5",
+          "q_en": "Whom does the lesson recommend consulting before marriage?",
+          "options_en": [
+            "Parents and confession father",
+            "Only business partners",
+            "Only strangers",
+            "Only political leaders"
+          ],
+          "answer": 0,
+          "reference": "Week 10",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w10-6",
+          "q_en": "Who recites the prayer of Matrimony?",
+          "options_en": [
+            "A reader alone",
+            "A priest or bishop",
+            "A deacon alone",
+            "A civil judge"
+          ],
+          "answer": 1,
+          "reference": "Week 10, Visible and Invisible Sign",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w10-7",
+          "q_en": "What do the rings indicate in the lesson?",
+          "options_en": [
+            "Ordination",
+            "Baptism",
+            "Unity and marriage",
+            "Fasting"
+          ],
+          "answer": 2,
+          "reference": "Week 10",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-w10-8",
+          "q_en": "What is the invisible grace of Matrimony?",
+          "options_en": [
+            "The couple becomes ordained",
+            "The couple receives a second baptism",
+            "The couple gains civil authority",
+            "The two become united into one"
+          ],
+          "answer": 3,
+          "reference": "Week 10, Invisible Grace",
+          "type": "course-study",
+          "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        }
+      ]
+    }
+  ]
+}
