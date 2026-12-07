@@ -134,7 +134,7 @@ document.getElementById('gregPicker').onchange = e => {
 async function loadGitsawe() {
   const el = document.getElementById('gitsaweContent');
   try {
-    let res = await fetch('./daily-gitsawe.json');
+    let res = await fetch('./content/gitsawe/daily-gitsawe.json');
     if (!res.ok) res = await fetch('https://raw.githubusercontent.com/EOTCOpenSource/store/main/lectionary/gitsawe/daily-gitsawe.json');
     if (!res.ok) throw new Error('Failed to load');
     const data = await res.json();
@@ -234,7 +234,7 @@ async function loadWudase() {
   el.innerHTML = '<div class="loading"><div class="spinner"></div></div>';
   try {
     const url = `https://raw.githubusercontent.com/EOTCOpenSource/store/main/prayers/wudasie-maryam/${wudaseTextLang}/${DAY_FILES[currentWudaseDay]}.json`;
-    const res = await fetch(key === 'en-01-monday' ? './wudase-monday-en.json' : url);
+    const res = await fetch(key === 'en-01-monday' ? './content/prayers/wudase-monday-en.json' : url);
     if (!res.ok) throw new Error('Not found');
     const data = await res.json();
     wudaseCache[key] = data;
@@ -304,7 +304,7 @@ async function loadBibleIndex() {
   const view = document.getElementById('bibleView');
   if (view) view.innerHTML = '<div class="loading"><div class="spinner"></div><span>Loading books… መጻሕፍት በመጫን ላይ…</span></div>';
   try {
-    const res = await fetch('./all_books.json');
+    const res = await fetch('./content/bible/all_books.json');
     if (!res.ok) throw new Error('HTTP ' + res.status + ' – is the bible folder uploaded?');
     bibleBooks = await res.json();
     if (!Array.isArray(bibleBooks) || !bibleBooks.length) throw new Error('Empty book list');
@@ -325,7 +325,7 @@ async function loadBibleIndex() {
 
 async function loadBibleBook(file) {
   try {
-    const res = await fetch('./' + encodeURIComponent(file.split('/').pop()));
+    const res = await fetch('./content/bible/books/' + encodeURIComponent(file.split('/').pop()));
     if (!res.ok) throw new Error('HTTP ' + res.status);
     return await res.json();
   } catch (e) {
@@ -505,7 +505,7 @@ let kidaseData = null;
 async function loadKidase() {
   if (kidaseData) return kidaseData;
   try {
-    const res = await fetch('./kidase-data.json');
+    const res = await fetch('./content/kidase/kidase-data.json');
     kidaseData = await res.json();
   } catch (e) {
     kidaseData = { anaphoras: [] };
@@ -558,7 +558,7 @@ let quizState = { quizId: null, index: 0, score: 0, answered: false };
 async function loadQuizData() {
   if (quizData) return quizData;
   try {
-    const res = await fetch('./quiz-data.json');
+    const res = await fetch('./content/quizzes/quiz-data.json');
     quizData = await res.json();
   } catch (e) {
     quizData = { quizzes: [] };
