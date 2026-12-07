@@ -2,6 +2,26 @@
   "schemaVersion": 1,
   "books": [
     {
+      "id": "gabriel-tahsas",
+      "title": "ታኅሣሥ ገብርኤል ዋዜማና ማኅሌት",
+      "english": "St. Gabriel — Tahsas Vigil and Mahlet",
+      "category": "feasts",
+      "author": "Original presentation; PDF metadata: ismail - [2010]",
+      "pages": 67,
+      "url": "./content/mahlet/pdf/gabriel-tahsas.pdf",
+      "rights": "User supplied original; publication permission represented by user, not independently verified"
+    },
+    {
+      "id": "gabriel-hamle",
+      "title": "ሥርዓተ ማኅሌት ዘሐምሌ ገብርኤል",
+      "english": "St. Gabriel — Hamle Mahlet",
+      "category": "feasts",
+      "author": "Al Ain Debre Bisrat St. Gabriel and St. Mary Nativity Church; PDF metadata: SOLAB",
+      "pages": 63,
+      "url": "./content/mahlet/pdf/gabriel-hamle.pdf",
+      "rights": "User supplied original; publication permission represented by user, not independently verified"
+    },
+    {
       "id": "mahlet-tsige",
       "title": "ማኅሌተ ጽጌ",
       "english": "Mahlete Tsige",
