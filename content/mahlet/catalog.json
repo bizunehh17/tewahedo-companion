@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "books": [
     {
+      "id": "tekle-tahsas",
+      "title": "ሥርዓተ ማኅሌት ዘአቡነ ተክለ ሃይማኖት — ታኅሣሥ ፳፬",
+      "english": "Abune Tekle Haymanot — Tahsas 24 Mahlet",
+      "category": "feasts",
+      "author": "User-supplied liturgical text and icon; original attribution retained",
+      "presentation": "./content/mahlet/ppt/Tekle_Haymanot_Mahlet_Tahsas_24.pptx",
+      "rights": "User supplied presentation; icon rights not independently verified"
+    },
+    {
       "id": "gabriel-tahsas",
       "title": "ታኅሣሥ ገብርኤል ዋዜማና ማኅሌት",
       "english": "St. Gabriel — Tahsas Vigil and Mahlet",
