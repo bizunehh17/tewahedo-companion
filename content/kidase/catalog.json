@@ -1,0 +1,164 @@
+{
+  "source": "https://github.com/abraham-sisay/Tewahedo-One-OCR-Dataset",
+  "sourceCommit": "516cc26298736e9205a260c67cd276d1b1beeae3",
+  "license": "CC BY 4.0 (declared by upstream)",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "sourcePdf": "Full Kidase.pdf",
+  "pageCount": 413,
+  "entryCount": 2459,
+  "divisions": [
+    {
+      "id": "d01",
+      "kind": "contents",
+      "name_geez": "ማውጫ",
+      "name_english": "Contents",
+      "pages": 1,
+      "entries": 2,
+      "path": "divisions/d01.json"
+    },
+    {
+      "id": "d02",
+      "kind": "preparatory_service",
+      "name_geez": "ሥርዓተ ቅዳሴ",
+      "name_english": "Preparatory Service",
+      "pages": 102,
+      "entries": 558,
+      "path": "divisions/d02.json"
+    },
+    {
+      "id": "d03",
+      "kind": "anaphora",
+      "name_geez": "ቅዳሴ ሐዋርያት",
+      "name_english": "The Anaphora of the Apostles",
+      "pages": 37,
+      "entries": 188,
+      "path": "divisions/d03.json"
+    },
+    {
+      "id": "d04",
+      "kind": "anaphora",
+      "name_geez": "ቅዳሴ እግዚእ",
+      "name_english": "The Anaphora of the Lord",
+      "pages": 15,
+      "entries": 91,
+      "path": "divisions/d04.json"
+    },
+    {
+      "id": "d05",
+      "kind": "anaphora",
+      "name_geez": "ቅዳሴ ዮሐንስ ወልደ ነጐድጓድ",
+      "name_english": "The Anaphora of John, Son of Thunder",
+      "pages": 25,
+      "entries": 140,
+      "path": "divisions/d05.json"
+    },
+    {
+      "id": "d06",
+      "kind": "anaphora",
+      "name_geez": "ቅዳሴ ማርያም",
+      "name_english": "Anaphora of St. Mary",
+      "pages": 30,
+      "entries": 187,
+      "path": "divisions/d06.json"
+    },
+    {
+      "id": "d07",
+      "kind": "anaphora",
+      "name_geez": "ቅዳሴ ዘሠለስቱ ምእት",
+      "name_english": "Anaphora of the Three Hundred",
+      "pages": 25,
+      "entries": 167,
+      "path": "divisions/d07.json"
+    },
+    {
+      "id": "d08",
+      "kind": "anaphora",
+      "name_geez": "ቅዳሴ አትናቴዎስ",
+      "name_english": "The Anaphora of St. Athanasius",
+      "pages": 28,
+      "entries": 187,
+      "path": "divisions/d08.json"
+    },
+    {
+      "id": "d09",
+      "kind": "anaphora",
+      "name_geez": "ቅዳሴ ባስልዮስ",
+      "name_english": "The Anaphora of St. Basil",
+      "pages": 26,
+      "entries": 153,
+      "path": "divisions/d09.json"
+    },
+    {
+      "id": "d10",
+      "kind": "anaphora",
+      "name_geez": "ቅዳሴ ጎርጎርዮስ",
+      "name_english": "Anaphora of St. Gregory",
+      "pages": 19,
+      "entries": 117,
+      "path": "divisions/d10.json"
+    },
+    {
+      "id": "d11",
+      "kind": "anaphora",
+      "name_geez": "ቅዳሴ ኤጲፋንዮስ",
+      "name_english": "Anaphora of St. Epiphanius",
+      "pages": 21,
+      "entries": 127,
+      "path": "divisions/d11.json"
+    },
+    {
+      "id": "d12",
+      "kind": "anaphora",
+      "name_geez": "ቅዳሴ ዮሐንስ አፈ ወርቅ",
+      "name_english": "Anaphora of St. John Chrysostom",
+      "pages": 18,
+      "entries": 117,
+      "path": "divisions/d12.json"
+    },
+    {
+      "id": "d13",
+      "kind": "anaphora",
+      "name_geez": "ቅዳሴ ቄርሎስ",
+      "name_english": "Anaphora of St. Cyril",
+      "pages": 19,
+      "entries": 124,
+      "path": "divisions/d13.json"
+    },
+    {
+      "id": "d14",
+      "kind": "anaphora",
+      "name_geez": "ቅዳሴ ያዕቆብ ዘሥሩግ",
+      "name_english": "Anaphora of St. Jacob of Serugh",
+      "pages": 19,
+      "entries": 115,
+      "path": "divisions/d14.json"
+    },
+    {
+      "id": "d15",
+      "kind": "anaphora",
+      "name_geez": "ቅዳሴ ዲዮስቆሮስ",
+      "name_english": "Anaphora of St. Dioscorus",
+      "pages": 15,
+      "entries": 97,
+      "path": "divisions/d15.json"
+    },
+    {
+      "id": "d16",
+      "kind": "anaphora",
+      "name_geez": "ቅዳሴ ጎርጎርዮስ ካልዕ",
+      "name_english": "Anaphora of St. Gregory II",
+      "pages": 12,
+      "entries": 85,
+      "path": "divisions/d16.json"
+    },
+    {
+      "id": "d17",
+      "kind": "commentary",
+      "name_geez": "ሐተታ",
+      "name_english": "Commentary",
+      "pages": 1,
+      "entries": 4,
+      "path": "divisions/d17.json"
+    }
+  ]
+}

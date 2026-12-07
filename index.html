@@ -113,7 +113,7 @@
       border-radius:8px; font-weight:600; font-size:0.85rem; cursor:pointer; }
     footer { text-align:center; padding:1.5rem 1rem; color:var(--muted); font-size:0.75rem; }
     footer a { color:var(--accent); text-decoration:none; }
-   .library-tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem} #libraryView button,#libraryView input,#libraryView select,#libraryView textarea{background:var(--surface2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:.6rem;margin:.25rem} #libraryView textarea,#libraryView input{width:95%} #libraryView img{max-width:100%} .library-paragraph{line-height:1.8;margin:1rem 0} .study-highlight{background:#e6c86c;color:#171717;border-radius:4px} </style>
+   .library-tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem} #libraryView button,#libraryView input,#libraryView select,#libraryView textarea{background:var(--surface2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:.6rem;margin:.25rem} #libraryView textarea,#libraryView input{width:95%} #libraryView img{max-width:100%} .library-paragraph{line-height:1.8;margin:1rem 0} .study-highlight{background:#e6c86c;color:#171717;border-radius:4px} .kidase-choice{display:block;width:100%;text-align:left;margin:.5rem 0;padding:.8rem;color:var(--text);background:var(--surface2);border:1px solid var(--border);border-radius:8px}.kidase-entry{padding:1rem 0;border-bottom:1px solid var(--border)}.kidase-entry p{white-space:pre-wrap;margin:.25rem 0 .75rem}.kidase-entry small{display:block;color:var(--accent)}#kidaseReader button,#kidaseReader select{padding:.5rem;margin:.3rem;background:var(--surface2);color:var(--text);border:1px solid var(--border);border-radius:6px}.kidase-controls{display:flex;flex-wrap:wrap}</style>
 </head>
 <body>
   <header>
@@ -187,7 +187,7 @@
       <div class="card">
         <h2>ቅዳሴ · Kidase (Anaphoras)</h2>
         <div id="todayKidase" style="margin-bottom:1rem;padding:0.85rem;background:var(--accent-soft);border-radius:10px;border:1px solid var(--border);"></div>
-        <div class="card" style="margin-bottom:1rem"><h3>መጽሐፈ ቅዳሴ · Liturgy books</h3><p style="margin:.5rem 0">Read the preparatory service and the fourteen Anaphoras using the external multilingual liturgy reader.</p><a href="https://kidase.org/" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">Open Ge'ez, Amharic and English liturgy reader</a><p style="margin:.75rem 0"><a href="https://www.lojs.org/the-liturgy-of-the-ethiopian-church-2006-edition/" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">The Liturgy of the Ethiopian Church — English edition</a></p><p style="color:var(--muted);font-size:.85rem">External sources require internet access. The local Anaphora index below contains summaries, not complete liturgical texts; its names and descriptions require ecclesiastical review.</p></div><div id="kidaseList"></div>
+        <div id="kidaseReader"></div>
       </div>
     </section>
     <section id="panel-quiz" class="panel">
@@ -207,6 +207,6 @@
     <button data-panel="library"><span class="icon">📚</span><span id="libraryNavLabel">Library</span></button><button data-panel="feasts"><span class="icon">✝️</span><span data-i18n="navFeasts">Feasts</span></button>
   </nav>
   <footer>Data from <a href="https://github.com/EOTCOpenSource" target="_blank" rel="noopener">EOTCOpenSource</a> · For the glory of God</footer>
-  <script src="app.js?v=13"></script><script src="library.js?v=13"></script>
-</body>
+  <script src="app.js?v=14"></script><script src="library.js?v=14"></script>
+<script src="kidase-reader.js?v=14"></script></body>
 </html>

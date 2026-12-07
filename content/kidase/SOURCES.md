@@ -1,0 +1,3 @@
+# Liturgical text provenance
+Source: https://github.com/abraham-sisay/Tewahedo-One-OCR-Dataset/tree/516cc26298736e9205a260c67cd276d1b1beeae3
+Original PDF: Full Kidase.pdf, PDF pages 8–420. OCR by Abraham Sisay Getachew; source scans credited to Beide Mariam Ejigu Retta and EthiopianOrthodox.org. Upstream README declares CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ . Changes: grouped English and Ge'ez/Amharic JSON divisions by shared entry IDs for display; no intentional changes to wording. OCR uncertainties and omissions remain; ecclesiastical review required. The appendix mentioned in the contents is not fully represented in the imported page range. Underlying source rights are reported by upstream, not independently verified.

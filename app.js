@@ -120,7 +120,7 @@ document.getElementById('bottomNav').addEventListener('click', e => {
   if (btn.dataset.panel === 'bible') {
     loadBibleIndex().then(() => renderBibleBooks(document.getElementById('bibleSearchBox')?.value || ''));
   }
-  if (btn.dataset.panel === 'kidase') renderKidase();
+  // Kidase navigation is handled by kidase-reader.js.
   if (btn.dataset.panel === 'quiz') renderQuizMenu();
 });
 
