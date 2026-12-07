@@ -1,0 +1,146 @@
+{
+  "fathers": [
+    {
+      "title": "ሃይማኖተ አበው · Faith of the Fathers",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Haymanote_Abew/Hayamanote%20abew/haymanote_abew.json",
+      "type": "fathers"
+    }
+  ],
+  "andemta": [
+    {
+      "title": "01-matthew",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/01-matthew-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "02-mark",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/02-mark-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "03-luke",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/03-luke-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "04-john",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/04-john-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "05-acts",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/05-acts-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "06-romans",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/06-romans-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "07-1corinthians",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/07-1corinthians-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "08-2corinthians",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/08-2corinthians-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "09-galatians",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/09-galatians-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "10-ephesians",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/10-ephesians-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "11-philippians",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/11-philippians-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "12-colossians",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/12-colossians-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "13-1thessalonians",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/13-1thessalonians-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "14-2thessalonians",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/14-2thessalonians-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "15-1timothy",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/15-1timothy-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "16-2timothy",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/16-2timothy-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "17-titus",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/17-titus-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "18-philemon",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/18-philemon-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "19-hebrews",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/19-hebrews-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "20-james",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/20-james-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "21-1peter",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/21-1peter-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "22-2peter",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/22-2peter-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "23-1john",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/23-1john-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "24-2john",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/24-2john-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "25-3john",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/25-3john-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "26-jude",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/26-jude-andimta.json",
+      "type": "andemta"
+    },
+    {
+      "title": "27-revelation",
+      "url": "https://raw.githubusercontent.com/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Andimita_Bible_OCR/Bible%20Assets/Commentateris/Andimita_JSON/27-revelation-andimta.json",
+      "type": "andemta"
+    }
+  ]
+}

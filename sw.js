@@ -1,26 +1,28 @@
-const CACHE_NAME = 'tewahedo-v25';
+const CACHE_NAME = 'tewahedo-v26';
 const ASSETS = [
   "./",
   "./index.html",
-  "./synax-reader.js?v=25",
+  "./theology-reader.js?v=26",
+  "./content/heritage/theology.json",
+  "./synax-reader.js?v=26",
   "./content/heritage/synaxarium.json",
-  "./seatat-reader.js?v=25",
+  "./seatat-reader.js?v=26",
   "./content/heritage/seatat.json",
-  "./architecture.js?v=25",
+  "./architecture.js?v=26",
   "./content/prayers/melkiat/mariam.json",
   "./content/prayers/melkiat/eyesus.json",
   "./content/prayers/melkiat/catalog.json",
-  "./melkiat-reader.js?v=25",
-  "./ui.css?v=25",
-  "./ui.js?v=25",
+  "./melkiat-reader.js?v=26",
+  "./ui.css?v=26",
+  "./ui.js?v=26",
   "./content/textbooks/catalog.json",
   "./content/references/catalog.json",
-  "./app.js?v=25",
-  "./quiz-bank.js?v=25",
-  "./reference-quiz.js?v=25",
+  "./app.js?v=26",
+  "./quiz-bank.js?v=26",
+  "./reference-quiz.js?v=26",
   "./content/quizzes/doctrine.json",
-  "./library.js?v=25",
-  "./kidase-reader.js?v=25",
+  "./library.js?v=26",
+  "./kidase-reader.js?v=26",
   "./content/kidase/catalog.json",
   "./content/kidase/divisions/d01.json",
   "./content/kidase/divisions/d02.json",
@@ -147,7 +149,8 @@ self.addEventListener('fetch', event => {
   const prayers = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/EOTCOpenSource/store/main/prayers/wudasie-maryam/');
   const seatat = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Seatat/app_json_plain/');
   const synax = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Sinkisar/');
-  if (!local && !prayers && !seatat && !synax) return;
+  const theology = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/') && (url.pathname.includes('/Haymanote_Abew/') || url.pathname.includes('/Andimita_JSON/'));
+  if (!local && !prayers && !seatat && !synax && !theology) return;
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);
     const cached = await cache.match(req);
