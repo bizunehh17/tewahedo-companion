@@ -29,13 +29,25 @@ for r in records:
         r["type"]=str(data.get("type",""))
         titles=data.get("titles",[])
         r["titles"]=[str(t.get("en") or t.get("gez") or "") if isinstance(t,dict) else str(t) for t in titles] if isinstance(titles,list) else [str(titles)]
-        r["sectionCount"]=sum(len(data.get(g) or {}) for g in groups if isinstance(data.get(g),dict))
+        sections=[]
+        for group in groups:
+            stanza_map=data.get(group) or {}
+            if not isinstance(stanza_map,dict): continue
+            for number,content in stanza_map.items():
+                lines=content if isinstance(content,list) else [content]
+                lines=[v if isinstance(v,str) else yaml.safe_dump(v,allow_unicode=True,sort_keys=False).strip() for v in lines]
+                sections.append({"group":group,"number":str(number),"lines":lines})
+        r["sectionCount"]=len(sections)
+        (archive/(r["id"]+".json")).write_text(json.dumps({"id":r["id"],"sections":sections},ensure_ascii=False,separators=(",",":")),encoding="utf-8")
+        r["normalizedLocal"]=True
         if r["sectionCount"]: count+=1
     except Exception as e:
         r["parseError"]=type(e).__name__
         errors.append(r["id"])
 idx["archiveComplete"]=True
 idx["recordsWithNumberedSections"]=count
+idx["totalNumberedSections"]=sum(r.get("sectionCount",0) for r in records)
+idx["normalizedRecords"]=sum(bool(r.get("normalizedLocal")) for r in records)
 idx["metadataParseErrors"]=errors
 (out/"source-index.json").write_text(json.dumps(idx,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
 assert len(list(archive.glob("*.md")))==720
