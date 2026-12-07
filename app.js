@@ -576,7 +576,7 @@ function renderQuizMenu() {
   menu.style.display = 'block';
   menu.textContent=t('loading');
   loadQuizData().then(data => {
-    const quizzes = data.quizzes || [];
+    const quizzes = [...(data.quizzes || []),...window.referenceQuizGroups];
     menu.innerHTML = '<p style="color:var(--muted);margin-bottom:0.85rem;font-size:0.9rem;">Choose a topic · ርዕስ ምረጥ</p><p style="color:var(--muted)">'+quizzes.length+' topics · '+quizzes.reduce((n,q)=>n+q.questions.length,0)+' questions</p>' +
       quizzes.map(q => {
         const n = (q.questions || []).length;
@@ -587,6 +587,7 @@ function renderQuizMenu() {
         </button>`;
       }).join('');
     const info=document.createElement('p');info.textContent='Bible verse identification exercises are generated from the local Amharic Bible. Doctrine questions await editorial review.'+(data.failedBooks?.length?' Unavailable books: '+data.failedBooks.join(', '):'');menu.prepend(info);const label=document.createElement('label');label.textContent='Session length · ';const select=document.createElement('select');select.id='quizSessionLength';for(const size of [10,20,50]){const o=document.createElement('option');o.value=size;o.textContent=size+' questions';select.append(o);}label.append(select);menu.prepend(label);
+    window.installReferenceQuizImport(menu,renderQuizMenu);
     menu.querySelectorAll('.quiz-topic-btn').forEach(btn => {
       btn.onclick = () => startQuiz(btn.dataset.id);
     });
@@ -595,7 +596,7 @@ function renderQuizMenu() {
 
 function startQuiz(id) {
   loadQuizData().then(data => {
-    const quiz = (data.quizzes || []).find(q => q.id === id);
+    const quiz = [...(data.quizzes || []),...window.referenceQuizGroups].find(q => q.id === id);
     if (!quiz) return;
     const size=Number(document.getElementById('quizSessionLength')?.value||10);const shuffled=quiz.questions.slice();for(let i=shuffled.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];}quizState = { quizId: id, quiz:{...quiz,questions:shuffled.slice(0,size)}, index: 0, score: 0, answered: false };
     document.getElementById('quizMenu').style.display = 'none';
@@ -622,6 +623,7 @@ function showQuizQuestion() {
     return;
   }
   const q = questions[index];
+  if(q.type==='reference-study'){showReferenceStudy(play,q,index,questions.length);return;}
   
   // Use both languages for clarity
   const qText = `<div class="geez" style="font-size:1.1rem;font-weight:600;margin-bottom:0.35rem;">${esc(q.q_am)}</div>
@@ -689,3 +691,5 @@ function selectQuizAnswer(chosen) {
 
 
 function showLoadError(el,error,retry){el.replaceChildren();const p=document.createElement('p');p.textContent='Unable to load content · መረጃውን መጫን አልተቻለም። ('+error.message+')';const b=document.createElement('button');b.textContent='Retry · እንደገና ሞክር';b.onclick=retry;el.append(p,b);}
+
+function showReferenceStudy(play,q,index,total){play.replaceChildren();const el=(tag,t)=>{const x=document.createElement(tag);x.textContent=t;play.append(x);return x;};const back=el('button','← Topics');back.onclick=renderQuizMenu;el('p',(index+1)+' / '+total+' · Source study · Review pending');el('h3',q.q_am);const attempt=el('textarea','');attempt.placeholder='Your answer · መልስዎ';attempt.setAttribute('aria-label','Your answer');attempt.style.width='100%';const reveal=el('button','Reveal original answer · መልስ');reveal.onclick=()=>{reveal.disabled=true;el('p',q.sourceAnswer);el('p',q.sourceTitle+' — '+q.sourceAuthor+' · PDF p. '+q.sourcePage+(q.sourceEndPage>q.sourcePage?'–'+q.sourceEndPage:''));const yes=el('button','I knew the answer');const no=el('button','Study again');const advance=(correct)=>{if(correct)quizState.score++;quizState.index++;showQuizQuestion();};yes.onclick=()=>advance(true);no.onclick=()=>advance(false);};}

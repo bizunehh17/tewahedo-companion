@@ -1,0 +1,2 @@
+# Reference quiz packs
+Import a schemaVersion 1 JSON file in Quiz > Other Reference Books. The browser reads the file locally; no uploaded source text is sent to a server or stored in the public repository. Original questions and answers are shown in self-assessed study mode with author and source page attribution. Extraction candidates must be reviewed. Imported content remains in memory for the current session.
