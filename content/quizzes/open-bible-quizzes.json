@@ -1,0 +1,567 @@
+{
+  "schemaVersion": 1,
+  "source": "OpenTriviaQA contributors",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+  "sourceBlob": "0d8a0c97700d6b04aacf534745344367b2055ec8",
+  "changes": "Selected biblical entries, converted format, added scripture references; original English questions and choices retained.",
+  "quizzes": [
+    {
+      "id": "open-bible-trivia",
+      "title_en": "Bible comprehension — OpenTriviaQA",
+      "title_am": "የመጽሐፍ ቅዱስ አጠቃላይ ጥያቄዎች",
+      "questions": [
+        {
+          "id": "otqa-1",
+          "type": "bible-comprehension",
+          "q_en": "Which of these is NOT a son of Adam and Eve?",
+          "options_en": [
+            "Enoch",
+            "Cain",
+            "Abel",
+            "Seth"
+          ],
+          "answer": 0,
+          "reference": "Genesis 4:1–2,25",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-2",
+          "type": "bible-comprehension",
+          "q_en": "Noah sent these two birds out of the ark to search for land:",
+          "options_en": [
+            "raven and hawk",
+            "hawk and jay",
+            "raven and dove",
+            "dove and hawk"
+          ],
+          "answer": 2,
+          "reference": "Genesis 8:6–12",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-3",
+          "type": "bible-comprehension",
+          "q_en": "Jacob had 12 sons.  Which of his wives/maids bore the most babies?",
+          "options_en": [
+            "Zilpah",
+            "Leah",
+            "Rachel",
+            "Bilhah"
+          ],
+          "answer": 1,
+          "reference": "Genesis 29:31–35; 30:17–21",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-4",
+          "type": "bible-comprehension",
+          "q_en": "Which of these animals did the Israelites worship while Moses was on the mountain?",
+          "options_en": [
+            "bull",
+            "calf",
+            "duck",
+            "ram"
+          ],
+          "answer": 1,
+          "reference": "Exodus 32:1–6",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-6",
+          "type": "bible-comprehension",
+          "q_en": "Mary was visited by this angel.",
+          "options_en": [
+            "Uriel",
+            "Raphael",
+            "Gabriel",
+            "Michael"
+          ],
+          "answer": 2,
+          "reference": "Luke 1:26–38",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-8",
+          "type": "bible-comprehension",
+          "q_en": "Which of the Horsemen of the Apocalypse is the first to be called out?",
+          "options_en": [
+            "Black Horse (Famine)",
+            "Red Horse (War)",
+            "White Horse (Conquest )",
+            "Pale/Green Horse (Death)"
+          ],
+          "answer": 2,
+          "reference": "Revelation 6:1–2",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-11",
+          "type": "bible-comprehension",
+          "q_en": "In the Bible, how many wives and concubines did Solomon have?",
+          "options_en": [
+            "2000",
+            "500",
+            "1000",
+            "100"
+          ],
+          "answer": 2,
+          "reference": "1 Kings 11:3",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-16",
+          "type": "bible-comprehension",
+          "q_en": "David, the famous ancient King of Israel, was the oldest child in the family.",
+          "options_en": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "reference": "1 Samuel 16:10–13",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-17",
+          "type": "bible-comprehension",
+          "q_en": "It is stated in the Bible that God told Moses to build the Temple in Jerusalem.",
+          "options_en": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "reference": "Exodus 25:8–9; 1 Kings 6:1",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-18",
+          "type": "bible-comprehension",
+          "q_en": "According to the New Testament, who obtained permission to take Jesus Christs body down from the cross and place it in the tomb?",
+          "options_en": [
+            "Joseph of Arimathea",
+            "Joseph of Antioch",
+            "Mary Magdalene",
+            "Apostle Peter"
+          ],
+          "answer": 0,
+          "reference": "Matthew 27:57–60",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-20",
+          "type": "bible-comprehension",
+          "q_en": "Seven people went on the ark with Noah according to the Bible, Genesis, chapters 6 to 9.",
+          "options_en": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "reference": "Genesis 7:7,13",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-21",
+          "type": "bible-comprehension",
+          "q_en": "What was the profession of Luke the Apostle according to the New Testament?",
+          "options_en": [
+            "Tax collector",
+            "Carpenter",
+            "Physician",
+            "Boat builder"
+          ],
+          "answer": 2,
+          "reference": "Colossians 4:14",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-22",
+          "type": "bible-comprehension",
+          "q_en": "Who committed the first murder in the Bible?",
+          "options_en": [
+            "Cain",
+            "Solomon",
+            "Adam",
+            "Abel"
+          ],
+          "answer": 0,
+          "reference": "Genesis 4:8",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-24",
+          "type": "bible-comprehension",
+          "q_en": "What is the name of the angel that God sent to tell Mary she was to conceive Jesus?",
+          "options_en": [
+            "Abraham",
+            "Gabriel",
+            "Michael",
+            "Peter"
+          ],
+          "answer": 1,
+          "reference": "Luke 1:26–31",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-25",
+          "type": "bible-comprehension",
+          "q_en": "Who was Jesus earthly father according to the Bible?",
+          "options_en": [
+            "Solomon",
+            "Joseph",
+            "no one",
+            "David"
+          ],
+          "answer": 1,
+          "reference": "Matthew 1:18–25",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-27",
+          "type": "bible-comprehension",
+          "q_en": "According to Matthew and Luke, in what city was Jesus born?",
+          "options_en": [
+            "Jerusalem",
+            "Bethlehem",
+            "Babylon",
+            "Nazareth"
+          ],
+          "answer": 1,
+          "reference": "Matthew 2:1; Luke 2:4–7",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-49",
+          "type": "bible-comprehension",
+          "q_en": "Adam was the first human made by God according to the Bible texts.",
+          "options_en": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "reference": "Genesis 2:7",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-50",
+          "type": "bible-comprehension",
+          "q_en": "The Ten Commandments can be found in the book of Exodus, New Testament.",
+          "options_en": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "reference": "Exodus 20:1–17",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-51",
+          "type": "bible-comprehension",
+          "q_en": "According to the Bible, Gods laws were given to Moses on Mount Rushmore.",
+          "options_en": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "reference": "Exodus 19:18–20",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-52",
+          "type": "bible-comprehension",
+          "q_en": "Moses talked to God on the mountain and received the Ten Commandments in 40 days.",
+          "options_en": [
+            "False",
+            "True"
+          ],
+          "answer": 1,
+          "reference": "Exodus 24:18",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-53",
+          "type": "bible-comprehension",
+          "q_en": "Moses broke the tablets on which the Ten Commandments were written when he slipped on the rocky mountainside.",
+          "options_en": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "reference": "Exodus 32:19",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-55",
+          "type": "bible-comprehension",
+          "q_en": "In the Bible texts, “Am I my brother’s keeper?” was a question asked by Cain to God.",
+          "options_en": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "reference": "Genesis 4:9",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-57",
+          "type": "bible-comprehension",
+          "q_en": "According to the Bible, Judas Iscariot was paid 30 pieces of gold to betray Jesus.",
+          "options_en": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "reference": "Matthew 26:14–16",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-58",
+          "type": "bible-comprehension",
+          "q_en": "In Genesis, we can read that Joseph was sold into slavery by his brothers.",
+          "options_en": [
+            "False",
+            "True"
+          ],
+          "answer": 1,
+          "reference": "Genesis 37:28",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-78",
+          "type": "bible-comprehension",
+          "q_en": "According to the Bibles description of the creation of the world, on what day of the week were the sun, moon, and stars formed?",
+          "options_en": [
+            "Second",
+            "Third",
+            "Fifth",
+            "Fourth"
+          ],
+          "answer": 3,
+          "reference": "Genesis 1:14–19",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-84",
+          "type": "bible-comprehension",
+          "q_en": "Who was Ruths mother-in-law according to biblical texts?",
+          "options_en": [
+            "Mara",
+            "Naomi",
+            "Orpah",
+            "Boaz"
+          ],
+          "answer": 1,
+          "reference": "Ruth 1:2–4",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-85",
+          "type": "bible-comprehension",
+          "q_en": "According to the Bible, Ruth was the great grandmother of David.",
+          "options_en": [
+            "False",
+            "True"
+          ],
+          "answer": 1,
+          "reference": "Ruth 4:17–22",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-86",
+          "type": "bible-comprehension",
+          "q_en": "Who wrote Epistle to the Romans, included in the New Testament canon of the Christian Bible?",
+          "options_en": [
+            "Peter",
+            "Paul",
+            "Mark",
+            "Luke"
+          ],
+          "answer": 1,
+          "reference": "Romans 1:1",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-89",
+          "type": "bible-comprehension",
+          "q_en": "According to the Bible, did the Pharaoh’s wife find little Moses who was drifting along the Nile in a basket.",
+          "options_en": [
+            "No",
+            "Yes"
+          ],
+          "answer": 0,
+          "reference": "Exodus 2:5–6",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-90",
+          "type": "bible-comprehension",
+          "q_en": "What does the name Moses mean according to the Biblical texts?",
+          "options_en": [
+            "Found",
+            "Child of the river",
+            "Conceived by a Hebrew",
+            "Drawn out"
+          ],
+          "answer": 3,
+          "reference": "Exodus 2:10",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-91",
+          "type": "bible-comprehension",
+          "q_en": "What was the name of Mosess brother according to the Bible?",
+          "options_en": [
+            "Clive",
+            "Aaron",
+            "Peter",
+            "John"
+          ],
+          "answer": 1,
+          "reference": "Exodus 4:14",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-92",
+          "type": "bible-comprehension",
+          "q_en": "According to Exodus, what was the ninth plague that God inflicted on Egypt in order to convince Pharaoh to let the Israelite slaves leave?",
+          "options_en": [
+            "Death of First Born Child",
+            "Lice",
+            "Darkness",
+            "Frogs"
+          ],
+          "answer": 2,
+          "reference": "Exodus 10:21–23",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-94",
+          "type": "bible-comprehension",
+          "q_en": "According to the last chapters of Exodus, what was the Tabernacle, which was built after the Israelites passed safely the Red Sea with Gods help?",
+          "options_en": [
+            "A vehicle with a prayer altar",
+            "A portable prayer altar",
+            "A portable place of worship",
+            "A portable irrigating system"
+          ],
+          "answer": 2,
+          "reference": "Exodus 25:8–9; 40:36–38",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        },
+        {
+          "id": "otqa-98",
+          "type": "bible-comprehension",
+          "q_en": "King Solomon had 300 wives and 700 concubines.",
+          "options_en": [
+            "False",
+            "True"
+          ],
+          "answer": 0,
+          "reference": "1 Kings 11:3",
+          "sourceAuthor": "OpenTriviaQA contributors",
+          "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
+          "license": "CC BY-SA 4.0",
+          "reviewStatus": "scripture-reference-screened"
+        }
+      ]
+    }
+  ]
+}
