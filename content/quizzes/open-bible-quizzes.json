@@ -4,7 +4,7 @@
   "license": "https://creativecommons.org/licenses/by-sa/4.0/",
   "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
   "sourceBlob": "0d8a0c97700d6b04aacf534745344367b2055ec8",
-  "changes": "Selected biblical entries, converted format, added scripture references; original English questions and choices retained.",
+  "changes": "Selected biblical entries, converted format, added scripture references; original English questions and choices retained. Added draft Amharic translations and provisional difficulty labels.",
   "quizzes": [
     {
       "id": "open-bible-trivia",
@@ -26,7 +26,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ከሚከተሉት ውስጥ የአዳምና የሔዋን ልጅ ያልሆነው ማን ነው?",
+          "options_am": [
+            "ሄኖክ",
+            "ቃየል",
+            "አቤል",
+            "ሴት"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-2",
@@ -43,7 +52,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ኖኅ ምድርን ለማየት ከመርከቡ የላካቸው ሁለት ወፎች ማን ማን ናቸው?",
+          "options_am": [
+            "ቁራና ጭልፊት",
+            "ጭልፊትና ጄይ ወፍ",
+            "ቁራና ርግብ",
+            "ርግብና ጭልፊት"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-3",
@@ -60,7 +78,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ከያዕቆብ ሚስቶችና ባሪያዎች ብዙ ልጆችን የወለደችው ማን ናት?",
+          "options_am": [
+            "ዘለፋ",
+            "ልያ",
+            "ራሔል",
+            "ባላ"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-4",
@@ -77,7 +104,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ሙሴ በተራራ ላይ ሳለ እስራኤላውያን ያመለኩት የእንስሳ ምስል ምን ነበር?",
+          "options_am": [
+            "በሬ",
+            "ጥጃ",
+            "ዳክዬ",
+            "አውራ በግ"
+          ],
+          "difficulty": "intermediate",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-6",
@@ -94,7 +130,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ወደ ማርያም የተላከው መልአክ ማን ነው?",
+          "options_am": [
+            "ኡራኤል",
+            "ሩፋኤል",
+            "ገብርኤል",
+            "ሚካኤል"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-8",
@@ -111,7 +156,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "በዮሐንስ ራእይ ከአራቱ ፈረሰኞች መካከል መጀመሪያ የታየው የትኛው ነው?",
+          "options_am": [
+            "ጥቁር ፈረስ",
+            "ቀይ ፈረስ",
+            "ነጭ ፈረስ",
+            "ገረጣ ፈረስ"
+          ],
+          "difficulty": "intermediate",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-11",
@@ -128,7 +182,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ሰሎሞን ሚስቶችና ቁባቶች በድምሩ ስንት ነበሩት?",
+          "options_am": [
+            "2000",
+            "500",
+            "1000",
+            "100"
+          ],
+          "difficulty": "intermediate",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-16",
@@ -143,7 +206,14 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ንጉሥ ዳዊት በቤተሰቡ ውስጥ የበኩር ልጅ ነበር።",
+          "options_am": [
+            "እውነት",
+            "ሐሰት"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-17",
@@ -158,7 +228,14 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "በኢየሩሳሌም ቤተ መቅደስ እንዲሠራ እግዚአብሔር ሙሴን አዘዘው።",
+          "options_am": [
+            "እውነት",
+            "ሐሰት"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-18",
@@ -175,7 +252,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "የኢየሱስ ክርስቶስን ሥጋ ከመስቀል አውርዶ ለመቅበር ፈቃድ የተቀበለው ማን ነው?",
+          "options_am": [
+            "የአርማትያስ ዮሴፍ",
+            "የአንጾኪያ ዮሴፍ",
+            "ማርያም መግደላዊት",
+            "ሐዋርያው ጴጥሮስ"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-20",
@@ -190,7 +276,14 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ከኖኅ ጋር ወደ መርከቡ የገቡት ሰባት ሰዎች ነበሩ።",
+          "options_am": [
+            "እውነት",
+            "ሐሰት"
+          ],
+          "difficulty": "intermediate",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-21",
@@ -207,7 +300,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "በሐዲስ ኪዳን መሠረት የሉቃስ ሙያ ምን ነበር?",
+          "options_am": [
+            "ቀራጭ",
+            "አናጺ",
+            "ሐኪም",
+            "ጀልባ ሠሪ"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-22",
@@ -224,7 +326,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "በመጽሐፍ ቅዱስ የመጀመሪያውን የሰው ግድያ የፈጸመው ማን ነው?",
+          "options_am": [
+            "ቃየል",
+            "ሰሎሞን",
+            "አዳም",
+            "አቤል"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-24",
@@ -241,7 +352,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ማርያም ኢየሱስን እንደምትፀንስ ለማብሠር የተላከው መልአክ ማን ነው?",
+          "options_am": [
+            "አብርሃም",
+            "ገብርኤል",
+            "ሚካኤል",
+            "ጴጥሮስ"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-25",
@@ -258,7 +378,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "በምድራዊ ሕይወቱ ኢየሱስን የተንከባከበው እንደ አባት ማን ነው?",
+          "options_am": [
+            "ሰሎሞን",
+            "ዮሴፍ",
+            "ማንም",
+            "ዳዊት"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-27",
@@ -275,7 +404,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "በማቴዎስና በሉቃስ ወንጌል መሠረት ኢየሱስ በየትኛው ከተማ ተወለደ?",
+          "options_am": [
+            "ኢየሩሳሌም",
+            "ቤተልሔም",
+            "ባቢሎን",
+            "ናዝሬት"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-49",
@@ -290,7 +428,14 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "እግዚአብሔር የፈጠረው የመጀመሪያው ሰው አዳም ነበር።",
+          "options_am": [
+            "እውነት",
+            "ሐሰት"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-50",
@@ -305,7 +450,14 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "አሥርቱ ትእዛዛት በሐዲስ ኪዳን በኦሪት ዘፀአት ይገኛሉ።",
+          "options_am": [
+            "እውነት",
+            "ሐሰት"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-51",
@@ -320,7 +472,14 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "የእግዚአብሔር ሕግ ለሙሴ የተሰጠው በራሽሞር ተራራ ላይ ነው።",
+          "options_am": [
+            "እውነት",
+            "ሐሰት"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-52",
@@ -335,7 +494,14 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ሙሴ እግዚአብሔርን በተራራ ላይ ተነጋግሮ በአርባ ቀናት አሥርቱን ትእዛዛት ተቀበለ።",
+          "options_am": [
+            "ሐሰት",
+            "እውነት"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-53",
@@ -350,7 +516,14 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ሙሴ በድንጋይ ላይ ተንሸራቶ የትእዛዛቱን ጽላቶች ሰበረ።",
+          "options_am": [
+            "እውነት",
+            "ሐሰት"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-55",
@@ -365,7 +538,14 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "«እኔ የወንድሜ ጠባቂ ነኝን?» ብሎ እግዚአብሔርን የጠየቀው ቃየል ነው።",
+          "options_am": [
+            "እውነት",
+            "ሐሰት"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-57",
@@ -380,7 +560,14 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ይሁዳ አስቆሮቱ ኢየሱስን ለማስያዝ ሠላሳ የወርቅ ሳንቲሞች ተቀበለ።",
+          "options_am": [
+            "እውነት",
+            "ሐሰት"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-58",
@@ -395,7 +582,14 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ዮሴፍ በወንድሞቹ ለባርነት ተሸጠ።",
+          "options_am": [
+            "ሐሰት",
+            "እውነት"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-78",
@@ -412,7 +606,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ፀሐይ፣ ጨረቃና ከዋክብት በስንተኛው ቀን ተፈጠሩ?",
+          "options_am": [
+            "ሁለተኛ",
+            "ሦስተኛ",
+            "አምስተኛ",
+            "አራተኛ"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-84",
@@ -429,7 +632,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "የሩት አማት ማን ናት?",
+          "options_am": [
+            "ማራ",
+            "ኑኃሚን",
+            "ኦርፋ",
+            "ቦዔዝ"
+          ],
+          "difficulty": "intermediate",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-85",
@@ -444,7 +656,14 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ሩት የዳዊት ቅድመ አያት ናት።",
+          "options_am": [
+            "ሐሰት",
+            "እውነት"
+          ],
+          "difficulty": "intermediate",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-86",
@@ -461,7 +680,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ወደ ሮሜ ሰዎች የተጻፈውን መልእክት የጻፈው ማን ነው?",
+          "options_am": [
+            "ጴጥሮስ",
+            "ጳውሎስ",
+            "ማርቆስ",
+            "ሉቃስ"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-89",
@@ -476,7 +704,14 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ሕፃኑን ሙሴን በዓባይ ወንዝ ያገኘችው የፈርዖን ሚስት ናትን?",
+          "options_am": [
+            "አይደለችም",
+            "አዎን"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-90",
@@ -493,7 +728,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ሙሴ የሚለው ስም በኦሪት ዘፀአት ምን ትርጉም ተሰጥቶታል?",
+          "options_am": [
+            "የተገኘ",
+            "የወንዝ ልጅ",
+            "በዕብራዊ የተፀነሰ",
+            "የወጣ"
+          ],
+          "difficulty": "intermediate",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-91",
@@ -510,7 +754,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "የሙሴ ወንድም ማን ነው?",
+          "options_am": [
+            "ክላይቭ",
+            "አሮን",
+            "ጴጥሮስ",
+            "ዮሐንስ"
+          ],
+          "difficulty": "beginner",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-92",
@@ -527,7 +780,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "በግብፅ ላይ የደረሰው ዘጠነኛው መቅሠፍት ምን ነበር?",
+          "options_am": [
+            "የበኩር ልጆች ሞት",
+            "ቅማል",
+            "ጨለማ",
+            "እንቁራሪቶች"
+          ],
+          "difficulty": "intermediate",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-94",
@@ -544,7 +806,16 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "እስራኤላውያን የሠሩት የማደሪያው ድንኳን ምን ነበር?",
+          "options_am": [
+            "መሠዊያ ያለበት ተሽከርካሪ",
+            "ተንቀሳቃሽ መሠዊያ",
+            "ተንቀሳቃሽ የአምልኮ ስፍራ",
+            "ተንቀሳቃሽ የመስኖ መሣሪያ"
+          ],
+          "difficulty": "intermediate",
+          "translationStatus": "draft-editorial-review"
         },
         {
           "id": "otqa-98",
@@ -559,7 +830,14 @@
           "sourceAuthor": "OpenTriviaQA contributors",
           "sourceUrl": "https://github.com/uberspot/OpenTriviaQA/blob/master/categories/religion-faith",
           "license": "CC BY-SA 4.0",
-          "reviewStatus": "scripture-reference-screened"
+          "reviewStatus": "scripture-reference-screened",
+          "q_am": "ሰሎሞን ሦስት መቶ ሚስቶችና ሰባት መቶ ቁባቶች ነበሩት።",
+          "options_am": [
+            "ሐሰት",
+            "እውነት"
+          ],
+          "difficulty": "intermediate",
+          "translationStatus": "draft-editorial-review"
         }
       ]
     }
