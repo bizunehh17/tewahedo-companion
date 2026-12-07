@@ -113,7 +113,7 @@
       border-radius:8px; font-weight:600; font-size:0.85rem; cursor:pointer; }
     footer { text-align:center; padding:1.5rem 1rem; color:var(--muted); font-size:0.75rem; }
     footer a { color:var(--accent); text-decoration:none; }
-  </style>
+   .library-tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem} #libraryView button,#libraryView input,#libraryView select,#libraryView textarea{background:var(--surface2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:.6rem;margin:.25rem} #libraryView textarea,#libraryView input{width:95%} #libraryView img{max-width:100%} .library-paragraph{line-height:1.8;margin:1rem 0} .study-highlight{background:#e6c86c;color:#171717;border-radius:4px} </style>
 </head>
 <body>
   <header>
@@ -197,16 +197,16 @@
         <div id="quizPlay" style="display:none;"></div>
       </div>
     </section>
-  </main>
+  <section id="panel-library" class="panel"><div id="libraryView" class="card"></div></section></main>
   <nav class="bottom-nav" id="bottomNav" style="flex-wrap:wrap;">
     <button class="active" data-panel="today"><span class="icon">📅</span><span data-i18n="navToday">Today</span></button>
     <button data-panel="wudase"><span class="icon">🙏</span><span data-i18n="navWudase">Wudase</span></button>
     <button data-panel="bible"><span class="icon">📖</span><span data-i18n="navBible">Bible</span></button>
     <button data-panel="kidase"><span class="icon">⛪</span><span data-i18n="navKidase">Kidase</span></button>
     <button data-panel="quiz"><span class="icon">❓</span><span>Quiz</span></button>
-    <button data-panel="feasts"><span class="icon">✝️</span><span data-i18n="navFeasts">Feasts</span></button>
+    <button data-panel="library"><span class="icon">📚</span><span id="libraryNavLabel">Library</span></button><button data-panel="feasts"><span class="icon">✝️</span><span data-i18n="navFeasts">Feasts</span></button>
   </nav>
   <footer>Data from <a href="https://github.com/EOTCOpenSource" target="_blank" rel="noopener">EOTCOpenSource</a> · For the glory of God</footer>
-  <script src="app.js"></script>
+  <script src="app.js"></script><script src="library.js"></script>
 </body>
 </html>
