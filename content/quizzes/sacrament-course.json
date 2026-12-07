@@ -4,6 +4,141 @@
   "reviewStatus": "Draft questions adapted from course notes; ecclesiastical and publication-rights review pending",
   "quizzes": [
     {
+      "id": "course-sacraments-week-1",
+      "title_en": "Week 1: Introduction to Sacraments",
+      "title_am": "ሰባቱ ምሥጢራት",
+      "questions": [
+        {
+          "id": "course-sacraments-week-1-extra-1",
+          "q_en": "How does the introductory lesson define the seven sacraments?",
+          "options_en": [
+            "Receiving invisible grace through a visible sign",
+            "Receiving only physical benefits",
+            "Learning history without worship",
+            "Performing only symbolic gestures"
+          ],
+          "answer": 0,
+          "reference": "Week 1 Intro, p. 2",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-1-extra-2",
+          "q_en": "What does the handshake illustrate in the introductory lesson?",
+          "options_en": [
+            "A requirement for ordination",
+            "An invisible reality expressed by a visible sign",
+            "A form of baptism",
+            "A replacement for prayer"
+          ],
+          "answer": 1,
+          "reference": "Week 1 Intro, p. 2",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-1-extra-3",
+          "q_en": "Which four sacraments does the introduction describe as offered to everyone?",
+          "options_en": [
+            "Holy Order, Matrimony, Unction and Baptism",
+            "Matrimony, Eucharist, Holy Order and Confirmation",
+            "Baptism, Confirmation, Eucharist and Penance",
+            "Unction, Matrimony, Holy Order and Penance"
+          ],
+          "answer": 2,
+          "reference": "Week 1 Intro, p. 3",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-1-extra-4",
+          "q_en": "Which three sacraments are described as repeatable?",
+          "options_en": [
+            "Baptism, Confirmation and Holy Order",
+            "Matrimony, Baptism and Confirmation",
+            "Holy Order, Baptism and Matrimony",
+            "Eucharist, Penance and Unction"
+          ],
+          "answer": 3,
+          "reference": "Week 1 Intro, p. 3",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-1-extra-5",
+          "q_en": "Who performs the sacrament according to the introduction?",
+          "options_en": [
+            "God",
+            "The congregation alone",
+            "The reader alone",
+            "The deacon alone"
+          ],
+          "answer": 0,
+          "reference": "Week 1 Intro, pp. 3–4; 1 Corinthians 15:10",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-1-extra-6",
+          "q_en": "Who can administer all seven sacraments according to the introduction?",
+          "options_en": [
+            "Readers",
+            "Bishops",
+            "Deacons",
+            "Lay teachers"
+          ],
+          "answer": 1,
+          "reference": "Week 1 Intro, p. 3",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-1-extra-7",
+          "q_en": "What does the number seven signify in the introductory lesson?",
+          "options_en": [
+            "Division",
+            "Uncertainty",
+            "Completeness",
+            "An earthly kingdom"
+          ],
+          "answer": 2,
+          "reference": "Week 1 Intro, p. 2; Proverbs 9:1",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-1-extra-8",
+          "q_en": "Which passage is used to illustrate Christ and the Church as a great mystery?",
+          "options_en": [
+            "Acts 8:36–39",
+            "Genesis 4:17–19",
+            "James 5:14–15",
+            "Ephesians 5:31–32"
+          ],
+          "answer": 3,
+          "reference": "Week 1 Intro, p. 2",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        }
+      ]
+    },
+    {
       "id": "course-sacraments-week-2",
       "title_en": "Week 2: Baptism",
       "title_am": "ጥምቀት",
@@ -133,6 +268,68 @@
           "reference": "Week 2, Baptism and Salvation",
           "type": "course-study",
           "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-2-extra-9",
+          "q_en": "What invisible sign of baptism is described using Galatians 3:26–27?",
+          "options_en": [
+            "Adoption as children of God",
+            "Receiving ordination",
+            "Receiving marriage crowns",
+            "Becoming a bishop"
+          ],
+          "answer": 0,
+          "reference": "Week 2 Baptism, pp. 6–7",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-2-extra-10",
+          "q_en": "According to the lesson, baptism can be repeated whenever a believer sins.",
+          "options_en": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "reference": "Week 2 Baptism, p. 6",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-2-extra-11",
+          "q_en": "What physical element is identified as a visible sign of baptism?",
+          "options_en": [
+            "Incense",
+            "Marriage rings",
+            "Holy water",
+            "Bread and wine"
+          ],
+          "answer": 2,
+          "reference": "Week 2 Baptism, p. 5",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-2-extra-12",
+          "q_en": "Which event is cited to support immersion in water?",
+          "options_en": [
+            "The wedding at Cana",
+            "The healing of Lazarus",
+            "The call of Abraham",
+            "Philip and the Ethiopian eunuch going into the water"
+          ],
+          "answer": 3,
+          "reference": "Acts 8:36–39; Week 2 Baptism, pp. 5–6",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
           "reviewStatus": "source-adapted-review-pending",
           "difficulty": "intermediate"
         }
@@ -387,6 +584,116 @@
           "reference": "Week 4, Confirmation in Early Church History",
           "type": "course-study",
           "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-4-extra-7",
+          "q_en": "Who prepared and distributed Holy Myron according to the course's account?",
+          "options_en": [
+            "Readers",
+            "Lay teachers",
+            "Bishops",
+            "Deacons alone"
+          ],
+          "answer": 2,
+          "reference": "Week 4 Confirmation, p. 4",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-4-extra-8",
+          "q_en": "What kind of oil does the lesson associate with the preparation of Myron?",
+          "options_en": [
+            "Coconut oil",
+            "Sesame oil",
+            "Mineral oil",
+            "Pure olive oil"
+          ],
+          "answer": 3,
+          "reference": "Week 4 Confirmation, p. 3",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-4-extra-9",
+          "q_en": "Which evangelist brought the holy oil to Egypt according to the lesson's tradition?",
+          "options_en": [
+            "St. Mark",
+            "St. Matthew",
+            "St. Luke",
+            "St. John"
+          ],
+          "answer": 0,
+          "reference": "Week 4 Confirmation, p. 4",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-4-extra-10",
+          "q_en": "How many places are anointed with Myron in the described rite?",
+          "options_en": [
+            "7",
+            "36",
+            "12",
+            "40"
+          ],
+          "answer": 1,
+          "reference": "Week 4 Confirmation, pp. 5–6",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-4-extra-11",
+          "q_en": "What shape does the priest make when anointing the believer?",
+          "options_en": [
+            "A triangle",
+            "A circle",
+            "A cross",
+            "A square"
+          ],
+          "answer": 2,
+          "reference": "Week 4 Confirmation, p. 5",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-4-extra-12",
+          "q_en": "Which passage is cited for the gifts of the Holy Spirit?",
+          "options_en": [
+            "Genesis 4:9",
+            "Matthew 19:8",
+            "John 2:1–11",
+            "Isaiah 11:2"
+          ],
+          "answer": 3,
+          "reference": "Week 4 Confirmation, p. 6",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-4-extra-13",
+          "q_en": "The course distinguishes the gifts of the Spirit from the fruits of the Spirit.",
+          "options_en": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "reference": "Week 4 Confirmation, p. 6; Galatians 5:22–23",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
           "reviewStatus": "source-adapted-review-pending",
           "difficulty": "intermediate"
         }
@@ -913,6 +1220,70 @@
           "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
           "reviewStatus": "source-adapted-review-pending",
           "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-8-extra-9",
+          "q_en": "What question did God ask Cain that is used as an example of an invitation to confess?",
+          "options_en": [
+            "Where is Abel your brother?",
+            "Where is the altar?",
+            "Where is the Jordan?",
+            "Where is the temple?"
+          ],
+          "answer": 0,
+          "reference": "Genesis 4:9; Week 8 Penance, p. 2",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-8-extra-10",
+          "q_en": "Which Old Testament person is used as an example of blaming another after sin?",
+          "options_en": [
+            "Melchizedek",
+            "Adam",
+            "Joshua",
+            "Samuel"
+          ],
+          "answer": 1,
+          "reference": "Week 8 Penance, p. 4",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-8-extra-11",
+          "q_en": "Which act is listed as an example of kenona?",
+          "options_en": [
+            "Ordination",
+            "Baptism",
+            "Fasting",
+            "Marriage"
+          ],
+          "answer": 2,
+          "reference": "Week 8 Penance, p. 2",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-8-extra-12",
+          "q_en": "What does the lesson identify as the invisible sign of Penance?",
+          "options_en": [
+            "Anointing with Myron",
+            "The exchange of rings",
+            "Consecration of bread",
+            "Repentance and God's forgiveness"
+          ],
+          "answer": 3,
+          "reference": "Week 8 Penance, p. 4",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
         }
       ]
     },
@@ -1046,6 +1417,66 @@
           "reference": "Week 9",
           "type": "course-study",
           "sourceAuthor": "Where is that in the bible? — supplied lesson notes (author not identified)",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-9-extra-9",
+          "q_en": "Can the sacrament of Unction be administered at any time according to the lesson?",
+          "options_en": [
+            "Yes",
+            "No"
+          ],
+          "answer": 0,
+          "reference": "Week 9 Unction, p. 1",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-9-extra-10",
+          "q_en": "How many lamps does the lesson describe in the historical practice associated with Unction?",
+          "options_en": [
+            "Three",
+            "Seven",
+            "Twelve",
+            "Four"
+          ],
+          "answer": 1,
+          "reference": "Week 9 Unction, p. 2",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-9-extra-11",
+          "q_en": "Which Gospel passage describes the disciples anointing many sick people with oil?",
+          "options_en": [
+            "John 2:1–11",
+            "Matthew 19:8–9",
+            "Mark 6:7–13",
+            "Luke 15:17–19"
+          ],
+          "answer": 2,
+          "reference": "Week 9 Unction, p. 2",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
+          "reviewStatus": "source-adapted-review-pending",
+          "difficulty": "intermediate"
+        },
+        {
+          "id": "course-sacraments-week-9-extra-12",
+          "q_en": "The oil used for Unction is distinguished from Holy Myron in the lesson.",
+          "options_en": [
+            "False",
+            "True"
+          ],
+          "answer": 1,
+          "reference": "Week 9 Unction, p. 1",
+          "sourceAuthor": "Where is that in the bible? — supplied course notes",
+          "type": "course-study",
           "reviewStatus": "source-adapted-review-pending",
           "difficulty": "intermediate"
         }
