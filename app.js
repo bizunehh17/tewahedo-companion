@@ -23,7 +23,7 @@ const I18N = {
     noEntry:'ለዚህ ቀን የግጻዌ መረጃ አልተገኘም።'
   }
 };
-let uiLang = localStorage.getItem('uiLang') || 'en';
+let uiLang = 'en'; try { uiLang = localStorage.getItem('uiLang') || 'en'; } catch (_) {}
 function t(k){ return (I18N[uiLang]&&I18N[uiLang][k])||I18N.en[k]||k; }
 function applyI18n(){
   document.querySelectorAll('[data-i18n]').forEach(el=>{ el.textContent = t(el.dataset.i18n); });
@@ -31,7 +31,7 @@ function applyI18n(){
 }
 document.getElementById('langToggle').onclick = ()=>{
   uiLang = uiLang==='en'?'am':'en';
-  localStorage.setItem('uiLang', uiLang);
+  try { localStorage.setItem('uiLang', uiLang); } catch (_) {}
   applyI18n(); updateToday();
   if(document.getElementById('panel-feasts').classList.contains('active')) calcFeasts();
 };
@@ -275,7 +275,9 @@ function calcFeasts() {
 }
 
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js').catch(()=>{});
+  let refreshing=false; const hadController=!!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange',()=>{if(hadController&&!refreshing){refreshing=true;location.reload();}});
+  navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});
 }
 window.addEventListener('beforeinstallprompt', e => {
   e.preventDefault(); deferredPrompt = e;
@@ -343,7 +345,6 @@ function renderBibleBooks(filter) {
   bibleState.view = 'books';
 
   if (!bibleBooks.length) {
-    return;
     return;
   }
 
@@ -506,10 +507,10 @@ async function loadKidase() {
   if (kidaseData) return kidaseData;
   try {
     const res = await fetch('./content/kidase/kidase-data.json');
-    kidaseData = await res.json();
-  } catch (e) {
-    kidaseData = { anaphoras: [] };
-  }
+    if (!res.ok) throw Error('HTTP '+res.status);
+    const data=await res.json(); if(!Array.isArray(data.anaphoras)||!data.anaphoras.length) throw Error('Missing anaphoras');
+    kidaseData=data;
+  } catch(e) { console.error(e); throw e; }
   return kidaseData;
 }
 
@@ -517,6 +518,7 @@ function renderKidase() {
   const listEl = document.getElementById('kidaseList');
   const todayEl = document.getElementById('todayKidase');
   if (!listEl) return;
+  listEl.textContent=t('loading');
   loadKidase().then(data => {
     const anas = data.anaphoras || [];
     // Today's appointed from gitsawe if available
@@ -535,7 +537,7 @@ function renderKidase() {
     }
     if (todayEl) todayEl.innerHTML = todayText;
 
-    listEl.innerHTML = anas.map((a, i) => `
+    listEl.innerHTML = '<p style="color:var(--muted)">'+anas.length+' Anaphoras · ቅዳሴያት</p>'+anas.map((a, i) => `
       <div class="service-card" style="margin-bottom:0.65rem;">
         <div class="service-header" onclick="this.parentElement.classList.toggle('open')">
           <h3 class="geez" style="font-size:0.95rem;">${esc(a.name_geez)} <span style="color:var(--muted);font-weight:400;font-size:0.8rem;">· ${esc(a.name_en)}</span></h3>
@@ -548,7 +550,7 @@ function renderKidase() {
         </div>
       </div>
     `).join('');
-  });
+  }).catch(e=>showLoadError(listEl,e,renderKidase));
 }
 
 /* ========== BIBLE QUIZ ========== */
@@ -559,10 +561,10 @@ async function loadQuizData() {
   if (quizData) return quizData;
   try {
     const res = await fetch('./content/quizzes/quiz-data.json');
-    quizData = await res.json();
-  } catch (e) {
-    quizData = { quizzes: [] };
-  }
+    if (!res.ok) throw Error('HTTP '+res.status);
+    const data=await res.json(); if(!Array.isArray(data.quizzes)||!data.quizzes.length) throw Error('Missing quizzes');
+    quizData=data;
+  } catch(e) { console.error(e); throw e; }
   return quizData;
 }
 
@@ -572,9 +574,10 @@ function renderQuizMenu() {
   if (!menu) return;
   play.style.display = 'none';
   menu.style.display = 'block';
+  menu.textContent=t('loading');
   loadQuizData().then(data => {
     const quizzes = data.quizzes || [];
-    menu.innerHTML = '<p style="color:var(--muted);margin-bottom:0.85rem;font-size:0.9rem;">Choose a topic · ርዕስ ምረጥ</p>' +
+    menu.innerHTML = '<p style="color:var(--muted);margin-bottom:0.85rem;font-size:0.9rem;">Choose a topic · ርዕስ ምረጥ</p><p style="color:var(--muted)">'+quizzes.length+' topics · '+quizzes.reduce((n,q)=>n+q.questions.length,0)+' questions</p>' +
       quizzes.map(q => {
         const n = (q.questions || []).length;
         return `<button class="quiz-topic-btn" data-id="${esc(q.id)}" style="display:block;width:100%;text-align:left;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:0.85rem 1rem;border-radius:10px;margin-bottom:0.5rem;cursor:pointer;">
@@ -586,7 +589,7 @@ function renderQuizMenu() {
     menu.querySelectorAll('.quiz-topic-btn').forEach(btn => {
       btn.onclick = () => startQuiz(btn.dataset.id);
     });
-  });
+  }).catch(e=>showLoadError(menu,e,renderQuizMenu));
 }
 
 function startQuiz(id) {
@@ -597,7 +600,7 @@ function startQuiz(id) {
     document.getElementById('quizMenu').style.display = 'none';
     document.getElementById('quizPlay').style.display = 'block';
     showQuizQuestion();
-  });
+  }).catch(()=>renderQuizMenu());
 }
 
 function showQuizQuestion() {
@@ -682,3 +685,5 @@ function selectQuizAnswer(chosen) {
   fb.appendChild(nextBtn);
 }
 
+
+function showLoadError(el,error,retry){el.replaceChildren();const p=document.createElement('p');p.textContent='Unable to load content · መረጃውን መጫን አልተቻለም። ('+error.message+')';const b=document.createElement('button');b.textContent='Retry · እንደገና ሞክር';b.onclick=retry;el.append(p,b);}

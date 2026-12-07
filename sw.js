@@ -1,10 +1,10 @@
-const CACHE_NAME = 'tewahedo-v10';
+const CACHE_NAME = 'tewahedo-v11';
 const ASSETS = [
   "./",
   "./index.html",
   "./content/textbooks/catalog.json",
-  "./app.js",
-  "./library.js",
+  "./app.js?v=11",
+  "./library.js?v=11",
   "./manifest.json",
   "./content/gitsawe/daily-gitsawe.json",
   "./content/kidase/kidase-data.json",
@@ -111,12 +111,14 @@ self.addEventListener('fetch', event => {
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);
     const cached = await cache.match(req);
-    if (cached) return cached;
+    if (cached && !local) return cached;
     try {
       const response = await fetch(req);
-      if (response.ok) await cache.put(req, response.clone());
+      if (response.ok && response.status===200) await cache.put(req, response.clone());
+      if (!response.ok && cached) return cached;
       return response;
     } catch (_) {
+      if (cached) return cached;
       if (local && req.mode === 'navigate') return (await cache.match('./index.html')) || Response.error();
       return new Response('Resource unavailable offline', {status:503});
     }
