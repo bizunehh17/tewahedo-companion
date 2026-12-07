@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "books": [
+    {
+      "id": "mahlet-tsige",
+      "title": "ማኅሌተ ጽጌ",
+      "english": "Mahlete Tsige",
+      "category": "feasts",
+      "author": "Original Ethiopian Orthodox source edition",
+      "source": "https://www.ethiopianorthodox.org/amharic/holybooks/mahlete%20Tsige.pdf",
+      "rights": "Redistribution not independently verified"
+    },
+    {
+      "id": "mawaset-w931",
+      "title": "መዋሥዕት",
+      "english": "Mawaseet",
+      "category": "books",
+      "author": "Historical anonymous manuscript · Walters Art Museum W.931",
+      "source": "https://web.thedigitalwalters.org/Data/WaltersManuscripts/html/W931/",
+      "rights": "CC0 manuscript images; acquisition pending"
+    },
+    {
+      "id": "deggwa-or584",
+      "title": "ድጓ",
+      "english": "Deggwa",
+      "category": "books",
+      "author": "British Library Or 584",
+      "source": "https://searcharchives.bl.uk/catalog/032-003346656",
+      "rights": "Check reproduction terms"
+    },
+    {
+      "id": "tsome-deggwa",
+      "title": "ጾመ ድጓ",
+      "english": "Tsome Deggwa",
+      "category": "books",
+      "author": "HMML manuscript collection",
+      "source": "https://www.vhmml.org/readingRoom/view/203042",
+      "rights": "Check reproduction terms"
+    },
+    {
+      "id": "deggwa-emda",
+      "title": "ድጓ",
+      "english": "Deggwa — EMDA 00119",
+      "category": "books",
+      "author": "HMML manuscript collection",
+      "source": "https://www.vhmml.org/readingRoom/view/500115",
+      "rights": "Check reproduction terms"
+    },
+    {
+      "id": "zemmari-mawaseet",
+      "title": "ዝማሬና መዋሥዕት",
+      "english": "Zemmari and Mawaseet",
+      "category": "books",
+      "author": "British Library manuscript collection",
+      "source": "https://searcharchives.bl.uk/catalog/040-002901902",
+      "rights": "Check reproduction terms"
+    },
+    {
+      "id": "mahlet-yared",
+      "title": "ማኅሌተ ያሬድ",
+      "english": "Mahlete Yared — traditional chant lessons",
+      "category": "education",
+      "author": "Ethiopian Orthodox Zema School",
+      "source": "https://www.ethiopianorthodox.org/churchmusic/zema%20timehert%20bet/mahlet%20yared/11%20aququam%20zewerha%20beal/zewerha%20beal.html",
+      "rights": "Check redistribution terms"
+    },
+    {
+      "id": "mahlet-esubalew",
+      "title": "ማኅሌት",
+      "english": "Mahlet digital text",
+      "category": "feasts",
+      "author": "Esubalew Chekol digital books",
+      "source": "https://esubalew.et/metsehaf/mahlet/",
+      "rights": "Check redistribution terms"
+    },
+    {
+      "id": "lidet-mahlet",
+      "title": "የልደት ማኅሌት",
+      "english": "Nativity Mahlet",
+      "category": "feasts",
+      "author": "Esubalew Chekol digital books",
+      "source": "https://esubalew.et/metsehaf/yelidet-mahlet/",
+      "rights": "Check redistribution terms"
+    },
+    {
+      "id": "chant-transmission",
+      "title": "የኢትዮጵያ ቤተ ክርስቲያን ዜማ ጥናት",
+      "english": "Oral and Written Transmission in Ethiopian Christian Chant",
+      "category": "study",
+      "author": "Harvard research repository",
+      "source": "https://dash.harvard.edu/entities/publication/73120378-871c-6bd4-e053-0100007fdf3b",
+      "rights": "Check individual publication terms"
+    }
+  ]
+}
