@@ -6,7 +6,30 @@ async function validPdf(blob){return blob&&blob.size>=5&&(await blob.slice(0,102
 const activeUrls=new WeakMap();
 function release(root){const old=activeUrls.get(root);if(old){URL.revokeObjectURL(old);activeUrls.delete(root);}}
 async function pdf(b,p,back){release(p);p.replaceChildren();button('← Books',()=>{release(p);back();},p);n('h2',b.title,p);n('p',b.author||'',p);const status=n('p','Loading local PDF…',p);const target=n('div',null,p);const alive=()=>p.contains(status);const local=localUrl(b);const key=b.id||b.url||b.title;
-function show(blob,description){if(!alive())return;release(p);target.replaceChildren();const u=URL.createObjectURL(blob);activeUrls.set(p,u);const f=n('iframe',null,target);f.className='heritage-pdf';f.title=b.title;f.src=u;f.style.width='100%';f.style.minHeight='75vh';status.textContent=description;const help=n('p','This reader uses your browser’s PDF support. Some mobile browsers may not display every page inline.',target);const a=n('a','Save PDF to this device',target);a.href=u;a.download=(b.title||'book')+'.pdf';}
+async function show(blob,description){
+if(!alive())return;release(p);target.replaceChildren();status.textContent='Loading PDF.js…';
+const u=URL.createObjectURL(blob);activeUrls.set(p,u);
+try{
+let lib,base=new URL('pdfjs/',scope).href;
+try{lib=await import(base+'build/pdf.mjs');}catch{base='https://cdn.jsdelivr.net/npm/pdfjs-dist@6.5.438/';lib=await import(base+'legacy/build/pdf.mjs');}
+if(!alive())return;
+lib.GlobalWorkerOptions.workerSrc=base+(base.startsWith(scope.origin)?'build/pdf.worker.mjs':'legacy/build/pdf.worker.mjs');
+const task=lib.getDocument({data:new Uint8Array(await blob.arrayBuffer()),cMapUrl:base+'cmaps/',cMapPacked:true,standardFontDataUrl:base+'standard_fonts/',wasmUrl:base+'wasm/',isEvalSupported:false});
+const doc=await task.promise;if(!alive()){await task.destroy();return;}
+const bar=n('div',null,target);bar.style.cssText='display:flex;flex-wrap:wrap;gap:.5rem;align-items:center';
+const pageInput=n('input',null,bar);pageInput.type='number';pageInput.min=1;pageInput.max=doc.numPages;pageInput.setAttribute('aria-label','Page number');pageInput.style.width='5em';
+const count=n('span',' / '+doc.numPages,bar);let page=1,zoom=1,revision=0,renderTask;
+const progressKey='tewahedo.pdf.page.'+key;try{page=Math.max(1,Math.min(doc.numPages,Number(localStorage.getItem(progressKey))||1));}catch{}
+const viewport=n('div',null,target);viewport.style.cssText='overflow:auto;max-width:100%;background:#ddd;padding:4px;text-align:center';
+async function render(){const token=++revision;if(renderTask){renderTask.cancel();try{await renderTask.promise;}catch{}}if(token!==revision||!alive())return;try{pageInput.value=page;const pg=await doc.getPage(page);if(token!==revision||!alive())return;const normal=pg.getViewport({scale:1});const fit=Math.max(.2,Math.min(2,(viewport.clientWidth-12||320)/normal.width))*zoom;const v=pg.getViewport({scale:fit});const canvas=document.createElement('canvas');const ratio=Math.min(window.devicePixelRatio||1,2,Math.sqrt(12000000/(v.width*v.height)));canvas.width=Math.ceil(v.width*ratio);canvas.height=Math.ceil(v.height*ratio);canvas.style.width=v.width+'px';canvas.style.height=v.height+'px';viewport.replaceChildren(canvas);renderTask=pg.render({canvasContext:canvas.getContext('2d'),canvas,viewport:v,transform:[ratio,0,0,ratio,0,0]});await renderTask.promise;if(token===revision&&alive()){status.textContent=description+' · PDF.js · Page '+page+' of '+doc.numPages;try{localStorage.setItem(progressKey,String(page));}catch{}}}catch(e){if(token===revision&&alive()&&e.name!=='RenderingCancelledException')status.textContent='Page rendering failed: '+e.message;}}
+function go(v){page=Math.max(1,Math.min(doc.numPages,Math.trunc(Number(v)||1)));render();}
+button('Previous',()=>go(page-1),bar);button('Next',()=>go(page+1),bar);pageInput.onchange=()=>go(pageInput.value);
+button('Zoom −',()=>{zoom=Math.max(.5,zoom/1.25);render();},bar);button('Zoom +',()=>{zoom=Math.min(3,zoom*1.25);render();},bar);button('Fit',()=>{zoom=1;render();},bar);
+button('Save offline',async()=>{try{await privatePdf(key,blob);if(alive())status.textContent='Saved on this device for offline reading (reader assets must also be available).';}catch(e){if(alive())status.textContent='Unable to save offline: '+e.message;}},bar);
+const observer=new MutationObserver(()=>{if(!alive()||!target.contains(bar)){observer.disconnect();revision++;if(renderTask)renderTask.cancel();task.destroy();}});observer.observe(p,{childList:true,subtree:true});
+await render();
+}catch(e){if(!alive())return;target.replaceChildren();status.textContent='PDF.js unavailable: '+e.message+' · using browser PDF viewer';const f=n('iframe',null,target);f.className='heritage-pdf';f.title=b.title;f.src=u;f.style.width='100%';f.style.minHeight='75vh';}
+if(alive()){const a=n('a','Save original PDF to this device',target);a.href=u;a.download=(b.title||'book')+'.pdf';}}
 function importControl(){if(!alive())return;status.textContent='Local PDF not installed · የመጽሐፉ ፋይል ገና አልተጫነም።';n('p','No external PDF will open. A lawful personal copy can be imported for private reading on this device; it is not published or uploaded.',target);const label=n('label','Choose a PDF · ',target);const file=n('input',null,label);file.type='file';file.accept='application/pdf,.pdf';file.onchange=async()=>{const chosen=file.files[0];if(!chosen)return;try{if(!await validPdf(chosen))throw Error('Invalid PDF');const blob=new Blob([chosen],{type:'application/pdf'});await privatePdf(key,blob);show(blob,'Private local PDF · available on this device');}catch(e){if(alive())status.textContent='Unable to import PDF: '+e.message;}};}
 try{if(local){const response=await fetch(local.href);if(!response.ok)throw Error('HTTP '+response.status);const blob=await response.blob();if(!await validPdf(blob))throw Error('Invalid PDF response');show(new Blob([blob],{type:'application/pdf'}),'Original PDF · in-app reader');return;}}catch(e){if(alive())status.textContent='Local file unavailable: '+e.message;}
 try{const saved=await privatePdf(key);if(await validPdf(saved)){show(saved,'Private local PDF · available on this device');return;}}catch(e){console.warn('Private PDF storage unavailable',e);}importControl();}
