@@ -35,7 +35,7 @@ struct KidaseDivision: Decodable {
         struct Entry: Decodable { let english: String?; let geez: String?; let amharic: String?; let uncertain: Bool? }
         let pages: [Page]
     }
-    let english: Language?; let geez: Language?; let amharic: Language?
+    let english: Language?; let geez_amharic: Language?
 }
 struct KidaseNative: View {
     @State private var data: KidaseCatalog?
@@ -57,13 +57,13 @@ struct KidasePages: View {
     @State private var language = "English"
     @State private var index = 0
     @State private var failure = ""
-    var pages: [KidaseDivision.Language.Page] { (language == "English" ? data?.english : language == "ግዕዝ" ? data?.geez : data?.amharic)?.pages ?? [] }
+    var pages: [KidaseDivision.Language.Page] { (language == "English" ? data?.english : data?.geez_amharic)?.pages ?? [] }
     var body: some View {
         VStack {
             Picker("Language", selection: $language) { ForEach(["English","ግዕዝ","አማርኛ"], id: \.self) { Text($0) } }.pickerStyle(.segmented).padding().onChange(of: language) { _,_ in index = 0 }
             if pages.indices.contains(index) {
                 Text("Source PDF page \(pages[index].pdf_page)").font(.caption)
-                NativeText(title: division.name_geez, bodyText: pages[index].entries.map { e in ([e.english,e.geez,e.amharic].compactMap { $0 }.joined(separator: "\n")) + (e.uncertain == true ? " [OCR uncertain]" : "") }.joined(separator: "\n\n")).id(index)
+                NativeText(title: division.name_geez, bodyText: pages[index].entries.map { e in (language == "English" ? e.english ?? "" : language == "ግዕዝ" ? e.geez ?? "" : e.amharic ?? "") + (e.uncertain == true ? " [OCR uncertain]" : "") }.joined(separator: "\n\n")).id(index)
                 HStack { Button("Previous") { index -= 1 }.disabled(index == 0); Spacer(); Button("Next") { index += 1 }.disabled(index + 1 >= pages.count) }.padding()
             } else { Text(failure.isEmpty ? "No text supplied for this language." : failure).padding() }
         }.navigationTitle(division.name_geez).task { do { data = try LocalContent.load("kidase/" + division.path, as: KidaseDivision.self) } catch { failure = error.localizedDescription } }
@@ -121,7 +121,7 @@ struct MahletNative: View {
                         Text(b.author ?? "Original attribution not supplied")
                         Text(b.rights ?? "Rights review pending").font(.footnote)
                         if let path = b.url, path.hasPrefix("./content/"), let root = LocalContent.root {
-                            let url = root.appendingPathComponent(String(path.dropFirst(10)))
+                            let url = root.appendingPathComponent(String(path.dropFirst("./content/".count)))
                             if FileManager.default.fileExists(atPath: url.path), PDFDocument(url: url) != nil {
                                 NavigationLink("Read PDF offline") { PDFReader(url: url).navigationTitle(b.title) }
                             } else { Text("PDF missing or invalid in this build.") }
@@ -206,10 +206,11 @@ struct FeastPack: Decodable {
     let events: [Event]; let sources: [String]; let reviewStatus: String
 }
 struct FeastNative: View {
+    func ethiopianDate() -> String { let f = DateFormatter(); f.calendar = Calendar(identifier: .ethiopicAmeteMihret); f.locale = Locale(identifier: "am_ET"); f.dateStyle = .long; return f.string(from: .now) }
     @State private var pack: FeastPack?
     var body: some View {
         List {
-            Text(Date.now.formatted(date: .long, time: .omitted))
+            Text(ethiopianDate())
             Text("Feast reference only; movable feast calculations are not validated.")
             if let pack {
                 Text(pack.reviewStatus).font(.caption)
