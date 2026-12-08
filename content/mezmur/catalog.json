@@ -495,7 +495,9 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "collection-link"
+      "kind": "source-audio",
+      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/09%20beide%20yohannes.mp3",
+      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
     },
     {
       "id": "timkat-3",
@@ -506,7 +508,9 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "collection-link"
+      "kind": "source-audio",
+      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/03%20ersu%20bayiwelede.mp3",
+      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
     },
     {
       "id": "timkat-4",
@@ -517,7 +521,9 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "collection-link"
+      "kind": "source-audio",
+      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/10%20Timkete%20baher.mp3",
+      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
     },
     {
       "id": "timkat-5",
@@ -528,7 +534,9 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "collection-link"
+      "kind": "source-audio",
+      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/04%20yealemen%20bedel.mp3",
+      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
     },
     {
       "id": "timkat-6",
@@ -539,7 +547,9 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "collection-link"
+      "kind": "source-audio",
+      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/11%20bezarewu%20timketu.mp3",
+      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
     },
     {
       "id": "timkat-7",
@@ -572,7 +582,9 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "collection-link"
+      "kind": "source-audio",
+      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/06%20begol%20begol.mp3",
+      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
     },
     {
       "id": "timkat-10",
@@ -583,7 +595,9 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "collection-link"
+      "kind": "source-audio",
+      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/13%20aman%20beaman.mp3",
+      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
     },
     {
       "id": "timkat-11",
@@ -594,7 +608,9 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "collection-link"
+      "kind": "source-audio",
+      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/07%20kedingel%20teweldo.mp3",
+      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
     },
     {
       "id": "timkat-12",
@@ -616,7 +632,9 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "collection-link"
+      "kind": "source-audio",
+      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/08%20yohanis.mp3",
+      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
     },
     {
       "id": "timkat-14",
@@ -627,7 +645,9 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "collection-link"
+      "kind": "source-audio",
+      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/15%20enze%20sewer.mp3",
+      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
     },
     {
       "id": "general-1",
@@ -973,5 +993,6 @@
       "videoID": "N-5TZZiNNTE",
       "kind": "embedded-video"
     }
-  ]
+  ],
+  "permissionNote": "App owner reports permission to integrate materials. Retain work-specific credits and permission documentation before distributing local media or lyrics."
 }
