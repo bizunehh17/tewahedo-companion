@@ -150,12 +150,15 @@ struct ChurchLeadershipPack: Decodable {
         let period: String
         let evidence: String
         let source: String
+        let body: String?
+        let verification: String?
     }
     struct Council: Decodable {
         let status: String
         let period: String
         let source: String
         let checked: String
+        let verification: String?
     }
     struct Record: Decodable {
         let leaders: [Leader]
@@ -180,20 +183,30 @@ struct ChurchLeadershipSection: View {
                 if record.leaders.isEmpty {
                     Text("No sourced leadership names available for this church.")
                 }
-                ForEach(record.leaders, id: \.self) { leader in
-                    VStack(alignment: .leading, spacing: 4) {
-                        Text(leader.name).font(.headline)
-                        Text(leader.role)
-                        Text(leader.period + " · " + leader.evidence).font(.caption).foregroundStyle(.secondary)
-                        if let url = URL(string: leader.source), ["https","http"].contains(url.scheme ?? "") {
-                            Link("View public source", destination: url).font(.caption)
+                ForEach(["corporate", "parish", "other"], id: \.self) { body in
+                    let leaders = record.leaders.filter { ($0.body ?? "other") == body }
+                    DisclosureGroup {
+                        if leaders.isEmpty { Text("No sourced names in this category.") }
+                        ForEach(leaders, id: \.self) { leader in
+                            VStack(alignment: .leading, spacing: 4) {
+                                Text(leader.name).font(.headline)
+                                Text(leader.role)
+                                Text(leader.period + " · " + leader.evidence).font(.caption).foregroundStyle(.secondary)
+                                if let verification = leader.verification { Text(verification).font(.caption2) }
+                                if let url = URL(string: leader.source), ["https","http"].contains(url.scheme ?? "") {
+                                    Link("View public source", destination: url).font(.caption)
+                                }
+                            }.padding(.vertical, 3)
                         }
-                    }.padding(.vertical, 3)
+                    } label: {
+                        Text((body == "corporate" ? "Corporate board · የድርጅት ቦርድ" : body == "parish" ? "Sebeka Gubae · የሰበካ ጉባኤ" : "Other leadership / oversight") + " (\(leaders.count))")
+                    }
                 }
                 if let council = record.council {
                     VStack(alignment: .leading, spacing: 4) {
                         Text("Parish administrative council · የሰበካ አስተዳደር ጉባኤ").font(.headline)
                         Text(council.status)
+                        if let verification = council.verification { Text(verification).font(.caption) }
                         Text("Evidence period: " + council.period + " · Reviewed: " + council.checked).font(.caption)
                         if let url = URL(string: council.source), ["https","http"].contains(url.scheme ?? "") {
                             Link("Council evidence", destination: url).font(.caption)
