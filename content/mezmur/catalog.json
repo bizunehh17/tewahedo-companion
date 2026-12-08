@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "notice": "Listen or watch inside Tewahedo One when a publisher media source is available. Media streams require internet and may be restricted by their publisher. Titles without playable media remain catalog records; no copyrighted lyrics or recordings are copied.",
+  "notice": "Browse English and Amharic Mezmur titles. External audio has been removed at the app owner's request. Owner-provided recordings and lyrics can be added later; video availability is listed separately.",
   "entries": [
     {
       "id": "lent-1",
@@ -495,9 +495,7 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/09%20beide%20yohannes.mp3",
-      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
+      "kind": "catalog-only"
     },
     {
       "id": "timkat-3",
@@ -508,9 +506,7 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/03%20ersu%20bayiwelede.mp3",
-      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
+      "kind": "catalog-only"
     },
     {
       "id": "timkat-4",
@@ -521,9 +517,7 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/10%20Timkete%20baher.mp3",
-      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
+      "kind": "catalog-only"
     },
     {
       "id": "timkat-5",
@@ -534,9 +528,7 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/04%20yealemen%20bedel.mp3",
-      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
+      "kind": "catalog-only"
     },
     {
       "id": "timkat-6",
@@ -547,9 +539,7 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/11%20bezarewu%20timketu.mp3",
-      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
+      "kind": "catalog-only"
     },
     {
       "id": "timkat-7",
@@ -582,9 +572,7 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/06%20begol%20begol.mp3",
-      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
+      "kind": "catalog-only"
     },
     {
       "id": "timkat-10",
@@ -595,9 +583,7 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/13%20aman%20beaman.mp3",
-      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
+      "kind": "catalog-only"
     },
     {
       "id": "timkat-11",
@@ -608,9 +594,7 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/07%20kedingel%20teweldo.mp3",
-      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
+      "kind": "catalog-only"
     },
     {
       "id": "timkat-12",
@@ -632,9 +616,7 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/08%20yohanis.mp3",
-      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
+      "kind": "catalog-only"
     },
     {
       "id": "timkat-14",
@@ -645,9 +627,7 @@
       "categoryAm": "ጥምቀት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/no4/15%20enze%20sewer.mp3",
-      "mediaStatus": "Filename confirmed in publisher directory; playback untested"
+      "kind": "catalog-only"
     },
     {
       "id": "general-1",
@@ -658,9 +638,7 @@
       "categoryAm": "አጠቃላይ መዝሙራት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/kmelaku/Bichayen%20aytewegem.mp3",
-      "mediaStatus": "Original publisher audio link; playback not independently tested"
+      "kind": "catalog-only"
     },
     {
       "id": "general-2",
@@ -682,9 +660,7 @@
       "categoryAm": "አጠቃላይ መዝሙራት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/kmelaku/Selam%20Lanchi%20Yehun.mp3",
-      "mediaStatus": "Original publisher audio link; playback not independently tested"
+      "kind": "catalog-only"
     },
     {
       "id": "general-4",
@@ -695,9 +671,7 @@
       "categoryAm": "አጠቃላይ መዝሙራት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/kmelaku/Hiwoten%20lante%20biyalehu.mp3",
-      "mediaStatus": "Original publisher audio link; playback not independently tested"
+      "kind": "catalog-only"
     },
     {
       "id": "general-5",
@@ -708,9 +682,7 @@
       "categoryAm": "አጠቃላይ መዝሙራት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/kmelaku/Haymanot%20kemigbar.mp3",
-      "mediaStatus": "Original publisher audio link; playback not independently tested"
+      "kind": "catalog-only"
     },
     {
       "id": "general-6",
@@ -721,9 +693,7 @@
       "categoryAm": "አጠቃላይ መዝሙራት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/kmelaku/libachehu%20aydengit.mp3",
-      "mediaStatus": "Original publisher audio link; playback not independently tested"
+      "kind": "catalog-only"
     },
     {
       "id": "general-7",
@@ -734,9 +704,7 @@
       "categoryAm": "አጠቃላይ መዝሙራት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/kmelaku/Gineyu%20le%20Egziabheir.mp3",
-      "mediaStatus": "Original publisher audio link; playback not independently tested"
+      "kind": "catalog-only"
     },
     {
       "id": "general-8",
@@ -747,9 +715,7 @@
       "categoryAm": "አጠቃላይ መዝሙራት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/kmelaku/Minega%20Tagash%20nehi.mp3",
-      "mediaStatus": "Original publisher audio link; playback not independently tested"
+      "kind": "catalog-only"
     },
     {
       "id": "general-9",
@@ -760,9 +726,7 @@
       "categoryAm": "አጠቃላይ መዝሙራት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/kmelaku/Yesew%20Lig%20hulegize%20betam%20des%20belew.mp3",
-      "mediaStatus": "Original publisher audio link; playback not independently tested"
+      "kind": "catalog-only"
     },
     {
       "id": "general-10",
@@ -773,9 +737,7 @@
       "categoryAm": "አጠቃላይ መዝሙራት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/kmelaku/Tsadkan%20Burukan%20Mezmur%20Be%20Arganon.mp3",
-      "mediaStatus": "Original publisher audio link; playback not independently tested"
+      "kind": "catalog-only"
     },
     {
       "id": "general-11",
@@ -786,9 +748,7 @@
       "categoryAm": "አጠቃላይ መዝሙራት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/kmelaku/Endet%20Yebeza%20new%20Yamlak%20cherinetu.mp3",
-      "mediaStatus": "Original publisher audio link; playback not independently tested"
+      "kind": "catalog-only"
     },
     {
       "id": "general-12",
@@ -799,9 +759,7 @@
       "categoryAm": "አጠቃላይ መዝሙራት",
       "source": "Ethiopian Orthodox Church — Mezmure Tewahedo",
       "url": "https://www.ethiopianorthodox.org/churchmusic/mezmuretewhedo/series.html",
-      "kind": "source-audio",
-      "audioURL": "https://www.ethiopianorthodox.org/churchmusic/kmelaku/Tewahedo.mp3",
-      "mediaStatus": "Original publisher audio link; playback not independently tested"
+      "kind": "catalog-only"
     },
     {
       "id": "translation-1",
