@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tewahedo-v64';
+const CACHE_NAME = 'tewahedo-v65';
 const ASSETS = [
   "./",
   "./index.html",
@@ -55,7 +55,7 @@ const ASSETS = [
   "./content/quizzes/doctrine.json",
   "./content/quizzes/reference-quizzes.json",
   "./content/quizzes/open-bible-quizzes.json",
-  "./library.js?v=64",
+  "./library.js?v=65",
   "./kidase-reader.js?v=57",
   "./content/kidase/catalog.json",
   "./content/kidase/divisions/d01.json",
