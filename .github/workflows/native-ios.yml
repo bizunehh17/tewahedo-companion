@@ -1,0 +1,39 @@
+name: Native iOS validation
+on:
+  push:
+    branches: [ios-ipad-redesign]
+    paths: ['mobile/**', 'content/**', '.github/workflows/native-ios.yml']
+  pull_request:
+    paths: ['mobile/**', 'content/**', '.github/workflows/native-ios.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install project generator
+        run: brew install xcodegen
+      - name: Prepare resources and project
+        run: bash mobile/prepare.sh
+      - name: Build unsigned universal simulator application
+        run: |
+          set -o pipefail
+          xcodebuild -project mobile/TewahedoOne.xcodeproj -scheme TewahedoOne -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath mobile/DerivedData CODE_SIGNING_ALLOWED=NO build | tee mobile/build.log
+      - name: Verify universal device family
+        run: |
+          python3 - <<'PY'
+          import pathlib, plistlib
+          p=next(pathlib.Path('mobile/DerivedData/Build/Products').glob('Debug-iphonesimulator/*.app/Info.plist'))
+          d=plistlib.loads(p.read_bytes())
+          assert set(d['UIDeviceFamily']) == {1,2}, d['UIDeviceFamily']
+          print('Universal iPhone/iPad device family verified')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-ios-build-log
+          path: mobile/build.log
+          if-no-files-found: ignore
