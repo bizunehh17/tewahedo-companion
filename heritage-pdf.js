@@ -70,7 +70,7 @@ async function mahletHome(root){
  n('p','Mahlet library · የማኅሌት መጻሕፍት',root);
  const status=n('p','Loading catalog…',root);let entries=[];
  try{const res=await fetch('./content/mahlet/catalog.json');if(!res.ok)throw Error('HTTP '+res.status);const data=await res.json();if(data.schemaVersion!==1||!Array.isArray(data.books))throw Error('Invalid Mahlet catalog');entries=data.books.filter(b=>typeof b.id==='string'&&typeof b.title==='string');}catch(e){if(root._mahletToken===token)status.textContent='Mahlet catalog unavailable: '+e.message;}
- try{const res=await fetch('./content/references/publication.json');if(res.ok){const d=await res.json();for(const b of d.books||[]){if(patterns.mahlet.test(b.title)&&/^pdf\/ref-[a-f0-9]{12}\.pdf$/.test(b.pdfPath)){entries.push({id:b.id||b.pdfPath,title:b.title,author:b.author,english:'Reference edition',category:'study',url:'./content/references/'+b.pdfPath,rights:'Existing reference edition; original authors retain rights'});}}}}catch(e){console.warn('Mahlet references unavailable',e);}
+ try{const res=await fetch('./content/references/publication.json');if(res.ok){const d=await res.json();for(const b of d.books||[]){if(patterns.mahlet.test(b.title)&&/^pdf\/ref-[a-f0-9]{12}\.pdf$/.test(b.pdfPath)){entries.push({id:b.id||b.pdfPath,title:b.title,author:b.author,english:b.title.includes('ጥያቄዎችና መልሶቻቸው')?'Study guide · ጥያቄና መልስ':'Reference notes · ማስታወሻ',category:'study',url:'./content/references/'+b.pdfPath,rights:'Existing reference edition; original authors retain rights'});}}}}catch(e){console.warn('Mahlet references unavailable',e);}
  if(root._mahletToken!==token||!root.contains(status))return;
  entries=Array.from(new Map(entries.map(b=>[b.id,b])).values());
  if(!entries.length){status.textContent='No Mahlet records currently available.';return;}
@@ -79,7 +79,43 @@ async function mahletHome(root){
  for(const [v,label] of [['all','All materials · ሁሉም'],['books','Liturgical books · መጻሕፍት'],['feasts','Feast hymns · በዓላት'],['education','Chant education · ዜማ'],['study','Study materials · ትምህርት']]){const o=n('option',label,filter);o.value=v;}
  const search=n('input',null,root);search.type='search';search.placeholder='Search Mahlet · ማኅሌት ፈልግ';search.setAttribute('aria-label','Search Mahlet');
  const available=n('select',null,root);available.setAttribute('aria-label','Availability');for(const [v,label] of [['installed','Available in app · የተጫኑ'],['sources','Source references · ምንጮች'],['all','All records']]){const o=n('option',label,available);o.value=v;}const list=n('div',null,root);
- function render(){list.replaceChildren();const q=search.value.normalize('NFC').toLowerCase().trim();const matches=entries.filter(b=>(available.value==='all'||(available.value==='installed'&&!!(b.presentation||localUrl(b)))||(available.value==='sources'&&!b.presentation&&!localUrl(b)))&&(filter.value==='all'||b.category===filter.value)&&[b.title,b.english,b.author].filter(Boolean).join(' ').normalize('NFC').toLowerCase().includes(q));for(const b of matches){const card=n('section',null,list);card.className='card';n('h3',b.title,card);n('p',b.english||'',card);n('p',b.author||'',card);const installed=localUrl(b);n('p',b.presentation?'Original PowerPoint · in-app text slides':installed?'Local PDF path registered · availability checked on opening':'Catalog only · file acquisition pending',card);n('p',b.rights||'Rights review pending',card);if(b.presentation)button('Open slides · ማኅሌት',()=>presentation(b,root,()=>mahletHome(root)),card);else if(installed)button('Read inside app · አንብብ',()=>pdf(b,root,()=>mahletHome(root)),card);else {n('p','Not yet available in the app · ገና አልተጫነም።',card);if(b.source){const a=n('a','View original source · ምንጭ',card);a.href=b.source;a.target='_blank';a.rel='noopener noreferrer';}}if(b.source){const details=n('details',null,card);n('summary','Source attribution',details);n('p',b.source,details);}}if(!matches.length)n('p','No matching materials',list);}
+ function render(){list.replaceChildren();const q=search.value.normalize('NFC').toLowerCase().trim();const matches=entries.filter(b=>(available.value==='all'||(available.value==='installed'&&!!(b.presentation||localUrl(b)))||(available.value==='sources'&&!b.presentation&&!localUrl(b)))&&(filter.value==='all'||b.category===filter.value)&&[b.title,b.english,b.author].filter(Boolean).join(' ').normalize('NFC').toLowerCase().includes(q));
+ for(const b of matches){
+   const card=n('section',null,list);
+   card.className='card';
+   n('h3',b.title,card);
+   n('p',b.english||'',card);
+   n('p',b.author||'',card);
+   const installed=localUrl(b);
+   if(b.presentation){
+     button('Open slides · ማኅሌቱን ክፈት',()=>presentation(b,root,()=>mahletHome(root)),card);
+   }else if(installed){
+     button('Read inside app · አንብብ',()=>pdf(b,root,()=>mahletHome(root)),card);
+   }else if(b.source){
+     const labels={
+       pdf:'Open PDF · PDF ክፈት',
+       manuscript:'View manuscript record · የብራና መዝገብ ይመልከቱ',
+       audio:'Listen to chant lessons · የዜማ ትምህርት ያዳምጡ',
+       text:'Read online · በመስመር ላይ ያንብቡ',
+       research:'View research record · የጥናቱን መዝገብ ይመልከቱ'
+     };
+     const label=labels[b.sourceType]||'View original source · ምንጭ';
+     const a=n('a',label,card);
+     a.href=b.source;
+     a.target='_blank';
+     a.rel='noopener noreferrer';
+     n('p',b.sourceType==='pdf'&&b.pages?b.pages+' pages · Opens on the source website':'Opens on the source website · በምንጩ ድረ ገጽ ይከፈታል',card);
+   }
+   const details=n('details',null,card);
+   n('summary','Source and attribution · ምንጭ',details);
+   n('p',b.rights||'Rights review pending',details);
+   if(b.source)n('p',b.source,details);
+   const link=b.presentation||installed?.href||b.source;
+   button('Report a problem · ችግር ያሳውቁ',()=>window.openAppSection('feedback',{
+     title:b.title,link:link?new URL(link,scope).href:''
+   }),card);
+ }
+ if(!matches.length)n('p','No matching materials',list);}
  available.onchange=render;filter.onchange=render;search.oninput=render;render();
 }
 window.openGabrielMahlet=async function(){const root=roots.mahlet;try{const res=await fetch('./content/mahlet/catalog.json');if(!res.ok)throw Error('HTTP '+res.status);const d=await res.json();const b=d.books.find(x=>x.id==='gabriel-tahsas');if(!b)throw Error('Missing feast edition');if(!document.getElementById('panel-mahlet').classList.contains('active'))return;root._mahletToken=null;pdf(b,root,()=>mahletHome(root));}catch(e){root.replaceChildren();n('p','Unable to open feast edition: '+e.message,root);button('Mahlet library',()=>mahletHome(root),root);}};

@@ -41,7 +41,9 @@
       "author": "Original Ethiopian Orthodox source edition",
       "source": "https://www.ethiopianorthodox.org/amharic/holybooks/mahlete%20Tsige.pdf",
       "rights": "PDF listed on source website; local acquisition and edition verification pending",
-      "availability": "source-only"
+      "availability": "source-only",
+      "sourceType": "pdf",
+      "pages": 43
     },
     {
       "id": "mawaset-w931",
@@ -51,7 +53,8 @@
       "author": "Historical anonymous manuscript · Walters Art Museum W.931",
       "source": "https://mongo.thedigitalwalters.org/Data/0020/Data/WaltersManuscripts/html/W931/",
       "rights": "CC0 manuscript images; local acquisition pending",
-      "availability": "source-only"
+      "availability": "source-only",
+      "sourceType": "manuscript"
     },
     {
       "id": "deggwa-or584",
@@ -61,7 +64,8 @@
       "author": "British Library Or 584",
       "source": "https://searcharchives.bl.uk/catalog/032-003346656",
       "rights": "Check reproduction terms",
-      "availability": "source-only"
+      "availability": "source-only",
+      "sourceType": "manuscript"
     },
     {
       "id": "tsome-deggwa",
@@ -71,7 +75,8 @@
       "author": "HMML manuscript collection",
       "source": "https://www.vhmml.org/readingRoom/view/203042",
       "rights": "Check reproduction terms",
-      "availability": "source-only"
+      "availability": "source-only",
+      "sourceType": "manuscript"
     },
     {
       "id": "deggwa-emda",
@@ -81,7 +86,8 @@
       "author": "HMML manuscript collection",
       "source": "https://www.vhmml.org/readingRoom/view/500115",
       "rights": "Check reproduction terms",
-      "availability": "source-only"
+      "availability": "source-only",
+      "sourceType": "manuscript"
     },
     {
       "id": "zemmari-mawaseet",
@@ -91,7 +97,8 @@
       "author": "British Library manuscript collection",
       "source": "https://searcharchives.bl.uk/catalog/040-002901902",
       "rights": "Check reproduction terms",
-      "availability": "source-only"
+      "availability": "source-only",
+      "sourceType": "manuscript"
     },
     {
       "id": "mahlet-yared",
@@ -101,7 +108,8 @@
       "author": "Ethiopian Orthodox Zema School",
       "source": "https://www.ethiopianorthodox.org/churchmusic/zema%20timehert%20bet/mahlet%20yared/11%20aququam%20zewerha%20beal/zewerha%20beal.html",
       "rights": "Check redistribution terms",
-      "availability": "source-only"
+      "availability": "source-only",
+      "sourceType": "audio"
     },
     {
       "id": "mahlet-esubalew",
@@ -111,7 +119,8 @@
       "author": "Esubalew Chekol digital books",
       "source": "https://esubalew.et/metsehaf/mahlet/",
       "rights": "Online text located; local edition and redistribution terms not verified",
-      "availability": "source-only"
+      "availability": "source-only",
+      "sourceType": "text"
     },
     {
       "id": "lidet-mahlet",
@@ -121,7 +130,8 @@
       "author": "Esubalew Chekol digital books",
       "source": "https://esubalew.et/metsehaf/yelidet-mahlet/",
       "rights": "Online text located; local edition and redistribution terms not verified",
-      "availability": "source-only"
+      "availability": "source-only",
+      "sourceType": "text"
     },
     {
       "id": "chant-transmission",
@@ -131,7 +141,8 @@
       "author": "Harvard research repository",
       "source": "https://dash.harvard.edu/entities/publication/73120378-871c-6bd4-e053-0100007fdf3b",
       "rights": "Check individual publication terms",
-      "availability": "source-only"
+      "availability": "source-only",
+      "sourceType": "research"
     }
   ]
 }
