@@ -9,7 +9,7 @@ import UserNotifications
 }
 
 enum Destination: String, CaseIterable, Identifiable {
-    case home, bible, prayers, melkiat, mahlet, library, saved, settings
+    case home, bible, prayers, melkiat, mahlet, library, saved, settings, explore
     var id: String { rawValue }
     var title: String {
         switch self {
@@ -21,6 +21,7 @@ enum Destination: String, CaseIterable, Identifiable {
         case .library: return "Library · መጻሕፍት"
         case .saved: return "Saved · ዕልባቶች"
         case .settings: return "Settings · ቅንብር"
+        case .explore: return "Explore · ተጨማሪ"
         }
     }
     var icon: String {
@@ -33,6 +34,7 @@ enum Destination: String, CaseIterable, Identifiable {
         case .library: return "books.vertical"
         case .saved: return "bookmark"
         case .settings: return "gearshape"
+        case .explore: return "square.grid.2x2"
         }
     }
 }
@@ -58,7 +60,7 @@ struct RootView: View {
                     NavigationStack { PrayerView() }.tabItem { Label("Prayers", systemImage: "sunrise") }
                     NavigationStack { PDFLibrary(mahletOnly: false) }.tabItem { Label("Library", systemImage: "books.vertical") }
                     NavigationStack { List {
-                        ForEach([Destination.melkiat,.mahlet,.saved,.settings]) { item in
+                        ForEach([Destination.melkiat,.mahlet,.saved,.settings,.explore]) { item in
                             NavigationLink { screen(item) } label: { Label(item.title, systemImage: item.icon) }
                         }
                     }.navigationTitle("More · ተጨማሪ") }.tabItem { Label("More", systemImage: "ellipsis") }
@@ -72,10 +74,11 @@ struct RootView: View {
         case .bible: BibleList()
         case .prayers: PrayerView()
         case .melkiat: MelkiatView()
-        case .mahlet: PDFLibrary(mahletOnly: true)
+        case .mahlet: MahletNative()
         case .library: PDFLibrary(mahletOnly: false)
         case .saved: SavedView()
         case .settings: SettingsView()
+        case .explore: ModuleList()
         }
     }
 }
@@ -96,7 +99,8 @@ struct HomeView: View {
                     tile("Bible · መጽሐፍ ቅዱስ", "book") { BibleList() }
                     tile("Prayers · ጸሎት", "sunrise") { PrayerView() }
                     tile("Melkiat · መልክአት", "text.book.closed") { MelkiatView() }
-                    tile("Mahlet · ማኅሌት", "music.note") { PDFLibrary(mahletOnly: true) }
+                    tile("Mahlet · ማኅሌት", "music.note") { MahletNative() }
+                    tile("Explore · ተጨማሪ", "square.grid.2x2") { ModuleList() }
                     tile("Library · መጻሕፍት", "books.vertical") { PDFLibrary(mahletOnly: false) }
                     tile("Saved · ዕልባቶች", "bookmark") { SavedView() }
                 }
