@@ -4,6 +4,10 @@ import PDFKit
 struct ModuleList: View {
     var body: some View {
         List {
+            NavigationLink("አንድምታ · Andemta") { TheologyNative(fathers: false) }
+            NavigationLink("ሃይማኖተ አበው · Church Fathers") { TheologyNative(fathers: true) }
+            NavigationLink("ገድላት · Gedlat") { GedlatNative() }
+            NavigationLink("መጻሕፍት · Reference library") { ReferenceNative() }
             NavigationLink("ቅዳሴ · Kidase") { KidaseNative() }
             NavigationLink("ግጻዌ · Daily readings") { GitsaweNative() }
             NavigationLink("ማኅሌት · Mahlet catalog") { MahletNative() }
