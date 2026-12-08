@@ -1,8 +1,8 @@
-const CACHE_NAME = 'tewahedo-v62';
+const CACHE_NAME = 'tewahedo-v63';
 const ASSETS = [
   "./",
   "./index.html",
-  "./mezmur.js?v=4",
+  "./mezmur.js?v=5",
   "./church-directory.js?v=1",
   "./content/mezmur/catalog.json",
   "./content/churches/us-directory.json",
