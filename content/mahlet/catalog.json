@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "books": [
     {
+      "id": "mahelet-zeledet",
+      "title": "ማህሌት ዘልደት",
+      "english": "Mahelet Zeledet — Nativity Mahlet",
+      "category": "feasts",
+      "pages": 2,
+      "url": "./content/mahlet/pdf/mahelet-zeledet.pdf",
+      "availability": "installed-pdf"
+    },
+    {
       "id": "tekle-tahsas",
       "title": "ሥርዓተ ማኅሌት ዘአቡነ ተክለ ሃይማኖት — ታኅሣሥ ፳፬",
       "english": "Abune Tekle Haymanot — Tahsas 24 Mahlet",

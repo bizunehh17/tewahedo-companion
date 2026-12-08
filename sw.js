@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tewahedo-v57';
+const CACHE_NAME = 'tewahedo-v57.2';
 const ASSETS = [
   "./",
   "./index.html",
@@ -21,6 +21,7 @@ const ASSETS = [
   "./content/references/pdf/ref-98596111d88c.pdf",
   "./content/references/pdf/ref-762b34469502.pdf",
   "./content/references/pdf/ref-0a65ced10b4d.pdf",
+  "./content/mahlet/pdf/mahelet-zeledet.pdf",
   "./content/mahlet/pdf/gabriel-hamle.pdf",
   "./content/mahlet/pdf/gabriel-tahsas.pdf",
   "./content/mahlet/ppt/Tekle_Haymanot_Mahlet_Tahsas_24.pptx",
