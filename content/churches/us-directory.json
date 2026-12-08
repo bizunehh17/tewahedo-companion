@@ -1,0 +1,4463 @@
+{
+  "schemaVersion": 1,
+  "country": "United States",
+  "source": "US Ethiopian Orthodox Church Directory — National master, December 2026 workbook snapshot; not independently reverified",
+  "churches": [
+    {
+      "id": "US-AL-07147DB2",
+      "name": "SAINT JOHN THE BAPTIST ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "AL",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-AL-56E1DD93",
+      "name": "Metmike Melekot St. John The Baptist Ethiopian Orthodox Tewahedo Church",
+      "state": "AL",
+      "city": "Huntsville",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-AZ-325EB043",
+      "name": "D B SAINT GABRIEL ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "AZ",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-AZ-17C6D31C",
+      "name": "Debre Metemaqe Saint Mary Ethiopian Orthodox Tewahedo Church",
+      "state": "AZ",
+      "city": "Phoenix",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Worship directory",
+      "address": "5452 S 17th Dr, Phoenix, AZ 85041",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-church-phoenix-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona",
+        "https://www.bibletimes.app/find-a-church/us/arizona/phoenix/debre-metemaqe-saint-mary-ethiopian-orthodox-tewahedo-church"
+      ]
+    },
+    {
+      "id": "US-AZ-34BD6083",
+      "name": "Debre Mewie Holy Trinity St Lideta Lemariam and St Stephen Ethiopian Orthodox Tewahedo Cathedral",
+      "state": "AZ",
+      "city": "Phoenix",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Worship directory",
+      "address": "4901 W Indian School Rd, Phoenix, AZ 85031",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-mewie-holy-trinity-st-lideta-lemariam-and-st-stephen-ethiopian-orthodox-tewahedo-cathedral-pho",
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona"
+      ]
+    },
+    {
+      "id": "US-AZ-D78EDB64",
+      "name": "Kidus Gebreal Ethiopian Orthodox Thewhedo church",
+      "state": "AZ",
+      "city": "Phoenix",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Worship directory",
+      "address": "8213 S 7th St, Phoenix, AZ 85042",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/kidus-gebreal-ethiopian-orthodox-thewhedo-church-phoenix-az",
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona"
+      ]
+    },
+    {
+      "id": "US-AZ-D450FC39",
+      "name": "Medehane Alem (መድኃኔ ዓለም) Ethiopian Orthodox Tewahedo Church in Tucson, AZ",
+      "state": "AZ",
+      "city": "Tucson",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Worship directory",
+      "address": "4251 E Broadway Blvd, Tucson, AZ 85711",
+      "website": "https://www.tucsonmedehanealemeotc.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/medehane-alem-%E1%88%98%E1%8B%B5%E1%8A%83%E1%8A%94-%E1%8B%93%E1%88%88%E1%88%9D-ethiopian-orthodox-tewahedo-church-in-tucson-az-san-diego-ca",
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona",
+        "https://www.tucsonmedehanealemeotc.org/direct-live/contact-us/email"
+      ]
+    },
+    {
+      "id": "US-CA-A7BE8172",
+      "name": "CENTRAL VALLEY ST MARY ETHIOPIAN OR THODOX TEWAHEDO CHURCH",
+      "state": "CA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-CA-A253D4E3",
+      "name": "DEBRE GENET MEDHANE ALEM & SAINT GEORGE ETHIOPIAN ORTHODOX TEWAHEDO",
+      "state": "CA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-CA-CD076D8B",
+      "name": "DEBRE HAILE SAINT RUFAEL ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "CA",
+      "city": "Ripon",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "315 Orange Avenue, Ripon, CA 95366",
+      "website": "https://www.dhstrufaeleotc.org/",
+      "sources": [
+        "https://www.bizprofile.net/ca/tracy/debre-haile-saint-rufael",
+        "https://www.dhstrufaeleotc.org/team"
+      ]
+    },
+    {
+      "id": "US-CA-4DB891B9",
+      "name": "DEBRE MENKIRAT SAINT URIEL ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "CA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://www.bizprofile.net/ca/antioch/saint-uriel-ethiopian-orthodox"
+      ]
+    },
+    {
+      "id": "US-CA-DA9DC092",
+      "name": "DEBRE SELAM IYESUS ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "CA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-CA-6F04BA43",
+      "name": "HOLY TRINITY ETHIOPIAN TWEAHEDO ORTHODOX CHURCH IN SACRAMENTO",
+      "state": "CA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-CA-ACE5E996",
+      "name": "KULBI GABRIEL ETHIOPIAN ORTHODOX CHURCH",
+      "state": "CA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-CA-C2F2793D",
+      "name": "MEDHANI ALEM ETHIOPIAN ORTHODOX CHURCH",
+      "state": "CA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-CA-3D5DE7FC",
+      "name": "ST GABRIEL INDEPENDENT ETHIOPIAN ORTHODOX TEWAHEDO CHURCH OF SD INC",
+      "state": "CA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-CA-81D07743",
+      "name": "ST MARYS ETHIOPIAN ORTHODOX TEWAHEDO CHURCH IN LOS ANGELES",
+      "state": "CA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-CA-92AE69D4",
+      "name": "ST URAEL ETHIOPIAN ORTHODOX TEWAHEDO CHURCH LOS ANGELES INC",
+      "state": "CA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-CA-595F0C06",
+      "name": "VIRGIN MARY ETHIOPIAN ORTHODOX TEWAHEDO CHURCH IN LOS ANGELES",
+      "state": "CA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-CA-DB50BEC0",
+      "name": "Beza Bezuhan Kidanemihret Ethiopian Orthodox Church",
+      "state": "CA",
+      "city": "Los Angeles",
+      "diocese": "Archdiocese of Southern California and Alaska",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-southern-california-and-alaska"
+      ]
+    },
+    {
+      "id": "US-CA-7A7B3D7D",
+      "name": "Debre Meheret Kidus Michael Ethiopian Orthodox Tewahedo Church",
+      "state": "CA",
+      "city": "Oakland",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona"
+      ]
+    },
+    {
+      "id": "US-CA-78D4668C",
+      "name": "Debre Sahel St. Michael Ethiopian Orthodox Tewahedo Church",
+      "state": "CA",
+      "city": "Wittier",
+      "diocese": "Archdiocese of Southern California and Alaska",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-southern-california-and-alaska"
+      ]
+    },
+    {
+      "id": "US-CA-3A5E2AEF",
+      "name": "Debre Selam Iyesus Ethiopian Orthodox Tewahedo Church",
+      "state": "CA",
+      "city": "Oakland",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona",
+        "https://www.bibletimes.app/find-a-church/us/california/oakland/debre-selam-iyesus-ethiopian-orthodox-tewahido-church"
+      ]
+    },
+    {
+      "id": "US-CA-463398F3",
+      "name": "Debre Yibabe Kulbi Kidus Gabriel Church",
+      "state": "CA",
+      "city": "San Jose",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Worship directory",
+      "address": "587 N 6th St, San Jose, CA 95112",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona",
+        "https://www.sanjosesveca.org/blog/",
+        "https://mapcarta.com/W350497025"
+      ]
+    },
+    {
+      "id": "US-CA-2507F307",
+      "name": "Fenote Loza Saint Teklehaymanot Ethiopian Orthodox Tewahedo Church",
+      "state": "CA",
+      "city": "Sacramento",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona"
+      ]
+    },
+    {
+      "id": "US-CA-26D4B24B",
+      "name": "Hamere Nohe Kidane Mihret WeKidus Yohannes Metimq Church",
+      "state": "CA",
+      "city": "Inglewood",
+      "diocese": "Archdiocese of Southern California and Alaska",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-southern-california-and-alaska"
+      ]
+    },
+    {
+      "id": "US-CA-5332C3C9",
+      "name": "Holy Trinity Ethiopian Orthodox Tewahedo Church",
+      "state": "CA",
+      "city": "Elk Grove",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona"
+      ]
+    },
+    {
+      "id": "US-CA-E1AF8F0F",
+      "name": "St. Gabriel Ethiopian Orthodox Tewahedo Church",
+      "state": "CA",
+      "city": "San Diego",
+      "diocese": "Archdiocese of Southern California and Alaska",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-southern-california-and-alaska"
+      ]
+    },
+    {
+      "id": "US-CA-AED960A0",
+      "name": "St. George Ethiopian Orthodox Tewahedo Church",
+      "state": "CA",
+      "city": "San Francisco",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona"
+      ]
+    },
+    {
+      "id": "US-CA-F00D3E6C",
+      "name": "Debre Selam St. Michael and St. Mary Ethiopian Orthodox Tewahido church",
+      "state": "CA",
+      "city": "Sacramento",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Worship directory",
+      "address": "3909 36th St, Sacramento, CA 95820",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-selam-st-michael-and-st-mary-ethiopian-orthodox-tewahido-church-silver-spring-md",
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona"
+      ]
+    },
+    {
+      "id": "US-CA-0B36648A",
+      "name": "Dingel Mariam (Virgin Mary) Ethiopian Orthodox Church",
+      "state": "CA",
+      "city": "Los Angeles",
+      "diocese": "Archdiocese of Southern California and Alaska",
+      "evidence": "Worship directory",
+      "address": "1137 S Cochran Ave, Los Angeles, CA 90019",
+      "website": "http://www.vmeotc.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/dingel-mariam-virgin-mary-ethiopian-orthodox-church-los-angeles-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-southern-california-and-alaska"
+      ]
+    },
+    {
+      "id": "US-CA-73FC443A",
+      "name": "Ethiopian Orthodox Tewahedo ​Mekane Selam Medhane Alem Cathedral",
+      "state": "CA",
+      "city": "Oakland",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Worship directory",
+      "address": "4100 Mountain Blvd, Oakland, CA 94619",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-mekane-selam-medhane-alem-cathedral-los-angeles-ca",
+        "https://tewahedoresources.com/churches/mekane-selam-medhanealem-ethiopian-orthodox-church-berkeley-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona"
+      ]
+    },
+    {
+      "id": "US-CA-6DEA87A7",
+      "name": "Ethiopian Orthodox Tewahido Church, San Diego",
+      "state": "CA",
+      "city": "San Diego",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "3782 Euclid Ave, San Diego, CA 92105",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahido-church-san-diego-san-diego-ca"
+      ]
+    },
+    {
+      "id": "US-CA-93272E84",
+      "name": "Fresno Debre Selam MedhaneAlem Ethiopian Orthodox Tewahido Church",
+      "state": "CA",
+      "city": "Fresno",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Worship directory",
+      "address": "275 N Helm Ave, Fresno, CA 93727",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/fresno-debre-selam-medhanealem-ethiopian-orthodox-tewahido-church-los-angeles-ca",
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-church-fresno-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona"
+      ]
+    },
+    {
+      "id": "US-CA-CEF4A72A",
+      "name": "Keraneyo Medhanealem Ethiopian Tewahedo Orthodox Church in Orange County",
+      "state": "CA",
+      "city": "Orange County",
+      "diocese": "Archdiocese of Southern California and Alaska",
+      "evidence": "Worship directory",
+      "address": "3026 W Ball Rd, Anaheim, CA 92804",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/keraneyo-medhanealem-ethiopian-tewahedo-orthodox-church-in-orange-county-san-diego-ca",
+        "https://orthodoxynearme.com/directory/ethiopian-southern-california-and-alaska"
+      ]
+    },
+    {
+      "id": "US-CA-87AA7F32",
+      "name": "Kidist Selasie Ethiopian Orthodox Tewahedo Church Los Angeles",
+      "state": "CA",
+      "city": "Los Angeles",
+      "diocese": "Archdiocese of Southern California and Alaska",
+      "evidence": "Worship directory",
+      "address": "4808 W 99th St, Inglewood, CA 90301",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/kidist-selasie-ethiopian-orthodox-tewahedo-church-los-angeles-los-angeles-ca",
+        "https://tewahedoresources.com/churches/kidist-selasie-ethiopian-orthodox-tewahedo-church-los-angeles-4808-w-99th-st",
+        "https://orthodoxynearme.com/directory/ethiopian-southern-california-and-alaska"
+      ]
+    },
+    {
+      "id": "US-CA-1ABEBD15",
+      "name": "Kidist Selassie (Holy Trinity) Ethiopian Orthodox Church",
+      "state": "CA",
+      "city": "Oakland",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "1706 Fruitvale Ave, Oakland, CA 94601",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/kidist-selassie-holy-trinity-ethiopian-orthodox-church-oakland-eotc"
+      ]
+    },
+    {
+      "id": "US-CA-DC885886",
+      "name": "Mekane Rama Saint Gabriel Ethiopian Tewahedo Orthodox Church",
+      "state": "CA",
+      "city": "San Jose",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Worship directory",
+      "address": "505 Coyote Rd, San Jose, CA 95111",
+      "website": "https://kidusgebriel.org",
+      "sources": [
+        "https://tewahedoresources.com/churches/medhane-alem-ethiopian-orthodox-church-san-jose-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona"
+      ]
+    },
+    {
+      "id": "US-CA-79395B58",
+      "name": "Mekane Sebhat Kidist Selasei Ethiopian Orthodox Tewahedo Church Sacramento",
+      "state": "CA",
+      "city": "Sacramento",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Worship directory",
+      "address": "6525 53rd Ave, Sacramento, CA 95828",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/mekane-sebhat-kidist-selasei-ethiopian-orthodox-tewahedo-church-sacramento-san-jose-ca",
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona"
+      ]
+    },
+    {
+      "id": "US-CA-A5323C46",
+      "name": "Mierafe Kidusan Abune Teklehaimanot Ethiopian Orthodox Tewahido Churc",
+      "state": "CA",
+      "city": "San Diego",
+      "diocese": "Archdiocese of Southern California and Alaska",
+      "evidence": "Worship directory",
+      "address": "3782 Euclid Ave, San Diego, CA",
+      "website": "",
+      "sources": [
+        "https://www.bibletimes.app/find-a-church/us/california/san-diego/mierafe-kidusan-abune-teklehaimanot-ethiopian-orthodox-tewahido-churc",
+        "https://orthodoxynearme.com/directory/ethiopian-southern-california-and-alaska"
+      ]
+    },
+    {
+      "id": "US-CA-C824AD73",
+      "name": "St. Mary Ethiopian Orthodox Tewahedo Church",
+      "state": "CA",
+      "city": "San Jose",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Worship directory",
+      "address": "497 E St James St, San Jose, CA 95112",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/st-mary-ethiopian-orthodox-tewahedo-church-los-angeles-ca",
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona",
+        "https://www.bibletimes.app/find-a-church/us/california/san-jose/st-mary-ethiopian-orthodox-tewahedo-church"
+      ]
+    },
+    {
+      "id": "US-CA-DBA4F92C",
+      "name": "St. Mary's Ethiopian Orthodox Tewahedo Church",
+      "state": "CA",
+      "city": "Los Angeles",
+      "diocese": "Archdiocese of Southern California and Alaska",
+      "evidence": "Worship directory",
+      "address": "5505 West Slauson Ave, Los Angeles, CA 90056",
+      "website": "http://www.ethiopianorthodoxchurch.org",
+      "sources": [
+        "https://tewahedoresources.com/churches/st-marys-ethiopian-orthodox-tewahedo-church-los-angeles-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-southern-california-and-alaska"
+      ]
+    },
+    {
+      "id": "US-CA-E8A17B80",
+      "name": "St. Urael Ethiopian Orthodox Tewahedo Church",
+      "state": "CA",
+      "city": "Los Angeles",
+      "diocese": "Archdiocese of Southern California and Alaska",
+      "evidence": "Worship directory",
+      "address": "4601 Normandie Ave, Los Angeles, CA",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/st-urael-ethiopian-orthodox-tewahedo-church-4601-normandie-ave",
+        "https://orthodoxynearme.com/directory/ethiopian-southern-california-and-alaska",
+        "https://www.bibletimes.app/find-a-church/us/california/los-angeles/st-urael-ethiopian-orthodox-tewahedo-church"
+      ]
+    },
+    {
+      "id": "US-CA-DA0A788F",
+      "name": "Virgin Mary Ethiopian Orthodox Tewahedo Cathedral",
+      "state": "CA",
+      "city": "Los Angeles",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "4907 Main St, Los Angeles, CA",
+      "website": "http://www.vmeotc.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/virgin-mary-ethiopian-orthodox-tewahedo-cathedral-4907-main-st"
+      ]
+    },
+    {
+      "id": "US-CO-C6977DD9",
+      "name": "COLORADO BISRATE GEBRIEL ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "CO",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://data.colorado.gov/resource/4ykn-tg5h.json?entityid=20241946725"
+      ]
+    },
+    {
+      "id": "US-CO-B430829D",
+      "name": "DEBRE SAHIL ST MICHAEL ETHIOPIAN ORTHODOX TEWAHEDO CHURCH IN COLORA",
+      "state": "CO",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://philanthropy.org/990/salaries/464171843"
+      ]
+    },
+    {
+      "id": "US-CO-F3E43291",
+      "name": "St. Michael Ethiopian Orthodox Church",
+      "state": "CO",
+      "city": "Aurora",
+      "diocese": "Archdiocese of Colorado, Utah, Kansas and Nebraska",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-colorado"
+      ]
+    },
+    {
+      "id": "US-CO-A3705F23",
+      "name": "BSRATE GABRIEL ETHIOPIAN ORTHODOX TEWAHEDO CHURCH, Delinquent July 1, 2016",
+      "state": "CO",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://data.colorado.gov/resource/4ykn-tg5h.json?entityid=20151150566"
+      ]
+    },
+    {
+      "id": "US-CO-CF32EBB2",
+      "name": "Bsrate Gabriel Ethiopian Orthodox Tewahedo Church, Dissolved February 23, 2015",
+      "state": "CO",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://data.colorado.gov/resource/4ykn-tg5h.json?entityid=20151036167"
+      ]
+    },
+    {
+      "id": "US-CO-D722410A",
+      "name": "DEBRE HAIL KIDUS GEBRAEL ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "CO",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://data.colorado.gov/resource/4ykn-tg5h.json?entityid=20151119264"
+      ]
+    },
+    {
+      "id": "US-CO-130F1D28",
+      "name": "Debre Sahil St Michael Ethiopian Orthodox Tewahedo Church in Colorado",
+      "state": "CO",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://data.colorado.gov/resource/4ykn-tg5h.json?entityid=20131667961"
+      ]
+    },
+    {
+      "id": "US-CO-CFE6F3B6",
+      "name": "Menbere Tsebaot Holy Trinity Ethiopian Orthodox Tewahedo Church, Delinquent July 1, 2021",
+      "state": "CO",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://data.colorado.gov/resource/4ykn-tg5h.json?entityid=20111615051"
+      ]
+    },
+    {
+      "id": "US-CO-3C283CAB",
+      "name": "Menbere Tseboat Holy Trinit Ethiopian Orthodox Tewahedo Church",
+      "state": "CO",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://data.colorado.gov/resource/4ykn-tg5h.json?entityid=20161796038"
+      ]
+    },
+    {
+      "id": "US-CO-5463806A",
+      "name": "Ethiopian Orthodox Tewahedo Debre Selam Medhanealem Church",
+      "state": "CO",
+      "city": "Denver",
+      "diocese": "Archdiocese of Colorado, Utah, Kansas and Nebraska",
+      "evidence": "Worship directory",
+      "address": "5152 E 17th Ave Pkwy, Denver, CO 80220",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-debre-selam-medhanealem-church-denver-co",
+        "https://tewahedoresources.com/churches/debre-selam-medhanealem-ethiopian-orthodox-tewahedo-church-denver-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-colorado",
+        "https://data.colorado.gov/resource/4ykn-tg5h.json?entityid=20051090877"
+      ]
+    },
+    {
+      "id": "US-CO-6B522A7A",
+      "name": "Menbere Tsebaot Holy Trinity Ethiopian Orthodox Tewahedo Church",
+      "state": "CO",
+      "city": "Brighton",
+      "diocese": "Archdiocese of Colorado, Utah, Kansas and Nebraska",
+      "evidence": "Worship directory",
+      "address": "607 Strong St, Brighton, CO 80601",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/menbere-tsebaot-holy-trinity-ethiopian-orthodox-tewahedo-church-denver-co",
+        "https://tewahedoresources.com/churches/menbere-tsebaot-holy-trinity-ethiopian-orthodox-tewahedo-church-607-strong-st",
+        "https://orthodoxynearme.com/directory/ethiopian-colorado",
+        "https://data.colorado.gov/resource/4ykn-tg5h.json?entityid=20261875085"
+      ]
+    },
+    {
+      "id": "US-CO-A1231809",
+      "name": "St Mary Ethiopian Orthodox Church Denver",
+      "state": "CO",
+      "city": "Aurora",
+      "diocese": "Archdiocese of Colorado, Utah, Kansas and Nebraska",
+      "evidence": "Worship directory",
+      "address": "16250 E Colfax Ave, Aurora, CO",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/st-mary-ethiopian-orthodox-church-denver-16250-e-colfax-ave",
+        "https://data.colorado.gov/resource/4ykn-tg5h.json?entityid=19931030644",
+        "https://orthodoxynearme.com/directory/ethiopian-colorado"
+      ]
+    },
+    {
+      "id": "US-CT-5C840E71",
+      "name": "ST GEORGE ETHIOPIAN ORTHODOX TEWAHEDO CHURCH IN CONNECTICUT",
+      "state": "CT",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://data.ct.gov/resource/n7gp-d28j.json?accountnumber=3042253"
+      ]
+    },
+    {
+      "id": "US-CT-44576927",
+      "name": "Debre-Medhanit Medhane-Alem Ethiopian Orthodox Tewahedo Church",
+      "state": "CT",
+      "city": "Hamden",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Worship directory",
+      "address": "87 Benham St, Hamden, CT",
+      "website": "https://medhanialemct.org/",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-new-york",
+        "https://medhanialemct.org/contact-us",
+        "https://medhanialemct.org/about-us"
+      ]
+    },
+    {
+      "id": "US-CT-98137DDF",
+      "name": "MEDHANEALEM ETHIOPIAN ORTHODOX TEWAHEDO CHURCH IN CONNECTICUT",
+      "state": "CT",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://data.ct.gov/resource/n7gp-d28j.json?accountnumber=1249721"
+      ]
+    },
+    {
+      "id": "US-DC-73D77DB7",
+      "name": "DEBRE BERHAN KIDUS URIEL W RUFAEL ETHIOPIAN ORTHDOX TEWAHEDO CHURCH",
+      "state": "DC",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://philanthropy.org/990/salaries/883411708"
+      ]
+    },
+    {
+      "id": "US-DC-1F3948F1",
+      "name": "DEBRE TSEHAY MICHAEL ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "DC",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-DC-EC91E026",
+      "name": "ETHIOPIAN ORTHODOX TEW AHDO CHURCH DEBRE KAIL KEDUS GABRIEL CATHEDRAL",
+      "state": "DC",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-DC-DCFDAFB6",
+      "name": "Debre Hail Kedus Gabriel and Kedus Yohannes Ethiopian Orthodox Church",
+      "state": "DC",
+      "city": "Washington D.C.",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "4100 Illinois Ave NW, Washington, DC 20011",
+      "website": "https://kedusgabriel.org/",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc",
+        "https://kedusgabriel.org/about/"
+      ]
+    },
+    {
+      "id": "US-DC-27D0A7DF",
+      "name": "Debre Haile Kedus Gabriel Ethiopian Orthodox Tewahedo Church",
+      "state": "DC",
+      "city": "Washington D.C.",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-DC-AD764E65",
+      "name": "Mekane Selam St. Urael Ethiopian Orthodox Tewahedo Church",
+      "state": "DC",
+      "city": "Washington D.C.",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-DC-CDDA9B10",
+      "name": "ST. URAEL W. RUFAEL ETHIOPIAN ORTHODOX CHURCH nonprofit",
+      "state": "DC",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-DC-2EF3663E",
+      "name": "Abune Aregawi Ethiopian Orthodox Tewahdo Church",
+      "state": "DC",
+      "city": "Washington",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "1444 Rock Creek Ford Rd NW Apt 101, Washington, DC",
+      "website": "",
+      "sources": [
+        "https://www.bibletimes.app/find-a-church/us/district-of-columbia/washington/abune-aregawi-ethiopian-orthodox-tewahdo-church-inc"
+      ]
+    },
+    {
+      "id": "US-DC-9AE17478",
+      "name": "Debre Meheret Kedus Michael Ethiopian Orthodox Cathedral",
+      "state": "DC",
+      "city": "Washington D.C.",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "3010 Earl Pl NE, Washington D.C., DC",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc",
+        "https://www.bibletimes.app/find-a-church/us/district-of-columbia/washington/debre-meheret-kedus-michael-ethiopian-orthodox-cathedral"
+      ]
+    },
+    {
+      "id": "US-DC-319520C3",
+      "name": "Debre Mitak Amanuel & Kidane Mihiret Ethiopian Orthodox Tewahedo Church • ደብረ ሚጣቅ ቅዱስ አማኑኤልና ቅድስት ኪዳነ ምህረት",
+      "state": "DC",
+      "city": "Washington",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "701 Oglethorpe St NW, Washington, DC 20011",
+      "website": "https://kidanemihiret.com/",
+      "sources": [
+        "https://kidanemihiret.com/"
+      ]
+    },
+    {
+      "id": "US-DC-602254C1",
+      "name": "Debre Selam Kidist Mariam Ethiopian Orthodox Church",
+      "state": "DC",
+      "city": "Washington D.C.",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "2809 16th St NW, Washington, DC 20009",
+      "website": "http://www.dskmariam.org",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-selam-kidist-mariam-ethiopian-orthodox-church-washington-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc",
+        "https://www.bibletimes.app/find-a-church/us/district-of-columbia/washington/reese-adbarat-debre-selam-kidist-mariam-ethiopian-orthodox-tewahedo-church"
+      ]
+    },
+    {
+      "id": "US-DC-DAB33DA7",
+      "name": "Mekane Hiwot Medhane Alem Ethipian Orthodox Church",
+      "state": "DC",
+      "city": "Washington",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "2715 22ND St NE, Washington, DC",
+      "website": "",
+      "sources": [
+        "https://www.bibletimes.app/find-a-church/us/district-of-columbia/washington/mekane-hiwot-medhane-alem-ethipian-orthodox-church"
+      ]
+    },
+    {
+      "id": "US-DC-FC1A1522",
+      "name": "Re'ese Adbarat Debre Selam Kidist Mariam Ethiopian Orthodox Tewahedo Church",
+      "state": "DC",
+      "city": "Washington",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "1350 Buchanan St NW, Washington, DC 20011",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/reese-adbarat-debre-selam-kidist-mariam-ethiopian-orthodox-tewahedo-church-washington-dc",
+        "https://tewahedoresources.com/churches/kidist-mariam-ethiopian-orthodox-church-new-york-eotc"
+      ]
+    },
+    {
+      "id": "US-DC-8932F22F",
+      "name": "St. Urael W. Rufael Ethiopian Orthodox Tewahedo Church",
+      "state": "DC",
+      "city": "Washington D.C.",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "901 Rittenhouse St NW, Washington, DC 20011",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/st-urael-w-rufael-ethiopian-orthodox-tewahedo-church-washington-dc",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-FL-3FB9A313",
+      "name": "BETE ST MARYAM AND ST KIRISTOS SEMRA EOTC MONASTERY",
+      "state": "FL",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-FL-182BCC39",
+      "name": "MENBER TSEHAY MEDHANEALEM ETHIOPIAN ORTHDOX TEWAHEDO CHURCH INC",
+      "state": "FL",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-FL-9F83940E",
+      "name": "THE ETHIOPIAN ORTHODOX TEWAHEDO CHU RCH OF ST MARY OF ADDIS ALEM INC",
+      "state": "FL",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-FL-3BDC5AF6",
+      "name": "Debre Selam St. Gabriel Ethiopian Orthodox Tewahedo Church",
+      "state": "FL",
+      "city": "Jacksonville",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-FL-E1AF8F0F",
+      "name": "St. Gabriel Ethiopian Orthodox Tewahedo Church",
+      "state": "FL",
+      "city": "Miami",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-FL-2D00E8A9",
+      "name": "St. Michael Debre Sahil Ethiopian Orthodox Tewahedo Church",
+      "state": "FL",
+      "city": "Orlando",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-FL-406AB840",
+      "name": "The Covenant of Mercy St. Mary Ethiopian Orthodox Tewahedo Church",
+      "state": "FL",
+      "city": "Jacksonville",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-FL-DE828A6B",
+      "name": "BETE ST. MARYAM AND ST. KIRISTOS SEMRA DENAGL TEBABAT, ETHIOPIAN ORTHODOX TEWAHEDO CHURCH MONASTERY, FL. INC.",
+      "state": "FL",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-FL-8CFD7B32",
+      "name": "DEBRE BRHAN HOLY TRINITY OF ETHIOPIAN ORTHODOX TEWAHEDO CHURCH INC.",
+      "state": "FL",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-FL-EB064901",
+      "name": "ST. MICHAEL ETHIOPIAN ORTHODOX TEWAHEDO CHURCH, INC.",
+      "state": "FL",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-FL-CE546FE1",
+      "name": "Debre Brhan Trinity-Ethiopian",
+      "state": "FL",
+      "city": "Jacksonville",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Worship directory",
+      "address": "646 Parker St, Jacksonville, FL 32202",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-brhan-trinity-ethiopian-jacksonville-fl",
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-FL-1F845B30",
+      "name": "Medhane-Alem Ethiopian Orthodox Tewahedo Church",
+      "state": "FL",
+      "city": "Tampa",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Worship directory",
+      "address": "2628 E 27th Ave, Tampa, FL 33605",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/eotc-tampa-medhanealem",
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-medhane-alem-church-in-tampafl-phoenix-az",
+        "https://orthodoxynearme.com/directory/ethiopian-georgia",
+        "https://www.bibletimes.app/find-a-church/us/florida/tampa/ethiopian-orthodox-medhane-alem-church-in-tampa-fl"
+      ]
+    },
+    {
+      "id": "US-FL-426B11FE",
+      "name": "South Florida Mekane Tsehay Medhanealem Ethiopian Orthodox Tewahdo Church",
+      "state": "FL",
+      "city": "Pompano Beach",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Worship directory",
+      "address": "2330 NW 2nd St, Pompano Beach, FL 33069",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/south-florida-mekane-tsehay-medhanealem-ethiopian-orthodox-tewahdo-church-orlando-fl",
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-FL-CA1BF618",
+      "name": "St. Mary's Ethiopian Orthodox Tewahedo Church",
+      "state": "FL",
+      "city": "Tampa",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Worship directory",
+      "address": "2418 S 86th St, Tampa, FL 33619",
+      "website": "http://tampamariam.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/st-marys-ethiopian-orthodox-tewahedo-church-2418-s-86th-st",
+        "https://orthodoxynearme.com/directory/ethiopian-georgia",
+        "https://www.bibletimes.app/find-a-church/us/florida/tampa/st-mary-s-ethiopian-orthodox-tewahedo-church"
+      ]
+    },
+    {
+      "id": "US-GA-67E71441",
+      "name": "DEBRE BIRHAN KIDIST SELASSIE ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "GA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-GA-ECC8D730",
+      "name": "DEBRE MEWIE EYESUS & ST JOHN FIKURE EGZIE ETHIOPIAN ORTHODOX TEWAHED C",
+      "state": "GA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-GA-847DBF56",
+      "name": "GENETE TSIGIE ST GEORGIS & ST ARSEMA ETHIOPIAN ORTHODOX TEWAHAED",
+      "state": "GA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-GA-FE8794AE",
+      "name": "KIDIST MARIAM ETHIOPIAN ORTHODOX CHURCH INC",
+      "state": "GA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-GA-D5158C96",
+      "name": "DHK Gabriel Ethiopian Orthodox Tewahedo Church",
+      "state": "GA",
+      "city": "Belvedere Park",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-GA-CF29D7BF",
+      "name": "Debre Tsion Kidist Mariam Ethiopian Orthodox Tewahedo Church • ደብረ ጽዮን ቅድስት ማርያም",
+      "state": "GA",
+      "city": "Atlanta",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Worship directory",
+      "address": "2040 Braeburn Cir SE, Atlanta, GA",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia",
+        "https://tewahedoresources.com/churches"
+      ]
+    },
+    {
+      "id": "US-GA-E4DF4F52",
+      "name": "Kidist Mariam Ethiopian Orthodox Tewahedo Church",
+      "state": "GA",
+      "city": "Redan",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-GA-101A92DE",
+      "name": "Kidist Selassie Debre Tsion Mariam Ethiopian Orthodox Tewahedo Church",
+      "state": "GA",
+      "city": "Lilburn",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-GA-C6E4F740",
+      "name": "St. George and St. Arsema Ethiopian Orthodox Tewahedo Church",
+      "state": "GA",
+      "city": "Stone Mountain",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-GA-7C19085A",
+      "name": "Abune Gebre Menfes Qidus Ethiopian Orthodox Tewahido Church",
+      "state": "GA",
+      "city": "Tucker",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Worship directory",
+      "address": "4575 Stonegate Industrial Blvd, Stone Mountain, GA",
+      "website": "https://www.atlantaabo.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/abune-gebre-menfes-qidus-ethiopian-orthodox-tewahido-church-4575-stonegate-industrial-blvd",
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-GA-23FE2F8E",
+      "name": "Debre Bisrat St. Gabriel Ethiopian Orthodox Tewahedo Church",
+      "state": "GA",
+      "city": "Clarkston",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Worship directory",
+      "address": "3518 Clarkston Industrial Blvd, Clarkston, GA 30021",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia",
+        "https://findachurchnearme.com/church/debre-bisrat-st-gabriel-ethiopian-orthodox-tewahedo-church-clarkston/"
+      ]
+    },
+    {
+      "id": "US-GA-D226B599",
+      "name": "Debre Haile Kidus Gebriel Ethiopian Orthodox Tewahedo Church",
+      "state": "GA",
+      "city": "Decatur",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "1772 Columbia Dr, Decatur, GA",
+      "website": "",
+      "sources": [
+        "https://www.bibletimes.app/find-a-church/us/georgia/decatur/debre-haile-kidus-gebriel-ethiopian-orthodox-tewahedo-church-inc"
+      ]
+    },
+    {
+      "id": "US-GA-FC14B008",
+      "name": "Ethiopian Orthodox Tewahedo Church",
+      "state": "GA",
+      "city": "Rincon",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "1625 Fort Howard Rd, Rincon, GA 31326",
+      "website": "https://savannahorthodox.com/",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-church-savannah-eotc"
+      ]
+    },
+    {
+      "id": "US-GA-EBC83C00",
+      "name": "Mahidere Sibhat Lideta LeMariam Ethiopian Orthodox Monastery",
+      "state": "GA",
+      "city": "Atlanta",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Worship directory",
+      "address": "3434 Pleasantdale Rd, Atlanta, GA",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia",
+        "https://www.bibletimes.app/find-a-church/us/georgia/atlanta/mahidere-sibhat-lideta-lemariam-monastery-eotc"
+      ]
+    },
+    {
+      "id": "US-GA-F57E2256",
+      "name": "Medehanealem Ethiopian Orthodox Church",
+      "state": "GA",
+      "city": "Mountain Park",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Worship directory",
+      "address": "1836 Rockbridge Rd, Stone Mountain, GA 30087",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/medehanealem-ethiopian-orthodox-church-atlanta-ga",
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-GA-BC505918",
+      "name": "Mekane Selam Kidus Michael and Kidane Mehiret Ethiopian Orthodox Church",
+      "state": "GA",
+      "city": "Scottdale",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Worship directory",
+      "address": "260 N Clarendon Ave, Scottdale, GA",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia",
+        "https://www.bibletimes.app/find-a-church/us/georgia/scottdale/atlanta-mekane-selam-kidus-michael-kidane-mehiret-eotc"
+      ]
+    },
+    {
+      "id": "US-ID-BOISE01",
+      "name": "Ethiopian Orthodox meeting at St. Stephen’s Episcopal Church (parish name unconfirmed)",
+      "state": "ID",
+      "city": "Boise",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "Parish hall, 2206 N Cole Rd, Boise, ID 83704",
+      "website": "",
+      "sources": [
+        "https://www.ststephensboise.org/calendar",
+        "https://www.episcopalidaho.org/boise-ststephens"
+      ]
+    },
+    {
+      "id": "US-IL-DB59F050",
+      "name": "DEBRE GENET KIDIST MARIAM ETHIOPIAN ORTHODOX TEWAHIDO CHURCH OF CHICAG",
+      "state": "IL",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-IL-44156BB5",
+      "name": "Debre Mihret St.Michael Ethiopian Orthodox Tewahedo Church",
+      "state": "IL",
+      "city": "Wheaton",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Worship directory",
+      "address": "205 Parkway Dr, Wheaton, IL",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois",
+        "https://www.bibletimes.app/find-a-church/us/illinois/wheaton/debre-mihret-st-michael-ethiopian-orthodox-tewahedo-church-in-wheaton"
+      ]
+    },
+    {
+      "id": "US-IL-141220BA",
+      "name": "Debretsion Medhanealem Ethiopian Orthodox Tewahdo Church",
+      "state": "IL",
+      "city": "Chicago",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Worship directory",
+      "address": "9805 S Commercial Ave, Chicago, IL 60617",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/debretsion-medhanealem-ethiopian-orthodox-tewahdo-church-chicago-il",
+        "https://tewahedoresources.com/churches/medhane-alem-ethiopian-orthodox-church-chicago-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois",
+        "https://www.bibletimes.app/find-a-church/us/illinois/chicago/debretsion-medhanealem-ethiopian-orthodox-tewahedo-church"
+      ]
+    },
+    {
+      "id": "US-IL-675467E3",
+      "name": "Kidist Mariam Ethiopian Orthodox Church",
+      "state": "IL",
+      "city": "Chicago",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Worship directory",
+      "address": "5009 N Northwest Hwy, Chicago, IL 60630",
+      "website": "https://chicagomariam.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/kidist-mariam-ethiopian-orthodox-church-chicago-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois"
+      ]
+    },
+    {
+      "id": "US-IN-C6F63913",
+      "name": "Debere Selam Kidus Michael Ethiopian Orthodox Tewahedo Church",
+      "state": "IN",
+      "city": "Indianapolis",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Worship directory",
+      "address": "1242 W Ray St, Indianapolis, IN 46221",
+      "website": "https://www.indianapolisstmichael.org/",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois",
+        "https://www.indianapolisstmichael.org/ServicesPage"
+      ]
+    },
+    {
+      "id": "US-IA-32663422",
+      "name": "SAINT GEBRIEL ETHIOPIAN ORTHODOX TEWAHDO CHERCH",
+      "state": "IA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-IA-288D0ABD",
+      "name": "Debre Salem Medhanyalem Ethiopian Orthodox Tewahedo Church",
+      "state": "IA",
+      "city": "Sioux City",
+      "diocese": "Diocese of Minnesota and Surrounding Areas",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-minnesota",
+        "https://eotcmnsd.org/our-dioceses/"
+      ]
+    },
+    {
+      "id": "US-KS-37FDB8B7",
+      "name": "Kidane Mehret Ethiopian Orthodox Church",
+      "state": "KS",
+      "city": "Kansas City",
+      "diocese": "Archdiocese of Colorado, Utah, Kansas and Nebraska",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-colorado"
+      ]
+    },
+    {
+      "id": "US-KS-BA99A97D",
+      "name": "Debre Sahel Medhane Alem Ethiopian Orthodox Tewahedo Church",
+      "state": "KS",
+      "city": "Kansas City",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "1119 Lowell Ave, Kansas City, KS 66102",
+      "website": "http://medhanialemeotcks.com/",
+      "sources": [
+        "https://tewahedoresources.com/churches/eotc-kansas-city"
+      ]
+    },
+    {
+      "id": "US-KY-F4AE25F6",
+      "name": "Debre Haile St. Gabriel Ethiopian Orthodox Tewahedo Church",
+      "state": "KY",
+      "city": "Louisville",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Worship directory",
+      "address": "2216 Goldsmith Ln, Louisville, KY",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois",
+        "https://www.bibletimes.app/find-a-church/us/kentucky/louisville/debre-haile-st-gabriel-ethiopian-orthodox-tewahedo-church"
+      ]
+    },
+    {
+      "id": "US-LA-F2494BD3",
+      "name": "ETHIOPIAN ORTHODOX TEWAHEDO CHURCH OF LOUISIANA",
+      "state": "LA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-LA-40FE443E",
+      "name": "Debre Mitmaq St. Mary Ethiopian Orthodox Church • የኒዉ ኦርሊንስ ደብረ ምጥማቅ ቅድስት ማርያም",
+      "state": "LA",
+      "city": "New Orleans",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "https://nolamariam.org/",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-texas",
+        "https://nolamariam.org/contact-us",
+        "https://nolamariam.org/"
+      ]
+    },
+    {
+      "id": "US-MD-A20A2E7F",
+      "name": "EOTC MAHIBERE BEALWOLD NORTH AMERICA INC",
+      "state": "MD",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MD-FF707F73",
+      "name": "ST MARY ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "MD",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MD-79889182",
+      "name": "YEANKETSE BIRHAN LIKEBIRHANAT KIDUS URAEL EOTC",
+      "state": "MD",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MD-EFF431F0",
+      "name": "Debre Bisrat St. Gabriel Ethiopian Orthodox Tewahido Church",
+      "state": "MD",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MD-1CD0EB3E",
+      "name": "Debre Gelila St Ammanuel Ethiopian Orthodox Tewahido Church",
+      "state": "MD",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MD-4EE2DB1A",
+      "name": "Debre Genet Medhane Alem Ethiopian Orthodox Tewahido Church",
+      "state": "MD",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MD-FC06E714",
+      "name": "Debre Mitmak Tsadkane Maryam Ethiopian Orthodox Tewahedo Church",
+      "state": "MD",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MD-469A1636",
+      "name": "Debre Tabor Kidus Bale Wolde Wa Kidus Abune Hara Dingil Ethiopian Orthodox Tewahedo Church Corporation",
+      "state": "MD",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MD-1640B455",
+      "name": "Debre Tsehay Abune Teklehaymanot",
+      "state": "MD",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MD-2F2FA377",
+      "name": "Debre Tsehay Michael",
+      "state": "MD",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MD-E3CCF0FA",
+      "name": "Debre Yibabe Kedus Gebriel",
+      "state": "MD",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MD-BC9FEFA7",
+      "name": "Debre Yidras Kidus Giorgis",
+      "state": "MD",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MD-2C095F02",
+      "name": "Be’Zerwot Re’ese Adbarat Debre Selam Kedist Mariam",
+      "state": "MD",
+      "city": "College Park",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "3606 Metzerott Rd, College Park, MD 20740",
+      "website": "https://mydskmariam.org",
+      "sources": [
+        "https://findachurchnearme.com/church/be-zerwot-re-ese-adbarat-debre-selam-kedist-mariam-ethiopian-orthodox-tewahedo-church-college-park/",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-MD-88314449",
+      "name": "Dagmawi Debre Libanos Abune Teklehaymanot • ደብረ አሚን ዳግማዊ ደብረ ሊባኖስ አቡነ ተክለሃይማኖት ቅድስት ልደታ ለማርያም ወቅዱስ ሚካኤል",
+      "state": "MD",
+      "city": "Ellicott City",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "8565 Main St, Ellicott City, MD 21043",
+      "website": "https://teklyemd.org",
+      "sources": [
+        "https://teklyemd.org/contact",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-MD-522F8E1B",
+      "name": "Debre Berhan Holy Trinity",
+      "state": "MD",
+      "city": "Dundalk",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "2900 Dunleer Rd, Dundalk, MD 21222",
+      "website": "https://baltimoreselassie.org",
+      "sources": [
+        "https://philanthropy.org/990/report/260034099/ethiopian-orthodox-tewahedo-debre-berhan-holy-trinity-church",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-MD-9C7E778D",
+      "name": "Debre Bisrat Dagimawi Kulibi St. Gabriel • ደብረ ብሥራት ዳግማዊ ቁልቢ ቅዱስ ገብርኤል ቤተክርስቲያን",
+      "state": "MD",
+      "city": "Spencerville",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "16020 Batson Rd, Spencerville, MD 20868",
+      "website": "https://stgabrielmd.org",
+      "sources": [
+        "https://philanthropy.org/990/salaries/831907160",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-MD-70F6DFA4",
+      "name": "Debre Genet Medhane Alem",
+      "state": "MD",
+      "city": "Temple Hills",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "4401 Old Branch Ave, Temple Hills, MD 20748",
+      "website": "https://dgmedhanealem.org",
+      "sources": [
+        "https://dgmedhanealem.org/contact/",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-MD-E9D4A58A",
+      "name": "Debre Tsion Kidist Mariam We Kidus Gebriel",
+      "state": "MD",
+      "city": "Brookeville",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "22222 Georgia Ave, Brookeville, MD 20833",
+      "website": "https://debretsion.org",
+      "sources": [
+        "https://www.debretsion.org/about-us",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-MD-E29E0526",
+      "name": "Hamere Berhan Kidus Yohannes Metmik",
+      "state": "MD",
+      "city": "Rockville",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "4115 Muncaster Mill Rd, Rockville, MD 20853",
+      "website": "https://hbkyohannes.org",
+      "sources": [
+        "https://hbkyohannes.org/en/about-us/",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-MD-B48F5B6F",
+      "name": "Hohte Misrak Kidane Mihret",
+      "state": "MD",
+      "city": "Hyattsville",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "6509 Riggs Rd, Hyattsville, MD 20782",
+      "website": "",
+      "sources": [
+        "https://www.charitynavigator.org/ein/300705413",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-MD-00891C10",
+      "name": "Mekane Selam Eyesus Cathedral",
+      "state": "MD",
+      "city": "Catonsville",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "200 Ingleside Ave, Catonsville, MD 21228",
+      "website": "https://baltimoreeyesus.org",
+      "sources": [
+        "https://www.baltimoreeyesus.org/contact-us",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-MD-21E678DB",
+      "name": "Mereafe Kidusan Kidist Arsema Monastery",
+      "state": "MD",
+      "city": "Manchester",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "2239 Bachmans Valley Rd, Manchester, MD 21102",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-MD-948463E2",
+      "name": "Sealite Meherat Kidist Mariam",
+      "state": "MD",
+      "city": "Catonsville",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "5700 Edmondson Ave, Catonsville, MD 21228",
+      "website": "",
+      "sources": [
+        "https://christianchurches.com/churches/sealite-meherat-kidist-mariam-ethiopian-orthodox-tewahedo-church/",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-MD-A24AE3BC",
+      "name": "Sewasiwe Birhan – Saint Paul Ethiopian Orthodox Tewahedo Church",
+      "state": "MD",
+      "city": "Temple Hills",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "2210 Callaway St, Temple Hills, MD 20748",
+      "website": "https://spotchurch.org",
+      "sources": [
+        "https://www.spotchurch.org/contact",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc",
+        "https://philanthropy.org/990/salaries/844731894"
+      ]
+    },
+    {
+      "id": "US-MD-8F0A9281",
+      "name": "Tserha Aryam Kidist Selasse • ጽርሐ አርያም ቅድስት ሥላሴ",
+      "state": "MD",
+      "city": "Kensington",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "10123 Connecticut Ave, Kensington, MD 20895",
+      "website": "https://kseotc.org",
+      "sources": [
+        "https://kseotc.org/",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-MA-D3B9CC40",
+      "name": "DEBRE MENKRAT SAINT GABRIEL ETHIOPIAN ORTHODOX TEWAHDO CHURCH",
+      "state": "MA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MA-15E479B6",
+      "name": "DERBE SELAM ST MICHAEL ETHIOPIAN ORTHODOX CHURCH",
+      "state": "MA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MA-F2060A13",
+      "name": "KIDIST MARIAM ETHIOPIAN ORTHODOX TEWAHIDO CHURCH INC",
+      "state": "MA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MA-76BDD9A4",
+      "name": "WORCESTER KIDIST KIDANE MEHRET ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "MA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MA-5CCCF9D2",
+      "name": "Dagmit Debre Libanos St. Teklehaimanot Ethiopian Church",
+      "state": "MA",
+      "city": "Watertown",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-new-york"
+      ]
+    },
+    {
+      "id": "US-MA-AC8889A3",
+      "name": "Debre Selam St. Michael Ethiopian Church",
+      "state": "MA",
+      "city": "Boston",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-new-york"
+      ]
+    },
+    {
+      "id": "US-MA-D08A0AA9",
+      "name": "Mekane Hiwot St. Michael Ethiopian Orthodox Tewahedo Church",
+      "state": "MA",
+      "city": "Roxbury",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Worship directory",
+      "address": "26 Winthrop St, Roxbury, MA 02119",
+      "website": "https://www.mhstmichael.org/",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-new-york",
+        "https://philanthropy.org/990/salaries/320456203",
+        "https://www.mhstmichael.org/contact",
+        "https://www.bostonpublicschools.org/students-families/faith-based-connect/management"
+      ]
+    },
+    {
+      "id": "US-MA-269E9752",
+      "name": "Menebere Leule Medhane Alem Ethiopian Orthodox Church",
+      "state": "MA",
+      "city": "Revere",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-new-york"
+      ]
+    },
+    {
+      "id": "US-MA-C076C5DA",
+      "name": "Debre Genet Kidist Kidane Meheret Ethiopian Orthodox Tewahedo Church",
+      "state": "MA",
+      "city": "Worcester",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Worship directory",
+      "address": "44 Vernon St, Worcester, MA 01610",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-new-york",
+        "https://www.churchatworcester.org/neighborhoods/vernon-hill/"
+      ]
+    },
+    {
+      "id": "US-MA-SJB2026",
+      "name": "St. John the Baptist Ethiopian Orthodox Tewahedo Church",
+      "state": "MA",
+      "city": "Watertown",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "9 Russell Ave, Watertown, MA 02472",
+      "website": "https://sjbboston.com/contact",
+      "sources": [
+        "https://sjbboston.com/contact"
+      ]
+    },
+    {
+      "id": "US-MI-5176A14D",
+      "name": "ETHIOPIAN ORTHODOX CHURCH OF MICHIGAN",
+      "state": "MI",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MI-830D3E09",
+      "name": "Debre Guenet Abune Teklehaimanot Ethiopian Orthodox Tewahedo Church",
+      "state": "MI",
+      "city": "Wolverine Lake",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois"
+      ]
+    },
+    {
+      "id": "US-MI-CFFC3936",
+      "name": "Debremewie St. Mary Ethiopian Orthodox Tewahedo Church",
+      "state": "MI",
+      "city": "Ferndale",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois"
+      ]
+    },
+    {
+      "id": "US-MI-B1D37F7A",
+      "name": "Ethiopian Orthodox Tewahedo Church Michigan",
+      "state": "MI",
+      "city": "Walled Lake",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "2800 Fisher Ave, Walled Lake, MI",
+      "website": "http://www.teklehaimanot.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-church-detroit-eotc"
+      ]
+    },
+    {
+      "id": "US-MI-BE3D41FC",
+      "name": "Hamere Birhan Kidist Kidane Mehret Ethiopian Orthodox Tewahedo Church",
+      "state": "MI",
+      "city": "Grand Rapids",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "1905 Madison Ave SE, Grand Rapids, MI 49507",
+      "website": "https://kidanemehretgr.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-church-grand-rapids-grand-rapids-mi",
+        "https://kidanemehretgr.org/"
+      ]
+    },
+    {
+      "id": "US-MI-29928B13",
+      "name": "St Gabriel Ethiopian Orthodox Tewahedo Church",
+      "state": "MI",
+      "city": "Lansing",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Worship directory",
+      "address": "2710 N Grand River Ave, Lansing, MI 48906",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/st-gabriel-ethiopian-orthodox-tewahedo-church-ann-arbor-mi",
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois"
+      ]
+    },
+    {
+      "id": "US-MN-74C4BC3C",
+      "name": "DEBREGENET SAINT MARYS ETHIOPIAN ORTHODOX TEWAHDO CHURCH",
+      "state": "MN",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MN-1663582F",
+      "name": "Tsadkane Mariam Ethiopian Orthodox Tewahedo Church",
+      "state": "MN",
+      "city": "Worthington",
+      "diocese": "Diocese of Minnesota and Surrounding Areas",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://eotcmnsd.org/our-dioceses/"
+      ]
+    },
+    {
+      "id": "US-MN-7B7CAAB0",
+      "name": "TULLUU RAAJOTAA DEBRE MENKIRAT ST PETER AND PAUL ETHIOPIAN ORTHODOX",
+      "state": "MN",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-MN-7AFC2D79",
+      "name": "Tullu Rajota St. Michael, St. Peter and St. Paul Ethiopian Orthodox Church",
+      "state": "MN",
+      "city": "St. Paul",
+      "diocese": "Archdiocese of Minnesota, South Dakota, North Dakota, Iowa and Wisconsin",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-minnesota"
+      ]
+    },
+    {
+      "id": "US-MN-D95419B2",
+      "name": "Debre Bisrat St Gabriel And Arsema Ethiopian Orthodox Church",
+      "state": "MN",
+      "city": "Rosemount",
+      "diocese": "Diocese of Minnesota and Surrounding Areas",
+      "evidence": "Worship directory",
+      "address": "3285 144th St W, Rosemount, MN",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-minnesota",
+        "https://www.bibletimes.app/find-a-church/us/minnesota/rosemount/mn-debre-bisrat-st-gabriel-and-arsema-ethiopian-orthodox-church",
+        "https://eotcmnsd.org/our-dioceses/"
+      ]
+    },
+    {
+      "id": "US-MN-E1069665",
+      "name": "Debre Selam Medhanealem Ethiopian Orthodox Tewahdo Church",
+      "state": "MN",
+      "city": "Minneapolis",
+      "diocese": "Diocese of Minnesota and Surrounding Areas",
+      "evidence": "Worship directory",
+      "address": "4401 Minnehaha Ave, Minneapolis, MN 55406",
+      "website": "https://www.debreselam.net",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-selam-medhanealem-ethiopian-orthodox-tewahdo-church-silver-spring-md",
+        "https://orthodoxynearme.com/directory/ethiopian-minnesota",
+        "https://www.bibletimes.app/find-a-church/us/minnesota/minneapolis/debre-selam-medhanealem-ethiopian-orthodox-tewahedo-church",
+        "https://eotcmnsd.org/our-dioceses/",
+        "https://tewahedoresources.com/churches/debre-selam-medhanealem-ethiopian-orthodox-tewahedo-church-atlanta-eotc"
+      ]
+    },
+    {
+      "id": "US-MN-B97B17BB",
+      "name": "Debre-Genet St. Mary Orthodox Tewahedo Church",
+      "state": "MN",
+      "city": "Minneapolis",
+      "diocese": "Archdiocese of Minnesota, South Dakota, North Dakota, Iowa and Wisconsin",
+      "evidence": "Worship directory",
+      "address": "1928 Norfolk Ave, St Paul, MN 55116",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-genet-st-mary-orthodox-tewahedo-church-minneapolis-mn",
+        "https://orthodoxynearme.com/directory/ethiopian-minnesota"
+      ]
+    },
+    {
+      "id": "US-MN-5E6B665C",
+      "name": "Kidist Selassie Ethiopian Orthodox Tewahedo Church",
+      "state": "MN",
+      "city": "Minneapolis",
+      "diocese": "Diocese of Minnesota and Surrounding Areas",
+      "evidence": "Worship directory",
+      "address": "2601 Minnehaha Ave, Minneapolis, MN 55406",
+      "website": "http://minnesotaselassie.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/kidist-selassie-ethiopian-orthodox-tewahedo-church-winnipeg",
+        "https://tewahedoresources.com/churches/reese-adbarat-tserha-aryam-kidist-selassie-ethiopian-orthodox-tewahedo-cathedral-minneapolis-mn",
+        "https://orthodoxynearme.com/directory/ethiopian-minnesota",
+        "https://eotcmnsd.org/our-dioceses/",
+        "https://www.minnesotaselassie.org/index.php/clergy/administration"
+      ]
+    },
+    {
+      "id": "US-MN-CE0459C8",
+      "name": "Saint Ourael Ethiopian Orthodox Tewahedo Church",
+      "state": "MN",
+      "city": "St Paul",
+      "diocese": "Diocese of Minnesota and Surrounding Areas",
+      "evidence": "Worship directory",
+      "address": "1144 Earl St, St Paul, MN 55106",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/saint-ourael-ethiopian-orthodox-tewahedo-church-minneapolis-mn",
+        "https://eotcmnsd.org/our-dioceses/",
+        "https://orthodoxynearme.com/directory/ethiopian-minnesota"
+      ]
+    },
+    {
+      "id": "US-MN-BC1D57B7",
+      "name": "St. George Ethiopian Orthodox Tewahedo Church",
+      "state": "MN",
+      "city": "Rochester",
+      "diocese": "Diocese of Minnesota and Surrounding Areas",
+      "evidence": "Worship directory",
+      "address": "804 E Center St, Rochester, MN",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-minnesota",
+        "https://www.bibletimes.app/find-a-church/us/minnesota/rochester/st-george-ethiopian-orthodox-tewahedo-church-rochester-minnesota",
+        "https://eotcmnsd.org/our-dioceses/"
+      ]
+    },
+    {
+      "id": "US-MO-7ACF5906",
+      "name": "St. Mary and St. Gabriel Ethiopian Orthodox Tewahedo Church",
+      "state": "MO",
+      "city": "St. Louis",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Worship directory",
+      "address": "2221 Northbury Ln, St. Louis, MO 63114",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/st-mary-and-st-gabriel-ethiopian-orthodox-tewahedo-church-kansas-city-mo",
+        "https://tewahedoresources.com/churches/debre-nazreth-stl",
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois"
+      ]
+    },
+    {
+      "id": "US-NE-588683F6",
+      "name": "Debrebirhan Selassie and Kidist Mariam Ethiopian Orthodox Tewahedo Church",
+      "state": "NE",
+      "city": "Omaha",
+      "diocese": "Archdiocese of Colorado, Utah, Kansas and Nebraska",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-colorado",
+        "https://www.debrebirhan-silassie.com/%E1%8A%AE%E1%88%9A%E1%89%B4-committees"
+      ]
+    },
+    {
+      "id": "US-NE-B13D7AE6",
+      "name": "Ethiopian Orthodox Tewahedo Church",
+      "state": "NE",
+      "city": "Omaha",
+      "diocese": "Archdiocese of Colorado, Utah, Kansas and Nebraska",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-colorado"
+      ]
+    },
+    {
+      "id": "US-NE-380BECDD",
+      "name": "Ethiopian Orthodox Tewahed Church Omaha",
+      "state": "NE",
+      "city": "Omaha",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "4932 Ohio St, Omaha, NE 68104",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahed-church-omaha-omaha-ne"
+      ]
+    },
+    {
+      "id": "US-NE-30B6EBB4",
+      "name": "Ethiopian Orthodox Tewahedo Church of Omaha",
+      "state": "NE",
+      "city": "Omaha",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "10303 Boyd St, Omaha, NE 68134",
+      "website": "https://stmaryomaha.com/?fbclid=IwZXh0bgNhZW0CMTAAAR1f8xfp-4eKEdpzPFo1XtAegMAjET_yug0d46IWEUW0kIuk-eLQfdtMhmE_aem_80HIkiP0amsNjt44_JVL_g",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-church-of-omaha-omaha"
+      ]
+    },
+    {
+      "id": "US-NV-A759A070",
+      "name": "MONASTERY OF KERANYO MEDHANEALEM EOTC UNITY CHURCH CORP",
+      "state": "NV",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-NV-149F602D",
+      "name": "RENO DEBRE MEDHANIT MEDHANEALEM EOTC",
+      "state": "NV",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-NV-A6B3339D",
+      "name": "Debre Bisrat St. Gabriel Ethiopian Orthodox Tewahedo Church",
+      "state": "NV",
+      "city": "Las Vegas",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona"
+      ]
+    },
+    {
+      "id": "US-NV-0CA1A8DE",
+      "name": "DebreMihret St. Michael’s Ethiopian Orthodox Church",
+      "state": "NV",
+      "city": "Las Vegas",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona"
+      ]
+    },
+    {
+      "id": "US-NV-C97DD10D",
+      "name": "Hamere Noah Kidane Mihret and St. Michael's Ethiopian Orthodox Tewahedo Church",
+      "state": "NV",
+      "city": "Las Vegas",
+      "diocese": "Archdiocese of Northern California, Nevada and Arizona",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-northern-california-nevada-and-arizona"
+      ]
+    },
+    {
+      "id": "US-NV-40A3466F",
+      "name": "Medhane Alem Ethiopian Orthodox Church",
+      "state": "NV",
+      "city": "Las Vegas",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "2575 Westwind Rd, Las Vegas, NV 89146",
+      "website": "http://eotcstmichaelv.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/medhane-alem-ethiopian-orthodox-church-las-vegas-eotc"
+      ]
+    },
+    {
+      "id": "US-NJ-7338F9D6",
+      "name": "DEBRE GANET KIDUS GABRIEL ETHIOPIAN ORTHODOX TEWAHEDO CHURCH IN NEW",
+      "state": "NJ",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-NJ-5FD02106",
+      "name": "ST MICHAEL ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "NJ",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-NJ-4CA7FE3A",
+      "name": "Debre Ganet Kidus Gabriel Ethiopian Orthodox Tewahedo Church",
+      "state": "NJ",
+      "city": "Orange",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-new-york"
+      ]
+    },
+    {
+      "id": "US-NJ-F3E43291",
+      "name": "St. Michael Ethiopian Orthodox Church",
+      "state": "NJ",
+      "city": "Englewood",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-new-york"
+      ]
+    },
+    {
+      "id": "US-NJ-FFB0820C",
+      "name": "Amanuel Ethiopian Orthodox Tewahedo Church",
+      "state": "NJ",
+      "city": "Orange",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Worship directory",
+      "address": "15 Dean St, Orange, NJ",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-new-york",
+        "https://www.bibletimes.app/find-a-church/us/new-jersey/west-orange/amanuel-ethiopian-orthodox-tewahedo-church-inc"
+      ]
+    },
+    {
+      "id": "US-NJ-FA93E387",
+      "name": "Bisrate Gebriel Ethiopian Orthodox Tewahedo Church",
+      "state": "NJ",
+      "city": "Newark",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Worship directory",
+      "address": "1046 South Orange Ave, Newark, NJ 07106",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-new-york",
+        "https://eemaa.org/case-studies/",
+        "https://eemaa.org/religious-services/"
+      ]
+    },
+    {
+      "id": "US-NM-7299D6EC",
+      "name": "SAINT MARY ETHIOPIAN ORTHODOX TEWAHEDO CHURCH IN NEW MEXICO",
+      "state": "NM",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-NM-B0CBD76C",
+      "name": "St. Mary Ethiopian Orthodox Tewahedo Church",
+      "state": "NM",
+      "city": "Albuquerque",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-texas"
+      ]
+    },
+    {
+      "id": "US-NY-8992150F",
+      "name": "DEBRE SAHIL BEAATA LE-MARIAM ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "NY",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-NY-9373BD62",
+      "name": "KIDANEMEHRET ETHIOPIAN ORTHODOX TEWAHEDO CHURCH INC",
+      "state": "NY",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-NY-E3A0CEB5",
+      "name": "ST ARSEMA ETHIOPIAN ORTHODOX TEWHDO CHURCH IN SYRACUSE CORP",
+      "state": "NY",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-NY-CA6207C1",
+      "name": "ST MARY ETHIOPIAN ORTHODOX TEWAHDO CHURCH IN ROCHESTER INC",
+      "state": "NY",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-NY-88955215",
+      "name": "ST MARY OF ZION ETHIOPIAN ORTHODOX CHURCH INC",
+      "state": "NY",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-NY-0EA69BB5",
+      "name": "THE ETHIOPIAN ORTHODOX TEWAHEDO CHURCH OF OUR SAVIOUR INC",
+      "state": "NY",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-NY-1B6DE10C",
+      "name": "Genete Denagil St. Arsema and St. Kristos Semra Ethiopian Orthodox Monastery",
+      "state": "NY",
+      "city": "Baldwinsville",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-new-york"
+      ]
+    },
+    {
+      "id": "US-NY-05E7646E",
+      "name": "Mekane Semait St. George Ethiopian Orthodox Tewahedo Church",
+      "state": "NY",
+      "city": "Brooklyn",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-new-york"
+      ]
+    },
+    {
+      "id": "US-NY-1792B9AE",
+      "name": "Menkir-Haila Kidanemehret Ethiopian Orthodox Tewahedo Church",
+      "state": "NY",
+      "city": "Rochester",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-new-york"
+      ]
+    },
+    {
+      "id": "US-NY-22A41415",
+      "name": "APOSTOLIC ORTHODOX TEWAHEDO CHURCH OF ETHIOPIA INC.",
+      "state": "NY",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://data.ny.gov/resource/n9v6-gdp6.json?dos_id=1466991"
+      ]
+    },
+    {
+      "id": "US-NY-BF4163D4",
+      "name": "KIDANEMEHRET ETHIOPIAN ORTHODOX TEWAHEDO CHURCH, INCORPORATED",
+      "state": "NY",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://data.ny.gov/resource/n9v6-gdp6.json?dos_id=2380891"
+      ]
+    },
+    {
+      "id": "US-NY-802518A0",
+      "name": "Debre Sahel Be'ata Le Mariam Ethiopian Orthodox Tewahedo Church",
+      "state": "NY",
+      "city": "Bronx",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Worship directory",
+      "address": "200 Cypress Ave, Bronx, NY 10454",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-sahel-beata-le-mariam-ethiopian-orthodox-tewahedo-church-new-york-ny",
+        "https://orthodoxynearme.com/directory/ethiopian-new-york",
+        "https://eemaa.org/religious-services/"
+      ]
+    },
+    {
+      "id": "US-NY-893114C4",
+      "name": "Ethiopian Orthodox Tewahedo Church Buffalo Medhanealem",
+      "state": "NY",
+      "city": "Buffalo",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Worship directory",
+      "address": "700 Tonawanda St, Buffalo, NY 14207",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-church-buffalo-medhanealem-new-york-ny",
+        "https://orthodoxynearme.com/directory/ethiopian-new-york"
+      ]
+    },
+    {
+      "id": "US-NY-66DE65AF",
+      "name": "Ethiopian Orthodox Tewahedo Church of Our Savior / Medhane Alem",
+      "state": "NY",
+      "city": "Bronx",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Worship directory",
+      "address": "302 E 206th St, Bronx, NY 10467",
+      "website": "http://medhanialem.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-church-of-our-savior-medhane-alem-bronx-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-new-york"
+      ]
+    },
+    {
+      "id": "US-NY-8EB824C8",
+      "name": "Holy Trinity Ethiopian Orthodox Church USA",
+      "state": "NY",
+      "city": "Bronx",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Worship directory",
+      "address": "140 W 176th St #142w, Bronx, NY 10453",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/holy-trinity-ethiopian-orthodox-church-usa-new-york-ny",
+        "https://orthodoxynearme.com/directory/ethiopian-new-york",
+        "https://www.bibletimes.app/find-a-church/us/new-york/bronx/holy-trinity-ethiopian-orthodox-tewahedo-church"
+      ]
+    },
+    {
+      "id": "US-NY-A596888E",
+      "name": "St. Mary of Zion Ethiopian Orthodox Churc",
+      "state": "NY",
+      "city": "Yonkers",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Worship directory",
+      "address": "77 High St, Yonkers, NY 10703",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-new-york",
+        "https://eemaa.org/case-studies/"
+      ]
+    },
+    {
+      "id": "US-NC-BEB8533E",
+      "name": "DEBRE AMIN KIDUS GEBRIEL ETHIOPIAN ORTHODOX TEWAHDO CHURCH",
+      "state": "NC",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-NC-46BA770E",
+      "name": "HAMERE BERHAN SAINT GABRIEL ETHIOPIAN ORTHODOX TEWAHIDO CHURCH",
+      "state": "NC",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-NC-67CE1D64",
+      "name": "Debre Mehret Medhane Alem Ethiopian Orthodox Tewahedo Church",
+      "state": "NC",
+      "city": "Jamestown",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-NC-907B01F0",
+      "name": "Ethiopian Orthodox Tewahedo Church of St. Mary",
+      "state": "NC",
+      "city": "High Point",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-NC-AD1DE6EA",
+      "name": "Ankise Miheret Bata Lemariam Ethiopian Orthodox Tewahedo Church",
+      "state": "NC",
+      "city": "Charlotte",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Worship directory",
+      "address": "3912 N Sharon Amity Rd, Charlotte, NC 28205",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/ankise-miheret-bata-lemariam-ethiopian-orthodox-tewahedo-church-charlotte-nc",
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-NC-62470CDB",
+      "name": "Debre Tabor Holy God Father Ethiopian Orthodox Tewahedo Church",
+      "state": "NC",
+      "city": "Durham",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Worship directory",
+      "address": "231 Taft St, Durham, NC 27703",
+      "website": "https://www.debretaborchurch.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-church-raleigh-durham-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-georgia",
+        "https://www.debretaborchurch.org/"
+      ]
+    },
+    {
+      "id": "US-NC-753BE54A",
+      "name": "Holy Trinity Ethiopian Orthodox Tewahedo Church",
+      "state": "NC",
+      "city": "Charlotte",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Worship directory",
+      "address": "9420 Idlewild Rd, Charlotte, NC 28227",
+      "website": "http://holytrinityeotccharlotte.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-church-charlotte-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-georgia",
+        "https://www.bibletimes.app/find-a-church/us/north-carolina/charlotte/holy-trinity-ethiopian-orthodox-tewahdo-church",
+        "https://tewahedoresources.com/churches/holy-trinity-ethiopian-orthodox-tewahedo-church-charlotte-nc",
+        "https://holytrinityeotccharlotte.org/clergy-%E1%8A%AB%E1%88%85%E1%8A%93%E1%89%B5/"
+      ]
+    },
+    {
+      "id": "US-NC-FF2796B7",
+      "name": "Menberetsebaot Holy Trinity Ethiopian Orthodox Tewahedo Church",
+      "state": "NC",
+      "city": "Charlotte",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Worship directory",
+      "address": "2727 N Sharon Amity Rd, Charlotte, NC 28205",
+      "website": "https://charlotteselassie.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/menberetsebaot-holy-trinity-ethiopian-orthodox-tewahedo-church-charlotte-nc",
+        "https://orthodoxynearme.com/directory/ethiopian-georgia",
+        "https://www.bibletimes.app/find-a-church/us/north-carolina/charlotte/menberetsebaot-holy-trinity-ethiopian-orthodox-tewahedo-church",
+        "https://charlotteselassie.org/"
+      ]
+    },
+    {
+      "id": "US-OH-B7BE0587",
+      "name": "DEBRE SALEM KIDUS YOHANES ETHIOPIAN ORTHODOX TEWAHIDO CHURCH",
+      "state": "OH",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://philanthropy.org/990/salaries/994353939"
+      ]
+    },
+    {
+      "id": "US-OH-981EA626",
+      "name": "KIDANEMIHRET ETHIOPIAN ORTHODOX TEWAHDO CHURCH",
+      "state": "OH",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-OH-DBF00E96",
+      "name": "MEKANE SEMAYIT ST GEORGE ETHIOPIAN ORTHODOX TEWAHDO CHURCH INC",
+      "state": "OH",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-OH-68C00C15",
+      "name": "SALITE MEHERET MARIYAM KIDUS URAEL ETHIOPIA ORTHODOX TEWAHDO CHURCH",
+      "state": "OH",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-OH-D60B4FFE",
+      "name": "Debre Mitmak St. Mary Ethiopian Tewahedo Church",
+      "state": "OH",
+      "city": "Cleveland",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois"
+      ]
+    },
+    {
+      "id": "US-OH-0C2F5C5B",
+      "name": "Debre Selam Kidus Gebriel Ethiopian Orthodox Tewahedo Church",
+      "state": "OH",
+      "city": "Columbus",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois"
+      ]
+    },
+    {
+      "id": "US-OH-6A6A9BD4",
+      "name": "Mahdereselam Kidanemihret Ethiopian Orthodox Church",
+      "state": "OH",
+      "city": "Cincinnati",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois"
+      ]
+    },
+    {
+      "id": "US-OH-C9FBA331",
+      "name": "St. Michael Ethiopian Orthodox Tewahedo Church",
+      "state": "OH",
+      "city": "Columbus",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois"
+      ]
+    },
+    {
+      "id": "US-OH-982624BC",
+      "name": "KIDANEMIHRET ETHIOPIAN ORTHODOX TEWAHDO CHURCH",
+      "state": "OH",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-OH-886E71C5",
+      "name": "Debre Hail St. Gabriel Ethiopian Orthodox Tewahedo Church (Dayton, OH)",
+      "state": "OH",
+      "city": "Dayton",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Worship directory",
+      "address": "300 Maryland Ave, Dayton, OH 45404",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-hail-st-gabriel-ethiopian-orthodox-tewahedo-church-dayton-oh-cincinnati-oh",
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois",
+        "https://www.bibletimes.app/find-a-church/us/ohio/dayton/debre-hail-st-gabriel-ethiopian-orthodox-tewahedo-church-dayton-oh"
+      ]
+    },
+    {
+      "id": "US-OH-84CBD110",
+      "name": "Debre Medihanit Medihanealem Ethiopian Orthodox Tewahdo Church",
+      "state": "OH",
+      "city": "Whitehall",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Worship directory",
+      "address": "4295 E Broad St, Columbus, OH 43213",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-medihanit-medihanealem-ethiopian-orthodox-tewahdo-church-columbus-oh",
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois"
+      ]
+    },
+    {
+      "id": "US-OH-EEA16AF8",
+      "name": "Ethiopian Orthodox Tewahdo Church",
+      "state": "OH",
+      "city": "Columbus",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "1060 Mt Vernon Ave, Columbus, OH 43203",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahdo-church-columbus-oh"
+      ]
+    },
+    {
+      "id": "US-OH-55050D7A",
+      "name": "Holy Trinity Orthodox Tewahedo Church",
+      "state": "OH",
+      "city": "Columbus",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Worship directory",
+      "address": "684 Oakwood Ave, Columbus, OH 43205",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/holy-trinity-orthodox-tewahedo-church-columbus-oh",
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois"
+      ]
+    },
+    {
+      "id": "US-OH-E08917A3",
+      "name": "Kidus Yohanes Ethiopian orthodox Tewahdo Church",
+      "state": "OH",
+      "city": "Columbus",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "972 Beechwood Rd, Columbus, OH 43227",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/kidus-yohanes-ethiopian-orthodox-tewahdo-church-columbus-oh"
+      ]
+    },
+    {
+      "id": "US-OH-AC1C3372",
+      "name": "Saint Mary Ethiopian Tewahedo Church",
+      "state": "OH",
+      "city": "Cleveland",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "3243 W 98th St, Cleveland, OH",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-church-cleveland-eotc"
+      ]
+    },
+    {
+      "id": "US-OH-4664096A",
+      "name": "Salite Meheret Ethiopian Orthodox Tewahedo Church",
+      "state": "OH",
+      "city": "Reynoldsburg",
+      "diocese": "Archdiocese of Ohio, Michigan, Indiana, Missouri, Kentucky and Illinois",
+      "evidence": "Worship directory",
+      "address": "7467 E Main St #7457, Reynoldsburg, OH 43068",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/salite-meheret-ethiopian-orthodox-tewahedo-church-columbus-oh",
+        "https://orthodoxynearme.com/directory/ethiopian-ohio-michigan-indiana-missouri-kentucky-and-illinois"
+      ]
+    },
+    {
+      "id": "US-OK-70F894C9",
+      "name": "Genete Tsige St. George Ethiopian Orthodox Tewahedo Church",
+      "state": "OK",
+      "city": "Oklahoma City",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Worship directory",
+      "address": "11221 N Western Ave, Oklahoma City, OK 73114",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-texas",
+        "https://www.bibletimes.app/find-a-church/us/oklahoma/oklahoma-city/genete-tsige-st-george-ethiopian-orthodox-tewahedo-church"
+      ]
+    },
+    {
+      "id": "US-OR-56EBCEBE",
+      "name": "MEDHANE ALEM ETHIOPIAN ORTHODOX TEWAHIDO CHURCH",
+      "state": "OR",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-OR-3132DBA4",
+      "name": "SAINT GEORGE ETHIOPIAN ORTHODOX TEWAHDO CHURCH BEAVERTON OR",
+      "state": "OR",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://data.oregon.gov/resource/tckn-sxa6.json?registry_number=219551090"
+      ]
+    },
+    {
+      "id": "US-OR-7CAB5F77",
+      "name": "ST JOHN THE BAPTIST WEABUNE AREGAWI ETHIOPIAN ORTHODOX TEWAHDO CHURCH",
+      "state": "OR",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-OR-FFC2CDC3",
+      "name": "STSILASSIE ETHIOPIAN ORTHODOX TEWAHIDO CHURCH",
+      "state": "OR",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-OR-E905E58F",
+      "name": "St. George Ethiopian Orthodox Tewahedo Church",
+      "state": "OR",
+      "city": "Beaverton",
+      "diocese": "Archdiocese of Washington, Oregon, Wyoming and Idaho",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-oregon-wyoming-and-idaho"
+      ]
+    },
+    {
+      "id": "US-OR-9E5C3CA9",
+      "name": "HOLY SILASSIE OROMO ORTHODOX TEWAHIDO CHURCH OF PORTLAND",
+      "state": "OR",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://data.oregon.gov/resource/tckn-sxa6.json?registry_number=199891996"
+      ]
+    },
+    {
+      "id": "US-OR-E1E09396",
+      "name": "KIDANE MIHRET ETHIOPIAN ORTHODOX TEWAHDO CHURCH",
+      "state": "OR",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://data.oregon.gov/resource/tckn-sxa6.json?registry_number=52144699"
+      ]
+    },
+    {
+      "id": "US-OR-96AFA303",
+      "name": "MEDHANE ALEM ETHIOPIAN ORTHODOX TEWAHIDO CHURCH",
+      "state": "OR",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://data.oregon.gov/resource/tckn-sxa6.json?registry_number=42333799"
+      ]
+    },
+    {
+      "id": "US-OR-1A72A988",
+      "name": "ST. MARY'S ETHIOPIAN ORTHODOX TEWHAIDO CHURCH",
+      "state": "OR",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://data.oregon.gov/resource/tckn-sxa6.json?registry_number=64151781"
+      ]
+    },
+    {
+      "id": "US-OR-21B6B213",
+      "name": "Kidane Mihret Ethiopian Orthodox Tewahedo Church",
+      "state": "OR",
+      "city": "Portland",
+      "diocese": "Archdiocese of Washington, Oregon, Wyoming and Idaho",
+      "evidence": "Worship directory",
+      "address": "17021 E Burnside St, Portland, OR",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-oregon-wyoming-and-idaho",
+        "https://www.bibletimes.app/find-a-church/us/oregon/portland/kidane-mihret-ethiopian-orthodox-tewahedo-church"
+      ]
+    },
+    {
+      "id": "US-OR-DDB10DD2",
+      "name": "Meskaye Hizunan Medhane-Alem Ethiopian Orthodox Church",
+      "state": "OR",
+      "city": "Portland",
+      "diocese": "Archdiocese of Washington, Oregon, Wyoming and Idaho",
+      "evidence": "Worship directory",
+      "address": "3707 SE 162nd Ave, Portland, OR",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-oregon-wyoming-and-idaho",
+        "https://www.bibletimes.app/find-a-church/us/oregon/portland/meskaye-hizunan-medhane-alem-ethiopian-orthodox-church"
+      ]
+    },
+    {
+      "id": "US-OR-EF655382",
+      "name": "Saint Mary Ethiopian Orthodox Church",
+      "state": "OR",
+      "city": "Portland",
+      "diocese": "Archdiocese of Washington, Oregon, Wyoming and Idaho",
+      "evidence": "Worship directory",
+      "address": "7715 SE 92nd Ave, Portland, OR 97266",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/saint-mary-ethiopian-orthodox-church-alexandria-va",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-oregon-wyoming-and-idaho"
+      ]
+    },
+    {
+      "id": "US-PA-A68F5C7D",
+      "name": "ETHIOPIAN ORTHODOX TEWAHEDO CHURCH GLOBAL OUTREACH",
+      "state": "PA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-PA-DA9AED60",
+      "name": "MENBERE TSEBAOT KEDIST SELASSIE ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "PA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-PA-51207753",
+      "name": "MESKELE BERHAN KIDUS GIORGIS ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "PA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-PA-3E2ECC57",
+      "name": "Meskelebrhan St. George Ethiopian Orthodox Tewahedo Church",
+      "state": "PA",
+      "city": "Willow Street",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-new-york"
+      ]
+    },
+    {
+      "id": "US-PA-707FE5A0",
+      "name": "Amanuel and Kidane Mehret Ethiopian Orthodox Church",
+      "state": "PA",
+      "city": "Morton",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Worship directory",
+      "address": "14 South Morton Ave, Morton, PA 19070",
+      "website": "https://www.amanuelandkm.com/",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-new-york",
+        "https://www.amanuelandkm.com/"
+      ]
+    },
+    {
+      "id": "US-PA-781EBBA2",
+      "name": "Debre Genet Kidus Amannuel Ethiopian Orthodox Tewahedo Church",
+      "state": "PA",
+      "city": "Philadelphia",
+      "diocese": "Archdiocese of New York, New Jersey, Massachusetts, Vermont, Maine and Connecticut",
+      "evidence": "Worship directory",
+      "address": "7100 Woodland Ave, Philadelphia, PA 19142",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-genet-kidus-amannuel-ethiopian-orthodox-tewahedo-church-philadelphia-pa",
+        "https://orthodoxynearme.com/directory/ethiopian-new-york",
+        "https://www.bibletimes.app/find-a-church/us/pennsylvania/philadelphia/debre-genet-kidus-amannuel-ethiopian-orthodox-tewahedo-church"
+      ]
+    },
+    {
+      "id": "US-SC-B6FDC194",
+      "name": "SAINT GEORGE ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "SC",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-SC-74D3ED7D",
+      "name": "Saint John the Baptist Ethiopian Orthodox Tewahedo Church • ደብረ ምጥማቅ ቅዱስ ዩሐንስ",
+      "state": "SC",
+      "city": "Charleston",
+      "diocese": "",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "https://www.saintjohneotcchs.com/",
+      "sources": [
+        "https://www.saintjohneotcchs.com/contact-us",
+        "https://www.saintjohneotcchs.com/"
+      ]
+    },
+    {
+      "id": "US-SD-D6CA4689",
+      "name": "ST MICHAELS ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "SD",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-SD-2E8811BB",
+      "name": "Debre Mihret Kidus Michael Wo Kidst Dingle Mariam Ethiopian Orthodox Church",
+      "state": "SD",
+      "city": "Sioux Falls",
+      "diocese": "Diocese of Minnesota and Surrounding Areas",
+      "evidence": "Worship directory",
+      "address": "315 N Summit Ave, Sioux Falls, SD 57104",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-mihret-kidus-michael-wo-kidst-dingle-mariam-ethiopian-orthodox-church-minneapolis-mn",
+        "https://orthodoxynearme.com/directory/ethiopian-minnesota",
+        "https://eotcmnsd.org/our-dioceses/"
+      ]
+    },
+    {
+      "id": "US-SD-D5DA9C5B",
+      "name": "Sioux Falls Hamer Noh Kidanemhiret Ethiopian Orthodox Tewahedo Church",
+      "state": "SD",
+      "city": "Sioux Falls",
+      "diocese": "Diocese of Minnesota and Surrounding Areas",
+      "evidence": "Worship directory",
+      "address": "1609 W 11th St, Sioux Falls, SD 57104",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/sioux-falls-hamer-noh-kidanemhiret-ethiopian-orthodox-tewahedo-church-omaha-ne",
+        "https://orthodoxynearme.com/directory/ethiopian-minnesota",
+        "https://eotcmnsd.org/our-dioceses/"
+      ]
+    },
+    {
+      "id": "US-TN-2DFEACE3",
+      "name": "Debre Birhan Holy Trinity Ethiopian Orthodox Tewahedo Church",
+      "state": "TN",
+      "city": "Nashville",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-TN-EA4E49EA",
+      "name": "Hamerenohe Kidanemihiret and St. Michael Ethiopian Orthodox Tewahedo Church",
+      "state": "TN",
+      "city": "Nashville",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-TN-28B62205",
+      "name": "Mekane Sema'et St. George and St. Arsema Ethiopian orthodox Tewahedo Church",
+      "state": "TN",
+      "city": "Nashville",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-TN-328B5E7D",
+      "name": "Debre Birhan Holy Trinity Ethiopian Orthodox Tewahedo Church",
+      "state": "TN",
+      "city": "Nashville",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "2558 Couchville Pike, Nashville, TN 37217",
+      "website": "",
+      "sources": [
+        "https://findachurchnearme.com/church/debre-birhan-holy-trinity-ethiopian-orthodox-tewahedo-church-nashville/"
+      ]
+    },
+    {
+      "id": "US-TN-C1C44C24",
+      "name": "Debre Keranio Medhanialem Ethiopian Orthodox Tewahedo Church",
+      "state": "TN",
+      "city": "Nashville",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Worship directory",
+      "address": "4506 Nolensville Pk, Nashville, TN 37211",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-keranio-medhanialem-ethiopian-orthodox-tewahedo-church-nashville-tn",
+        "https://orthodoxynearme.com/directory/ethiopian-georgia",
+        "https://www.bibletimes.app/find-a-church/us/tennessee/nashville/debre-keranlo-medhanialem-ethiopian-orthodox-tewahedo-church"
+      ]
+    },
+    {
+      "id": "US-TN-2A7C5091",
+      "name": "Ethiopian Orthodox Tewahedo Church of Memphis",
+      "state": "TN",
+      "city": "Memphis",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "1663 Tutwiler Ave, Memphis, TN 38107",
+      "website": "https://www.stjohnmemphis.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-church-of-memphis-memphis"
+      ]
+    },
+    {
+      "id": "US-TN-7C0B0A49",
+      "name": "St. Mary and st. Rafael Ethiopian orthodox church",
+      "state": "TN",
+      "city": "Memphis",
+      "diocese": "Archdiocese of Georgia, Florida, North Carolina, South Carolina, Tennessee and Alabama",
+      "evidence": "Worship directory",
+      "address": "2449 Altruria Rd, Memphis, TN 38134",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/st-mary-and-st-rafael-ethiopian-orthodox-church-nashville-tn",
+        "https://orthodoxynearme.com/directory/ethiopian-georgia"
+      ]
+    },
+    {
+      "id": "US-TX-C0247146",
+      "name": "DEBRE HILE SAINT RAGUEL ETHIOPIAN ORTHODOX TEWAHDO CHURCH",
+      "state": "TX",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-TX-0E0AD152",
+      "name": "DINGIL MARIYAM ETHIOPIAN ORTHODOX TEWAHEDO CHURCH IN SAN ANTONIO",
+      "state": "TX",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-TX-63216E60",
+      "name": "FIEGE HIWOT MEDHANIALEM ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "TX",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-TX-8FA0677B",
+      "name": "HAMERE NOHH KIDANE MIHRET ETHIOPIAN ORTHODOX TEWAHIDO CHURCH",
+      "state": "TX",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-TX-C7E0644A",
+      "name": "MEKANE SELAM ST MICHEAL & KIDANE MEHRET ETHIOPIAN ORTHODOX CHURCH",
+      "state": "TX",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-TX-E2912403",
+      "name": "ST MARY ETHIOPIAN ORTHODOX CHURCH",
+      "state": "TX",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-TX-03E1D63A",
+      "name": "ST MARY ETHIOPIAN ORTHODOX TEWAHIDO CHURCH IN SAN ANTONIO TEXAS",
+      "state": "TX",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-TX-A086DD4E",
+      "name": "Debre Berhan Holy Trinity Ethiopian Orthodox Tewahedo Church",
+      "state": "TX",
+      "city": "Garland",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-texas"
+      ]
+    },
+    {
+      "id": "US-TX-86BE0058",
+      "name": "Debre Edom St. Mary Ethiopian Orthodox Tewahedo Church",
+      "state": "TX",
+      "city": "San Antonio",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-texas"
+      ]
+    },
+    {
+      "id": "US-TX-533BA072",
+      "name": "Debre Mehret St. Michael Ethiopian Orthodox Tewahedo Cathedral",
+      "state": "TX",
+      "city": "Dallas",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-texas"
+      ]
+    },
+    {
+      "id": "US-TX-B1F26F9F",
+      "name": "Debre Tsion St. Mary Ethiopian Orthodox Tewahedo Church",
+      "state": "TX",
+      "city": "Irving",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Worship directory",
+      "address": "1515 S Nursery Rd, Irving, TX 75060",
+      "website": "https://debretsionstmaryeotcirving.org/",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-texas",
+        "https://debretsionstmaryeotcirving.org/contact-us/",
+        "https://debretsionstmaryeotcirving.org/our-church/"
+      ]
+    },
+    {
+      "id": "US-TX-1AB3DABF",
+      "name": "Genete Tsigie St. George Ethiopian Orthodox Tewahedo Church",
+      "state": "TX",
+      "city": "Mesquite",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Worship directory",
+      "address": "427 Gross Rd, Mesquite, TX 75149",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-texas",
+        "https://www.bibletimes.app/find-a-church/us/texas/mesquite/genete-tsigie-st-george-ethiopian-orthodox-tewahido-church",
+        "https://www.waze.com/live-map/directions/united-states/texas/mesquite/genete-tsigie-st-george-ethiopian-orthodox-tewahido-church?to=place.ChIJCzO1kz6lToYRAHVMZG2gV44"
+      ]
+    },
+    {
+      "id": "US-TX-06E14997",
+      "name": "Hamere Noh KidaneMihiret Ethiopian Orthodox Tewahedo Monastery",
+      "state": "TX",
+      "city": "Houston",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Worship directory",
+      "address": "13875 Stancliff St, Houston, TX 77045",
+      "website": "https://kidanemihrethouston.com/",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-texas",
+        "https://eotchub-dev.eotcmk.org/",
+        "https://kidanemihrethouston.com/"
+      ]
+    },
+    {
+      "id": "US-TX-1C18CE23",
+      "name": "Mekane Selam St. Michael and St. Kidane Meheret Ethiopian Orthodox Tewahedo Church",
+      "state": "TX",
+      "city": "Dallas",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-texas"
+      ]
+    },
+    {
+      "id": "US-TX-F71008C9",
+      "name": "St. Gabriel Ethiopian Orthodox Tewahedo Monastery",
+      "state": "TX",
+      "city": "Mesquite",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-texas",
+        "https://www.bibletimes.app/find-a-church/us/texas/mesquite/saint-gabriel-ethiopian-orthodox-tewahedo-monastery"
+      ]
+    },
+    {
+      "id": "US-TX-663BF33E",
+      "name": "Debre Genet Beata Le Mariam Ethiopian Orthodox Church",
+      "state": "TX",
+      "city": "Houston",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Worship directory",
+      "address": "5417 Trafalgar Dr, Houston, TX 77045",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-genet-beata-le-mariam-ethiopian-orthodox-church-houston-tx",
+        "https://orthodoxynearme.com/directory/ethiopian-texas"
+      ]
+    },
+    {
+      "id": "US-TX-B2712C05",
+      "name": "Debre Genet Kidist Dingil Mariyam Ethiopian Orthodox Tewahedo Church",
+      "state": "TX",
+      "city": "San Antonio",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Worship directory",
+      "address": "5400 Callaghan Rd, San Antonio, TX",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-church-san-antonio-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-texas"
+      ]
+    },
+    {
+      "id": "US-TX-B7F72BFB",
+      "name": "Debre Menkirat St. George Ethiopian Orthodox Tewahedo Church",
+      "state": "TX",
+      "city": "Sachse",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Worship directory",
+      "address": "5005 Ben Davis Rd, Sachse, TX",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-texas",
+        "https://www.bibletimes.app/find-a-church/us/texas/sachse/debre-menkirat-st-george-ethiopian-orthodox-tewahedo-church"
+      ]
+    },
+    {
+      "id": "US-TX-D6B9377F",
+      "name": "Debre Selam MedhaneAlem Ethiopian Orthodox Tewahedo Church",
+      "state": "TX",
+      "city": "Houston",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Worship directory",
+      "address": "11614 Canemont St, Houston, TX",
+      "website": "http://houstonmedhanealem.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/medhane-alem-ethiopian-orthodox-church-houston-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-texas"
+      ]
+    },
+    {
+      "id": "US-TX-5C9E5B4E",
+      "name": "Debre Tsehai Abune Tekle Haimanot and Abune Aregawi Ethiopian Orthodox Church",
+      "state": "TX",
+      "city": "Garland",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Worship directory",
+      "address": "1621 S Jupiter Rd #101, Garland, TX",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-texas",
+        "https://www.bibletimes.app/find-a-church/us/texas/garland/debre-tsehai-abune-tekle-haimanot-and-abune-aregawi-ethiopian-orthodox-church"
+      ]
+    },
+    {
+      "id": "US-TX-CD047CF9",
+      "name": "Ethiopian Orthodox Tewahedo Church: Holy Trinity and Saint Mary Ethiopian Orthodox Tewahedo Church",
+      "state": "TX",
+      "city": "Houston",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Worship directory",
+      "address": "8231 McGee Ln, Houston, TX 77071",
+      "website": "https://holytrinitystmary.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-church-holy-trinity-and-saint-mary-ethiopian-orthodox-tewahedo-church-ho",
+        "https://orthodoxynearme.com/directory/ethiopian-texas",
+        "https://www.bibletimes.app/find-a-church/us/texas/houston/ethiopian-orthodox-tewahedo-church-holy-trinity-and-saint-mary-ethiopian-orthodox-tewahedo-church",
+        "https://holytrinitystmary.org/"
+      ]
+    },
+    {
+      "id": "US-TX-10F2B60F",
+      "name": "Felege-Hiwot Eyesus Ethiopian Orthodox Tewahedo Church",
+      "state": "TX",
+      "city": "Garland",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "1226 W State St, Garland, TX 75040",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/felege-hiwot-eyesus-ethiopian-orthodox-tewahedo-church-fort-worth-tx"
+      ]
+    },
+    {
+      "id": "US-TX-17E5336A",
+      "name": "Gedam Menfes Kidus Ethiopian Orthodox Tewahedo Church መንበረ ፀባዖት ገዳመ መንፈስ ቅዱስ አንድነት ገዳም የኢትዮጵያ ኦርቶዶክስ ተዋህዶ ቤተክርስቲያን",
+      "state": "TX",
+      "city": "Irving",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "1001 Mullins St, Irving, TX 75061",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/gedam-menfes-kidus-ethiopian-orthodox-tewahedo-church-%E1%88%98%E1%8A%95%E1%89%A0%E1%88%A8-%E1%8D%80%E1%89%A3%E1%8B%96%E1%89%B5-%E1%8C%88%E1%8B%B3%E1%88%98-%E1%88%98%E1%8A%95%E1%8D%88%E1%88%B5-%E1%89%85%E1%8B%B1%E1%88%B5-%E1%8A%A0%E1%8A%95%E1%8B%B5%E1%8A%90%E1%89%B5-%E1%8C%88%E1%8B%B3%E1%88%9D-%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB-%E1%8A%A6%E1%88%AD%E1%89%B6%E1%8B%B6%E1%8A%AD%E1%88%B5"
+      ]
+    },
+    {
+      "id": "US-TX-23E83EFF",
+      "name": "Lideta Le-Mariam Ethiopian Orthodox Tewahedo church",
+      "state": "TX",
+      "city": "Pflugerville",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Worship directory",
+      "address": "16403 Mill Creek Rd, Pflugerville, TX 78660",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/lideta-le-mariam-ethiopian-orthodox-tewahedo-church-austin-tx",
+        "https://tewahedoresources.com/churches/the-holy-cross-coptic-orthodox-church-round-rock-austin-coptic",
+        "https://orthodoxynearme.com/directory/ethiopian-texas"
+      ]
+    },
+    {
+      "id": "US-TX-F643B9DB",
+      "name": "MedhaneAlem We kidest Mariam Ethiopian Orthodox Tewahedo Church",
+      "state": "TX",
+      "city": "Irving",
+      "diocese": "Archdiocese of Texas, Oklahoma, Louisiana, Arkansas, New Mexico and Hawaii",
+      "evidence": "Worship directory",
+      "address": "2300 W Pioneer Dr, Irving, TX 75061",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/medhanealem-we-kidest-mariam-ethiopian-orthodox-tewahedo-church-dallas-tx",
+        "https://orthodoxynearme.com/directory/ethiopian-texas"
+      ]
+    },
+    {
+      "id": "US-UT-29603857",
+      "name": "ST MARY ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "UT",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-UT-CB727ECC",
+      "name": "Debre Berhan St. Immanuel Ethiopian Orthodox Tewahedo Church",
+      "state": "UT",
+      "city": "",
+      "diocese": "Archdiocese of Colorado, Utah, Kansas and Nebraska",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-colorado"
+      ]
+    },
+    {
+      "id": "US-UT-5C5A7E5F",
+      "name": "Utah St. Mary Ethiopian Orthodox Tewahedo Church",
+      "state": "UT",
+      "city": "",
+      "diocese": "Archdiocese of Colorado, Utah, Kansas and Nebraska",
+      "evidence": "Worship directory",
+      "address": "965 N Main St, North Salt Lake, UT 84054",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/utah-st-mary-ethiopian-orthodox-tewahedo-church-dallas-tx",
+        "https://orthodoxynearme.com/directory/ethiopian-colorado"
+      ]
+    },
+    {
+      "id": "US-VA-9629AAA6",
+      "name": "BEATA LEMARIAM ETHIOPIAN ORTHODOX TEWAHIDO CHURCH",
+      "state": "VA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-VA-E68AD6E3",
+      "name": "Debre Selam St. Amanuel, St. Mary & St. Rufael Ethiopian Orthodox Tewahedo Church",
+      "state": "VA",
+      "city": "Arlington",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "4800 31st St S, Arlington, VA 22206",
+      "website": "https://debreselameotc.org/",
+      "sources": [
+        "https://debreselameotc.org/"
+      ]
+    },
+    {
+      "id": "US-VA-1EED0EAB",
+      "name": "DEBRE SALEM DIVINE BAPTIST ST JOHN ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "VA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-VA-14C1938B",
+      "name": "IN EOTC MEKANE RAMA KIDUS GEBRIEL",
+      "state": "VA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-VA-CDFAED17",
+      "name": "MAHDERE-SEBEHAT LEDETA LEMARIAM ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "VA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-VA-6C8FC518",
+      "name": "MEKANE SELAM SAINT GEBRIEL ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "VA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-VA-5433BE83",
+      "name": "MEKANESBHAT KIDUS ESTIFANOS EOTC INC",
+      "state": "VA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-VA-12ECAFBE",
+      "name": "Genete Tsige St. George Ethiopian Orthodox Tewahedo Church",
+      "state": "VA",
+      "city": "West Springfield",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "8336 Carrleigh Pkwy, West Springfield, VA 22152",
+      "website": "https://www.eotc-saintgeorge.org/",
+      "sources": [
+        "https://sgeorgeva.org/",
+        "https://www.eotc-saintgeorge.org/contact-us"
+      ]
+    },
+    {
+      "id": "US-VA-62511A87",
+      "name": "TSIREHA TSION KIDIST MARIYAM GEDAM EOTC",
+      "state": "VA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-VA-5D85414C",
+      "name": "Dagmawi Debrelibanos St. Yared and Abune Philipos Monastery",
+      "state": "VA",
+      "city": "Rollins Fork",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-VA-7A6FCE01",
+      "name": "Debre Bisrat St. Gabriel Ethiopian Orthodox Tewahedo Church",
+      "state": "VA",
+      "city": "Alexandria",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-VA-31F215A4",
+      "name": "Debre Kidussan Abune Aregawi and Teklehaimanot Ethiopian Orthodox Church",
+      "state": "VA",
+      "city": "Alexandria",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-VA-B43C5535",
+      "name": "Hamere Berhan St. Abba Samuel Ethiopian Orthodox Monastery",
+      "state": "VA",
+      "city": "Elkwood",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "18429 Youngs Ln, Elkwood, VA 22718",
+      "website": "https://www.abbasamueleotm.org/",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc",
+        "https://www.abbasamueleotm.org/"
+      ]
+    },
+    {
+      "id": "US-VA-266B940E",
+      "name": "Kidane Mehret Ethiopian Orthodox Tewahedo Church",
+      "state": "VA",
+      "city": "Alexandria",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-VA-467FDA29",
+      "name": "Kidist Arsema wa-Kidus Kirkos Ethiopian Orthodox Church",
+      "state": "VA",
+      "city": "Alexandria",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-VA-69E80A79",
+      "name": "Medhanealem Ethiopian Orthodox Tewahedo Church",
+      "state": "VA",
+      "city": "Port Republic",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "10968 Port Republic Rd, Port Republic, VA",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc",
+        "https://www.bibletimes.app/find-a-church/us/virginia/port-republic/medhanealem-ethiopian-orthodox-tewahedo-church-at-harrisonburg-debre-keranyo"
+      ]
+    },
+    {
+      "id": "US-VA-4B067EF8",
+      "name": "Menbere Tsebaot Holy Trinity Ethiopian Orthodox Tewahedo Church",
+      "state": "VA",
+      "city": "Chantilly",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-VA-B0400422",
+      "name": "Misrake Tsehaye Kidus Teklehaymanot Ethiopian Orthodox Church",
+      "state": "VA",
+      "city": "Clifton",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc",
+        "https://www.bibletimes.app/find-a-church/us/virginia/centreville/misrake-tsehaye-kidus-teklehaymanot-church-eotc"
+      ]
+    },
+    {
+      "id": "US-VA-1F9DCA56",
+      "name": "DEBRE SINA EGZIABHER AB ETHIOPIAN ORTHODOX TEWAHEDO CHURCH",
+      "state": "VA",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-VA-1A6B395C",
+      "name": "Debrekidussan Abune Aregawi & Abune Teklehaimanot Ethiopian Orthodox Tewahdo Church",
+      "state": "VA",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-VA-06AA6986",
+      "name": "Mesrake Tsehay Kidus Teklehaymanot Ethiopian Orthodox Tewahedo Church",
+      "state": "VA",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-VA-AADBCFBC",
+      "name": "Debre Haile Kidus Raguel Ethiopian Orthodox Tewahedo Cathedral",
+      "state": "VA",
+      "city": "Sterling",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "1001 Ruritan Circle, Sterling, VA",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc",
+        "https://www.bibletimes.app/find-a-church/us/virginia/sterling/debre-haile-kidus-raguel-cathedral-ethiopian-orthodox-tewahedo-church"
+      ]
+    },
+    {
+      "id": "US-VA-5AE4D201",
+      "name": "Debre Medehanit Eyesus Ethiopian Ortodox Tewahido Church",
+      "state": "VA",
+      "city": "Woodbridge",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "13450 Minnieville Rd, Woodbridge, VA 22192",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-medehanit-eyesus-ethiopian-ortodox-tewahido-church-washington-dc",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc",
+        "https://www.bibletimes.app/find-a-church/us/virginia/woodbridge/debre-medhanit-eyesus-ethiopian-orthodox-tewahido-church"
+      ]
+    },
+    {
+      "id": "US-VA-50FFD884",
+      "name": "Debre mitmak Tsadikane Mariam Ethiopian Orthodox Church Woodbridge va በኢትዮጵያ ኦርቶዶክስ ተዋህዶ የደብረ ምጥማቅ ጻድቃኔ ማርያም ቤተክርስቲያን",
+      "state": "VA",
+      "city": "Woodbridge",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "14549 Town Center Rd, Woodbridge, VA 22192",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-mitmak-tsadikane-mariam-ethiopian-orthodox-church-woodbridge-va-%E1%89%A0%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB-%E1%8A%A6%E1%88%AD%E1%89%B6%E1%8B%B6%E1%8A%AD%E1%88%B5-%E1%89%B0%E1%8B%8B%E1%88%85%E1%8B%B6-%E1%8B%A8%E1%8B%B0%E1%89%A5%E1%88%A8-%E1%88%9D%E1%8C%A5%E1%88%9B%E1%89%85-%E1%8C%BB",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc",
+        "https://www.bibletimes.app/find-a-church/us/virginia/woodbridge/debre-mitmak-tsadikane-mariam-ethiopian-orthodox-church-woodbridge-va",
+        "https://philanthropy.org/990/salaries/832222220"
+      ]
+    },
+    {
+      "id": "US-VA-3EF58431",
+      "name": "Fenote Hiwot Beata LeMariam Ethiopian Orthodox Tewahedo Church",
+      "state": "VA",
+      "city": "Richmond",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "2210 Carter St, Richmond, VA 23222",
+      "website": "http://beataeotc.blogspot.com",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-church-richmond-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc",
+        "https://findachurchnearme.com/church/fenote-hiwot-be-ata-lemariam-ethiopian-orthodox-tewahedo-church-richmond/",
+        "https://www.eotcbeata.org/"
+      ]
+    },
+    {
+      "id": "US-VA-1B68C9B4",
+      "name": "Kidst Slassie Ethiopian Ortodox Tewhido Church",
+      "state": "VA",
+      "city": "Falls Church",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "3400 Charles St, Falls Church, VA 22041",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/kidst-slassie-ethiopian-ortodox-tewhido-church-silver-spring-md",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-VA-57E8824F",
+      "name": "Mekane Hiwot Abune Gebre Menfes Kidus Ethiopian Orthodox Tewahedo Church",
+      "state": "VA",
+      "city": "Norfolk",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "301 W 32nd St, Norfolk, VA 23508",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc",
+        "https://findachurchnearme.com/church/mekane-hiwot-abune-gebre-menfes-kidus-ethiopian-orthodox-tewahedo-church-eotc-norfolk/"
+      ]
+    },
+    {
+      "id": "US-VA-A1A08FA7",
+      "name": "Meskaye Hizunan Medhanialem Ethiopian Orthodox Tewahedo Church (MHMEOTC)",
+      "state": "VA",
+      "city": "Alexandria",
+      "diocese": "Archdiocese of Washington D.C., Virginia, Maryland and Delaware",
+      "evidence": "Worship directory",
+      "address": "2912 King St, Alexandria, VA 22302",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/meskaye-hizunan-medhanialem-ethiopian-orthodox-tewahedo-church-mhmeotc-washington-dc",
+        "https://tewahedoresources.com/churches/miskaye-hizunan-medhanealem-ethiopian-orthodox-tewahedo-church-mhm-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-dc"
+      ]
+    },
+    {
+      "id": "US-WA-4E653F33",
+      "name": "DEBRE KUSKUAM SAINT MARY ETHIOPIAN ORTHODOX TEWAHEDO CHURCH OF SEA WA",
+      "state": "WA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-WA-9DB98812",
+      "name": "DEBRE MIHRET KIDUS MIKAEL EOTC IN SEATTLE",
+      "state": "WA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-WA-4C464D79",
+      "name": "FELEGE TIBEB ABUNE GEBRE MENFES KID US ETHIOPIAN ORTHODOX CHURCH IN KE",
+      "state": "WA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-WA-FF0B748A",
+      "name": "ST GEBRIEL & ST MARY EOTC SEATTLE WA",
+      "state": "WA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-WA-3A8AFF11",
+      "name": "ST MICHAEL ETHIOPIAN ORTHODOX TEWAHDA CHURCH",
+      "state": "WA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-WA-D050E26C",
+      "name": "Dagmawit Axum Tsion Mariam Orthodox Tewahedo Monastery",
+      "state": "WA",
+      "city": "Seattle",
+      "diocese": "Archdiocese of Washington, Oregon, Wyoming and Idaho",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-oregon-wyoming-and-idaho"
+      ]
+    },
+    {
+      "id": "US-WA-42F6D4AA",
+      "name": "Debre Amin Abune Teklehaimanot Orthodox Church",
+      "state": "WA",
+      "city": "Seattle",
+      "diocese": "Archdiocese of Washington, Oregon, Wyoming and Idaho",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-oregon-wyoming-and-idaho"
+      ]
+    },
+    {
+      "id": "US-WA-BA6816E4",
+      "name": "Debre Bisrat St. Gabriel and St. Arsema Ethiopian Orthodox Tewahedo Church",
+      "state": "WA",
+      "city": "Lynnwood",
+      "diocese": "Archdiocese of Washington, Oregon, Wyoming and Idaho",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-oregon-wyoming-and-idaho"
+      ]
+    },
+    {
+      "id": "US-WA-1F66AEF8",
+      "name": "Debre Gelila Kidus Beale Weld and Rufael Church",
+      "state": "WA",
+      "city": "Seattle",
+      "diocese": "Archdiocese of Washington, Oregon, Wyoming and Idaho",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-oregon-wyoming-and-idaho"
+      ]
+    },
+    {
+      "id": "US-WA-21FE78AE",
+      "name": "Saint Gebriel Ethiopian Orthodox Tewahedo Church",
+      "state": "WA",
+      "city": "Seattle",
+      "diocese": "Archdiocese of Washington, Oregon, Wyoming and Idaho",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-oregon-wyoming-and-idaho"
+      ]
+    },
+    {
+      "id": "US-WA-B0CBD76C",
+      "name": "St. Mary Ethiopian Orthodox Tewahedo Church",
+      "state": "WA",
+      "city": "Spokane",
+      "diocese": "Archdiocese of Washington, Oregon, Wyoming and Idaho",
+      "evidence": "Worship directory",
+      "address": "4202 N Belt St, Spokane, WA 99205 (2022–23 congregational directory)",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-oregon-wyoming-and-idaho",
+        "https://www.thefigtree.org/connections/congregations/Catholic-Orthodox2022-23.pdf"
+      ]
+    },
+    {
+      "id": "US-WA-FC2F1035",
+      "name": "St. Mary's Ethiopian Orthodox Tewahedo Church",
+      "state": "WA",
+      "city": "Seattle",
+      "diocese": "Archdiocese of Washington, Oregon, Wyoming and Idaho",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-oregon-wyoming-and-idaho"
+      ]
+    },
+    {
+      "id": "US-WA-D1514EF9",
+      "name": "St. Michael Ethiopian Orthodox Tewahedo Church",
+      "state": "WA",
+      "city": "Seattle",
+      "diocese": "Archdiocese of Washington, Oregon, Wyoming and Idaho",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-washington-oregon-wyoming-and-idaho"
+      ]
+    },
+    {
+      "id": "US-WA-8A6AEB13",
+      "name": "Anketse Birhan Saint Mary and Saint Arsema Ethiopian Orthodox Tewahedo Church",
+      "state": "WA",
+      "city": "Lynnwood",
+      "diocese": "Archdiocese of Washington, Oregon, Wyoming and Idaho",
+      "evidence": "Worship directory",
+      "address": "19117 60th Ave W, Lynnwood, WA 98036",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/anketse-birhan-saint-mary-and-saint-arsema-ethiopian-orthodox-tewahedo-church-gondar",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-oregon-wyoming-and-idaho"
+      ]
+    },
+    {
+      "id": "US-WA-01171661",
+      "name": "Debre Kuskuam Saint Mary We Debre Keranio Medhani Alem Ethiopian Orthodox Tewahedo Church",
+      "state": "WA",
+      "city": "Seattle",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "7614 S 126th St, Seattle, WA",
+      "website": "https://dkwdkeotchurch.wordpress.com/contact/",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-kuskuam-saint-mary-we-debre-keranio-medhani-alem-ethiopian-orthodox-tewahedo-church-7614-s-126"
+      ]
+    },
+    {
+      "id": "US-WA-SJB2026",
+      "name": "Debre Salem St. John the Baptist • ደብረ ሳሌም መጥምቀ መለኮት ቅዱስ ዮሐንስ",
+      "state": "WA",
+      "city": "Marysville",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "7215 51st Ave NE, Marysville, WA 98270",
+      "website": "https://dssjb.com/",
+      "sources": [
+        "https://dssjb.com/"
+      ]
+    },
+    {
+      "id": "US-WA-A2D10B16",
+      "name": "Debre Tibeb Beata Lemariam Ethiopian Orthodox Tewahedo Church",
+      "state": "WA",
+      "city": "Kenmore",
+      "diocese": "Archdiocese of Washington, Oregon, Wyoming and Idaho",
+      "evidence": "Worship directory",
+      "address": "6211 NE 182nd St, Kenmore, WA 98028",
+      "website": "https://beatawa.org/",
+      "sources": [
+        "https://tewahedoresources.com/churches/debre-tibeb-beata-lemariam-ethiopian-orthodox-tewahedo-church-gondar",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-oregon-wyoming-and-idaho"
+      ]
+    },
+    {
+      "id": "US-WA-19730A06",
+      "name": "Ethiopian Orthodox Tewahedo Church",
+      "state": "WA",
+      "city": "Des Moines",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "2038 S 222nd St, Des Moines, WA 98198",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-church-manchester-united-kingdom-eotc"
+      ]
+    },
+    {
+      "id": "US-WA-BC306CBF",
+      "name": "Hamere Noah Kidist Kidane Mihret and Kidus Urael Ethiopian Orthodox Tewahido Church",
+      "state": "WA",
+      "city": "Des Moines",
+      "diocese": "Archdiocese of Washington, Oregon, Wyoming and Idaho",
+      "evidence": "Worship directory",
+      "address": "2038 S 222nd St, Des Moines, WA 98198",
+      "website": "",
+      "sources": [
+        "https://tewahedoresources.com/churches/hamere-noah-kidist-kidane-mihret-and-kidus-urael-ethiopian-orthodox-tewahido-church-washington-dc",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-oregon-wyoming-and-idaho"
+      ]
+    },
+    {
+      "id": "US-WA-182644DA",
+      "name": "Kibre Qidusan Medhanealem Ethiopian Orthodox Tewahedo Church",
+      "state": "WA",
+      "city": "Seattle",
+      "diocese": "Archdiocese of Washington, Oregon, Wyoming and Idaho",
+      "evidence": "Worship directory",
+      "address": "5500 S Roxbury St, Tukwila, WA",
+      "website": "https://www.kibreqidusan.org/mission-statement/",
+      "sources": [
+        "https://tewahedoresources.com/churches/medhane-alem-ethiopian-orthodox-church-seattle-tacoma-eotc",
+        "https://orthodoxynearme.com/directory/ethiopian-washington-oregon-wyoming-and-idaho"
+      ]
+    },
+    {
+      "id": "US-WA-B14D971E",
+      "name": "Menbere Tsebaot Holy Trinity EOT Church",
+      "state": "WA",
+      "city": "Federal Way",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "31140 Pacific Hwy S, Federal Way, WA 98003",
+      "website": "",
+      "sources": [
+        "https://www.bibletimes.app/find-a-church/us/washington/federal-way/menbere-tsebaot-holy-trinity-eot-church"
+      ]
+    },
+    {
+      "id": "US-WI-BB2F8F1F",
+      "name": "Debre Tsion Kidist Ledeta Lemariam Ethiopian Orthodox Tewahedo Church",
+      "state": "WI",
+      "city": "Oak Creek",
+      "diocese": "Diocese of Minnesota and Surrounding Areas",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-minnesota",
+        "https://eotcmnsd.org/our-dioceses/"
+      ]
+    },
+    {
+      "id": "US-WI-FAE25B62",
+      "name": "St. Arsema Ethiopian Orthodox Tewahedo Church",
+      "state": "WI",
+      "city": "Madison",
+      "diocese": "Archdiocese of Minnesota, South Dakota, North Dakota, Iowa and Wisconsin",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://orthodoxynearme.com/directory/ethiopian-minnesota"
+      ]
+    },
+    {
+      "id": "US-WI-537C7160",
+      "name": "Ethiopian Orthodox Tewahedo Church of Milwaukee",
+      "state": "WI",
+      "city": "Milwaukee",
+      "diocese": "",
+      "evidence": "Worship directory",
+      "address": "2505 S 30th St, Milwaukee, WI 53215",
+      "website": "https://www.orthodoxmilwaukee.com/",
+      "sources": [
+        "https://tewahedoresources.com/churches/ethiopian-orthodox-tewahedo-church-of-milwaukee-milwaukee"
+      ]
+    },
+    {
+      "id": "US-SD-658075D9",
+      "name": "Debre Salem St. Gebriel & St. Arsema Ethiopian Orthodox Tewahedo Church",
+      "state": "SD",
+      "city": "Brandon",
+      "diocese": "Diocese of Minnesota and Surrounding Areas",
+      "evidence": "Parish directory • city only",
+      "address": "",
+      "website": "",
+      "sources": [
+        "https://eotcmnsd.org/our-dioceses/"
+      ]
+    },
+    {
+      "id": "US-FL-77DE3A51",
+      "name": "THE HOLY TRINITY OF ETHIOPIAN ORTHODOX TEWAHEDO CHURCH, INC.",
+      "state": "FL",
+      "city": "",
+      "diocese": "",
+      "evidence": "State charter only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-CA-494368F5",
+      "name": "ST JOHN THE BAPTIST & ST ARSEMA ETH IOPIAN ORTHODOX TEWAHEDO MONASTERY",
+      "state": "CA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-CA-835E76CF",
+      "name": "MAKANE OIDUSAN ABUNE TEKLEHAIMANOT EOT CHURCH IN THE INLAND EMPIRE",
+      "state": "CA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-VA-38A0146D",
+      "name": "DEBRE KERBE KIDIST MARIAM WETSADIK ABUNE HABTEMARIAM EOT CHURCH",
+      "state": "VA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-VA-E8CB3053",
+      "name": "MEKANE KIDUSAN ABUNE GEBRE MENFES KIDUS EOT CHURCH",
+      "state": "VA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    },
+    {
+      "id": "US-VA-D8B0ECE0",
+      "name": "DEBREQUSQUAMKIDISTMARIAM E O TC",
+      "state": "VA",
+      "city": "",
+      "diocese": "",
+      "evidence": "IRS mailing record only",
+      "address": "",
+      "website": "",
+      "sources": []
+    }
+  ]
+}
