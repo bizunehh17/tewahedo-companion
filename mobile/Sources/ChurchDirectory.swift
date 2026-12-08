@@ -126,6 +126,7 @@ struct ChurchDetailView: View {
                     }
                 }
             }
+            ChurchLeadershipSection(churchID: church.id)
             Section("Corrections") {
                 Button("Report a correction") {
                     var url = URLComponents(string: "https://github.com/bizunehh17/tewahedo-companion/issues/new")
@@ -138,5 +139,78 @@ struct ChurchDetailView: View {
                 Text("Feedback opens a public GitHub form; nothing is submitted automatically.").font(.caption)
             }
         }.navigationTitle("Church details").navigationBarTitleDisplayMode(.inline)
+    }
+}
+
+// Leadership is reported evidence, never a claim of current incumbency.
+struct ChurchLeadershipPack: Decodable {
+    struct Leader: Decodable, Hashable {
+        let name: String
+        let role: String
+        let period: String
+        let evidence: String
+        let source: String
+    }
+    struct Council: Decodable {
+        let status: String
+        let period: String
+        let source: String
+        let checked: String
+    }
+    struct Record: Decodable {
+        let leaders: [Leader]
+        let council: Council?
+    }
+    let records: [String: Record]
+    let source: String
+}
+struct ChurchLeadershipSection: View {
+    let churchID: String
+    @State private var record: ChurchLeadershipPack.Record?
+    @State private var loaded = false
+    @State private var failure = false
+    var body: some View {
+        Section("Leadership · የሰበካ አስተዳደር") {
+            Text("Reported public roles and source dates. Current incumbency is not independently verified. A corporate board is not necessarily a parish council.").font(.footnote).foregroundStyle(.secondary)
+            if failure {
+                Text("Leadership data unavailable in this build.")
+            } else if !loaded {
+                ProgressView()
+            } else if let record {
+                if record.leaders.isEmpty {
+                    Text("No sourced leadership names available for this church.")
+                }
+                ForEach(record.leaders, id: \.self) { leader in
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text(leader.name).font(.headline)
+                        Text(leader.role)
+                        Text(leader.period + " · " + leader.evidence).font(.caption).foregroundStyle(.secondary)
+                        if let url = URL(string: leader.source), ["https","http"].contains(url.scheme ?? "") {
+                            Link("View public source", destination: url).font(.caption)
+                        }
+                    }.padding(.vertical, 3)
+                }
+                if let council = record.council {
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text("Parish administrative council · የሰበካ አስተዳደር ጉባኤ").font(.headline)
+                        Text(council.status)
+                        Text("Evidence period: " + council.period + " · Reviewed: " + council.checked).font(.caption)
+                        if let url = URL(string: council.source), ["https","http"].contains(url.scheme ?? "") {
+                            Link("Council evidence", destination: url).font(.caption)
+                        }
+                    }
+                } else {
+                    Text("Parish council status: not verified in the directory.").font(.caption)
+                }
+            } else {
+                Text("No matching leadership record.")
+            }
+        }.task {
+            do {
+                let data = try LocalContent.load("churches/us-leadership.json", as: ChurchLeadershipPack.self)
+                record = data.records[churchID]
+                loaded = true
+            } catch { failure = true; loaded = true }
+        }
     }
 }
