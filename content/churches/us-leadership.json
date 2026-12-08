@@ -1,0 +1,3692 @@
+{
+  "schemaVersion": 1,
+  "source": "US Ethiopian Orthodox Church Directory workbook, December 2026; reported roles, not independently reverified",
+  "stats": {
+    "churches": 344,
+    "withLeadership": 73,
+    "leadershipRows": 299,
+    "withPresident": 15,
+    "withDirector": 22,
+    "withCouncil": 27,
+    "skipped": 279
+  },
+  "records": {
+    "US-AL-07147DB2": {
+      "leaders": [],
+      "council": null
+    },
+    "US-AL-56E1DD93": {
+      "leaders": [],
+      "council": null
+    },
+    "US-AZ-325EB043": {
+      "leaders": [],
+      "council": null
+    },
+    "US-AZ-17C6D31C": {
+      "leaders": [],
+      "council": null
+    },
+    "US-AZ-34BD6083": {
+      "leaders": [],
+      "council": null
+    },
+    "US-AZ-D78EDB64": {
+      "leaders": [],
+      "council": null
+    },
+    "US-AZ-D450FC39": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-A7BE8172": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-A253D4E3": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-CD076D8B": {
+      "leaders": [
+        {
+          "name": "Father Getnet Workiye",
+          "role": "Administrative board chairperson",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://www.dhstrufaeleotc.org/team"
+        },
+        {
+          "name": "Tigistu Ashenafi",
+          "role": "Vice chairperson",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://www.dhstrufaeleotc.org/team"
+        },
+        {
+          "name": "Shiferaw Jemberie",
+          "role": "Secretary",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://www.dhstrufaeleotc.org/team"
+        },
+        {
+          "name": "Genet Araya",
+          "role": "Finance",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://www.dhstrufaeleotc.org/team"
+        },
+        {
+          "name": "Eirmeyase Hesha",
+          "role": "Treasurer",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://www.dhstrufaeleotc.org/team"
+        },
+        {
+          "name": "Father Mesfin Agegnehu",
+          "role": "Board member",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://www.dhstrufaeleotc.org/team"
+        },
+        {
+          "name": "Fikerte Dagne",
+          "role": "Board member",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://www.dhstrufaeleotc.org/team"
+        },
+        {
+          "name": "Diacon Kirubel Birru",
+          "role": "Statistics officer",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://www.dhstrufaeleotc.org/team"
+        },
+        {
+          "name": "Getinet Workye Mengistu",
+          "role": "Chief Executive Officer",
+          "period": "Registry extract 3/25/2026",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/tracy/debre-haile-saint-rufael"
+        }
+      ],
+      "council": {
+        "status": "Parish identifies a council",
+        "period": "Undated",
+        "source": "https://tracyrufael.com/church-structure/",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-CA-4DB891B9": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-DA9DC092": {
+      "leaders": [
+        {
+          "name": "Daniel Areda",
+          "role": "Chief Executive Officer",
+          "period": "Registry extract 7/15/2025",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/oakland/debre-selam-iyesus-ethiopian"
+        },
+        {
+          "name": "Messay Girma",
+          "role": "Chief Financial Officer",
+          "period": "Registry extract 7/15/2025",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/oakland/debre-selam-iyesus-ethiopian"
+        },
+        {
+          "name": "Solomon Abayneh",
+          "role": "Secretary",
+          "period": "Registry extract 7/15/2025",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/oakland/debre-selam-iyesus-ethiopian"
+        }
+      ],
+      "council": null
+    },
+    "US-CA-6F04BA43": {
+      "leaders": [
+        {
+          "name": "Efrem Amentle",
+          "role": "Chief Executive Officer",
+          "period": "Registry extract 7/27/2025",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/elk-grove/holy-trinity-ethiopian-orthodox"
+        },
+        {
+          "name": "Enana Alemu Kebede",
+          "role": "Secretary",
+          "period": "Registry extract 7/27/2025",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/elk-grove/holy-trinity-ethiopian-orthodox"
+        },
+        {
+          "name": "Sintayehu Habtemarian",
+          "role": "Chief Financial Officer",
+          "period": "Registry extract 7/27/2025",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/elk-grove/holy-trinity-ethiopian-orthodox"
+        }
+      ],
+      "council": null
+    },
+    "US-CA-ACE5E996": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-C2F2793D": {
+      "leaders": [
+        {
+          "name": "Berhan Tizazu Bayeh",
+          "role": "Chief Financial Officer",
+          "period": "Registry extract 3/25/2026",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/oakland/medhani-alem-ethiopian-orthodox"
+        },
+        {
+          "name": "Nardos Tesfaye",
+          "role": "Secretary",
+          "period": "Registry extract 3/25/2026",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/oakland/medhani-alem-ethiopian-orthodox"
+        },
+        {
+          "name": "Sentayehu Alebachew",
+          "role": "Chief Executive Officer",
+          "period": "Registry extract 3/25/2026",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/oakland/medhani-alem-ethiopian-orthodox"
+        }
+      ],
+      "council": null
+    },
+    "US-CA-3D5DE7FC": {
+      "leaders": [
+        {
+          "name": "Abraham Aklog",
+          "role": "Secretary",
+          "period": "Registry extract 7/27/2025",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/chula-vista/st-gabriel-independent-ethiopian"
+        },
+        {
+          "name": "Kedest Berhanu",
+          "role": "Chief Executive Officer",
+          "period": "Registry extract 7/27/2025",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/chula-vista/st-gabriel-independent-ethiopian"
+        },
+        {
+          "name": "Ketsela Mengistu",
+          "role": "Chief Financial Officer",
+          "period": "Registry extract 7/27/2025",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/chula-vista/st-gabriel-independent-ethiopian"
+        }
+      ],
+      "council": null
+    },
+    "US-CA-81D07743": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-92AE69D4": {
+      "leaders": [
+        {
+          "name": "Araya Gebeyehu",
+          "role": "Secretary",
+          "period": "10/27/2023",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/ca13/1/0/7/9/5/1/1079516.pdf"
+        },
+        {
+          "name": "Getachew B. Dejene",
+          "role": "Chief Executive Officer",
+          "period": "10/27/2023",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/ca13/1/0/7/9/5/1/1079516.pdf"
+        },
+        {
+          "name": "Kokeb Bogale",
+          "role": "Chief Financial Officer",
+          "period": "10/27/2023",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/ca13/1/0/7/9/5/1/1079516.pdf"
+        }
+      ],
+      "council": null
+    },
+    "US-CA-595F0C06": {
+      "leaders": [],
+      "council": {
+        "status": "Defined in local bylaws",
+        "period": "2017 bylaws",
+        "source": "https://www.vmeotc.org/wp-content/uploads/2018/02/EthioVirginMaryChurchbylaw2017-F.pdf",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-CA-DB50BEC0": {
+      "leaders": [
+        {
+          "name": "Anchinalu Anteneh",
+          "role": "Chief Financial Officer",
+          "period": "4/16/2024",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/ca17/1/5/7/5/9/8/1575988.pdf"
+        },
+        {
+          "name": "Beyene Negussie",
+          "role": "Secretary",
+          "period": "Registry extract 3/25/2026",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/los-angeles/beza-bizuhan-kidane-mihret"
+        },
+        {
+          "name": "Netsanet Anley",
+          "role": "Chief Executive Officer",
+          "period": "4/16/2024",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/ca17/1/5/7/5/9/8/1575988.pdf"
+        }
+      ],
+      "council": null
+    },
+    "US-CA-7A7B3D7D": {
+      "leaders": [
+        {
+          "name": "Aba Tesfa Mersha",
+          "role": "Chief Executive Officer",
+          "period": "Registry extract 7/15/2025",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/oakland/debre-meheret-kidus-michael"
+        },
+        {
+          "name": "Kasaye Debeli",
+          "role": "Chief Financial Officer",
+          "period": "Registry extract 7/15/2025",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/oakland/debre-meheret-kidus-michael"
+        },
+        {
+          "name": "Tadesse A Dereje",
+          "role": "Secretary",
+          "period": "Registry extract 7/15/2025",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/oakland/debre-meheret-kidus-michael"
+        }
+      ],
+      "council": null
+    },
+    "US-CA-78D4668C": {
+      "leaders": [
+        {
+          "name": "Alemayehu Kassa",
+          "role": "Secretary",
+          "period": "3/4/2021",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/ca13/1/0/4/2/7/1/1042712.pdf"
+        },
+        {
+          "name": "Azeb Teshome",
+          "role": "Chief Financial Officer",
+          "period": "3/4/2021",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/ca13/1/0/4/2/7/1/1042712.pdf"
+        },
+        {
+          "name": "Dibekulu Belay",
+          "role": "Chief Executive Officer",
+          "period": "3/4/2021",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/ca13/1/0/4/2/7/1/1042712.pdf"
+        }
+      ],
+      "council": null
+    },
+    "US-CA-3A5E2AEF": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-463398F3": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-2507F307": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-26D4B24B": {
+      "leaders": [
+        {
+          "name": "Abba Thomas",
+          "role": "President/chair",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/824930638#filing2024"
+        },
+        {
+          "name": "Diana Mariam",
+          "role": "Secretary",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/824930638#filing2024"
+        }
+      ],
+      "council": null
+    },
+    "US-CA-5332C3C9": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-E1AF8F0F": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-AED960A0": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-F00D3E6C": {
+      "leaders": [
+        {
+          "name": "Gebremichael Tesema",
+          "role": "Ceo",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/800454538#filing2025"
+        },
+        {
+          "name": "Gebremichael Tesema",
+          "role": "Chief Financial Officer",
+          "period": "7/13/2024",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/6/8/1/7/8/3/68178385.pdf"
+        },
+        {
+          "name": "Gebremichael Tesema",
+          "role": "Chief Executive Officer",
+          "period": "7/13/2024",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/6/8/1/7/8/3/68178385.pdf"
+        },
+        {
+          "name": "Haileyesus B Dubale",
+          "role": "Secretary",
+          "period": "7/13/2024",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/6/8/1/7/8/3/68178385.pdf"
+        }
+      ],
+      "council": null
+    },
+    "US-CA-0B36648A": {
+      "leaders": [],
+      "council": {
+        "status": "Defined in local bylaws",
+        "period": "2017 bylaws",
+        "source": "https://www.vmeotc.org/wp-content/uploads/2018/02/EthioVirginMaryChurchbylaw2017-F.pdf",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-CA-73FC443A": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-6DEA87A7": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-93272E84": {
+      "leaders": [
+        {
+          "name": "Betelehem Abebe",
+          "role": "Secretary",
+          "period": "Registry extract 3/25/2026",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/fresno/medhane-alem-ethiopian-orthodox"
+        },
+        {
+          "name": "Yeshi Amente",
+          "role": "Chief Executive Officer",
+          "period": "Registry extract 3/25/2026",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/fresno/medhane-alem-ethiopian-orthodox"
+        },
+        {
+          "name": "Yohannes T Zewdie",
+          "role": "Chief Financial Officer",
+          "period": "Registry extract 3/25/2026",
+          "evidence": "State registry via public directory",
+          "source": "https://www.bizprofile.net/ca/fresno/medhane-alem-ethiopian-orthodox"
+        }
+      ],
+      "council": null
+    },
+    "US-CA-CEF4A72A": {
+      "leaders": [
+        {
+          "name": "Aklilu Legesse",
+          "role": "Secretary",
+          "period": "4/3/2023",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/ca13/1/1/0/3/4/8/1103480.pdf"
+        },
+        {
+          "name": "Kifle Gebrehiwot",
+          "role": "Chief Financial Officer",
+          "period": "4/3/2023",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/ca13/1/1/0/3/4/8/1103480.pdf"
+        },
+        {
+          "name": "Muluemebet Alemayehu",
+          "role": "Chief Executive Officer",
+          "period": "4/3/2023",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/ca13/1/1/0/3/4/8/1103480.pdf"
+        }
+      ],
+      "council": {
+        "status": "Defined in local bylaws",
+        "period": "Undated",
+        "source": "https://kmetoc.org/aboutUs.html",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-CA-87AA7F32": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-1ABEBD15": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-DC885886": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-79395B58": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-A5323C46": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-C824AD73": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-DBA4F92C": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-E8A17B80": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-DA0A788F": {
+      "leaders": [],
+      "council": {
+        "status": "Defined in local bylaws",
+        "period": "2017 bylaws",
+        "source": "https://www.vmeotc.org/wp-content/uploads/2018/02/EthioVirginMaryChurchbylaw2017-F.pdf",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-CO-C6977DD9": {
+      "leaders": [
+        {
+          "name": "Gebreselassie Taye",
+          "role": "Chairman",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/334175517#filing2025"
+        }
+      ],
+      "council": null
+    },
+    "US-CO-B430829D": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CO-F3E43291": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CO-A3705F23": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CO-CF32EBB2": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CO-D722410A": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CO-130F1D28": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CO-CFE6F3B6": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CO-3C283CAB": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CO-5463806A": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CO-6B522A7A": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CO-A1231809": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CT-5C840E71": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CT-44576927": {
+      "leaders": [
+        {
+          "name": "Kesis Habtamu",
+          "role": "Church Administrator",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://medhanialemct.org/contact-us"
+        }
+      ],
+      "council": null
+    },
+    "US-CT-98137DDF": {
+      "leaders": [],
+      "council": null
+    },
+    "US-DC-73D77DB7": {
+      "leaders": [
+        {
+          "name": "Fresbhat Lealem",
+          "role": "DIRECTOR",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/883411708"
+        },
+        {
+          "name": "Tirune Awaz",
+          "role": "DIRECTOR",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/883411708"
+        },
+        {
+          "name": "Mesert Admasu",
+          "role": "DIRECTOR",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/883411708"
+        },
+        {
+          "name": "Mulualem Meku",
+          "role": "OFFICER",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/883411708"
+        },
+        {
+          "name": "Mekete Huluka",
+          "role": "OFFICER",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/883411708"
+        },
+        {
+          "name": "Muluken Lega",
+          "role": "Officer",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/883411708"
+        },
+        {
+          "name": "Hagere Gebremariam",
+          "role": "Officer",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/883411708"
+        },
+        {
+          "name": "Wossene Balach",
+          "role": "Officer",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/883411708"
+        },
+        {
+          "name": "Woretaw Wubet",
+          "role": "Officer",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/883411708"
+        },
+        {
+          "name": "Hawi Keno",
+          "role": "Officer",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/883411708"
+        },
+        {
+          "name": "Selamawit Mangeldayole",
+          "role": "Officer",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/883411708"
+        },
+        {
+          "name": "Fresbhat Lealem",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/883411708#filing2025"
+        },
+        {
+          "name": "Tirune Awaz",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/883411708#filing2025"
+        },
+        {
+          "name": "Mesert Admasu",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/883411708#filing2025"
+        },
+        {
+          "name": "Mulualem Meku",
+          "role": "Officer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/883411708#filing2025"
+        },
+        {
+          "name": "Mekete Huluka",
+          "role": "Officer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/883411708#filing2025"
+        },
+        {
+          "name": "Muluken Lega",
+          "role": "Officer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/883411708#filing2025"
+        },
+        {
+          "name": "Hagere Gebremariam",
+          "role": "Officer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/883411708#filing2025"
+        },
+        {
+          "name": "Wossene Balach",
+          "role": "Officer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/883411708#filing2025"
+        },
+        {
+          "name": "Woretaw Wubet",
+          "role": "Officer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/883411708#filing2025"
+        },
+        {
+          "name": "Hawi Keno",
+          "role": "Officer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/883411708#filing2025"
+        },
+        {
+          "name": "Selamawit Mangeldayole",
+          "role": "Officer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/883411708#filing2025"
+        }
+      ],
+      "council": null
+    },
+    "US-DC-1F3948F1": {
+      "leaders": [],
+      "council": null
+    },
+    "US-DC-EC91E026": {
+      "leaders": [],
+      "council": {
+        "status": "Historical council evidence",
+        "period": "2015 court opinion",
+        "source": "https://www.dccourts.gov/sites/default/files/pdf-opinions/13-CV-1472.pdf",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-DC-DCFDAFB6": {
+      "leaders": [
+        {
+          "name": "Aba Meazakerstos Beyene",
+          "role": "Chairman and head of church",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://kedusgabriel.org/about/"
+        },
+        {
+          "name": "Michael Balcha",
+          "role": "Children and education",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://kedusgabriel.org/about/"
+        },
+        {
+          "name": "Shemelse Tedesse",
+          "role": "Vice chairman",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://kedusgabriel.org/about/"
+        },
+        {
+          "name": "Bethlehem Merawi",
+          "role": "Secretary",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://kedusgabriel.org/about/"
+        },
+        {
+          "name": "Abraham Woldemariam",
+          "role": "Public relations",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://kedusgabriel.org/about/"
+        },
+        {
+          "name": "Tagel Nicola",
+          "role": "Treasurer",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://kedusgabriel.org/about/"
+        },
+        {
+          "name": "Eleni Lakew",
+          "role": "Cashier",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://kedusgabriel.org/about/"
+        },
+        {
+          "name": "Yehunlesh Mekonen",
+          "role": "General service",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://kedusgabriel.org/about/"
+        },
+        {
+          "name": "Metsihet L Kebede",
+          "role": "IT department",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://kedusgabriel.org/about/"
+        }
+      ],
+      "council": null
+    },
+    "US-DC-27D0A7DF": {
+      "leaders": [],
+      "council": null
+    },
+    "US-DC-AD764E65": {
+      "leaders": [],
+      "council": null
+    },
+    "US-DC-CDDA9B10": {
+      "leaders": [],
+      "council": null
+    },
+    "US-DC-2EF3663E": {
+      "leaders": [],
+      "council": null
+    },
+    "US-DC-9AE17478": {
+      "leaders": [],
+      "council": {
+        "status": "Parish identifies a council",
+        "period": "Notice; term unspecified",
+        "source": "https://kidusmichaeldc.org/",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-DC-319520C3": {
+      "leaders": [
+        {
+          "name": "Okbai H Derdar",
+          "role": "Officer",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/900613461#filing2024"
+        }
+      ],
+      "council": null
+    },
+    "US-DC-602254C1": {
+      "leaders": [],
+      "council": null
+    },
+    "US-DC-DAB33DA7": {
+      "leaders": [],
+      "council": null
+    },
+    "US-DC-FC1A1522": {
+      "leaders": [],
+      "council": null
+    },
+    "US-DC-8932F22F": {
+      "leaders": [],
+      "council": null
+    },
+    "US-FL-3FB9A313": {
+      "leaders": [],
+      "council": null
+    },
+    "US-FL-182BCC39": {
+      "leaders": [
+        {
+          "name": "TEDLA KIFLE",
+          "role": "President (P)",
+          "period": "04/30/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n10000004170-8d2c6664-29b1-4ca2-a388-24e08cb1c0e0&directionType=ForwardList&inquirytype=EntityName&listNameOrder=MENAVIENTERTAINMENT+L230004727490&searchNameOrder=MENBERTSEHAYMEDHANEALEMETHIOPI+N100000041700&searchTerm=MENA%27S+DESIGN+INC"
+        },
+        {
+          "name": "Asnake Metaferia",
+          "role": "Secretary",
+          "period": "04/30/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n10000004170-8d2c6664-29b1-4ca2-a388-24e08cb1c0e0&directionType=ForwardList&inquirytype=EntityName&listNameOrder=MENAVIENTERTAINMENT+L230004727490&searchNameOrder=MENBERTSEHAYMEDHANEALEMETHIOPI+N100000041700&searchTerm=MENA%27S+DESIGN+INC"
+        },
+        {
+          "name": "BANCHAMLAK DERESS",
+          "role": "Treasurer",
+          "period": "04/30/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n10000004170-8d2c6664-29b1-4ca2-a388-24e08cb1c0e0&directionType=ForwardList&inquirytype=EntityName&listNameOrder=MENAVIENTERTAINMENT+L230004727490&searchNameOrder=MENBERTSEHAYMEDHANEALEMETHIOPI+N100000041700&searchTerm=MENA%27S+DESIGN+INC"
+        },
+        {
+          "name": "SINTAYEHU ESHETU",
+          "role": "CFO",
+          "period": "04/30/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n10000004170-8d2c6664-29b1-4ca2-a388-24e08cb1c0e0&directionType=ForwardList&inquirytype=EntityName&listNameOrder=MENAVIENTERTAINMENT+L230004727490&searchNameOrder=MENBERTSEHAYMEDHANEALEMETHIOPI+N100000041700&searchTerm=MENA%27S+DESIGN+INC"
+        },
+        {
+          "name": "Habtamnssh Deress",
+          "role": "Controller",
+          "period": "04/30/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n10000004170-8d2c6664-29b1-4ca2-a388-24e08cb1c0e0&directionType=ForwardList&inquirytype=EntityName&listNameOrder=MENAVIENTERTAINMENT+L230004727490&searchNameOrder=MENBERTSEHAYMEDHANEALEMETHIOPI+N100000041700&searchTerm=MENA%27S+DESIGN+INC"
+        },
+        {
+          "name": "Feven Fitwi William",
+          "role": "member",
+          "period": "04/30/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n10000004170-8d2c6664-29b1-4ca2-a388-24e08cb1c0e0&directionType=ForwardList&inquirytype=EntityName&listNameOrder=MENAVIENTERTAINMENT+L230004727490&searchNameOrder=MENBERTSEHAYMEDHANEALEMETHIOPI+N100000041700&searchTerm=MENA%27S+DESIGN+INC"
+        }
+      ],
+      "council": null
+    },
+    "US-FL-9F83940E": {
+      "leaders": [
+        {
+          "name": "BERHANU BEKELE",
+          "role": "Elder",
+          "period": "04/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=ETHIOPIANBROTHERS+P000000087390&SearchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560"
+        },
+        {
+          "name": "MULUKEN DAMESSA",
+          "role": "V",
+          "period": "04/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=ETHIOPIANBROTHERS+P000000087390&SearchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560"
+        },
+        {
+          "name": "Kassahun Muleta",
+          "role": "C",
+          "period": "04/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=ETHIOPIANBROTHERS+P000000087390&SearchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560"
+        },
+        {
+          "name": "SELAM FEKRE SELLASSIE",
+          "role": "T",
+          "period": "04/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=ETHIOPIANBROTHERS+P000000087390&SearchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560"
+        },
+        {
+          "name": "ELSA ARAGAW",
+          "role": "D",
+          "period": "04/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=ETHIOPIANBROTHERS+P000000087390&SearchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560"
+        },
+        {
+          "name": "HELINA MEKONEN",
+          "role": "S",
+          "period": "04/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=ETHIOPIANBROTHERS+P000000087390&SearchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560"
+        },
+        {
+          "name": "Sofia Engida",
+          "role": "Title listed as Mrs. • office unspecified",
+          "period": "04/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=ETHIOPIANBROTHERS+P000000087390&SearchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560"
+        },
+        {
+          "name": "Kassahun Y Tassew",
+          "role": "Vice president (VP)",
+          "period": "04/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=ETHIOPIANBROTHERS+P000000087390&SearchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560"
+        },
+        {
+          "name": "Berhanu Bekele",
+          "role": "Director",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/593132666#filing2024"
+        },
+        {
+          "name": "Yeneneh Deseta",
+          "role": "Vice Preside",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/593132666#filing2024"
+        },
+        {
+          "name": "Sofia Engida",
+          "role": "Treasurer",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/593132666#filing2024"
+        },
+        {
+          "name": "Medhanit Yeheyes",
+          "role": "Secretary",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/593132666#filing2024"
+        }
+      ],
+      "council": null
+    },
+    "US-FL-3BDC5AF6": {
+      "leaders": [
+        {
+          "name": "Yilkal Bekele",
+          "role": "Secretary",
+          "period": "02/03/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n15000003913-0b0594ca-f9b8-4f67-b9ff-2cf7474b8925&directionType=ForwardList&inquirytype=EntityName&listNameOrder=DEBEQUITIES+L070001170180&searchNameOrder=DEBERESELAMSAINTGABRIELETHIOPI+N150000039130&searchTerm=DEBEG+SOLUTIONS%2C+LLC"
+        },
+        {
+          "name": "Belayneh Kebede",
+          "role": "Trustee",
+          "period": "02/03/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n15000003913-0b0594ca-f9b8-4f67-b9ff-2cf7474b8925&directionType=ForwardList&inquirytype=EntityName&listNameOrder=DEBEQUITIES+L070001170180&searchNameOrder=DEBERESELAMSAINTGABRIELETHIOPI+N150000039130&searchTerm=DEBEG+SOLUTIONS%2C+LLC"
+        },
+        {
+          "name": "Roman Tefera",
+          "role": "Trustee",
+          "period": "02/03/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n15000003913-0b0594ca-f9b8-4f67-b9ff-2cf7474b8925&directionType=ForwardList&inquirytype=EntityName&listNameOrder=DEBEQUITIES+L070001170180&searchNameOrder=DEBERESELAMSAINTGABRIELETHIOPI+N150000039130&searchTerm=DEBEG+SOLUTIONS%2C+LLC"
+        }
+      ],
+      "council": null
+    },
+    "US-FL-E1AF8F0F": {
+      "leaders": [],
+      "council": null
+    },
+    "US-FL-2D00E8A9": {
+      "leaders": [
+        {
+          "name": "MARTHA TADESSE",
+          "role": "CEOD",
+          "period": "04/15/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n17000006607-9c188b7e-a04c-4d59-8feb-f1544d6af1d6&directionType=PreviousList&inquirytype=EntityName&listNameOrder=STMICHAELBUSINESSGROUP+P990000587840&searchNameOrder=STMICHAELDEBRESAHILETHIOPIANOR+N170000066070&searchTerm=ST+MICHAEL+GROUP+OFIZZINA"
+        },
+        {
+          "name": "TIGABU WUBIE",
+          "role": "CFOD",
+          "period": "04/15/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n17000006607-9c188b7e-a04c-4d59-8feb-f1544d6af1d6&directionType=PreviousList&inquirytype=EntityName&listNameOrder=STMICHAELBUSINESSGROUP+P990000587840&searchNameOrder=STMICHAELDEBRESAHILETHIOPIANOR+N170000066070&searchTerm=ST+MICHAEL+GROUP+OFIZZINA"
+        },
+        {
+          "name": "YAMIRAL MINASS",
+          "role": "SD",
+          "period": "04/15/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n17000006607-9c188b7e-a04c-4d59-8feb-f1544d6af1d6&directionType=PreviousList&inquirytype=EntityName&listNameOrder=STMICHAELBUSINESSGROUP+P990000587840&searchNameOrder=STMICHAELDEBRESAHILETHIOPIANOR+N170000066070&searchTerm=ST+MICHAEL+GROUP+OFIZZINA"
+        },
+        {
+          "name": "MIKYAS DEMISE",
+          "role": "FO",
+          "period": "04/15/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n17000006607-9c188b7e-a04c-4d59-8feb-f1544d6af1d6&directionType=PreviousList&inquirytype=EntityName&listNameOrder=STMICHAELBUSINESSGROUP+P990000587840&searchNameOrder=STMICHAELDEBRESAHILETHIOPIANOR+N170000066070&searchTerm=ST+MICHAEL+GROUP+OFIZZINA"
+        },
+        {
+          "name": "ZINASH WOLDEGEBRIEL",
+          "role": "LC",
+          "period": "04/15/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n17000006607-9c188b7e-a04c-4d59-8feb-f1544d6af1d6&directionType=PreviousList&inquirytype=EntityName&listNameOrder=STMICHAELBUSINESSGROUP+P990000587840&searchNameOrder=STMICHAELDEBRESAHILETHIOPIANOR+N170000066070&searchTerm=ST+MICHAEL+GROUP+OFIZZINA"
+        }
+      ],
+      "council": null
+    },
+    "US-FL-406AB840": {
+      "leaders": [
+        {
+          "name": "Tilahun Kurka",
+          "role": "Chair (filed as Chariman)",
+          "period": "05/14/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n08000002708-134889d6-22b5-4ce7-a83e-88f426d29e01&directionType=Initial&inquirytype=EntityName&searchNameOrder=COVENANTMERCYSTMARYETHIOPIANOR+N080000027080"
+        },
+        {
+          "name": "Biruk Woldu Gebremedhin",
+          "role": "Treasurer",
+          "period": "05/14/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n08000002708-134889d6-22b5-4ce7-a83e-88f426d29e01&directionType=Initial&inquirytype=EntityName&searchNameOrder=COVENANTMERCYSTMARYETHIOPIANOR+N080000027080"
+        }
+      ],
+      "council": null
+    },
+    "US-FL-DE828A6B": {
+      "leaders": [
+        {
+          "name": "Princess Hannah Maryam WHYTE",
+          "role": "COO, Emahoy/Head Nun",
+          "period": "Historical • inactive entity",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=BETESDABAPTISTCHURCH+N130000083380&SearchNameOrder=BETESERVICE+P000000992480&SearchTerm=BETESDA+BAPTIST+CHURCH+INC"
+        },
+        {
+          "name": "ABA Gebreyesus WoldeSamuel Negatu",
+          "role": "Priest",
+          "period": "Historical • inactive entity",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=BETESDABAPTISTCHURCH+N130000083380&SearchNameOrder=BETESERVICE+P000000992480&SearchTerm=BETESDA+BAPTIST+CHURCH+INC"
+        },
+        {
+          "name": "GENESIS SEBLE W ORDONEZ",
+          "role": "T",
+          "period": "Historical • inactive entity",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=BETESDABAPTISTCHURCH+N130000083380&SearchNameOrder=BETESERVICE+P000000992480&SearchTerm=BETESDA+BAPTIST+CHURCH+INC"
+        }
+      ],
+      "council": null
+    },
+    "US-FL-8CFD7B32": {
+      "leaders": [
+        {
+          "name": "Gelaye Melkamu",
+          "role": "Vice president (VP)",
+          "period": "03/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n05000002547-ef02fa61-2674-44f3-8b5c-2ccf9d31ca56&directionType=Initial&inquirytype=EntityName&listNameOrder=DEBRAYASSOCIATES+L020000141870&searchNameOrder=DEBREBRHANHOLYTRINITYETHIOPIAN+N050000025470&searchTerm=DEBRAY+AND+ASSOCIATES%2C+LLC"
+        },
+        {
+          "name": "Senedu Tekleselassie",
+          "role": "Treasurer",
+          "period": "03/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n05000002547-ef02fa61-2674-44f3-8b5c-2ccf9d31ca56&directionType=Initial&inquirytype=EntityName&listNameOrder=DEBRAYASSOCIATES+L020000141870&searchNameOrder=DEBREBRHANHOLYTRINITYETHIOPIAN+N050000025470&searchTerm=DEBRAY+AND+ASSOCIATES%2C+LLC"
+        },
+        {
+          "name": "Selamawit alemayehu",
+          "role": "public relations",
+          "period": "03/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n05000002547-ef02fa61-2674-44f3-8b5c-2ccf9d31ca56&directionType=Initial&inquirytype=EntityName&listNameOrder=DEBRAYASSOCIATES+L020000141870&searchNameOrder=DEBREBRHANHOLYTRINITYETHIOPIAN+N050000025470&searchTerm=DEBRAY+AND+ASSOCIATES%2C+LLC"
+        },
+        {
+          "name": "Alem Habtewold",
+          "role": "Public Relations",
+          "period": "03/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n05000002547-ef02fa61-2674-44f3-8b5c-2ccf9d31ca56&directionType=Initial&inquirytype=EntityName&listNameOrder=DEBRAYASSOCIATES+L020000141870&searchNameOrder=DEBREBRHANHOLYTRINITYETHIOPIAN+N050000025470&searchTerm=DEBRAY+AND+ASSOCIATES%2C+LLC"
+        },
+        {
+          "name": "alem Tiumelissan",
+          "role": "social Affairs",
+          "period": "03/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n05000002547-ef02fa61-2674-44f3-8b5c-2ccf9d31ca56&directionType=Initial&inquirytype=EntityName&listNameOrder=DEBRAYASSOCIATES+L020000141870&searchNameOrder=DEBREBRHANHOLYTRINITYETHIOPIAN+N050000025470&searchTerm=DEBRAY+AND+ASSOCIATES%2C+LLC"
+        },
+        {
+          "name": "Jote Abdeta",
+          "role": "Finance",
+          "period": "03/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n05000002547-ef02fa61-2674-44f3-8b5c-2ccf9d31ca56&directionType=Initial&inquirytype=EntityName&listNameOrder=DEBRAYASSOCIATES+L020000141870&searchNameOrder=DEBREBRHANHOLYTRINITYETHIOPIAN+N050000025470&searchTerm=DEBRAY+AND+ASSOCIATES%2C+LLC"
+        },
+        {
+          "name": "Getu W Giorgis",
+          "role": "Member",
+          "period": "03/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n05000002547-ef02fa61-2674-44f3-8b5c-2ccf9d31ca56&directionType=Initial&inquirytype=EntityName&listNameOrder=DEBRAYASSOCIATES+L020000141870&searchNameOrder=DEBREBRHANHOLYTRINITYETHIOPIAN+N050000025470&searchTerm=DEBRAY+AND+ASSOCIATES%2C+LLC"
+        },
+        {
+          "name": "Ermias Seifu",
+          "role": "Secretary",
+          "period": "03/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n05000002547-ef02fa61-2674-44f3-8b5c-2ccf9d31ca56&directionType=Initial&inquirytype=EntityName&listNameOrder=DEBRAYASSOCIATES+L020000141870&searchNameOrder=DEBREBRHANHOLYTRINITYETHIOPIAN+N050000025470&searchTerm=DEBRAY+AND+ASSOCIATES%2C+LLC"
+        },
+        {
+          "name": "adanech belay",
+          "role": "member",
+          "period": "03/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n05000002547-ef02fa61-2674-44f3-8b5c-2ccf9d31ca56&directionType=Initial&inquirytype=EntityName&listNameOrder=DEBRAYASSOCIATES+L020000141870&searchNameOrder=DEBREBRHANHOLYTRINITYETHIOPIAN+N050000025470&searchTerm=DEBRAY+AND+ASSOCIATES%2C+LLC"
+        },
+        {
+          "name": "Elsabeth D Shalemo",
+          "role": "member",
+          "period": "03/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n05000002547-ef02fa61-2674-44f3-8b5c-2ccf9d31ca56&directionType=Initial&inquirytype=EntityName&listNameOrder=DEBRAYASSOCIATES+L020000141870&searchNameOrder=DEBREBRHANHOLYTRINITYETHIOPIAN+N050000025470&searchTerm=DEBRAY+AND+ASSOCIATES%2C+LLC"
+        },
+        {
+          "name": "samuel Hailu",
+          "role": "member",
+          "period": "03/09/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n05000002547-ef02fa61-2674-44f3-8b5c-2ccf9d31ca56&directionType=Initial&inquirytype=EntityName&listNameOrder=DEBRAYASSOCIATES+L020000141870&searchNameOrder=DEBREBRHANHOLYTRINITYETHIOPIAN+N050000025470&searchTerm=DEBRAY+AND+ASSOCIATES%2C+LLC"
+        }
+      ],
+      "council": null
+    },
+    "US-FL-EB064901": {
+      "leaders": [
+        {
+          "name": "DAWIT GMR. SOLOMON",
+          "role": "T",
+          "period": "Historical • inactive entity",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=PreviousRecord&InquiryType=EntityName&ListNameOrder=STMICHAELDELIVERY+P070000428680&SearchNameOrder=STMICHAELEVANGELICALLUTHERANCH+7137800&SearchTerm=ST+MATTHEWS+HOLINESS+CHURCH+INC."
+        },
+        {
+          "name": "YODIT MRS. AMARE",
+          "role": "T",
+          "period": "Historical • inactive entity",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=PreviousRecord&InquiryType=EntityName&ListNameOrder=STMICHAELDELIVERY+P070000428680&SearchNameOrder=STMICHAELEVANGELICALLUTHERANCH+7137800&SearchTerm=ST+MATTHEWS+HOLINESS+CHURCH+INC."
+        },
+        {
+          "name": "LEIKUN MR. BERHANU",
+          "role": "T",
+          "period": "Historical • inactive entity",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=PreviousRecord&InquiryType=EntityName&ListNameOrder=STMICHAELDELIVERY+P070000428680&SearchNameOrder=STMICHAELEVANGELICALLUTHERANCH+7137800&SearchTerm=ST+MATTHEWS+HOLINESS+CHURCH+INC."
+        },
+        {
+          "name": "TEGEST MRS. DEBEBE",
+          "role": "T",
+          "period": "Historical • inactive entity",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=PreviousRecord&InquiryType=EntityName&ListNameOrder=STMICHAELDELIVERY+P070000428680&SearchNameOrder=STMICHAELEVANGELICALLUTHERANCH+7137800&SearchTerm=ST+MATTHEWS+HOLINESS+CHURCH+INC."
+        },
+        {
+          "name": "EMEBET MRS. EJIGU",
+          "role": "T",
+          "period": "Historical • inactive entity",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=PreviousRecord&InquiryType=EntityName&ListNameOrder=STMICHAELDELIVERY+P070000428680&SearchNameOrder=STMICHAELEVANGELICALLUTHERANCH+7137800&SearchTerm=ST+MATTHEWS+HOLINESS+CHURCH+INC."
+        }
+      ],
+      "council": null
+    },
+    "US-FL-CE546FE1": {
+      "leaders": [],
+      "council": null
+    },
+    "US-FL-1F845B30": {
+      "leaders": [
+        {
+          "name": "Mulu Aweke",
+          "role": "President",
+          "period": "04/19/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n13000005356-481c6094-0797-4703-a80a-0610f0393b0d&directionType=Initial&inquirytype=EntityName&listNameOrder=ETHIOPIANCOMMUNITYASSOCIATIONT+N980000050670&searchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560&searchTerm=Ethiopian+Community+Association+Of+Tampa+Bay%2C+Inc."
+        },
+        {
+          "name": "Kibret Kebede",
+          "role": "Priest",
+          "period": "04/19/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n13000005356-481c6094-0797-4703-a80a-0610f0393b0d&directionType=Initial&inquirytype=EntityName&listNameOrder=ETHIOPIANCOMMUNITYASSOCIATIONT+N980000050670&searchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560&searchTerm=Ethiopian+Community+Association+Of+Tampa+Bay%2C+Inc."
+        },
+        {
+          "name": "Getnet Berhane",
+          "role": "Member",
+          "period": "04/19/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n13000005356-481c6094-0797-4703-a80a-0610f0393b0d&directionType=Initial&inquirytype=EntityName&listNameOrder=ETHIOPIANCOMMUNITYASSOCIATIONT+N980000050670&searchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560&searchTerm=Ethiopian+Community+Association+Of+Tampa+Bay%2C+Inc."
+        },
+        {
+          "name": "Mekonnen Desta",
+          "role": "Vice president (VP)",
+          "period": "04/19/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n13000005356-481c6094-0797-4703-a80a-0610f0393b0d&directionType=Initial&inquirytype=EntityName&listNameOrder=ETHIOPIANCOMMUNITYASSOCIATIONT+N980000050670&searchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560&searchTerm=Ethiopian+Community+Association+Of+Tampa+Bay%2C+Inc."
+        },
+        {
+          "name": "Muluken Zenebe Weldekirkose",
+          "role": "Secretary",
+          "period": "04/19/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n13000005356-481c6094-0797-4703-a80a-0610f0393b0d&directionType=Initial&inquirytype=EntityName&listNameOrder=ETHIOPIANCOMMUNITYASSOCIATIONT+N980000050670&searchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560&searchTerm=Ethiopian+Community+Association+Of+Tampa+Bay%2C+Inc."
+        },
+        {
+          "name": "Woldemariam Sissay Dagnew",
+          "role": "Member",
+          "period": "04/19/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n13000005356-481c6094-0797-4703-a80a-0610f0393b0d&directionType=Initial&inquirytype=EntityName&listNameOrder=ETHIOPIANCOMMUNITYASSOCIATIONT+N980000050670&searchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560&searchTerm=Ethiopian+Community+Association+Of+Tampa+Bay%2C+Inc."
+        },
+        {
+          "name": "Wale T Kassa",
+          "role": "Treasurer",
+          "period": "04/19/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n13000005356-481c6094-0797-4703-a80a-0610f0393b0d&directionType=Initial&inquirytype=EntityName&listNameOrder=ETHIOPIANCOMMUNITYASSOCIATIONT+N980000050670&searchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560&searchTerm=Ethiopian+Community+Association+Of+Tampa+Bay%2C+Inc."
+        },
+        {
+          "name": "Etsub Getu",
+          "role": "MEMBER",
+          "period": "04/19/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n13000005356-481c6094-0797-4703-a80a-0610f0393b0d&directionType=Initial&inquirytype=EntityName&listNameOrder=ETHIOPIANCOMMUNITYASSOCIATIONT+N980000050670&searchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560&searchTerm=Ethiopian+Community+Association+Of+Tampa+Bay%2C+Inc."
+        },
+        {
+          "name": "Gezahgne Helene",
+          "role": "Member",
+          "period": "04/19/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n13000005356-481c6094-0797-4703-a80a-0610f0393b0d&directionType=Initial&inquirytype=EntityName&listNameOrder=ETHIOPIANCOMMUNITYASSOCIATIONT+N980000050670&searchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560&searchTerm=Ethiopian+Community+Association+Of+Tampa+Bay%2C+Inc."
+        },
+        {
+          "name": "Gezahegn Kassa",
+          "role": "Member",
+          "period": "04/19/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domnp-n13000005356-481c6094-0797-4703-a80a-0610f0393b0d&directionType=Initial&inquirytype=EntityName&listNameOrder=ETHIOPIANCOMMUNITYASSOCIATIONT+N980000050670&searchNameOrder=ETHIOPIANORTHODOXTEWAHEDOCHURC+N130000053560&searchTerm=Ethiopian+Community+Association+Of+Tampa+Bay%2C+Inc."
+        },
+        {
+          "name": "Getnet Berhane",
+          "role": "Pres",
+          "period": "FY 2020",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/462994060#filing2020"
+        }
+      ],
+      "council": null
+    },
+    "US-FL-426B11FE": {
+      "leaders": [
+        {
+          "name": "Helina Haileselassie",
+          "role": "President",
+          "period": "08/07/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=MEKAMCRAFTYGRINDS+L220004800900&SearchNameOrder=MEKANENTERPRISES+P070001294630&SearchTerm=MEJULE+LLC"
+        },
+        {
+          "name": "Kidist Yilma",
+          "role": "Secretary",
+          "period": "08/07/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=MEKAMCRAFTYGRINDS+L220004800900&SearchNameOrder=MEKANENTERPRISES+P070001294630&SearchTerm=MEJULE+LLC"
+        },
+        {
+          "name": "Nebiyu Webeshet Belew",
+          "role": "Treasurer",
+          "period": "08/07/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=MEKAMCRAFTYGRINDS+L220004800900&SearchNameOrder=MEKANENTERPRISES+P070001294630&SearchTerm=MEJULE+LLC"
+        },
+        {
+          "name": "Kebede Fikirte",
+          "role": "Board Member",
+          "period": "08/07/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=MEKAMCRAFTYGRINDS+L220004800900&SearchNameOrder=MEKANENTERPRISES+P070001294630&SearchTerm=MEJULE+LLC"
+        },
+        {
+          "name": "Fekade Kefyalew",
+          "role": "Board Member",
+          "period": "08/07/2026",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=MEKAMCRAFTYGRINDS+L220004800900&SearchNameOrder=MEKANENTERPRISES+P070001294630&SearchTerm=MEJULE+LLC"
+        }
+      ],
+      "council": null
+    },
+    "US-FL-CA1BF618": {
+      "leaders": [],
+      "council": null
+    },
+    "US-GA-67E71441": {
+      "leaders": [
+        {
+          "name": "MANCHILO GUADIE",
+          "role": "CEO",
+          "period": "Registry officer detail • undated",
+          "evidence": "Georgia corporate registry",
+          "source": "https://ecorp.sos.ga.gov/BusinessSearch/BusinessInformation?businessId=2134487&businessType=Domestic+Nonprofit+Corporation&fromSearch=True"
+        },
+        {
+          "name": "Teshome Fesseha",
+          "role": "Secretary",
+          "period": "Registry officer detail • undated",
+          "evidence": "Georgia corporate registry",
+          "source": "https://ecorp.sos.ga.gov/BusinessSearch/BusinessInformation?businessId=2134487&businessType=Domestic+Nonprofit+Corporation&fromSearch=True"
+        },
+        {
+          "name": "TEWODROS WASSIE",
+          "role": "CFO",
+          "period": "Registry officer detail • undated",
+          "evidence": "Georgia corporate registry",
+          "source": "https://ecorp.sos.ga.gov/BusinessSearch/BusinessInformation?businessId=2134487&businessType=Domestic+Nonprofit+Corporation&fromSearch=True"
+        }
+      ],
+      "council": null
+    },
+    "US-GA-ECC8D730": {
+      "leaders": [],
+      "council": null
+    },
+    "US-GA-847DBF56": {
+      "leaders": [],
+      "council": null
+    },
+    "US-GA-FE8794AE": {
+      "leaders": [],
+      "council": null
+    },
+    "US-GA-D5158C96": {
+      "leaders": [],
+      "council": null
+    },
+    "US-GA-CF29D7BF": {
+      "leaders": [],
+      "council": null
+    },
+    "US-GA-E4DF4F52": {
+      "leaders": [],
+      "council": null
+    },
+    "US-GA-101A92DE": {
+      "leaders": [],
+      "council": null
+    },
+    "US-GA-C6E4F740": {
+      "leaders": [],
+      "council": null
+    },
+    "US-GA-7C19085A": {
+      "leaders": [],
+      "council": {
+        "status": "Parish identifies a council",
+        "period": "Undated",
+        "source": "https://www.atlantaabo.org/Home/About",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-GA-23FE2F8E": {
+      "leaders": [],
+      "council": {
+        "status": "Named council or officers",
+        "period": "Term unspecified",
+        "source": "https://www.debrebisratgabrielatl.org/about-us",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-GA-D226B599": {
+      "leaders": [
+        {
+          "name": "Asmamaw Demsash",
+          "role": "Treasurer",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/582165492#filing2024"
+        },
+        {
+          "name": "Hailu Kassa",
+          "role": "Chairman",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/582165492#filing2024"
+        },
+        {
+          "name": "Tewodros Kassa",
+          "role": "Secretary",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/582165492#filing2024"
+        }
+      ],
+      "council": null
+    },
+    "US-GA-FC14B008": {
+      "leaders": [],
+      "council": null
+    },
+    "US-GA-EBC83C00": {
+      "leaders": [],
+      "council": null
+    },
+    "US-GA-F57E2256": {
+      "leaders": [],
+      "council": null
+    },
+    "US-GA-BC505918": {
+      "leaders": [],
+      "council": null
+    },
+    "US-ID-BOISE01": {
+      "leaders": [],
+      "council": null
+    },
+    "US-IL-DB59F050": {
+      "leaders": [],
+      "council": null
+    },
+    "US-IL-44156BB5": {
+      "leaders": [],
+      "council": null
+    },
+    "US-IL-141220BA": {
+      "leaders": [],
+      "council": null
+    },
+    "US-IL-675467E3": {
+      "leaders": [],
+      "council": null
+    },
+    "US-IN-C6F63913": {
+      "leaders": [],
+      "council": null
+    },
+    "US-IA-32663422": {
+      "leaders": [],
+      "council": null
+    },
+    "US-IA-288D0ABD": {
+      "leaders": [],
+      "council": null
+    },
+    "US-KS-37FDB8B7": {
+      "leaders": [],
+      "council": {
+        "status": "Parish identifies a council",
+        "period": "Undated",
+        "source": "https://kidanemihiret.org/about/",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-KS-BA99A97D": {
+      "leaders": [],
+      "council": null
+    },
+    "US-KY-F4AE25F6": {
+      "leaders": [],
+      "council": null
+    },
+    "US-LA-F2494BD3": {
+      "leaders": [],
+      "council": null
+    },
+    "US-LA-40FE443E": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MD-A20A2E7F": {
+      "leaders": [
+        {
+          "name": "Solomon Guarefe",
+          "role": "Chairman",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/473099412#filing2025"
+        },
+        {
+          "name": "Betelhem Worku",
+          "role": "Secretary",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/473099412#filing2025"
+        },
+        {
+          "name": "Tikedem Manje",
+          "role": "Treasurer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/473099412#filing2025"
+        }
+      ],
+      "council": null
+    },
+    "US-MD-FF707F73": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MD-79889182": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MD-EFF431F0": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MD-1CD0EB3E": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MD-4EE2DB1A": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MD-FC06E714": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MD-469A1636": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MD-1640B455": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MD-2F2FA377": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MD-E3CCF0FA": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MD-BC9FEFA7": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MD-2C095F02": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MD-88314449": {
+      "leaders": [
+        {
+          "name": "Biruk Shuku",
+          "role": "Director",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/881735559"
+        },
+        {
+          "name": "Edlam Demissie",
+          "role": "Officer",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/881735559"
+        }
+      ],
+      "council": null
+    },
+    "US-MD-522F8E1B": {
+      "leaders": [
+        {
+          "name": "Zenebe Worku",
+          "role": "Pastor / secretary",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/report/260034099/ethiopian-orthodox-tewahedo-debre-berhan-holy-trinity-church"
+        },
+        {
+          "name": "Zenebe Worku",
+          "role": "Pastor/secretary",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/260034099#filing2025"
+        }
+      ],
+      "council": null
+    },
+    "US-MD-9C7E778D": {
+      "leaders": [
+        {
+          "name": "Rev. Addisu Tarekegn",
+          "role": "Director",
+          "period": "FY2024",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/831907160"
+        },
+        {
+          "name": "Shimelis G. Kitancho",
+          "role": "Vice chair / vice director and secretary",
+          "period": "FY2024",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/831907160"
+        },
+        {
+          "name": "Revaddisu Tarekegn",
+          "role": "Director",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/831907160#filing2024"
+        },
+        {
+          "name": "Shimelis G Kitancho",
+          "role": "Vice Chair/vice Director And Secretary",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/831907160#filing2024"
+        }
+      ],
+      "council": null
+    },
+    "US-MD-70F6DFA4": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MD-E9D4A58A": {
+      "leaders": [
+        {
+          "name": "Kesis Kefelenge",
+          "role": "head priest",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://www.debretsion.org/about-us"
+        }
+      ],
+      "council": {
+        "status": "Parish identifies a council",
+        "period": "Term unspecified",
+        "source": "https://www.debretsion.org/fundraising",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-MD-E29E0526": {
+      "leaders": [
+        {
+          "name": "Melake Tsion Kesis Belachew Worku",
+          "role": "administrator",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://hbkyohannes.org/en/about-us/"
+        },
+        {
+          "name": "Kesis Belachew Dargie",
+          "role": "Chairman",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/822001275#filing2023"
+        },
+        {
+          "name": "Mesfin Mengistu Gebru",
+          "role": "Vice Chairman",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/822001275#filing2023"
+        },
+        {
+          "name": "Deacon Solomon Sahle",
+          "role": "Secretary",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/822001275#filing2023"
+        },
+        {
+          "name": "Yared Alemu",
+          "role": "Treasurer",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/822001275#filing2023"
+        }
+      ],
+      "council": null
+    },
+    "US-MD-B48F5B6F": {
+      "leaders": [],
+      "council": {
+        "status": "Historical council evidence",
+        "period": "2016",
+        "source": "https://hmkmeotc.org/aboutus/",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-MD-00891C10": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MD-21E678DB": {
+      "leaders": [
+        {
+          "name": "Negade Seyoum",
+          "role": "Ceo",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/834368332#filing2025"
+        }
+      ],
+      "council": null
+    },
+    "US-MD-948463E2": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MD-A24AE3BC": {
+      "leaders": [
+        {
+          "name": "Abaineh Manyahlihal",
+          "role": "Director",
+          "period": "FY2024",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/844731894"
+        },
+        {
+          "name": "Anna Eskender",
+          "role": "Director",
+          "period": "FY2024",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/844731894"
+        },
+        {
+          "name": "Belen Kabeta",
+          "role": "Director",
+          "period": "FY2024",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/844731894"
+        },
+        {
+          "name": "Nardos Assefa",
+          "role": "Director",
+          "period": "FY2024",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/844731894"
+        },
+        {
+          "name": "Natnael Tsegaselassie",
+          "role": "Director",
+          "period": "FY2024",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/844731894"
+        },
+        {
+          "name": "Seyoum Demssie",
+          "role": "Director",
+          "period": "FY2024",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/844731894"
+        },
+        {
+          "name": "Kaleab Tesfaye",
+          "role": "Executive director",
+          "period": "FY2024",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/844731894"
+        },
+        {
+          "name": "Seyoum Demssie",
+          "role": "Director",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/844731894#filing2024"
+        },
+        {
+          "name": "Abaineh Manyahlihal",
+          "role": "Director",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/844731894#filing2024"
+        },
+        {
+          "name": "Anna Eskender",
+          "role": "Director",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/844731894#filing2024"
+        },
+        {
+          "name": "Belen Kabeta",
+          "role": "Director",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/844731894#filing2024"
+        },
+        {
+          "name": "Nardos Assefa",
+          "role": "Director",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/844731894#filing2024"
+        },
+        {
+          "name": "Natnael Tsegaselassie",
+          "role": "Director",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/844731894#filing2024"
+        }
+      ],
+      "council": null
+    },
+    "US-MD-8F0A9281": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MA-D3B9CC40": {
+      "leaders": [
+        {
+          "name": "Asheber Abebe",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/474012366#filing2025"
+        },
+        {
+          "name": "Dejene Worku",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/474012366#filing2025"
+        },
+        {
+          "name": "Lidetu Yebo",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/474012366#filing2025"
+        },
+        {
+          "name": "Emebet Ketema",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/474012366#filing2025"
+        },
+        {
+          "name": "Henock Gebremedhin",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/474012366#filing2025"
+        },
+        {
+          "name": "Tekle Yesho",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/474012366#filing2025"
+        },
+        {
+          "name": "Alem Asfaw",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/474012366#filing2025"
+        },
+        {
+          "name": "Alemayehu Urga",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/474012366#filing2025"
+        },
+        {
+          "name": "Merry Tessma",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/474012366#filing2025"
+        },
+        {
+          "name": "Nekatibeb Birhan",
+          "role": "President",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/474012366#filing2025"
+        },
+        {
+          "name": "Esayas Zeleke",
+          "role": "Vice President",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/474012366#filing2025"
+        },
+        {
+          "name": "Zewudu Megerssa",
+          "role": "Secretary",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/474012366#filing2025"
+        },
+        {
+          "name": "Zegeye Sisay",
+          "role": "Treasurer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/474012366#filing2025"
+        }
+      ],
+      "council": null
+    },
+    "US-MA-15E479B6": {
+      "leaders": [
+        {
+          "name": "Yeshitela Manahle",
+          "role": "Treasurer",
+          "period": "FY 2021",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/223458891#filing2021"
+        },
+        {
+          "name": "Solomon Lemaa",
+          "role": "Director",
+          "period": "FY 2021",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/223458891#filing2021"
+        }
+      ],
+      "council": null
+    },
+    "US-MA-F2060A13": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MA-76BDD9A4": {
+      "leaders": [
+        {
+          "name": "Tekle Haimanot Gm Ashane",
+          "role": "President",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/464230534#filing2023"
+        },
+        {
+          "name": "Nadiya Aryam Tesfaye",
+          "role": "Treasurer",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/464230534#filing2023"
+        },
+        {
+          "name": "Natnael Zewdu Abate",
+          "role": "Vice President",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/464230534#filing2023"
+        },
+        {
+          "name": "Yared Kebede Bedane",
+          "role": "Director",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/464230534#filing2023"
+        },
+        {
+          "name": "Tesfaye Gared",
+          "role": "Director",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/464230534#filing2023"
+        },
+        {
+          "name": "Seble Aregahegn Asefa",
+          "role": "Director",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/464230534#filing2023"
+        }
+      ],
+      "council": null
+    },
+    "US-MA-5CCCF9D2": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MA-AC8889A3": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MA-D08A0AA9": {
+      "leaders": [
+        {
+          "name": "Father Qomos Aba H Hagos Berhane",
+          "role": "CHAIRMAN",
+          "period": "FY2024",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/320456203"
+        },
+        {
+          "name": "Zerihun Habtemichael",
+          "role": "ADMIN COMMITTE CHAIR",
+          "period": "FY2024",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/320456203"
+        },
+        {
+          "name": "Lichano Bekele",
+          "role": "TREASURER",
+          "period": "FY2024",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/320456203"
+        },
+        {
+          "name": "Yonas Bogale",
+          "role": "SECRETARY",
+          "period": "FY2024",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/320456203"
+        },
+        {
+          "name": "Dr Sintayehu Dehine",
+          "role": "DIRECTOR",
+          "period": "FY2024",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/320456203"
+        },
+        {
+          "name": "Father Qomos Aba H Hagos Berhane",
+          "role": "Chairman",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/320456203#filing2024"
+        },
+        {
+          "name": "Zerihun Habtemichael",
+          "role": "Admin Committe Chair",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/320456203#filing2024"
+        },
+        {
+          "name": "Lichano Bekele",
+          "role": "Treasurer",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/320456203#filing2024"
+        },
+        {
+          "name": "Yonas Bogale",
+          "role": "Secretary",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/320456203#filing2024"
+        },
+        {
+          "name": "Dr Sintayehu Dehine",
+          "role": "Director",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/320456203#filing2024"
+        }
+      ],
+      "council": null
+    },
+    "US-MA-269E9752": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MA-C076C5DA": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MA-SJB2026": {
+      "leaders": [],
+      "council": {
+        "status": "Parish identifies a council",
+        "period": "Term unspecified",
+        "source": "https://sjbboston.com/about",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-MI-5176A14D": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MI-830D3E09": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MI-CFFC3936": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MI-B1D37F7A": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MI-BE3D41FC": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MI-29928B13": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MN-74C4BC3C": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MN-1663582F": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MN-7B7CAAB0": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MN-7AFC2D79": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MN-D95419B2": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MN-E1069665": {
+      "leaders": [],
+      "council": {
+        "status": "Historical council evidence",
+        "period": "2015",
+        "source": "https://www.debreselam.net/wp-content/uploads/2015/04/Ethiopian-Martyrs-in-Libya.pdf",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-MN-B97B17BB": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MN-5E6B665C": {
+      "leaders": [
+        {
+          "name": "Melake Aryam Qomos Aba Hailemichael Mulat",
+          "role": "Church administrator and parish council chair",
+          "period": "September 2025–September 2027",
+          "evidence": "Parish leadership page",
+          "source": "https://www.minnesotaselassie.org/index.php/clergy/administration"
+        },
+        {
+          "name": "Le'ake Wongel Qesis Ahadu Asres",
+          "role": "Evangelism and spiritual education head",
+          "period": "September 2025–September 2027",
+          "evidence": "Parish leadership page",
+          "source": "https://www.minnesotaselassie.org/index.php/clergy/administration"
+        },
+        {
+          "name": "Tsehafe Tibeb Abraham Solomon",
+          "role": "Parish council deputy chair",
+          "period": "September 2025–September 2027",
+          "evidence": "Parish leadership page",
+          "source": "https://www.minnesotaselassie.org/index.php/clergy/administration"
+        },
+        {
+          "name": "Dn. Dr. Ashenafi Geletu",
+          "role": "Secretary",
+          "period": "September 2025–September 2027",
+          "evidence": "Parish leadership page",
+          "source": "https://www.minnesotaselassie.org/index.php/clergy/administration"
+        },
+        {
+          "name": "Dn. Dawit Assefa",
+          "role": "Sunday school representative",
+          "period": "September 2025–September 2027",
+          "evidence": "Parish leadership page",
+          "source": "https://www.minnesotaselassie.org/index.php/clergy/administration"
+        },
+        {
+          "name": "Mrs. Menbere Molla",
+          "role": "Charitable works and health services head",
+          "period": "September 2025–September 2027",
+          "evidence": "Parish leadership page",
+          "source": "https://www.minnesotaselassie.org/index.php/clergy/administration"
+        },
+        {
+          "name": "Mr. Abel Asfaw",
+          "role": "Procurement and property management head",
+          "period": "September 2025–September 2027",
+          "evidence": "Parish leadership page",
+          "source": "https://www.minnesotaselassie.org/index.php/clergy/administration"
+        },
+        {
+          "name": "Mrs. Gelila Million",
+          "role": "Finance department head",
+          "period": "September 2025–September 2027",
+          "evidence": "Parish leadership page",
+          "source": "https://www.minnesotaselassie.org/index.php/clergy/administration"
+        },
+        {
+          "name": "Mr. Melaku Teferri",
+          "role": "Treasurer",
+          "period": "September 2025–September 2027",
+          "evidence": "Parish leadership page",
+          "source": "https://www.minnesotaselassie.org/index.php/clergy/administration"
+        },
+        {
+          "name": "Mr. Bayou Mulat",
+          "role": "Planning, development and building maintenance head",
+          "period": "September 2025–September 2027",
+          "evidence": "Parish leadership page",
+          "source": "https://www.minnesotaselassie.org/index.php/clergy/administration"
+        },
+        {
+          "name": "Qesis ZeMichael Abayneh",
+          "role": "Public relations and media head",
+          "period": "September 2025–September 2027",
+          "evidence": "Parish leadership page",
+          "source": "https://www.minnesotaselassie.org/index.php/clergy/administration"
+        }
+      ],
+      "council": {
+        "status": "Named council or officers",
+        "period": "Sep 2025–Sep 2027",
+        "source": "https://www.minnesotaselassie.org/index.php/clergy/administration",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-MN-CE0459C8": {
+      "leaders": [],
+      "council": null
+    },
+    "US-MN-BC1D57B7": {
+      "leaders": [],
+      "council": {
+        "status": "Parish identifies a council",
+        "period": "Term unspecified",
+        "source": "https://stgeorgerst.org/departments/",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-MO-7ACF5906": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NE-588683F6": {
+      "leaders": [
+        {
+          "name": "Komos Aba Teklehaimanot",
+          "role": "Church administrator",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://www.debrebirhan-silassie.com/%E1%8A%AE%E1%88%9A%E1%89%B4-committees"
+        }
+      ],
+      "council": null
+    },
+    "US-NE-B13D7AE6": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NE-380BECDD": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NE-30B6EBB4": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NV-A759A070": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NV-149F602D": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NV-A6B3339D": {
+      "leaders": [],
+      "council": {
+        "status": "Named council or officers",
+        "period": "Feb 2025–Feb 2028",
+        "source": "https://www.eotcstgabriel.org/parishoffice",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-NV-0CA1A8DE": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NV-C97DD10D": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NV-40A3466F": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NJ-7338F9D6": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NJ-5FD02106": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NJ-4CA7FE3A": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NJ-F3E43291": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NJ-FFB0820C": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NJ-FA93E387": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NM-7299D6EC": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NM-B0CBD76C": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NY-8992150F": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NY-9373BD62": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NY-E3A0CEB5": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NY-CA6207C1": {
+      "leaders": [
+        {
+          "name": "Hailemicael Geberemariam",
+          "role": "President",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/204488853#filing2023"
+        }
+      ],
+      "council": null
+    },
+    "US-NY-88955215": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NY-0EA69BB5": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NY-1B6DE10C": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NY-05E7646E": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NY-1792B9AE": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NY-22A41415": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NY-BF4163D4": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NY-802518A0": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NY-893114C4": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NY-66DE65AF": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NY-8EB824C8": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NY-A596888E": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NC-BEB8533E": {
+      "leaders": [
+        {
+          "name": "Aklilu Tadesse",
+          "role": "Chairman",
+          "period": "FY 2021",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/611727407#filing2021"
+        },
+        {
+          "name": "Asmelash Mekuria",
+          "role": "Vice Chairma",
+          "period": "FY 2021",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/611727407#filing2021"
+        },
+        {
+          "name": "Rebecca Kahssai",
+          "role": "Secretary",
+          "period": "FY 2021",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/611727407#filing2021"
+        },
+        {
+          "name": "Ephrem Gebru",
+          "role": "Treasurer",
+          "period": "FY 2021",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/611727407#filing2021"
+        }
+      ],
+      "council": null
+    },
+    "US-NC-46BA770E": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NC-67CE1D64": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NC-907B01F0": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NC-AD1DE6EA": {
+      "leaders": [
+        {
+          "name": "Demas Kefale",
+          "role": "Officer",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/900540059#filing2024"
+        }
+      ],
+      "council": null
+    },
+    "US-NC-62470CDB": {
+      "leaders": [],
+      "council": null
+    },
+    "US-NC-753BE54A": {
+      "leaders": [
+        {
+          "name": "Melake Berhan Merigeta Senay Alimaw",
+          "role": "Head priest",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://holytrinityeotccharlotte.org/clergy-%E1%8A%AB%E1%88%85%E1%8A%93%E1%89%B5/"
+        }
+      ],
+      "council": {
+        "status": "Named council or officers",
+        "period": "2024–2026",
+        "source": "https://holytrinityeotccharlotte.org/parish-council/",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-NC-FF2796B7": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OH-B7BE0587": {
+      "leaders": [
+        {
+          "name": "YONAS BEYENE",
+          "role": "TREASURER",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/994353939"
+        },
+        {
+          "name": "WUDINEH Y WONDIM",
+          "role": "DIRECTOR / PRESIDENT",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/994353939"
+        },
+        {
+          "name": "HAILEGIORGIES ABRIHAM",
+          "role": "SECRETARY",
+          "period": "FY2025",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/994353939"
+        },
+        {
+          "name": "Wudineh Y Wondim",
+          "role": "Director / President",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/994353939#filing2025"
+        },
+        {
+          "name": "Yonas Beyene",
+          "role": "Treasurer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/994353939#filing2025"
+        },
+        {
+          "name": "Hailegiorgies Abriham",
+          "role": "Secretary",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/994353939#filing2025"
+        }
+      ],
+      "council": null
+    },
+    "US-OH-981EA626": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OH-DBF00E96": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OH-68C00C15": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OH-D60B4FFE": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OH-0C2F5C5B": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OH-6A6A9BD4": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OH-C9FBA331": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OH-982624BC": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OH-886E71C5": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OH-84CBD110": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OH-EEA16AF8": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OH-55050D7A": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OH-E08917A3": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OH-AC1C3372": {
+      "leaders": [
+        {
+          "name": "Wondimu Ahmed",
+          "role": "Chairman",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/472436263#filing2025"
+        },
+        {
+          "name": "Niguse Ayele",
+          "role": "Treasurer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/472436263#filing2025"
+        }
+      ],
+      "council": null
+    },
+    "US-OH-4664096A": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OK-70F894C9": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OR-56EBCEBE": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OR-3132DBA4": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OR-7CAB5F77": {
+      "leaders": [
+        {
+          "name": "Mebrat Mebrahtu",
+          "role": "Executive Director",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/831109665#filing2024"
+        },
+        {
+          "name": "Goytom Teklu",
+          "role": "Secretary",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/831109665#filing2024"
+        }
+      ],
+      "council": null
+    },
+    "US-OR-FFC2CDC3": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OR-E905E58F": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OR-9E5C3CA9": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OR-E1E09396": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OR-96AFA303": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OR-1A72A988": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OR-21B6B213": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OR-DDB10DD2": {
+      "leaders": [],
+      "council": null
+    },
+    "US-OR-EF655382": {
+      "leaders": [],
+      "council": null
+    },
+    "US-PA-A68F5C7D": {
+      "leaders": [],
+      "council": null
+    },
+    "US-PA-DA9AED60": {
+      "leaders": [],
+      "council": null
+    },
+    "US-PA-51207753": {
+      "leaders": [],
+      "council": null
+    },
+    "US-PA-3E2ECC57": {
+      "leaders": [],
+      "council": null
+    },
+    "US-PA-707FE5A0": {
+      "leaders": [
+        {
+          "name": "Debre Genet Dagnachew Degefu",
+          "role": "Head Priest And Executive Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/833969443#filing2025"
+        },
+        {
+          "name": "Tigist Zegeye",
+          "role": "Vice Executive Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/833969443#filing2025"
+        },
+        {
+          "name": "Hermela A Teferra",
+          "role": "General Secretary",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/833969443#filing2025"
+        }
+      ],
+      "council": {
+        "status": "Historical council evidence",
+        "period": "2021–2025 reports",
+        "source": "https://www.amanuelandkm.com/report",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-PA-781EBBA2": {
+      "leaders": [
+        {
+          "name": "Dr Helmneh M Sineshaw",
+          "role": "Chairperson",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/232860452#filing2023"
+        },
+        {
+          "name": "Mr Kibebew Anteneh",
+          "role": "Deputy Chairperson",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/232860452#filing2023"
+        },
+        {
+          "name": "Mr Taye Moges",
+          "role": "Secretary",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/232860452#filing2023"
+        },
+        {
+          "name": "Mrs Yigardu A Zegeye",
+          "role": "Assistant Secretary",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/232860452#filing2023"
+        },
+        {
+          "name": "Mrs Meseret Bekele",
+          "role": "Treasurer",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/232860452#filing2023"
+        }
+      ],
+      "council": null
+    },
+    "US-SC-B6FDC194": {
+      "leaders": [],
+      "council": null
+    },
+    "US-SC-74D3ED7D": {
+      "leaders": [],
+      "council": null
+    },
+    "US-SD-D6CA4689": {
+      "leaders": [],
+      "council": null
+    },
+    "US-SD-2E8811BB": {
+      "leaders": [],
+      "council": null
+    },
+    "US-SD-D5DA9C5B": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TN-2DFEACE3": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TN-EA4E49EA": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TN-28B62205": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TN-328B5E7D": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TN-C1C44C24": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TN-2A7C5091": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TN-7C0B0A49": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-C0247146": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-0E0AD152": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-63216E60": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-8FA0677B": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-C7E0644A": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-E2912403": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-03E1D63A": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-A086DD4E": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-86BE0058": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-533BA072": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-B1F26F9F": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-1AB3DABF": {
+      "leaders": [
+        {
+          "name": "Melake Genete Demlew Y Yigzaw",
+          "role": "President",
+          "period": "FY 2021",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/261924188#filing2021"
+        },
+        {
+          "name": "Alem Teketele",
+          "role": "Secretary",
+          "period": "FY 2021",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/261924188#filing2021"
+        },
+        {
+          "name": "Desalgne Yadeta",
+          "role": "Treasurer",
+          "period": "FY 2021",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/261924188#filing2021"
+        }
+      ],
+      "council": {
+        "status": "Named council or officers",
+        "period": "Form 990 reporting period on source",
+        "source": "https://philanthropy.org/990/report/261924188/ethiopian-orthodox-tewahido-genete-tsige-saint-george-church",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-TX-06E14997": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-1C18CE23": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-F71008C9": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-663BF33E": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-B2712C05": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-B7F72BFB": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-D6B9377F": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-5C9E5B4E": {
+      "leaders": [
+        {
+          "name": "Tadesse A Aray",
+          "role": "Director",
+          "period": "FY 2021",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/320219299#filing2021"
+        },
+        {
+          "name": "Mengistu Yebio",
+          "role": "Director",
+          "period": "FY 2021",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/320219299#filing2021"
+        },
+        {
+          "name": "Yeshi Zerihun",
+          "role": "Director",
+          "period": "FY 2021",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/320219299#filing2021"
+        }
+      ],
+      "council": null
+    },
+    "US-TX-CD047CF9": {
+      "leaders": [
+        {
+          "name": "Melake Selam Kesis Endale A. Abebe, Ph.D.",
+          "role": "Parish priest and church administrator",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://holytrinitystmary.org/"
+        },
+        {
+          "name": "Getahun Eshete",
+          "role": "Parish council member",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://holytrinitystmary.org/"
+        },
+        {
+          "name": "Yilma Mengistu",
+          "role": "Parish council member",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://holytrinitystmary.org/"
+        },
+        {
+          "name": "Habtamu Taye",
+          "role": "Parish council member",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://holytrinitystmary.org/"
+        }
+      ],
+      "council": {
+        "status": "Named council or officers",
+        "period": "Term unspecified",
+        "source": "https://holytrinitystmary.org/leadership-clergy/",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-TX-10F2B60F": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-17E5336A": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-23E83EFF": {
+      "leaders": [],
+      "council": null
+    },
+    "US-TX-F643B9DB": {
+      "leaders": [],
+      "council": null
+    },
+    "US-UT-29603857": {
+      "leaders": [],
+      "council": null
+    },
+    "US-UT-CB727ECC": {
+      "leaders": [],
+      "council": null
+    },
+    "US-UT-5C5A7E5F": {
+      "leaders": [],
+      "council": null
+    },
+    "US-VA-9629AAA6": {
+      "leaders": [],
+      "council": null
+    },
+    "US-VA-E68AD6E3": {
+      "leaders": [
+        {
+          "name": "Meleake Tsion Abba HaileGiorgis",
+          "role": "parish administrator",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://debreselameotc.org/"
+        }
+      ],
+      "council": null
+    },
+    "US-VA-1EED0EAB": {
+      "leaders": [],
+      "council": null
+    },
+    "US-VA-14C1938B": {
+      "leaders": [
+        {
+          "name": "Hailemichael Yigzaw",
+          "role": "Director",
+          "period": "FY 2023",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/812953990#filing2023"
+        }
+      ],
+      "council": null
+    },
+    "US-VA-CDFAED17": {
+      "leaders": [],
+      "council": null
+    },
+    "US-VA-6C8FC518": {
+      "leaders": [
+        {
+          "name": "Haile Adise",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/331703558#filing2025"
+        },
+        {
+          "name": "Helen Achamyelew",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/331703558#filing2025"
+        },
+        {
+          "name": "Estesilon Taye",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/331703558#filing2025"
+        }
+      ],
+      "council": null
+    },
+    "US-VA-5433BE83": {
+      "leaders": [
+        {
+          "name": "Tesfaye G Engda",
+          "role": "Director/trustee/president",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/922451927#filing2025"
+        },
+        {
+          "name": "Tiruwerk Estifanos",
+          "role": "Treasurer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/922451927#filing2025"
+        }
+      ],
+      "council": null
+    },
+    "US-VA-12ECAFBE": {
+      "leaders": [],
+      "council": null
+    },
+    "US-VA-62511A87": {
+      "leaders": [],
+      "council": null
+    },
+    "US-VA-5D85414C": {
+      "leaders": [
+        {
+          "name": "Fr Beimnet Bekele",
+          "role": "President",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/881618439#filing2025"
+        },
+        {
+          "name": "Araya Gebeyehu",
+          "role": "Secretary",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/881618439#filing2025"
+        },
+        {
+          "name": "Samson Agidie",
+          "role": "Treasury",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/881618439#filing2025"
+        }
+      ],
+      "council": null
+    },
+    "US-VA-7A6FCE01": {
+      "leaders": [
+        {
+          "name": "Henok Tesfaye",
+          "role": "President",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/920543875#filing2025"
+        }
+      ],
+      "council": null
+    },
+    "US-VA-31F215A4": {
+      "leaders": [],
+      "council": null
+    },
+    "US-VA-B43C5535": {
+      "leaders": [
+        {
+          "name": "Philipos Kebede",
+          "role": "President",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/470970143#filing2024"
+        },
+        {
+          "name": "Abiy Alula",
+          "role": "Treasurer",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/470970143#filing2024"
+        },
+        {
+          "name": "Kasahun Endaylalu",
+          "role": "Secretary",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/470970143#filing2024"
+        }
+      ],
+      "council": null
+    },
+    "US-VA-266B940E": {
+      "leaders": [],
+      "council": null
+    },
+    "US-VA-467FDA29": {
+      "leaders": [],
+      "council": null
+    },
+    "US-VA-69E80A79": {
+      "leaders": [],
+      "council": null
+    },
+    "US-VA-4B067EF8": {
+      "leaders": [],
+      "council": null
+    },
+    "US-VA-B0400422": {
+      "leaders": [],
+      "council": {
+        "status": "Historical council evidence",
+        "period": "FY 2025",
+        "source": "https://projects.propublica.org/nonprofits/organizations/352428047/202631339349300133/full",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-VA-1F9DCA56": {
+      "leaders": [
+        {
+          "name": "Mekonnen Woldetensai",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/825062317#filing2025"
+        },
+        {
+          "name": "Wondwosen Tesema",
+          "role": "Treasurer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/825062317#filing2025"
+        },
+        {
+          "name": "Debebe Seifu",
+          "role": "Secretary",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/825062317#filing2025"
+        }
+      ],
+      "council": null
+    },
+    "US-VA-1A6B395C": {
+      "leaders": [],
+      "council": null
+    },
+    "US-VA-06AA6986": {
+      "leaders": [],
+      "council": null
+    },
+    "US-VA-AADBCFBC": {
+      "leaders": [],
+      "council": null
+    },
+    "US-VA-5AE4D201": {
+      "leaders": [
+        {
+          "name": "Rev T Misteru Desta",
+          "role": "President",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/270529998#filing2024"
+        },
+        {
+          "name": "Getu Mekonnen",
+          "role": "Vice President",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/270529998#filing2024"
+        },
+        {
+          "name": "Genet D Tulu",
+          "role": "Treasury",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/270529998#filing2024"
+        },
+        {
+          "name": "Tafesse Teklu",
+          "role": "Secretary",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/270529998#filing2024"
+        }
+      ],
+      "council": null
+    },
+    "US-VA-50FFD884": {
+      "leaders": [
+        {
+          "name": "Seyfee Sine",
+          "role": "HEAD PRIEST ADMINSTRATOR",
+          "period": "FY2024",
+          "evidence": "Form 990 directory",
+          "source": "https://philanthropy.org/990/salaries/832222220"
+        }
+      ],
+      "council": {
+        "status": "Parish identifies a council",
+        "period": "Term unspecified",
+        "source": "https://tsadikane.org/",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-VA-3EF58431": {
+      "leaders": [
+        {
+          "name": "Melake Berhan Aba Zewdu Hadis",
+          "role": "Head priest",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://www.eotcbeata.org/"
+        }
+      ],
+      "council": {
+        "status": "Parish identifies a council",
+        "period": "Term unspecified",
+        "source": "https://eotcbeata.org/church-organization/",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-VA-1B68C9B4": {
+      "leaders": [],
+      "council": null
+    },
+    "US-VA-57E8824F": {
+      "leaders": [],
+      "council": null
+    },
+    "US-VA-A1A08FA7": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-4E653F33": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-9DB98812": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-4C464D79": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-FF0B748A": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-3A8AFF11": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-D050E26C": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-42F6D4AA": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-BA6816E4": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-1F66AEF8": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-21FE78AE": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-B0CBD76C": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-FC2F1035": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-D1514EF9": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-8A6AEB13": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-01171661": {
+      "leaders": [],
+      "council": {
+        "status": "Historical council evidence",
+        "period": "2018",
+        "source": "https://dkwdkeotchurch.wordpress.com/2018/10/30/42/",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-WA-SJB2026": {
+      "leaders": [],
+      "council": {
+        "status": "Named council or officers",
+        "period": "Term unspecified",
+        "source": "https://dssjb.com/about",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-WA-A2D10B16": {
+      "leaders": [
+        {
+          "name": "Wondifraw Menegestu",
+          "role": "Governor",
+          "period": "07/05/2023",
+          "evidence": "Filed annual report",
+          "source": "https://static.bizprofile.net/wa22/6/2/2/1/2/3/622123.pdf"
+        }
+      ],
+      "council": {
+        "status": "Named council or officers",
+        "period": "Term unspecified",
+        "source": "https://beatawa.org/about-or-",
+        "checked": "2026-12-06"
+      }
+    },
+    "US-WA-19730A06": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-BC306CBF": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-182644DA": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WA-B14D971E": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WI-BB2F8F1F": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WI-FAE25B62": {
+      "leaders": [],
+      "council": null
+    },
+    "US-WI-537C7160": {
+      "leaders": [],
+      "council": null
+    },
+    "US-SD-658075D9": {
+      "leaders": [],
+      "council": null
+    },
+    "US-FL-77DE3A51": {
+      "leaders": [
+        {
+          "name": "ANTENETH M GELAY",
+          "role": "President (P)",
+          "period": "Historical • 2002 formation filing",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n02000003846-f538ef6f-11fa-4d90-a572-ff90d8fc5524&directionType=ForwardList&inquirytype=EntityName&listNameOrder=HOLYTRINITYCOLLEGESEMINARY+N471720&searchNameOrder=HOLYTRINITYETHIOPIANORTHODOXTE+N020000038460&searchTerm=HOLZBERGER+LSH%2C+LLC"
+        },
+        {
+          "name": "GETACHEW W DESTA",
+          "role": "VS",
+          "period": "Historical • 2002 formation filing",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n02000003846-f538ef6f-11fa-4d90-a572-ff90d8fc5524&directionType=ForwardList&inquirytype=EntityName&listNameOrder=HOLYTRINITYCOLLEGESEMINARY+N471720&searchNameOrder=HOLYTRINITYETHIOPIANORTHODOXTE+N020000038460&searchTerm=HOLZBERGER+LSH%2C+LLC"
+        },
+        {
+          "name": "FIRAHIWOT B HUNDA",
+          "role": "T",
+          "period": "Historical • 2002 formation filing",
+          "evidence": "Florida registry officer detail",
+          "source": "https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?aggregateId=domnp-n02000003846-f538ef6f-11fa-4d90-a572-ff90d8fc5524&directionType=ForwardList&inquirytype=EntityName&listNameOrder=HOLYTRINITYCOLLEGESEMINARY+N471720&searchNameOrder=HOLYTRINITYETHIOPIANORTHODOXTE+N020000038460&searchTerm=HOLZBERGER+LSH%2C+LLC"
+        }
+      ],
+      "council": null
+    },
+    "US-CA-494368F5": {
+      "leaders": [],
+      "council": null
+    },
+    "US-CA-835E76CF": {
+      "leaders": [
+        {
+          "name": "Ceta Benvegnu",
+          "role": "Chief Financial Officer",
+          "period": "2/13/2025",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/7/0/6/7/9/4/70679475.pdf"
+        },
+        {
+          "name": "Getahun Assefa",
+          "role": "Secretary",
+          "period": "2/13/2025",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/7/0/6/7/9/4/70679475.pdf"
+        },
+        {
+          "name": "Mekbib Degaga",
+          "role": "Chief Executive Officer",
+          "period": "2/13/2025",
+          "evidence": "Filed statement of information",
+          "source": "https://static.bizprofile.net/7/0/6/7/9/4/70679475.pdf"
+        }
+      ],
+      "council": null
+    },
+    "US-VA-38A0146D": {
+      "leaders": [
+        {
+          "name": "Yohannes Gebretsadik",
+          "role": "Secretary",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/821029223#filing2025"
+        }
+      ],
+      "council": null
+    },
+    "US-VA-E8CB3053": {
+      "leaders": [
+        {
+          "name": "Philipos Kebede",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/842956679#filing2025"
+        },
+        {
+          "name": "Leouleseged Asfaw",
+          "role": "Director",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/842956679#filing2025"
+        },
+        {
+          "name": "Tewodros Dejene",
+          "role": "Officer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/842956679#filing2025"
+        },
+        {
+          "name": "Ashenafi Duga",
+          "role": "Officer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/842956679#filing2025"
+        },
+        {
+          "name": "Abebe Kebede",
+          "role": "Officer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/842956679#filing2025"
+        },
+        {
+          "name": "Lily Teshome",
+          "role": "Officer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/842956679#filing2025"
+        },
+        {
+          "name": "Halleluya Yassis",
+          "role": "Officer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/842956679#filing2025"
+        },
+        {
+          "name": "Fisseha Mengistu",
+          "role": "Officer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/842956679#filing2025"
+        },
+        {
+          "name": "Biruk Mekonnen",
+          "role": "Officer",
+          "period": "FY 2025",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/842956679#filing2025"
+        }
+      ],
+      "council": null
+    },
+    "US-VA-D8B0ECE0": {
+      "leaders": [
+        {
+          "name": "Debebe E Balcha",
+          "role": "Director",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/832823288#filing2024"
+        },
+        {
+          "name": "Meron Terfa",
+          "role": "Treasurer",
+          "period": "FY 2024",
+          "evidence": "Form 990 public directory",
+          "source": "https://projects.propublica.org/nonprofits/organizations/832823288#filing2024"
+        }
+      ],
+      "council": null
+    }
+  }
+}
