@@ -101,6 +101,7 @@ struct HomeView: View {
                     tile("Prayers · ጸሎት", "sunrise") { PrayerView() }
                     tile("Melkiat · መልክአት", "text.book.closed") { MelkiatView() }
                     tile("Mahlet · ማኅሌት", "music.note") { MahletNative() }
+                    tile("Church Directory · አብያተ ክርስቲያናት", "building.2") { ChurchDirectoryView() }
                     tile("Explore · ተጨማሪ", "square.grid.2x2") { ModuleList() }
                     tile("Library · መጻሕፍት", "books.vertical") { PDFLibrary(mahletOnly: false) }
                     tile("Saved · ዕልባቶች", "bookmark") { SavedView() }
