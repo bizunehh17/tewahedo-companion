@@ -4,6 +4,7 @@ import PDFKit
 struct ModuleList: View {
     var body: some View {
         List {
+            NavigationLink("መዝሙር · Mezmur Library") { MezmurLibraryView() }
             NavigationLink("አብያተ ክርስቲያናት · Church Directory") { ChurchDirectoryView() }
             NavigationLink("አንድምታ · Andemta") { TheologyNative(fathers: false) }
             NavigationLink("ሃይማኖተ አበው · Church Fathers") { TheologyNative(fathers: true) }
