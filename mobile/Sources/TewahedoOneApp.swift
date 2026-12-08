@@ -1,5 +1,6 @@
 import SwiftUI
 import PDFKit
+import CryptoKit
 import UserNotifications
 
 @main struct TewahedoOneApp: App {
@@ -153,6 +154,7 @@ struct BibleList: View {
 }
 struct BibleReader: View {
     let book: BibleBook
+    var initialChapter: Int = 1
     @State private var chapters: [Chapter] = []
     @State private var index = 0
     @State private var query = ""
@@ -186,7 +188,7 @@ struct BibleReader: View {
             if set.contains(key) { set.remove(key) } else { set.insert(key) }
             saved = set.sorted().joined(separator: "|")
         } label: { Image(systemName: chapters.indices.contains(index) && saved.split(separator: "|").contains(Substring(book.id + ":" + String(chapters[index].chapter))) ? "bookmark.fill" : "bookmark") }.accessibilityLabel("Toggle chapter bookmark") }
-        .task { do { chapters = try LocalContent.load("bible/" + book.file, as: BibleData.self).chapters } catch { self.error = error.localizedDescription } }
+        .task { do { chapters = try LocalContent.load("bible/" + book.file, as: BibleData.self).chapters; index = chapters.firstIndex { $0.chapter == initialChapter } ?? 0 } catch { self.error = error.localizedDescription } }
     }
 }
 struct PrayerPack: Decodable {
@@ -274,22 +276,51 @@ struct PDFLibrary: View {
 }
 struct PDFReader: UIViewRepresentable {
     let url: URL
+    var progressKey: String {
+        let identity: String
+        if let root = LocalContent.root, url.path.hasPrefix(root.path + "/") { identity = String(url.path.dropFirst(root.path.count + 1)) }
+        else { identity = url.lastPathComponent }
+        return "pdf.progress." + SHA256.hash(data: Data(identity.utf8)).map { String(format: "%02x", $0) }.joined()
+    }
+    final class Coordinator {
+        var observer: NSObjectProtocol?
+        deinit { if let observer { NotificationCenter.default.removeObserver(observer) } }
+    }
+    func makeCoordinator() -> Coordinator { Coordinator() }
     func makeUIView(context: Context) -> PDFView {
         let view = PDFView()
         view.autoScales = true
         view.displayMode = .singlePageContinuous
         view.document = PDFDocument(url: url)
+        let key = progressKey
+        if let page = view.document?.page(at: UserDefaults.standard.integer(forKey: key)) { view.go(to: page) }
+        context.coordinator.observer = NotificationCenter.default.addObserver(forName: .PDFViewPageChanged, object: view, queue: .main) { [weak view] _ in
+            guard let view, let page = view.currentPage, let document = view.document else { return }
+            UserDefaults.standard.set(document.index(for: page), forKey: key)
+        }
         return view
     }
     func updateUIView(_ view: PDFView, context: Context) {}
+    static func dismantleUIView(_ view: PDFView, coordinator: Coordinator) {
+        if let observer = coordinator.observer { NotificationCenter.default.removeObserver(observer); coordinator.observer = nil }
+    }
 }
 struct SavedView: View {
     @AppStorage("savedChapters") private var saved = ""
+    @State private var books: [BibleBook] = []
     var body: some View {
         List {
             if saved.isEmpty { Text("No saved chapters yet.") }
-            ForEach(saved.split(separator: "|").map(String.init), id: \.self) { key in Text(key) }
-        }.navigationTitle("Saved chapters")
+            ForEach(saved.split(separator: "|").map(String.init), id: \.self) { key in
+                let parts = key.split(separator: ":")
+                if parts.count == 2, let book = books.first(where: { $0.id == String(parts[0]) }), let chapter = Int(parts[1]) {
+                    NavigationLink(book.amharic_name + " · " + String(chapter)) { BibleReader(book: book, initialChapter: chapter) }
+                } else { Text(key) }
+            }.onDelete { offsets in
+                var values = saved.split(separator: "|").map(String.init)
+                values.remove(atOffsets: offsets); saved = values.joined(separator: "|")
+            }
+        }.navigationTitle("Saved chapters").task { books = (try? LocalContent.load("bible/all_books.json", as: [BibleBook].self)) ?? [] }
     }
 }
 struct SettingsView: View {
