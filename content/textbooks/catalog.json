@@ -13,7 +13,7 @@
         "en"
       ],
       "chapters": [],
-      "rightsStatus": "pending",
+      "rightsStatus": "owner-permission-reported",
       "description": {
         "en": "A structured study of the five pillars of mystery and seven sacraments, with biblical evidence, doctrinal synthesis, study questions and reference material."
       },
@@ -36,7 +36,7 @@
         "en"
       ],
       "chapters": [],
-      "rightsStatus": "pending",
+      "rightsStatus": "owner-permission-reported",
       "description": {
         "en": "An introduction to Orthodox sacramental theology, biblical foundations, liturgical practice and spiritual formation."
       },
@@ -59,7 +59,7 @@
         "en"
       ],
       "chapters": [],
-      "rightsStatus": "pending",
+      "rightsStatus": "owner-permission-reported",
       "description": {
         "en": "Fifty-six Bible stories with accessible retellings, illustrations, discussion questions, prayers and family activities, from creation to the early Church."
       },
@@ -82,7 +82,7 @@
         "en"
       ],
       "chapters": [],
-      "rightsStatus": "pending",
+      "rightsStatus": "owner-permission-reported",
       "description": {
         "en": "Explores Christian marriage as a lifelong covenant, with faith, mutual responsibility, love and practical reflection."
       },
@@ -105,7 +105,7 @@
         "en"
       ],
       "chapters": [],
-      "rightsStatus": "pending",
+      "rightsStatus": "owner-permission-reported",
       "description": {
         "en": "A biblical counseling textbook and practical family restoration workbook addressing marriage, parenting and emotional healing."
       },
@@ -128,7 +128,7 @@
         "en"
       ],
       "chapters": [],
-      "rightsStatus": "pending",
+      "rightsStatus": "owner-permission-reported",
       "description": {
         "en": "A twelve-chapter study of Halloween, cultural discernment, Christian ethics and the historical and liturgical inheritance of the two Orthodox traditions."
       },
@@ -139,5 +139,6 @@
       "audience": "Adult learners, teachers and theology students",
       "editionLanguage": "English"
     }
-  ]
+  ],
+  "permissionNote": "App owner reported authorization on 2026-12-08. Original author and publisher credits retained. Permission does not establish that a file has been installed."
 }
