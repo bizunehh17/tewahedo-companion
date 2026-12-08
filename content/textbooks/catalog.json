@@ -13,7 +13,7 @@
         "en"
       ],
       "chapters": [],
-      "rightsStatus": "owner-permission-reported",
+      "rightsStatus": "retail-only",
       "description": {
         "en": "A structured study of the five pillars of mystery and seven sacraments, with biblical evidence, doctrinal synthesis, study questions and reference material."
       },
@@ -22,7 +22,8 @@
       "storeSearchUrl": "https://www.amazon.com/s?k=5%20Pillars%20and%20the%207%20Sacraments%20of%20the%20Ethiopian%20Orthodox%20Tewahedo%20Church%20Ezra%20Bizuneh",
       "subtitle": "A Comprehensive Theology Textbook and Guided Study",
       "audience": "Students, Sunday school teachers and adult learners",
-      "editionLanguage": "English"
+      "editionLanguage": "English",
+      "distribution": "amazon-only"
     },
     {
       "id": "seven-sacraments",
@@ -36,7 +37,7 @@
         "en"
       ],
       "chapters": [],
-      "rightsStatus": "owner-permission-reported",
+      "rightsStatus": "retail-only",
       "description": {
         "en": "An introduction to Orthodox sacramental theology, biblical foundations, liturgical practice and spiritual formation."
       },
@@ -45,7 +46,8 @@
       "storeSearchUrl": "https://www.amazon.com/s?k=The%20Seven%20Sacraments%20Ezra%20Bizuneh",
       "subtitle": "",
       "audience": "Sunday school students and adult learners",
-      "editionLanguage": "English"
+      "editionLanguage": "English",
+      "distribution": "amazon-only"
     },
     {
       "id": "children-bible-stories",
@@ -59,7 +61,7 @@
         "en"
       ],
       "chapters": [],
-      "rightsStatus": "owner-permission-reported",
+      "rightsStatus": "retail-only",
       "description": {
         "en": "Fifty-six Bible stories with accessible retellings, illustrations, discussion questions, prayers and family activities, from creation to the early Church."
       },
@@ -68,7 +70,8 @@
       "storeSearchUrl": "https://www.amazon.com/s?k=Bible%20Adventures%20for%20Growing%20Hearts%20Ezra%20Bizuneh",
       "subtitle": "56 Stories, Coloring Pages, and Family Faith Activities",
       "audience": "Children, parents and Sunday school teachers",
-      "editionLanguage": "English"
+      "editionLanguage": "English",
+      "distribution": "amazon-only"
     },
     {
       "id": "christian-marriage",
@@ -82,7 +85,7 @@
         "en"
       ],
       "chapters": [],
-      "rightsStatus": "owner-permission-reported",
+      "rightsStatus": "retail-only",
       "description": {
         "en": "Explores Christian marriage as a lifelong covenant, with faith, mutual responsibility, love and practical reflection."
       },
@@ -91,7 +94,8 @@
       "storeSearchUrl": "https://www.amazon.com/s?k=The%20Crown%20We%20Carry%20Together%20Ezra%20Bizuneh",
       "subtitle": "Faith, Love, Responsibility, and the Lifelong Journey of Marriage",
       "audience": "Couples and marriage preparation groups",
-      "editionLanguage": "English"
+      "editionLanguage": "English",
+      "distribution": "amazon-only"
     },
     {
       "id": "marriage-counseling",
@@ -105,7 +109,7 @@
         "en"
       ],
       "chapters": [],
-      "rightsStatus": "owner-permission-reported",
+      "rightsStatus": "retail-only",
       "description": {
         "en": "A biblical counseling textbook and practical family restoration workbook addressing marriage, parenting and emotional healing."
       },
@@ -114,7 +118,8 @@
       "storeSearchUrl": "https://www.amazon.com/s?k=Restoring%20the%20Christian%20Family%20Ezra%20Bizuneh",
       "subtitle": "",
       "audience": "Families, couples and pastoral education groups",
-      "editionLanguage": "English"
+      "editionLanguage": "English",
+      "distribution": "amazon-only"
     },
     {
       "id": "comparative-theology",
@@ -128,7 +133,7 @@
         "en"
       ],
       "chapters": [],
-      "rightsStatus": "owner-permission-reported",
+      "rightsStatus": "retail-only",
       "description": {
         "en": "A twelve-chapter study of Halloween, cultural discernment, Christian ethics and the historical and liturgical inheritance of the two Orthodox traditions."
       },
@@ -137,8 +142,9 @@
       "storeSearchUrl": "https://www.amazon.com/s?k=Christian%20Faith%2C%20Halloween%2C%20and%20Cultural%20Discernment%20Ezra%20Bizuneh",
       "subtitle": "A Comparative Textbook of Ethiopian Orthodox Tewahedo and Coptic Orthodox Traditions Through Pauline Ethics",
       "audience": "Adult learners, teachers and theology students",
-      "editionLanguage": "English"
+      "editionLanguage": "English",
+      "distribution": "amazon-only"
     }
   ],
-  "permissionNote": "App owner reported authorization on 2026-12-08. Original author and publisher credits retained. Permission does not establish that a file has been installed."
+  "permissionNote": "Owner-authored published books excluded from in-app full-text distribution at owner's instruction on 2026-12-08; retain catalog metadata and Amazon purchase links only."
 }
