@@ -8,7 +8,7 @@
       "pages": 423,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-a2c1ed744453",
@@ -17,7 +17,7 @@
       "pages": 60,
       "candidateQuestions": 218,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-58c6c1e74554",
@@ -26,7 +26,7 @@
       "pages": 74,
       "candidateQuestions": 233,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-afcae0c1c80a",
@@ -35,7 +35,7 @@
       "pages": 121,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-39c195a0acfd",
@@ -44,7 +44,7 @@
       "pages": 77,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-8408d34f1fc8",
@@ -53,7 +53,7 @@
       "pages": 13,
       "candidateQuestions": 46,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-fc9f4a67fa04",
@@ -62,7 +62,7 @@
       "pages": 13,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-3b3a2daf19a3",
@@ -71,7 +71,7 @@
       "pages": 4,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-a400dce932c4",
@@ -80,7 +80,7 @@
       "pages": 26,
       "candidateQuestions": 88,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-5ab7ee0e27dd",
@@ -89,7 +89,7 @@
       "pages": 5,
       "candidateQuestions": 10,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-89876ed99b6f",
@@ -98,7 +98,7 @@
       "pages": 9,
       "candidateQuestions": 31,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-f3517e13a064",
@@ -107,7 +107,7 @@
       "pages": 7,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-6b5c347cb3cd",
@@ -116,7 +116,7 @@
       "pages": 16,
       "candidateQuestions": 47,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-58d373e115b3",
@@ -125,7 +125,7 @@
       "pages": 13,
       "candidateQuestions": 47,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-0a65ced10b4d",
@@ -134,7 +134,7 @@
       "pages": 6,
       "candidateQuestions": 19,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-984df8c4077e",
@@ -143,7 +143,7 @@
       "pages": 41,
       "candidateQuestions": 130,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-6850bc207b7e",
@@ -152,7 +152,7 @@
       "pages": 12,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-2e0e0cc35178",
@@ -161,7 +161,7 @@
       "pages": 14,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-aabb806a72dc",
@@ -170,7 +170,7 @@
       "pages": 3,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-29e72ada01ed",
@@ -179,7 +179,7 @@
       "pages": 8,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-789a9cedd548",
@@ -188,7 +188,7 @@
       "pages": 10,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-047eff0eeead",
@@ -197,7 +197,7 @@
       "pages": 5,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-342302fcb280",
@@ -206,7 +206,7 @@
       "pages": 17,
       "candidateQuestions": 50,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-6e9cd008a91b",
@@ -215,7 +215,7 @@
       "pages": 22,
       "candidateQuestions": 82,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-11f553abb763",
@@ -224,7 +224,7 @@
       "pages": 38,
       "candidateQuestions": 128,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-7756ebac354d",
@@ -233,7 +233,7 @@
       "pages": 38,
       "candidateQuestions": 119,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-03d27b27cf6c",
@@ -242,7 +242,7 @@
       "pages": 43,
       "candidateQuestions": 158,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-c5a02a0658bd",
@@ -251,7 +251,7 @@
       "pages": 52,
       "candidateQuestions": 220,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-7da6dcfc10b8",
@@ -260,7 +260,7 @@
       "pages": 18,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-fffa4629650c",
@@ -269,7 +269,7 @@
       "pages": 6,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-339e183a218b",
@@ -278,7 +278,7 @@
       "pages": 11,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-95f5bf2ab10e",
@@ -287,7 +287,7 @@
       "pages": 12,
       "candidateQuestions": 40,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-762b34469502",
@@ -296,7 +296,7 @@
       "pages": 15,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-6e6b4a4e2c15",
@@ -305,7 +305,7 @@
       "pages": 7,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-547cde5a1203",
@@ -314,7 +314,7 @@
       "pages": 11,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-98abdbe16983",
@@ -323,7 +323,7 @@
       "pages": 6,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-9a09d950fade",
@@ -332,7 +332,7 @@
       "pages": 19,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-24b3f7e07b71",
@@ -341,7 +341,7 @@
       "pages": 10,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-f132004f617f",
@@ -350,7 +350,7 @@
       "pages": 10,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-653e65f64996",
@@ -359,7 +359,7 @@
       "pages": 8,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-f732e01361a4",
@@ -368,7 +368,7 @@
       "pages": 8,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-f4aa8fb32e67",
@@ -377,7 +377,7 @@
       "pages": 8,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-8a794b69da84",
@@ -386,7 +386,7 @@
       "pages": 84,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-8378e30880ba",
@@ -395,7 +395,7 @@
       "pages": 104,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-ce951d6a44e7",
@@ -404,7 +404,7 @@
       "pages": 13,
       "candidateQuestions": 46,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-58c2abf4866f",
@@ -413,7 +413,7 @@
       "pages": 95,
       "candidateQuestions": 0,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     },
     {
       "id": "ref-98596111d88c",
@@ -422,7 +422,8 @@
       "pages": 21,
       "candidateQuestions": 82,
       "availability": "catalog-only",
-      "rightsStatus": "pending"
+      "rightsStatus": "owner-permission-reported"
     }
-  ]
+  ],
+  "permissionNote": "App owner reported authorization on 2026-12-08. Original author and publisher credits retained. Permission does not establish that a file has been installed."
 }
