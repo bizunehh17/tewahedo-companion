@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "geez-foundations",
+  "title": "Ge'ez Reading Foundations",
+  "titleAm": "የግእዝ ቋንቋ መሠረታዊ ትምህርት",
+  "attribution": "Original Tewahedo One instructional draft; human language-specialist review pending. Unicode Ethiopic character reference: https://www.unicode.org/charts/PDF/U1200.pdf",
+  "reviewStatus": "Editorial draft",
+  "lessons": [
+    {
+      "id": "geez-foundations-1",
+      "week": "01",
+      "title": "Script and language",
+      "body": "Ge'ez is a classical Ethiopic language. The Ethiopic script also serves modern languages such as Amharic and Tigrinya. Similar writing does not imply identical pronunciation or grammar.\nRead: ግእዝ፡ መጽሐፍ፡",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "Which is a classical language?",
+          "options": [
+            "Ge'ez",
+            "English",
+            "Spanish"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "geez-foundations-2",
+      "week": "02",
+      "title": "Word separation",
+      "body": "Traditional Ethiopic texts may use ፡ as a word separator and ። as a full stop. Modern editions vary.\nPractice separating ሰላም፡ለከ። into two words.",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "Which character is the traditional word separator?",
+          "options": [
+            "፡",
+            "።",
+            "፻"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "geez-foundations-3",
+      "week": "03",
+      "title": "Basic vocabulary",
+      "body": "ሰላም — peace\nማይ — water\nቤት — house\nንጉሥ — king\nመጽሐፍ — book.",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "Which word means water?",
+          "options": [
+            "ቤት",
+            "ማይ",
+            "ንጉሥ"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "geez-foundations-4",
+      "week": "04",
+      "title": "Pronouns",
+      "body": "አነ — I\nአንተ — you (masculine singular)\nአንቲ — you (feminine singular)\nውእቱ — he\nይእቲ — she.",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "Which means I?",
+          "options": [
+            "አነ",
+            "አንቲ",
+            "ውእቱ"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "geez-foundations-5",
+      "week": "05",
+      "title": "Connectives and prepositions",
+      "body": "ወ — and\nለ — to/for\nበ — in/by\nእም — from\nThese frequently attach to the following word. Meaning depends on context.",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "Which commonly means and?",
+          "options": [
+            "ለ",
+            "ወ",
+            "እም"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "geez-foundations-6",
+      "week": "06",
+      "title": "Short reading",
+      "body": "ሰላም፡ለከ። — Peace to you (masculine singular).\nሰላም፡ለኪ። — Peace to you (feminine singular).\nCompare the two endings; pronunciation and grammatical detail should be reviewed with a teacher.",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "Which addresses a feminine singular person?",
+          "options": [
+            "ሰላም፡ለከ።",
+            "ሰላም፡ለኪ።"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
