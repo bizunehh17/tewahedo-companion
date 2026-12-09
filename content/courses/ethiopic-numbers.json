@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": "ethiopic-numbers",
+  "title": "Ethiopian Numerals",
+  "titleAm": "የኢትዮጵያ ቁጥሮች",
+  "attribution": "Original Tewahedo One instructional draft; human language-specialist review pending. Unicode Ethiopic character reference: https://www.unicode.org/charts/PDF/U1200.pdf",
+  "reviewStatus": "Editorial draft",
+  "lessons": [
+    {
+      "id": "ethiopic-numbers-1",
+      "week": "01",
+      "title": "Numbers 1–9",
+      "body": "፩ ፪ ፫ ፬ ፭ ፮ ፯ ፰ ፱\n1 2 3 4 5 6 7 8 9\nCopy each sign and match it to its value.",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "Which represents 5?",
+          "options": [
+            "፫",
+            "፭",
+            "፯",
+            "፱"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "ethiopic-numbers-2",
+      "week": "02",
+      "title": "Tens",
+      "body": "፲ ፳ ፴ ፵ ፶ ፷ ፸ ፹ ፺\n10 20 30 40 50 60 70 80 90\nCombine tens and units: ፳፫ = 23.",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "Which represents 47?",
+          "options": [
+            "፵፯",
+            "፯፵",
+            "፶፯",
+            "፵፰"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "ethiopic-numbers-3",
+      "week": "03",
+      "title": "Hundreds",
+      "body": "፻ = 100. ፪፻ = 200. ፪፻፴፬ = 234.\nThe multiplier precedes the hundred sign.",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "What is ፫፻፳፭?",
+          "options": [
+            "325",
+            "235",
+            "305",
+            "352"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "ethiopic-numbers-4",
+      "week": "04",
+      "title": "Ten thousands",
+      "body": "፼ = 10,000. ፪፼ = 20,000. ፼፫፻ = 10,300.\nTraditional notation has no separate zero digit.",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "Which is 20,000?",
+          "options": [
+            "፳፻",
+            "፪፼",
+            "፪፻",
+            "፼፪"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "ethiopic-numbers-5",
+      "week": "05",
+      "title": "Dates and practice",
+      "body": "Read ፳፬ (24), ፲፱ (19), ፳፻፲፱ (2019). These numerals can label Ethiopian calendar dates; calendar conversion is a separate skill.",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "What is ፳፻፲፱?",
+          "options": [
+            "2091",
+            "2019",
+            "1919",
+            "2190"
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
