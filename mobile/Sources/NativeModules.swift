@@ -237,7 +237,8 @@ struct CoursePack: Decodable {
     let letterRecordings: [Recording]?
     let rightsPolicy: String?
     let reviewStatus: String?
-    struct Lesson: Decodable, Identifiable { let id: String; let week: String; let title: String; let source: String; let body: String; let families: [Family]? }
+    struct PracticeQuestion: Decodable { let prompt: String; let options: [String]; let answer: Int }
+    struct Lesson: Decodable, Identifiable { let id: String; let week: String; let title: String; let source: String; let body: String; let families: [Family]?; let questions: [PracticeQuestion]? }
     let families: [Family]?
     let recordings: [Recording]?
     let id: String; let title: String; let titleAm: String; let attribution: String; let lessons: [Lesson]
@@ -258,13 +259,16 @@ struct AcademyNative: View {
                             NavigationLink("Trace letters · ፊደል ጻፍ") { FidelNativeTrace(glyphs: (l.families ?? p.families ?? []).flatMap { $0.forms }) }.padding(.horizontal)
                             NavigationLink("Listen · አዳምጥ") { FidelNativeAudio(clips: p.recordings ?? [], letters: p.letterRecordings ?? [], attribution: p.attribution, policy: p.rightsPolicy ?? "", review: p.reviewStatus ?? "") }.padding(.horizontal)
                         }
+                        if let questions = l.questions, !questions.isEmpty {
+                            NavigationLink("Practice lesson · ልምምድ") { AcademyPracticeNative(questions: questions, lessonID: l.id) }
+                        }
                         Button(completed.split(separator: "|").contains(Substring(l.id)) ? "Undo completion" : "Mark complete") {
                             var ids = Set(completed.split(separator: "|").map(String.init)); if ids.contains(l.id) { ids.remove(l.id) } else { ids.insert(l.id) }; completed = ids.sorted().joined(separator: "|")
                         }.buttonStyle(.borderedProminent).padding()
                     }
                 } }
             } }
-        }.navigationTitle("Learning Academy").task { packs = ["pillars","sacraments","fidel"].compactMap { try? LocalContent.load("courses/" + $0 + ".json", as: CoursePack.self) } }
+        }.navigationTitle("Learning Academy").task { packs = ["pillars","sacraments","fidel","ethiopic-numbers","amharic-beginner","geez-foundations"].compactMap { try? LocalContent.load("courses/" + $0 + ".json", as: CoursePack.self) } }
     }
 }
 struct QuizPack: Decodable {
@@ -367,4 +371,22 @@ struct FeedbackNative: View {
             }.disabled(!consent || message.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
         }.navigationTitle("አስተያየት · Feedback")
     }
+}
+
+struct AcademyPracticeNative: View {
+ let questions: [CoursePack.PracticeQuestion]
+ let lessonID: String
+ @State private var index = 0
+ @State private var score = 0
+ @State private var selected: Int?
+ var body: some View {
+ ScrollView { VStack(spacing: 16) {
+ if questions.indices.contains(index) {
+ let q = questions[index]
+ Text(q.prompt).font(.title2)
+ ForEach(q.options.indices, id: \.self) { i in Button(q.options[i]) { selected = i; if i == q.answer { score += 1 } }.buttonStyle(.bordered).disabled(selected != nil) }
+ if let selected { Text(selected == q.answer ? "Correct" : "Correct answer: " + (q.options.indices.contains(q.answer) ? q.options[q.answer] : "Unavailable")); Button("Next") { index += 1; self.selected = nil; if index == questions.count { UserDefaults.standard.set("\(score)/\(questions.count)", forKey: lessonID + "-quiz") } } }
+ } else { Text("Score: \(score)/\(questions.count)"); Button("Retry") { index = 0; score = 0; selected = nil } }
+ }.padding() }.navigationTitle("Practice")
+ }
 }
