@@ -1,0 +1,970 @@
+{
+  "schemaVersion": 1,
+  "id": "fidel",
+  "title": "Ethiopian Letters — Learn Amharic Fidel",
+  "titleAm": "የኢትዮጵያ ፊደላት · የአማርኛ ፊደል",
+  "attribution": "Original Tewahedo One lessons. Character reference: Unicode Standard, Ethiopic, U+1200–U+137F (https://www.unicode.org/charts/). Further open reference: Wikibooks Amharic/fidel (CC BY-SA); no third-party poster reproduced. Pronunciation approximations require language-specialist review.",
+  "families": [
+    {
+      "base": "ሀ",
+      "latin": "h",
+      "forms": [
+        "ሀ",
+        "ሁ",
+        "ሂ",
+        "ሃ",
+        "ሄ",
+        "ህ",
+        "ሆ"
+      ]
+    },
+    {
+      "base": "ለ",
+      "latin": "l",
+      "forms": [
+        "ለ",
+        "ሉ",
+        "ሊ",
+        "ላ",
+        "ሌ",
+        "ል",
+        "ሎ"
+      ]
+    },
+    {
+      "base": "ሐ",
+      "latin": "h",
+      "forms": [
+        "ሐ",
+        "ሑ",
+        "ሒ",
+        "ሓ",
+        "ሔ",
+        "ሕ",
+        "ሖ"
+      ]
+    },
+    {
+      "base": "መ",
+      "latin": "m",
+      "forms": [
+        "መ",
+        "ሙ",
+        "ሚ",
+        "ማ",
+        "ሜ",
+        "ም",
+        "ሞ"
+      ]
+    },
+    {
+      "base": "ሠ",
+      "latin": "s",
+      "forms": [
+        "ሠ",
+        "ሡ",
+        "ሢ",
+        "ሣ",
+        "ሤ",
+        "ሥ",
+        "ሦ"
+      ]
+    },
+    {
+      "base": "ረ",
+      "latin": "r",
+      "forms": [
+        "ረ",
+        "ሩ",
+        "ሪ",
+        "ራ",
+        "ሬ",
+        "ር",
+        "ሮ"
+      ]
+    },
+    {
+      "base": "ሰ",
+      "latin": "s",
+      "forms": [
+        "ሰ",
+        "ሱ",
+        "ሲ",
+        "ሳ",
+        "ሴ",
+        "ስ",
+        "ሶ"
+      ]
+    },
+    {
+      "base": "ሸ",
+      "latin": "sh",
+      "forms": [
+        "ሸ",
+        "ሹ",
+        "ሺ",
+        "ሻ",
+        "ሼ",
+        "ሽ",
+        "ሾ"
+      ]
+    },
+    {
+      "base": "ቀ",
+      "latin": "q",
+      "forms": [
+        "ቀ",
+        "ቁ",
+        "ቂ",
+        "ቃ",
+        "ቄ",
+        "ቅ",
+        "ቆ"
+      ]
+    },
+    {
+      "base": "በ",
+      "latin": "b",
+      "forms": [
+        "በ",
+        "ቡ",
+        "ቢ",
+        "ባ",
+        "ቤ",
+        "ብ",
+        "ቦ"
+      ]
+    },
+    {
+      "base": "ቨ",
+      "latin": "v",
+      "forms": [
+        "ቨ",
+        "ቩ",
+        "ቪ",
+        "ቫ",
+        "ቬ",
+        "ቭ",
+        "ቮ"
+      ]
+    },
+    {
+      "base": "ተ",
+      "latin": "t",
+      "forms": [
+        "ተ",
+        "ቱ",
+        "ቲ",
+        "ታ",
+        "ቴ",
+        "ት",
+        "ቶ"
+      ]
+    },
+    {
+      "base": "ቸ",
+      "latin": "ch",
+      "forms": [
+        "ቸ",
+        "ቹ",
+        "ቺ",
+        "ቻ",
+        "ቼ",
+        "ች",
+        "ቾ"
+      ]
+    },
+    {
+      "base": "ኀ",
+      "latin": "h",
+      "forms": [
+        "ኀ",
+        "ኁ",
+        "ኂ",
+        "ኃ",
+        "ኄ",
+        "ኅ",
+        "ኆ"
+      ]
+    },
+    {
+      "base": "ነ",
+      "latin": "n",
+      "forms": [
+        "ነ",
+        "ኑ",
+        "ኒ",
+        "ና",
+        "ኔ",
+        "ን",
+        "ኖ"
+      ]
+    },
+    {
+      "base": "ኘ",
+      "latin": "ñ",
+      "forms": [
+        "ኘ",
+        "ኙ",
+        "ኚ",
+        "ኛ",
+        "ኜ",
+        "ኝ",
+        "ኞ"
+      ]
+    },
+    {
+      "base": "አ",
+      "latin": "ʾ",
+      "forms": [
+        "አ",
+        "ኡ",
+        "ኢ",
+        "ኣ",
+        "ኤ",
+        "እ",
+        "ኦ"
+      ]
+    },
+    {
+      "base": "ከ",
+      "latin": "k",
+      "forms": [
+        "ከ",
+        "ኩ",
+        "ኪ",
+        "ካ",
+        "ኬ",
+        "ክ",
+        "ኮ"
+      ]
+    },
+    {
+      "base": "ኸ",
+      "latin": "kh",
+      "forms": [
+        "ኸ",
+        "ኹ",
+        "ኺ",
+        "ኻ",
+        "ኼ",
+        "ኽ",
+        "ኾ"
+      ]
+    },
+    {
+      "base": "ወ",
+      "latin": "w",
+      "forms": [
+        "ወ",
+        "ዉ",
+        "ዊ",
+        "ዋ",
+        "ዌ",
+        "ው",
+        "ዎ"
+      ]
+    },
+    {
+      "base": "ዐ",
+      "latin": "ʾ",
+      "forms": [
+        "ዐ",
+        "ዑ",
+        "ዒ",
+        "ዓ",
+        "ዔ",
+        "ዕ",
+        "ዖ"
+      ]
+    },
+    {
+      "base": "ዘ",
+      "latin": "z",
+      "forms": [
+        "ዘ",
+        "ዙ",
+        "ዚ",
+        "ዛ",
+        "ዜ",
+        "ዝ",
+        "ዞ"
+      ]
+    },
+    {
+      "base": "ዠ",
+      "latin": "zh",
+      "forms": [
+        "ዠ",
+        "ዡ",
+        "ዢ",
+        "ዣ",
+        "ዤ",
+        "ዥ",
+        "ዦ"
+      ]
+    },
+    {
+      "base": "የ",
+      "latin": "y",
+      "forms": [
+        "የ",
+        "ዩ",
+        "ዪ",
+        "ያ",
+        "ዬ",
+        "ይ",
+        "ዮ"
+      ]
+    },
+    {
+      "base": "ደ",
+      "latin": "d",
+      "forms": [
+        "ደ",
+        "ዱ",
+        "ዲ",
+        "ዳ",
+        "ዴ",
+        "ድ",
+        "ዶ"
+      ]
+    },
+    {
+      "base": "ጀ",
+      "latin": "j",
+      "forms": [
+        "ጀ",
+        "ጁ",
+        "ጂ",
+        "ጃ",
+        "ጄ",
+        "ጅ",
+        "ጆ"
+      ]
+    },
+    {
+      "base": "ገ",
+      "latin": "g",
+      "forms": [
+        "ገ",
+        "ጉ",
+        "ጊ",
+        "ጋ",
+        "ጌ",
+        "ግ",
+        "ጎ"
+      ]
+    },
+    {
+      "base": "ጠ",
+      "latin": "t'",
+      "forms": [
+        "ጠ",
+        "ጡ",
+        "ጢ",
+        "ጣ",
+        "ጤ",
+        "ጥ",
+        "ጦ"
+      ]
+    },
+    {
+      "base": "ጨ",
+      "latin": "ch'",
+      "forms": [
+        "ጨ",
+        "ጩ",
+        "ጪ",
+        "ጫ",
+        "ጬ",
+        "ጭ",
+        "ጮ"
+      ]
+    },
+    {
+      "base": "ጰ",
+      "latin": "p'",
+      "forms": [
+        "ጰ",
+        "ጱ",
+        "ጲ",
+        "ጳ",
+        "ጴ",
+        "ጵ",
+        "ጶ"
+      ]
+    },
+    {
+      "base": "ጸ",
+      "latin": "ts'",
+      "forms": [
+        "ጸ",
+        "ጹ",
+        "ጺ",
+        "ጻ",
+        "ጼ",
+        "ጽ",
+        "ጾ"
+      ]
+    },
+    {
+      "base": "ፀ",
+      "latin": "ts'",
+      "forms": [
+        "ፀ",
+        "ፁ",
+        "ፂ",
+        "ፃ",
+        "ፄ",
+        "ፅ",
+        "ፆ"
+      ]
+    },
+    {
+      "base": "ፈ",
+      "latin": "f",
+      "forms": [
+        "ፈ",
+        "ፉ",
+        "ፊ",
+        "ፋ",
+        "ፌ",
+        "ፍ",
+        "ፎ"
+      ]
+    },
+    {
+      "base": "ፐ",
+      "latin": "p",
+      "forms": [
+        "ፐ",
+        "ፑ",
+        "ፒ",
+        "ፓ",
+        "ፔ",
+        "ፕ",
+        "ፖ"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "fidel-00",
+      "week": "01",
+      "title": "Introduction · ፊደል መግቢያ",
+      "source": "Original Tewahedo One lesson; Unicode Ethiopic reference",
+      "body": "ፊደል — Fidel\n\nFidel is an abugida: most signs represent a consonant with a vowel. Each of the regular families in this course has seven orders.\n\nግዕዝ · ካዕብ · ሣልስ · ራብዕ · ኃምስ · ሳድስ · ሳብዕ\nä · u · i · a · e · ə · o\n\nExample: ለ ሉ ሊ ላ ሌ ል ሎ. The sixth order may represent a consonant without a following vowel. Romanization is an approximate learning aid, not an exact English pronunciation. Some historically distinct families have merged in modern Amharic. Ejective consonants are marked with an apostrophe. The sign ʾ marks a glottal onset.\n\nPractice: copy each order twice and identify the fourth and seventh forms."
+    },
+    {
+      "id": "fidel-1",
+      "week": "02",
+      "title": "Letter families 1 · ሀለሐመሠረ",
+      "source": "Original Tewahedo One exercises; Unicode Ethiopic character sequence",
+      "families": [
+        {
+          "base": "ሀ",
+          "latin": "h",
+          "forms": [
+            "ሀ",
+            "ሁ",
+            "ሂ",
+            "ሃ",
+            "ሄ",
+            "ህ",
+            "ሆ"
+          ]
+        },
+        {
+          "base": "ለ",
+          "latin": "l",
+          "forms": [
+            "ለ",
+            "ሉ",
+            "ሊ",
+            "ላ",
+            "ሌ",
+            "ል",
+            "ሎ"
+          ]
+        },
+        {
+          "base": "ሐ",
+          "latin": "h",
+          "forms": [
+            "ሐ",
+            "ሑ",
+            "ሒ",
+            "ሓ",
+            "ሔ",
+            "ሕ",
+            "ሖ"
+          ]
+        },
+        {
+          "base": "መ",
+          "latin": "m",
+          "forms": [
+            "መ",
+            "ሙ",
+            "ሚ",
+            "ማ",
+            "ሜ",
+            "ም",
+            "ሞ"
+          ]
+        },
+        {
+          "base": "ሠ",
+          "latin": "s",
+          "forms": [
+            "ሠ",
+            "ሡ",
+            "ሢ",
+            "ሣ",
+            "ሤ",
+            "ሥ",
+            "ሦ"
+          ]
+        },
+        {
+          "base": "ረ",
+          "latin": "r",
+          "forms": [
+            "ረ",
+            "ሩ",
+            "ሪ",
+            "ራ",
+            "ሬ",
+            "ር",
+            "ሮ"
+          ]
+        }
+      ],
+      "body": "ሀ  ሁ  ሂ  ሃ  ሄ  ህ  ሆ\nhä  hu  hi  ha  he  hə  ho\n\nለ  ሉ  ሊ  ላ  ሌ  ል  ሎ\nlä  lu  li  la  le  lə  lo\n\nሐ  ሑ  ሒ  ሓ  ሔ  ሕ  ሖ\nhä  hu  hi  ha  he  hə  ho\n\nመ  ሙ  ሚ  ማ  ሜ  ም  ሞ\nmä  mu  mi  ma  me  mə  mo\n\nሠ  ሡ  ሢ  ሣ  ሤ  ሥ  ሦ\nsä  su  si  sa  se  sə  so\n\nረ  ሩ  ሪ  ራ  ሬ  ር  ሮ\nrä  ru  ri  ra  re  rə  ro\n\nPractice · ልምምድ\nRead each family from left to right. Copy each row twice. Cover the Latin line and recall the order. Then find the same vowel order in every row."
+    },
+    {
+      "id": "fidel-2",
+      "week": "03",
+      "title": "Letter families 2 · ሰሸቀበቨተ",
+      "source": "Original Tewahedo One exercises; Unicode Ethiopic character sequence",
+      "families": [
+        {
+          "base": "ሰ",
+          "latin": "s",
+          "forms": [
+            "ሰ",
+            "ሱ",
+            "ሲ",
+            "ሳ",
+            "ሴ",
+            "ስ",
+            "ሶ"
+          ]
+        },
+        {
+          "base": "ሸ",
+          "latin": "sh",
+          "forms": [
+            "ሸ",
+            "ሹ",
+            "ሺ",
+            "ሻ",
+            "ሼ",
+            "ሽ",
+            "ሾ"
+          ]
+        },
+        {
+          "base": "ቀ",
+          "latin": "q",
+          "forms": [
+            "ቀ",
+            "ቁ",
+            "ቂ",
+            "ቃ",
+            "ቄ",
+            "ቅ",
+            "ቆ"
+          ]
+        },
+        {
+          "base": "በ",
+          "latin": "b",
+          "forms": [
+            "በ",
+            "ቡ",
+            "ቢ",
+            "ባ",
+            "ቤ",
+            "ብ",
+            "ቦ"
+          ]
+        },
+        {
+          "base": "ቨ",
+          "latin": "v",
+          "forms": [
+            "ቨ",
+            "ቩ",
+            "ቪ",
+            "ቫ",
+            "ቬ",
+            "ቭ",
+            "ቮ"
+          ]
+        },
+        {
+          "base": "ተ",
+          "latin": "t",
+          "forms": [
+            "ተ",
+            "ቱ",
+            "ቲ",
+            "ታ",
+            "ቴ",
+            "ት",
+            "ቶ"
+          ]
+        }
+      ],
+      "body": "ሰ  ሱ  ሲ  ሳ  ሴ  ስ  ሶ\nsä  su  si  sa  se  sə  so\n\nሸ  ሹ  ሺ  ሻ  ሼ  ሽ  ሾ\nshä  shu  shi  sha  she  shə  sho\n\nቀ  ቁ  ቂ  ቃ  ቄ  ቅ  ቆ\nqä  qu  qi  qa  qe  qə  qo\n\nበ  ቡ  ቢ  ባ  ቤ  ብ  ቦ\nbä  bu  bi  ba  be  bə  bo\n\nቨ  ቩ  ቪ  ቫ  ቬ  ቭ  ቮ\nvä  vu  vi  va  ve  və  vo\n\nተ  ቱ  ቲ  ታ  ቴ  ት  ቶ\ntä  tu  ti  ta  te  tə  to\n\nPractice · ልምምድ\nRead each family from left to right. Copy each row twice. Cover the Latin line and recall the order. Then find the same vowel order in every row."
+    },
+    {
+      "id": "fidel-3",
+      "week": "04",
+      "title": "Letter families 3 · ቸኀነኘአከ",
+      "source": "Original Tewahedo One exercises; Unicode Ethiopic character sequence",
+      "families": [
+        {
+          "base": "ቸ",
+          "latin": "ch",
+          "forms": [
+            "ቸ",
+            "ቹ",
+            "ቺ",
+            "ቻ",
+            "ቼ",
+            "ች",
+            "ቾ"
+          ]
+        },
+        {
+          "base": "ኀ",
+          "latin": "h",
+          "forms": [
+            "ኀ",
+            "ኁ",
+            "ኂ",
+            "ኃ",
+            "ኄ",
+            "ኅ",
+            "ኆ"
+          ]
+        },
+        {
+          "base": "ነ",
+          "latin": "n",
+          "forms": [
+            "ነ",
+            "ኑ",
+            "ኒ",
+            "ና",
+            "ኔ",
+            "ን",
+            "ኖ"
+          ]
+        },
+        {
+          "base": "ኘ",
+          "latin": "ñ",
+          "forms": [
+            "ኘ",
+            "ኙ",
+            "ኚ",
+            "ኛ",
+            "ኜ",
+            "ኝ",
+            "ኞ"
+          ]
+        },
+        {
+          "base": "አ",
+          "latin": "ʾ",
+          "forms": [
+            "አ",
+            "ኡ",
+            "ኢ",
+            "ኣ",
+            "ኤ",
+            "እ",
+            "ኦ"
+          ]
+        },
+        {
+          "base": "ከ",
+          "latin": "k",
+          "forms": [
+            "ከ",
+            "ኩ",
+            "ኪ",
+            "ካ",
+            "ኬ",
+            "ክ",
+            "ኮ"
+          ]
+        }
+      ],
+      "body": "ቸ  ቹ  ቺ  ቻ  ቼ  ች  ቾ\nchä  chu  chi  cha  che  chə  cho\n\nኀ  ኁ  ኂ  ኃ  ኄ  ኅ  ኆ\nhä  hu  hi  ha  he  hə  ho\n\nነ  ኑ  ኒ  ና  ኔ  ን  ኖ\nnä  nu  ni  na  ne  nə  no\n\nኘ  ኙ  ኚ  ኛ  ኜ  ኝ  ኞ\nñä  ñu  ñi  ña  ñe  ñə  ño\n\nአ  ኡ  ኢ  ኣ  ኤ  እ  ኦ\nʾä  ʾu  ʾi  ʾa  ʾe  ʾə  ʾo\n\nከ  ኩ  ኪ  ካ  ኬ  ክ  ኮ\nkä  ku  ki  ka  ke  kə  ko\n\nPractice · ልምምድ\nRead each family from left to right. Copy each row twice. Cover the Latin line and recall the order. Then find the same vowel order in every row."
+    },
+    {
+      "id": "fidel-4",
+      "week": "05",
+      "title": "Letter families 4 · ኸወዐዘዠየ",
+      "source": "Original Tewahedo One exercises; Unicode Ethiopic character sequence",
+      "families": [
+        {
+          "base": "ኸ",
+          "latin": "kh",
+          "forms": [
+            "ኸ",
+            "ኹ",
+            "ኺ",
+            "ኻ",
+            "ኼ",
+            "ኽ",
+            "ኾ"
+          ]
+        },
+        {
+          "base": "ወ",
+          "latin": "w",
+          "forms": [
+            "ወ",
+            "ዉ",
+            "ዊ",
+            "ዋ",
+            "ዌ",
+            "ው",
+            "ዎ"
+          ]
+        },
+        {
+          "base": "ዐ",
+          "latin": "ʾ",
+          "forms": [
+            "ዐ",
+            "ዑ",
+            "ዒ",
+            "ዓ",
+            "ዔ",
+            "ዕ",
+            "ዖ"
+          ]
+        },
+        {
+          "base": "ዘ",
+          "latin": "z",
+          "forms": [
+            "ዘ",
+            "ዙ",
+            "ዚ",
+            "ዛ",
+            "ዜ",
+            "ዝ",
+            "ዞ"
+          ]
+        },
+        {
+          "base": "ዠ",
+          "latin": "zh",
+          "forms": [
+            "ዠ",
+            "ዡ",
+            "ዢ",
+            "ዣ",
+            "ዤ",
+            "ዥ",
+            "ዦ"
+          ]
+        },
+        {
+          "base": "የ",
+          "latin": "y",
+          "forms": [
+            "የ",
+            "ዩ",
+            "ዪ",
+            "ያ",
+            "ዬ",
+            "ይ",
+            "ዮ"
+          ]
+        }
+      ],
+      "body": "ኸ  ኹ  ኺ  ኻ  ኼ  ኽ  ኾ\nkhä  khu  khi  kha  khe  khə  kho\n\nወ  ዉ  ዊ  ዋ  ዌ  ው  ዎ\nwä  wu  wi  wa  we  wə  wo\n\nዐ  ዑ  ዒ  ዓ  ዔ  ዕ  ዖ\nʾä  ʾu  ʾi  ʾa  ʾe  ʾə  ʾo\n\nዘ  ዙ  ዚ  ዛ  ዜ  ዝ  ዞ\nzä  zu  zi  za  ze  zə  zo\n\nዠ  ዡ  ዢ  ዣ  ዤ  ዥ  ዦ\nzhä  zhu  zhi  zha  zhe  zhə  zho\n\nየ  ዩ  ዪ  ያ  ዬ  ይ  ዮ\nyä  yu  yi  ya  ye  yə  yo\n\nPractice · ልምምድ\nRead each family from left to right. Copy each row twice. Cover the Latin line and recall the order. Then find the same vowel order in every row."
+    },
+    {
+      "id": "fidel-5",
+      "week": "06",
+      "title": "Letter families 5 · ደጀገጠጨጰ",
+      "source": "Original Tewahedo One exercises; Unicode Ethiopic character sequence",
+      "families": [
+        {
+          "base": "ደ",
+          "latin": "d",
+          "forms": [
+            "ደ",
+            "ዱ",
+            "ዲ",
+            "ዳ",
+            "ዴ",
+            "ድ",
+            "ዶ"
+          ]
+        },
+        {
+          "base": "ጀ",
+          "latin": "j",
+          "forms": [
+            "ጀ",
+            "ጁ",
+            "ጂ",
+            "ጃ",
+            "ጄ",
+            "ጅ",
+            "ጆ"
+          ]
+        },
+        {
+          "base": "ገ",
+          "latin": "g",
+          "forms": [
+            "ገ",
+            "ጉ",
+            "ጊ",
+            "ጋ",
+            "ጌ",
+            "ግ",
+            "ጎ"
+          ]
+        },
+        {
+          "base": "ጠ",
+          "latin": "t'",
+          "forms": [
+            "ጠ",
+            "ጡ",
+            "ጢ",
+            "ጣ",
+            "ጤ",
+            "ጥ",
+            "ጦ"
+          ]
+        },
+        {
+          "base": "ጨ",
+          "latin": "ch'",
+          "forms": [
+            "ጨ",
+            "ጩ",
+            "ጪ",
+            "ጫ",
+            "ጬ",
+            "ጭ",
+            "ጮ"
+          ]
+        },
+        {
+          "base": "ጰ",
+          "latin": "p'",
+          "forms": [
+            "ጰ",
+            "ጱ",
+            "ጲ",
+            "ጳ",
+            "ጴ",
+            "ጵ",
+            "ጶ"
+          ]
+        }
+      ],
+      "body": "ደ  ዱ  ዲ  ዳ  ዴ  ድ  ዶ\ndä  du  di  da  de  də  do\n\nጀ  ጁ  ጂ  ጃ  ጄ  ጅ  ጆ\njä  ju  ji  ja  je  jə  jo\n\nገ  ጉ  ጊ  ጋ  ጌ  ግ  ጎ\ngä  gu  gi  ga  ge  gə  go\n\nጠ  ጡ  ጢ  ጣ  ጤ  ጥ  ጦ\nt'ä  t'u  t'i  t'a  t'e  t'ə  t'o\n\nጨ  ጩ  ጪ  ጫ  ጬ  ጭ  ጮ\nch'ä  ch'u  ch'i  ch'a  ch'e  ch'ə  ch'o\n\nጰ  ጱ  ጲ  ጳ  ጴ  ጵ  ጶ\np'ä  p'u  p'i  p'a  p'e  p'ə  p'o\n\nPractice · ልምምድ\nRead each family from left to right. Copy each row twice. Cover the Latin line and recall the order. Then find the same vowel order in every row."
+    },
+    {
+      "id": "fidel-6",
+      "week": "07",
+      "title": "Letter families 6 · ጸፀፈፐ",
+      "source": "Original Tewahedo One exercises; Unicode Ethiopic character sequence",
+      "families": [
+        {
+          "base": "ጸ",
+          "latin": "ts'",
+          "forms": [
+            "ጸ",
+            "ጹ",
+            "ጺ",
+            "ጻ",
+            "ጼ",
+            "ጽ",
+            "ጾ"
+          ]
+        },
+        {
+          "base": "ፀ",
+          "latin": "ts'",
+          "forms": [
+            "ፀ",
+            "ፁ",
+            "ፂ",
+            "ፃ",
+            "ፄ",
+            "ፅ",
+            "ፆ"
+          ]
+        },
+        {
+          "base": "ፈ",
+          "latin": "f",
+          "forms": [
+            "ፈ",
+            "ፉ",
+            "ፊ",
+            "ፋ",
+            "ፌ",
+            "ፍ",
+            "ፎ"
+          ]
+        },
+        {
+          "base": "ፐ",
+          "latin": "p",
+          "forms": [
+            "ፐ",
+            "ፑ",
+            "ፒ",
+            "ፓ",
+            "ፔ",
+            "ፕ",
+            "ፖ"
+          ]
+        }
+      ],
+      "body": "ጸ  ጹ  ጺ  ጻ  ጼ  ጽ  ጾ\nts'ä  ts'u  ts'i  ts'a  ts'e  ts'ə  ts'o\n\nፀ  ፁ  ፂ  ፃ  ፄ  ፅ  ፆ\nts'ä  ts'u  ts'i  ts'a  ts'e  ts'ə  ts'o\n\nፈ  ፉ  ፊ  ፋ  ፌ  ፍ  ፎ\nfä  fu  fi  fa  fe  fə  fo\n\nፐ  ፑ  ፒ  ፓ  ፔ  ፕ  ፖ\npä  pu  pi  pa  pe  pə  po\n\nPractice · ልምምድ\nRead each family from left to right. Copy each row twice. Cover the Latin line and recall the order. Then find the same vowel order in every row."
+    },
+    {
+      "id": "fidel-07",
+      "week": "08",
+      "title": "Reading words · ቃላት",
+      "source": "Original Tewahedo One exercises",
+      "body": "Read and copy:\nቤት — house\nውሃ — water\nእናት — mother\nአባት — father\nሰላም — peace / greeting\nመጽሐፍ — book\nፀሐይ — sun\nፊደል — script / letter\n\nPractice: separate each word into its written signs, then identify the family and order of each sign. Some historical spelling distinctions are retained even when sounds coincide."
+    },
+    {
+      "id": "fidel-08",
+      "week": "09",
+      "title": "Review · ክለሳ",
+      "source": "Original Tewahedo One exercises",
+      "body": "Review all 34 families and seven orders. These 238 regular forms are a beginner inventory, not the entire Ethiopic Unicode repertoire. Additional labialized and language-specific characters exist.\n\nPractice: write the ሀ, ለ, መ, በ and ነ families from memory. Read ሰላም and ቤት. Use the recognition quiz to review all regular forms."
+    }
+  ]
+}
