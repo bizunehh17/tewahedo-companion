@@ -229,7 +229,14 @@ struct FeastNative: View {
 }
 struct CoursePack: Decodable {
     struct Family: Decodable { let base: String; let forms: [String] }
-    struct Recording: Decodable { let word: String; let author: String; let license: String; let url: String; let source: String }
+    struct Recording: Decodable {
+        let word: String?; let glyph: String?; let author: String?; let license: String?; let url: String?; let source: String?; let status: String?; let licenseUrl: String?; let offlineFile: String?
+        var label: String { glyph ?? word ?? "" }
+        var approved: Bool { ["open-license", "written-permission"].contains(status ?? "") && !(author ?? "").isEmpty && !(license ?? "").isEmpty && !(source ?? "").isEmpty && !(licenseUrl ?? "").isEmpty }
+    }
+    let letterRecordings: [Recording]?
+    let rightsPolicy: String?
+    let reviewStatus: String?
     struct Lesson: Decodable, Identifiable { let id: String; let week: String; let title: String; let source: String; let body: String; let families: [Family]? }
     let families: [Family]?
     let recordings: [Recording]?
@@ -249,7 +256,7 @@ struct AcademyNative: View {
                         if p.id == "fidel" {
                             NavigationLink("Practice Fidel · ፊደል ልምምድ") { FidelNativeQuiz(families: l.families ?? p.families ?? []) }.padding(.horizontal)
                             NavigationLink("Trace letters · ፊደል ጻፍ") { FidelNativeTrace(glyphs: (l.families ?? p.families ?? []).flatMap { $0.forms }) }.padding(.horizontal)
-                            NavigationLink("Listen · አዳምጥ") { FidelNativeAudio(clips: p.recordings ?? []) }.padding(.horizontal)
+                            NavigationLink("Listen · አዳምጥ") { FidelNativeAudio(clips: p.recordings ?? [], letters: p.letterRecordings ?? [], attribution: p.attribution, policy: p.rightsPolicy ?? "", review: p.reviewStatus ?? "") }.padding(.horizontal)
                         }
                         Button(completed.split(separator: "|").contains(Substring(l.id)) ? "Undo completion" : "Mark complete") {
                             var ids = Set(completed.split(separator: "|").map(String.init)); if ids.contains(l.id) { ids.remove(l.id) } else { ids.insert(l.id) }; completed = ids.sorted().joined(separator: "|")
