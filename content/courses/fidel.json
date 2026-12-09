@@ -3,7 +3,7 @@
   "id": "fidel",
   "title": "Ethiopian Letters — Learn Amharic Fidel",
   "titleAm": "የኢትዮጵያ ፊደላት · የአማርኛ ፊደል",
-  "attribution": "Original Tewahedo One lessons. Character reference: Unicode Standard, Ethiopic, U+1200–U+137F (https://www.unicode.org/charts/). Further open reference: Wikibooks Amharic/fidel (CC BY-SA); no third-party poster reproduced. Pronunciation approximations require language-specialist review.",
+  "attribution": "Original Tewahedo One lessons. Character reference: Unicode Standard, Ethiopic, U+1200–U+137F (https://www.unicode.org/charts/). Further open reference: Wikibooks Amharic/fidel (CC BY-SA); no third-party poster reproduced. Pronunciation approximations require language-specialist review. Human-recorded vocabulary: Woubster / Lingua Libre, CC BY-SA 4.0, unmodified recordings. https://creativecommons.org/licenses/by-sa/4.0/ . Alphabet audio coverage is incomplete; no synthetic speech is presented as a human recording.",
   "families": [
     {
       "base": "ሀ",
@@ -966,5 +966,24 @@
       "source": "Original Tewahedo One exercises",
       "body": "Review all 34 families and seven orders. These 238 regular forms are a beginner inventory, not the entire Ethiopic Unicode repertoire. Additional labialized and language-specific characters exist.\n\nPractice: write the ሀ, ለ, መ, በ and ነ families from memory. Read ሰላም and ቤት. Use the recognition quiz to review all regular forms."
     }
-  ]
+  ],
+  "recordings": [
+    {
+      "word": "አባት",
+      "author": "Woubster",
+      "license": "CC BY-SA 4.0",
+      "file": "LL-Q28244 (amh)-Woubster-አባት.wav",
+      "source": "https://commons.wikimedia.org/wiki/File:LL-Q28244%20(amh)-Woubster-%E1%8A%A0%E1%89%A3%E1%89%B5.wav",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LL-Q28244%20(amh)-Woubster-%E1%8A%A0%E1%89%A3%E1%89%B5.wav"
+    },
+    {
+      "word": "እናት",
+      "author": "Woubster",
+      "license": "CC BY-SA 4.0",
+      "file": "LL-Q28244 (amh)-Woubster-እናት.wav",
+      "source": "https://commons.wikimedia.org/wiki/File:LL-Q28244%20(amh)-Woubster-%E1%8A%A5%E1%8A%93%E1%89%B5.wav",
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/LL-Q28244%20(amh)-Woubster-%E1%8A%A5%E1%8A%93%E1%89%B5.wav"
+    }
+  ],
+  "reviewStatus": "Editorial draft; native-speaker review pending"
 }
