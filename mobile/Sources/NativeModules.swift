@@ -1,5 +1,6 @@
 import SwiftUI
 import PDFKit
+import AVKit
 
 struct ModuleList: View {
     var body: some View {
@@ -227,7 +228,11 @@ struct FeastNative: View {
     }
 }
 struct CoursePack: Decodable {
-    struct Lesson: Decodable, Identifiable { let id: String; let week: String; let title: String; let source: String; let body: String }
+    struct Family: Decodable { let base: String; let forms: [String] }
+    struct Recording: Decodable { let word: String; let author: String; let license: String; let url: String; let source: String }
+    struct Lesson: Decodable, Identifiable { let id: String; let week: String; let title: String; let source: String; let body: String; let families: [Family]? }
+    let families: [Family]?
+    let recordings: [Recording]?
     let id: String; let title: String; let titleAm: String; let attribution: String; let lessons: [Lesson]
 }
 struct AcademyNative: View {
@@ -241,6 +246,11 @@ struct AcademyNative: View {
                 ForEach(p.lessons) { l in NavigationLink("Week " + l.week + " · " + l.title) {
                     VStack {
                         NativeText(title: l.title, bodyText: l.source + "\n\n" + l.body)
+                        if p.id == "fidel" {
+                            NavigationLink("Practice Fidel · ፊደል ልምምድ") { FidelNativeQuiz(families: l.families ?? p.families ?? []) }.padding(.horizontal)
+                            NavigationLink("Trace letters · ፊደል ጻፍ") { FidelNativeTrace(glyphs: (l.families ?? p.families ?? []).flatMap { $0.forms }) }.padding(.horizontal)
+                            NavigationLink("Listen · አዳምጥ") { FidelNativeAudio(clips: p.recordings ?? []) }.padding(.horizontal)
+                        }
                         Button(completed.split(separator: "|").contains(Substring(l.id)) ? "Undo completion" : "Mark complete") {
                             var ids = Set(completed.split(separator: "|").map(String.init)); if ids.contains(l.id) { ids.remove(l.id) } else { ids.insert(l.id) }; completed = ids.sorted().joined(separator: "|")
                         }.buttonStyle(.borderedProminent).padding()
