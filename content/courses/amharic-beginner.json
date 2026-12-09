@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "id": "amharic-beginner",
+  "title": "Beginner Amharic",
+  "titleAm": "የአማርኛ ቋንቋ መማሪያ",
+  "attribution": "Original Tewahedo One instructional draft; human language-specialist review pending. Unicode Ethiopic character reference: https://www.unicode.org/charts/PDF/U1200.pdf",
+  "reviewStatus": "Editorial draft",
+  "lessons": [
+    {
+      "id": "amharic-beginner-1",
+      "week": "01",
+      "title": "Greetings",
+      "body": "ሰላም — hello/peace\nእንደምን አለህ? — How are you? (to a male)\nእንደምን አለሽ? — How are you? (to a female)\nአመሰግናለሁ — Thank you.",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "Which means thank you?",
+          "options": [
+            "ሰላም",
+            "አመሰግናለሁ",
+            "ቤት",
+            "ውሃ"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "amharic-beginner-2",
+      "week": "02",
+      "title": "Family",
+      "body": "እናት — mother\nአባት — father\nወንድም — brother\nእህት — sister\nልጅ — child.",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "Which means sister?",
+          "options": [
+            "እናት",
+            "እህት",
+            "አባት",
+            "ልጅ"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "amharic-beginner-3",
+      "week": "03",
+      "title": "Everyday objects",
+      "body": "ቤት — house\nውሃ — water\nመጽሐፍ — book\nወንበር — chair\nበር — door.",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "Which means book?",
+          "options": [
+            "ቤት",
+            "ውሃ",
+            "መጽሐፍ",
+            "በር"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "amharic-beginner-4",
+      "week": "04",
+      "title": "Pronouns",
+      "body": "እኔ — I\nአንተ — you (male)\nአንቺ — you (female)\nእሱ — he\nእሷ — she\nእኛ — we.",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "Which means we?",
+          "options": [
+            "እኔ",
+            "እሷ",
+            "እኛ",
+            "አንተ"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "amharic-beginner-5",
+      "week": "05",
+      "title": "Simple sentences",
+      "body": "እኔ ተማሪ ነኝ። — I am a student.\nይህ መጽሐፍ ነው። — This is a book.\nእሷ አስተማሪ ናት። — She is a teacher.\nNotice that the linking verb comes at the end.",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "Which sentence means I am a student?",
+          "options": [
+            "ይህ መጽሐፍ ነው።",
+            "እኔ ተማሪ ነኝ።",
+            "እሷ አስተማሪ ናት።"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "amharic-beginner-6",
+      "week": "06",
+      "title": "Questions",
+      "body": "ምን? — what?\nማን? — who?\nየት? — where?\nይህ ምንድን ነው? — What is this?",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "Which means where?",
+          "options": [
+            "ምን",
+            "ማን",
+            "የት"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "amharic-beginner-7",
+      "week": "07",
+      "title": "Reading comprehension",
+      "body": "ሚካኤል ተማሪ ነው። መጽሐፍ ያነባል።\nMichael is a student. He reads a book.\nRead the Amharic first, then check the English.",
+      "source": "Original Tewahedo One learning exercise",
+      "questions": [
+        {
+          "prompt": "What does Michael read?",
+          "options": [
+            "A book",
+            "A door",
+            "Water"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
