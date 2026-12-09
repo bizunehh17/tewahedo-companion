@@ -247,7 +247,7 @@ struct AcademyNative: View {
                     }
                 } }
             } }
-        }.navigationTitle("Learning Academy").task { packs = ["pillars","sacraments"].compactMap { try? LocalContent.load("courses/" + $0 + ".json", as: CoursePack.self) } }
+        }.navigationTitle("Learning Academy").task { packs = ["pillars","sacraments","fidel"].compactMap { try? LocalContent.load("courses/" + $0 + ".json", as: CoursePack.self) } }
     }
 }
 struct QuizPack: Decodable {
