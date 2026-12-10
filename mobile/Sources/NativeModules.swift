@@ -245,33 +245,113 @@ struct CoursePack: Decodable {
 }
 struct AcademyNative: View {
     @State private var packs: [CoursePack] = []
-    @AppStorage("completedLessons") private var completed = ""
     var body: some View {
         List {
             NavigationLink("Ethiopian language resources · የቋንቋ ምንጮች") { LanguageResourcesNative() }
-            ForEach(packs, id: \.id) { p in Section(p.titleAm) {
-                Text(p.attribution).font(.caption)
-                NavigationLink("EzraGPT · የትምህርት ውይይት") { CourseStudyChat(pack: p, initialLesson: 0, wholeCourse: true) }
-                Text("\(p.lessons.filter { completed.split(separator: "|").contains(Substring($0.id)) }.count) / \(p.lessons.count) completed")
-                ForEach(p.lessons) { l in NavigationLink("Week " + l.week + " · " + l.title) {
-                    VStack {
-                        NativeText(title: l.title, bodyText: l.source + "\n\n" + l.body)
-                        NavigationLink("Ask EzraGPT · መምህር ጠይቅ") { CourseStudyChat(pack: p, initialLesson: p.lessons.firstIndex(where: { $0.id == l.id }) ?? 0, wholeCourse: false) }.padding(.horizontal)
-                        if p.id == "fidel" {
-                            NavigationLink("Practice Fidel · ፊደል ልምምድ") { FidelNativeQuiz(families: l.families ?? p.families ?? []) }.padding(.horizontal)
-                            NavigationLink("Trace letters · ፊደል ጻፍ") { FidelNativeTrace(glyphs: (l.families ?? p.families ?? []).flatMap { $0.forms }) }.padding(.horizontal)
-                            NavigationLink("Listen · አዳምጥ") { FidelNativeAudio(clips: p.recordings ?? [], letters: p.letterRecordings ?? [], attribution: p.attribution, policy: p.rightsPolicy ?? "", review: p.reviewStatus ?? "") }.padding(.horizontal)
-                        }
-                        if let questions = l.questions, !questions.isEmpty {
-                            NavigationLink("Practice lesson · ልምምድ") { AcademyPracticeNative(questions: questions, lessonID: l.id) }
-                        }
-                        Button(completed.split(separator: "|").contains(Substring(l.id)) ? "Undo completion" : "Mark complete") {
-                            var ids = Set(completed.split(separator: "|").map(String.init)); if ids.contains(l.id) { ids.remove(l.id) } else { ids.insert(l.id) }; completed = ids.sorted().joined(separator: "|")
-                        }.buttonStyle(.borderedProminent).padding()
-                    }
-                } }
-            } }
-        }.navigationTitle("Learning Academy").task { packs = ["pillars","sacraments","fidel","ethiopic-numbers","amharic-beginner","geez-foundations"].compactMap { try? LocalContent.load("courses/" + $0 + ".json", as: CoursePack.self) } }
+            ForEach(packs, id: \.id) { pack in
+                AcademyCourseSection(pack: pack)
+            }
+        }
+        .navigationTitle("Learning Academy")
+        .task { loadPacks() }
+    }
+    private func loadPacks() {
+        let ids = ["pillars","sacraments","fidel","ethiopic-numbers","amharic-beginner","geez-foundations"]
+        packs = ids.compactMap { id in
+            try? LocalContent.load("courses/" + id + ".json", as: CoursePack.self)
+        }
+    }
+}
+
+private struct AcademyCourseSection: View {
+    let pack: CoursePack
+    @AppStorage("completedLessons") private var completed = ""
+    private var progress: String {
+        let ids = Set(completed.split(separator: "|").map(String.init))
+        let count = pack.lessons.filter { ids.contains($0.id) }.count
+        return "\(count) / \(pack.lessons.count) completed"
+    }
+    var body: some View {
+        Section(pack.titleAm) {
+            Text(pack.attribution).font(.caption)
+            NavigationLink("EzraGPT · የትምህርት ውይይት") {
+                CourseStudyChat(pack: pack, initialLesson: 0, wholeCourse: true)
+            }
+            Text(progress)
+            ForEach(pack.lessons) { lesson in
+                NavigationLink("Week " + lesson.week + " · " + lesson.title) {
+                    AcademyLessonDetail(pack: pack, lesson: lesson)
+                }
+            }
+        }
+    }
+}
+
+private struct AcademyLessonDetail: View {
+    let pack: CoursePack
+    let lesson: CoursePack.Lesson
+    @AppStorage("completedLessons") private var completed = ""
+    private var lessonIndex: Int {
+        pack.lessons.firstIndex { $0.id == lesson.id } ?? 0
+    }
+    private var isComplete: Bool {
+        completed.split(separator: "|").contains(Substring(lesson.id))
+    }
+    var body: some View {
+        VStack {
+            NativeText(title: lesson.title, bodyText: lesson.source + "\n\n" + lesson.body)
+            NavigationLink("Ask EzraGPT · መምህር ጠይቅ") {
+                CourseStudyChat(pack: pack, initialLesson: lessonIndex, wholeCourse: false)
+            }.padding(.horizontal)
+            if pack.id == "fidel" {
+                AcademyFidelActions(pack: pack, lesson: lesson)
+            }
+            if let questions = lesson.questions, !questions.isEmpty {
+                NavigationLink("Practice lesson · ልምምድ") {
+                    AcademyPracticeNative(questions: questions, lessonID: lesson.id)
+                }
+            }
+            Button(isComplete ? "Undo completion" : "Mark complete", action: toggleCompletion)
+                .buttonStyle(.borderedProminent)
+                .padding()
+        }
+    }
+    private func toggleCompletion() {
+        var ids = Set(completed.split(separator: "|").map(String.init))
+        if ids.contains(lesson.id) { ids.remove(lesson.id) }
+        else { ids.insert(lesson.id) }
+        completed = ids.sorted().joined(separator: "|")
+    }
+}
+
+private struct AcademyFidelActions: View {
+    let pack: CoursePack
+    let lesson: CoursePack.Lesson
+    private var families: [CoursePack.Family] {
+        lesson.families ?? pack.families ?? []
+    }
+    private var glyphs: [String] {
+        families.flatMap { $0.forms }
+    }
+    var body: some View {
+        VStack {
+            NavigationLink("Practice Fidel · ፊደል ልምምድ") {
+                FidelNativeQuiz(families: families)
+            }
+            NavigationLink("Trace letters · ፊደል ጻፍ") {
+                FidelNativeTrace(glyphs: glyphs)
+            }
+            NavigationLink("Listen · አዳምጥ") {
+                audioView
+            }
+        }.padding(.horizontal)
+    }
+    private var audioView: FidelNativeAudio {
+        FidelNativeAudio(clips: pack.recordings ?? [],
+                         letters: pack.letterRecordings ?? [],
+                         attribution: pack.attribution,
+                         policy: pack.rightsPolicy ?? "",
+                         review: pack.reviewStatus ?? "")
     }
 }
 struct QuizPack: Decodable {
