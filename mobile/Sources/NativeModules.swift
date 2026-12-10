@@ -328,6 +328,7 @@ struct AskNative: View {
     var body: some View {
         Form {
             Section("Ask in English or Amharic") {
+                NavigationLink("Online EzraGPT (private beta)") { EzraOnlineChat() }
                 TextField("ጥያቄዎን ይጻፉ", text: $query)
                 Button("Find source answer") { search() }.disabled(query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
             }
