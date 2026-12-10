@@ -100,6 +100,28 @@ let gitsaweByDate = {};
 let currentDate = new Date();
 let currentWudaseDay = new Date().getDay() || 7;
 let wudaseTextLang = 'en';
+// Weekday labels follow the prayer language independently of the app UI language.
+const WUDASE_WEEKDAYS = {
+  en: ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],
+  am: ['ሰኞ','ማክሰኞ','ረቡዕ','ሐሙስ','ዓርብ','ቅዳሜ','እሑድ'],
+  geez: ['ሰኑይ','ሠሉስ','ረቡዕ','ኃሙስ','ዓርብ','ቀዳሚት','እሑድ'],
+  ti: ['ሰኑይ','ሰሉስ','ረቡዕ','ሓሙስ','ዓርቢ','ቀዳም','ሰንበት'],
+  om: ['Wiixata','Kibxata','Roobii','Kamisa','Jimaata','Sanbata','Dilbata'],
+  so: ['Isniin','Talaado','Arbaco','Khamiis','Jimce','Sabti','Axad'],
+  de: ['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag']
+};
+function updateWudaseWeekdays() {
+  const names = WUDASE_WEEKDAYS[wudaseTextLang] || WUDASE_WEEKDAYS.en;
+  document.querySelectorAll('#weekdayTabs button[data-day]').forEach(b => {
+    const day = Number(b.dataset.day);
+    b.classList.toggle('active', day === currentWudaseDay);
+    b.setAttribute('aria-pressed', String(day === currentWudaseDay));
+    if (day >= 1 && day <= 7) {
+      b.textContent = names[day-1];
+      b.lang = wudaseTextLang === 'geez' ? 'gez' : wudaseTextLang;
+    }
+  });
+}
 const wudaseCache = {};
 let deferredPrompt = null;
 
@@ -217,7 +239,7 @@ function renderService(svc) {
 }
 
 document.getElementById('weekdayTabs').addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
+  const b = e.target.closest('button[data-day]'); if (!b) return;
   document.querySelectorAll('#weekdayTabs button').forEach(x=>x.classList.remove('active'));
   b.classList.add('active'); currentWudaseDay = +b.dataset.day; if(currentWudaseDay>=8&&wudaseTextLang==='en'){wudaseTextLang='geez';document.querySelectorAll('#wudaseLang button').forEach(x=>x.classList.toggle('active',x.dataset.lang==='geez'));} loadWudase();
 });
@@ -229,6 +251,7 @@ document.getElementById('wudaseLang').addEventListener('click', e => {
 const DAY_FILES = {1:'01-monday',2:'02-tuesday',3:'03-wednesday',4:'04-thursday',5:'05-friday',6:'06-saturday',7:'07-sunday',8:'08-yiwedswea',9:'09-anqetse-birhan'};
 
 async function loadWudase() {
+  updateWudaseWeekdays();
   const el = document.getElementById('wudaseContent');
   const key = `${wudaseTextLang}-${DAY_FILES[currentWudaseDay]}`;
   if(['ti','om','so','de'].includes(wudaseTextLang)){const lang=wudaseTextLang,day=DAY_FILES[currentWudaseDay];el.textContent='Loading draft translation…';try{const res=await fetch('./content/prayers/wudase-draft-translations.json');if(!res.ok)throw Error();const pack=await res.json();if(key!==`${wudaseTextLang}-${DAY_FILES[currentWudaseDay]}`)return;const reading=pack.languages?.[lang]?.[day];if(reading)renderWudase({...reading,notice:pack.notice,source:pack.source});else el.textContent='Draft translation for this day is not yet available. Monday is available.';}catch{if(key===`${wudaseTextLang}-${DAY_FILES[currentWudaseDay]}`)el.textContent='Draft translation unavailable.';}return;}
