@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "somali-beginner",
+  "title": "Beginner Somali",
+  "titleAm": "Af Soomaali",
+  "language": "so",
+  "attribution": "Original Tewahedo One beginner learning draft. Not a translation of a published textbook. Native-speaker review pending.",
+  "reviewStatus": "Editorial draft",
+  "lessons": [
+    {
+      "id": "somali-beginner-1",
+      "week": "01",
+      "title": "Greetings",
+      "body": "Salaan — greeting\nSidee tahay? — How are you?\nMahadsanid — Thank you\nNabad — peace\nPractice asking how a friend is.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "Which means thank you?",
+          "options": [
+            "Nabad",
+            "Mahadsanid",
+            "Biyo",
+            "Guri"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Which means peace?",
+          "options": [
+            "Nabad",
+            "Guri",
+            "Buug",
+            "Biyo"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "somali-beginner-2",
+      "week": "02",
+      "title": "Alphabet and vowel length",
+      "body": "Somali uses a Latin-based alphabet. The five vowel letters a, e, i, o, u can be doubled to mark long vowels. The combinations dh, kh and sh represent consonant sounds. Practice with a speaker.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "Which is a doubled vowel?",
+          "options": [
+            "sh",
+            "dh",
+            "aa",
+            "kh"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Which is a vowel letter?",
+          "options": [
+            "d",
+            "u",
+            "k",
+            "b"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "somali-beginner-3",
+      "week": "03",
+      "title": "Family",
+      "body": "Hooyo — mother\nAabbe — father\nWalaal — sibling\nQoys — family\nPractice the long vowels in hooyo and aabbe.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "Which means mother?",
+          "options": [
+            "Aabbe",
+            "Qoys",
+            "Hooyo",
+            "Walaal"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Which means family?",
+          "options": [
+            "Qoys",
+            "Guri",
+            "Biyo",
+            "Buug"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "somali-beginner-4",
+      "week": "04",
+      "title": "Everyday words",
+      "body": "Guri — house\nBiyo — water\nBuug — book\nAlbaab — door\nMatch each word to its meaning.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "Which means water?",
+          "options": [
+            "Guri",
+            "Biyo",
+            "Buug",
+            "Albaab"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Which means book?",
+          "options": [
+            "Albaab",
+            "Guri",
+            "Buug",
+            "Biyo"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "somali-beginner-5",
+      "week": "05",
+      "title": "Numbers 1–5",
+      "body": "Kow — 1\nLaba — 2\nSaddex — 3\nAfar — 4\nShan — 5\nCount objects in Somali.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "Which is three?",
+          "options": [
+            "Laba",
+            "Saddex",
+            "Afar",
+            "Shan"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "What number is shan?",
+          "options": [
+            "1",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "somali-beginner-6",
+      "week": "06",
+      "title": "Pronouns",
+      "body": "Aniga — I / me\nAdiga — you (singular)\nIsaga — he / him\nIyada — she / her\nAnnaga — we / us (exclusive)\nSomali also distinguishes inclusive and exclusive we.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "Which means I / me?",
+          "options": [
+            "Adiga",
+            "Isaga",
+            "Aniga",
+            "Iyada"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Which means she / her?",
+          "options": [
+            "Iyada",
+            "Aniga",
+            "Adiga",
+            "Isaga"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
