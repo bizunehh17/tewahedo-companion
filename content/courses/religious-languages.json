@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "notice": "Independent publisher editions; not a replacement for the Ethiopian Orthodox 81-book Bible. Scripture is not an AI translation. Installed text is displayed only when local content exists. Original prayers below are educational drafts, not official liturgical translations.",
+  "editions": [
+    {
+      "id": "gaz",
+      "language": "Afaan Oromoo",
+      "title": "Kitaaba Qulqulluu — Western Oromo, Latin script",
+      "scope": "Bible",
+      "copyright": "Biblica, Inc. © 2022",
+      "license": "CC BY-SA 4.0",
+      "source": "https://ebible.org/details.php?id=gaz",
+      "status": "approved-license-import-pending"
+    },
+    {
+      "id": "gaze",
+      "language": "Afaan Oromoo",
+      "title": "ክታበ ቁልቁሉ — Western Oromo, Ethiopic script",
+      "scope": "Bible",
+      "copyright": "Biblica, Inc. © 2022",
+      "license": "CC BY-SA 4.0",
+      "source": "https://ebible.org/details.php?id=gaze",
+      "status": "approved-license-import-pending"
+    },
+    {
+      "id": "gax",
+      "language": "Guji Oromo",
+      "title": "Kitaaba Woyyuu",
+      "scope": "Bible",
+      "copyright": "The Word for the World International © 2025; contributor Bible Society of Ethiopia",
+      "license": "CC BY-SA 4.0",
+      "source": "https://ebible.org/details.php?id=gax",
+      "status": "approved-license-import-pending"
+    },
+    {
+      "id": "dwrl",
+      "language": "Dawro",
+      "title": "Geeshsha Mas'aafaa",
+      "scope": "Bible",
+      "copyright": "The Word for the World International © 2024",
+      "license": "CC BY-SA 4.0",
+      "source": "https://ebible.org/details.php?id=dwrl",
+      "status": "approved-license-import-pending"
+    },
+    {
+      "id": "gofwftw",
+      "language": "Gofa",
+      "title": "Gofa New Testament",
+      "scope": "New Testament",
+      "copyright": "The Word for the World International © 2011–2013",
+      "license": "CC BY 4.0",
+      "source": "https://ebible.org/details.php?id=gofwftw",
+      "status": "approved-license-import-pending"
+    },
+    {
+      "id": "jnje",
+      "language": "Yemsa",
+      "title": "ጋዶ ቴያ",
+      "scope": "New Testament",
+      "copyright": "The Word for the World International © 2025",
+      "license": "CC BY-SA 4.0",
+      "source": "https://ebible.org/details.php?id=jnje",
+      "status": "approved-license-import-pending"
+    },
+    {
+      "id": "som",
+      "language": "Soomaali",
+      "title": "Kitaabka Quduuska Ah",
+      "scope": "Bible",
+      "copyright": "SIM Kenya © 1979, 2008",
+      "license": "CC BY-NC-ND; additional review required",
+      "source": "https://ebible.org/details.php?id=som",
+      "status": "review-required"
+    },
+    {
+      "id": "wal",
+      "language": "Wolaytta",
+      "title": "Wolaytta Bible portions",
+      "scope": "Portions",
+      "copyright": "SIM © 2004",
+      "license": "CC BY-NC-ND; additional review required",
+      "source": "https://ebible.org/details.php?id=wal",
+      "status": "review-required"
+    }
+  ],
+  "readings": [
+    {
+      "id": "om-gratitude",
+      "language": "Afaan Oromoo",
+      "category": "prayer",
+      "title": "Kadhannaa galataa",
+      "text": "Yaa Waaqayyo, guyyaa kanaaf si galateeffanna. Jaalala, nagaa fi ogummaa nuuf kenni. Warra rakkatan gargaaruuf nu jabeessi. Ameen.",
+      "english": "Lord, we thank You for this day. Grant us love, peace and wisdom. Strengthen us to help those in need. Amen.",
+      "references": [
+        "Psalm 100",
+        "James 1:5"
+      ],
+      "review": "Original devotional draft; native-speaker and clergy review pending."
+    },
+    {
+      "id": "ti-gratitude",
+      "language": "ትግርኛ",
+      "category": "prayer",
+      "title": "ጸሎት ምስጋና",
+      "text": "ኦ እግዚኣብሔር፣ ስለዛ መዓልቲ ነመስግነካ። ፍቕሪ፣ ሰላምን ጥበብን ሃበና። ንዝተጸገሙ ክንሕግዝ ሓግዘና። ኣሜን።",
+      "english": "Lord, we thank You for this day. Grant us love, peace and wisdom. Help us to assist those in need. Amen.",
+      "references": [
+        "Psalm 100",
+        "James 1:5"
+      ],
+      "review": "Original devotional draft; native-speaker and clergy review pending."
+    },
+    {
+      "id": "so-gratitude",
+      "language": "Soomaali",
+      "category": "prayer",
+      "title": "Ducada mahadnaqga",
+      "text": "Ilaahow, maalintan waan kaaga mahadnaqaynaa. Na sii jacayl, nabad iyo xikmad. Naga caawi inaan caawinno dadka baahan. Aamiin.",
+      "english": "God, we thank You for this day. Give us love, peace and wisdom. Help us to help people in need. Amen.",
+      "references": [
+        "Psalm 100",
+        "James 1:5"
+      ],
+      "review": "Original devotional draft; native-speaker and clergy review pending."
+    },
+    {
+      "id": "om-neighbor",
+      "language": "Afaan Oromoo",
+      "category": "faith-study",
+      "title": "Jaalala ollaa",
+      "text": "Ollaa kee jaalladhu. Nama rakkate gargaari. Namaaf dhiifama godhi. Kitaaba Qulqulluu dubbisi, waa'ee jaalalaa irratti mari'adhu.",
+      "english": "Love your neighbor. Help someone in need. Forgive others. Read Scripture and discuss love.",
+      "references": [
+        "Luke 10:25–37",
+        "Matthew 22:37–40"
+      ],
+      "review": "Original study draft; not a quotation or official catechism."
+    },
+    {
+      "id": "ti-neighbor",
+      "language": "ትግርኛ",
+      "category": "faith-study",
+      "title": "ፍቕሪ ብጻይ",
+      "text": "ንብጻይካ ኣፍቅር። ንዝተጸገመ ሓግዝ። ይቕረ በል። መጽሓፍ ቅዱስ ኣንብብ፣ ብዛዕባ ፍቕሪ ተዘራረብ።",
+      "english": "Love your neighbor. Help those in need. Forgive. Read Scripture and discuss love.",
+      "references": [
+        "Luke 10:25–37",
+        "Matthew 22:37–40"
+      ],
+      "review": "Original study draft; native-speaker and clergy review pending."
+    },
+    {
+      "id": "so-neighbor",
+      "language": "Soomaali",
+      "category": "faith-study",
+      "title": "Jacaylka deriska",
+      "text": "Deriskaaga jeclow. Caawi dadka baahan. Dadka kale cafi. Kitaabka Quduuska ah akhri oo ka wada hadla jacaylka.",
+      "english": "Love your neighbor. Help people in need. Forgive others. Read the Bible and discuss love.",
+      "references": [
+        "Luke 10:25–37",
+        "Matthew 22:37–40"
+      ],
+      "review": "Original study draft; native-speaker and clergy review pending."
+    }
+  ]
+}
