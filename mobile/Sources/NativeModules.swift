@@ -250,10 +250,12 @@ struct AcademyNative: View {
         List {
             ForEach(packs, id: \.id) { p in Section(p.titleAm) {
                 Text(p.attribution).font(.caption)
+                NavigationLink("Course study chat · የትምህርት ውይይት") { CourseStudyChat(pack: p, initialLesson: 0, wholeCourse: true) }
                 Text("\(p.lessons.filter { completed.split(separator: "|").contains(Substring($0.id)) }.count) / \(p.lessons.count) completed")
                 ForEach(p.lessons) { l in NavigationLink("Week " + l.week + " · " + l.title) {
                     VStack {
                         NativeText(title: l.title, bodyText: l.source + "\n\n" + l.body)
+                        NavigationLink("Chat with lesson tutor · መምህር ጠይቅ") { CourseStudyChat(pack: p, initialLesson: p.lessons.firstIndex(where: { $0.id == l.id }) ?? 0, wholeCourse: false) }.padding(.horizontal)
                         if p.id == "fidel" {
                             NavigationLink("Practice Fidel · ፊደል ልምምድ") { FidelNativeQuiz(families: l.families ?? p.families ?? []) }.padding(.horizontal)
                             NavigationLink("Trace letters · ፊደል ጻፍ") { FidelNativeTrace(glyphs: (l.families ?? p.families ?? []).flatMap { $0.forms }) }.padding(.horizontal)
