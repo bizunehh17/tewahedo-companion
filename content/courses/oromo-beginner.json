@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "oromo-beginner",
+  "title": "Beginner Afaan Oromo",
+  "titleAm": "Afaan Oromoo",
+  "language": "om",
+  "attribution": "Original Tewahedo One beginner learning draft. Not a translation of a published textbook. Native-speaker review pending.",
+  "reviewStatus": "Editorial draft",
+  "lessons": [
+    {
+      "id": "oromo-beginner-1",
+      "week": "01",
+      "title": "Greetings",
+      "body": "Akkam? — How are you?\nNagaa — peace / well-being\nGalatoomi — Thank you (to one person).\nPractice greeting a friend and responding politely.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "Which means thank you?",
+          "options": [
+            "Akkam?",
+            "Galatoomi",
+            "Mana",
+            "Bishaan"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "What is nagaa?",
+          "options": [
+            "Peace",
+            "Water",
+            "Book",
+            "House"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "oromo-beginner-2",
+      "week": "02",
+      "title": "Latin alphabet and vowel length",
+      "body": "Afaan Oromo uses the Latin-based Qubee alphabet. The vowels are a, e, i, o, u. Doubled vowels indicate length; doubled consonants also matter. Read mana (house) and maatii (family). Do not assume English pronunciation.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "Which spelling contains a doubled vowel?",
+          "options": [
+            "mana",
+            "maatii",
+            "nama",
+            "lafa"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Which is a vowel?",
+          "options": [
+            "b",
+            "k",
+            "u",
+            "m"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "oromo-beginner-3",
+      "week": "03",
+      "title": "Family and people",
+      "body": "Haadha — mother\nAbbaa — father\nMaatii — family\nNama — person\nPractice matching each word to its English meaning.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "Which means mother?",
+          "options": [
+            "Abbaa",
+            "Nama",
+            "Haadha",
+            "Maatii"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Which means family?",
+          "options": [
+            "Maatii",
+            "Mana",
+            "Bishaan",
+            "Nama"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "oromo-beginner-4",
+      "week": "04",
+      "title": "Everyday vocabulary",
+      "body": "Mana — house\nBishaan — water\nKitaaba — book\nLafa — land / ground\nRead each word aloud with a teacher or native speaker.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "Which means water?",
+          "options": [
+            "Mana",
+            "Bishaan",
+            "Kitaaba",
+            "Lafa"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Which means book?",
+          "options": [
+            "Lafa",
+            "Mana",
+            "Kitaaba",
+            "Bishaan"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "oromo-beginner-5",
+      "week": "05",
+      "title": "Numbers 1–5",
+      "body": "Tokko — 1\nLama — 2\nSadii — 3\nAfur — 4\nShan — 5\nCount five objects and write the number words.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "What number is sadii?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Which means five?",
+          "options": [
+            "Tokko",
+            "Lama",
+            "Afur",
+            "Shan"
+          ],
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "oromo-beginner-6",
+      "week": "06",
+      "title": "Pronouns and short phrases",
+      "body": "Ani — I\nAti — you (singular)\nInni — he\nIsheen — she\nNuti — we\nMaqaan koo ... — My name ...\nPractice introducing yourself with a speaker.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "Which means I?",
+          "options": [
+            "Ati",
+            "Ani",
+            "Nuti",
+            "Inni"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Which means we?",
+          "options": [
+            "Isheen",
+            "Ati",
+            "Nuti",
+            "Ani"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}
