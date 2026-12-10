@@ -1,0 +1,516 @@
+{
+  "schemaVersion": 1,
+  "notice": "Source inventory only. No remote media or full texts imported. Source addresses are attribution/provenance, not external reading controls. Rights labels are not release approval. Bible translations are separate from the Orthodox 81-book canon.",
+  "entries": [
+    {
+      "id": "lang-resource-1",
+      "language": "oromo",
+      "name": "Afaan Oromoo",
+      "category": "learning",
+      "title": "Peace Corps Oromo course",
+      "source": "https://fsi-languages.yojik.eu/languages/PeaceCorps/Oromo/ED226615.pdf",
+      "rights": "US government origin; edition review pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-2",
+      "language": "oromo",
+      "name": "Afaan Oromoo",
+      "category": "reading",
+      "title": "African Storybook Oromo",
+      "source": "https://github.com/global-asp/asp-source/tree/master/om",
+      "rights": "CC BY or CC BY-NC per story",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-3",
+      "language": "tigrinya",
+      "name": "ትግርኛ",
+      "category": "reading",
+      "title": "African Storybook Tigrinya",
+      "source": "https://github.com/global-asp/asp-source/tree/master/ti",
+      "rights": "CC BY or CC BY-NC per story",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-4",
+      "language": "somali",
+      "name": "Soomaali",
+      "category": "reading",
+      "title": "African Storybook Somali",
+      "source": "https://github.com/global-asp/asp-source/tree/master/so",
+      "rights": "CC BY or CC BY-NC per story",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-5",
+      "language": "oromo",
+      "name": "oromo",
+      "category": "speech",
+      "title": "Afrivoice Ethiopia",
+      "source": "https://huggingface.co/datasets/DigitalUmuganda/Afrivoice_Ethiopia",
+      "rights": "CC BY 4.0; gated access, individual clip review",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-6",
+      "language": "tigrinya",
+      "name": "tigrinya",
+      "category": "speech",
+      "title": "Afrivoice Ethiopia",
+      "source": "https://huggingface.co/datasets/DigitalUmuganda/Afrivoice_Ethiopia",
+      "rights": "CC BY 4.0; gated access, individual clip review",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-7",
+      "language": "sidama",
+      "name": "sidama",
+      "category": "speech",
+      "title": "Afrivoice Ethiopia",
+      "source": "https://huggingface.co/datasets/DigitalUmuganda/Afrivoice_Ethiopia",
+      "rights": "CC BY 4.0; gated access, individual clip review",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-8",
+      "language": "wolaytta",
+      "name": "wolaytta",
+      "category": "speech",
+      "title": "Afrivoice Ethiopia",
+      "source": "https://huggingface.co/datasets/DigitalUmuganda/Afrivoice_Ethiopia",
+      "rights": "CC BY 4.0; gated access, individual clip review",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-9",
+      "language": "amharic",
+      "name": "amharic",
+      "category": "speech",
+      "title": "Afrivoice Ethiopia",
+      "source": "https://huggingface.co/datasets/DigitalUmuganda/Afrivoice_Ethiopia",
+      "rights": "CC BY 4.0; gated access, individual clip review",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-10",
+      "language": "oromo",
+      "name": "oromo",
+      "category": "learning",
+      "title": "Ethiopian language resource discovery",
+      "source": "https://ethionlp.github.io/languages/",
+      "rights": "Discovery index; individual resource rights vary",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-11",
+      "language": "tigrinya",
+      "name": "tigrinya",
+      "category": "learning",
+      "title": "Ethiopian language resource discovery",
+      "source": "https://ethionlp.github.io/languages/",
+      "rights": "Discovery index; individual resource rights vary",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-12",
+      "language": "somali",
+      "name": "somali",
+      "category": "learning",
+      "title": "Ethiopian language resource discovery",
+      "source": "https://ethionlp.github.io/languages/",
+      "rights": "Discovery index; individual resource rights vary",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-13",
+      "language": "sidama",
+      "name": "sidama",
+      "category": "learning",
+      "title": "Ethiopian language resource discovery",
+      "source": "https://ethionlp.github.io/languages/",
+      "rights": "Discovery index; individual resource rights vary",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-14",
+      "language": "wolaytta",
+      "name": "wolaytta",
+      "category": "learning",
+      "title": "Ethiopian language resource discovery",
+      "source": "https://ethionlp.github.io/languages/",
+      "rights": "Discovery index; individual resource rights vary",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-15",
+      "language": "afar",
+      "name": "afar",
+      "category": "learning",
+      "title": "Ethiopian language resource discovery",
+      "source": "https://ethionlp.github.io/languages/",
+      "rights": "Discovery index; individual resource rights vary",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-16",
+      "language": "harari",
+      "name": "harari",
+      "category": "learning",
+      "title": "Ethiopian language resource discovery",
+      "source": "https://ethionlp.github.io/languages/",
+      "rights": "Discovery index; individual resource rights vary",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-17",
+      "language": "hadiyya",
+      "name": "hadiyya",
+      "category": "learning",
+      "title": "Ethiopian language resource discovery",
+      "source": "https://ethionlp.github.io/languages/",
+      "rights": "Discovery index; individual resource rights vary",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-18",
+      "language": "kambaata",
+      "name": "kambaata",
+      "category": "learning",
+      "title": "Ethiopian language resource discovery",
+      "source": "https://ethionlp.github.io/languages/",
+      "rights": "Discovery index; individual resource rights vary",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-19",
+      "language": "gamo",
+      "name": "gamo",
+      "category": "learning",
+      "title": "Ethiopian language resource discovery",
+      "source": "https://ethionlp.github.io/languages/",
+      "rights": "Discovery index; individual resource rights vary",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-20",
+      "language": "kafa",
+      "name": "kafa",
+      "category": "learning",
+      "title": "Ethiopian language resource discovery",
+      "source": "https://ethionlp.github.io/languages/",
+      "rights": "Discovery index; individual resource rights vary",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-21",
+      "language": "nuer",
+      "name": "nuer",
+      "category": "learning",
+      "title": "Ethiopian language resource discovery",
+      "source": "https://ethionlp.github.io/languages/",
+      "rights": "Discovery index; individual resource rights vary",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-22",
+      "language": "anuak",
+      "name": "anuak",
+      "category": "learning",
+      "title": "Ethiopian language resource discovery",
+      "source": "https://ethionlp.github.io/languages/",
+      "rights": "Discovery index; individual resource rights vary",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-23",
+      "language": "gumuz",
+      "name": "gumuz",
+      "category": "learning",
+      "title": "Ethiopian language resource discovery",
+      "source": "https://ethionlp.github.io/languages/",
+      "rights": "Discovery index; individual resource rights vary",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-24",
+      "language": "silte",
+      "name": "silte",
+      "category": "learning",
+      "title": "Ethiopian language resource discovery",
+      "source": "https://ethionlp.github.io/languages/",
+      "rights": "Discovery index; individual resource rights vary",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-25",
+      "language": "gurage",
+      "name": "gurage",
+      "category": "learning",
+      "title": "Ethiopian language resource discovery",
+      "source": "https://ethionlp.github.io/languages/",
+      "rights": "Discovery index; individual resource rights vary",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-26",
+      "language": "all",
+      "name": "Multiple languages",
+      "category": "learning",
+      "title": "Ethiopian Languages Box",
+      "source": "https://ethiopia.linguabox.org/",
+      "rights": "Permission review pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-27",
+      "language": "all",
+      "name": "Multiple languages",
+      "category": "learning",
+      "title": "Digital Ethiopia learning resources",
+      "source": "https://learning.gov.et/downloadable-resources/",
+      "rights": "Permission review pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-28",
+      "language": "all",
+      "name": "Multiple languages",
+      "category": "dictionary",
+      "title": "PanLex",
+      "source": "https://panlex.org/",
+      "rights": "CC0 data; import pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-29",
+      "language": "geez",
+      "name": "ግእዝ",
+      "category": "dictionary",
+      "title": "Dillmann lexicon",
+      "source": "https://betamasaheft.awhamburg.de/Dillmann/about.html",
+      "rights": "Edition and data license review pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-30",
+      "language": "oromo",
+      "name": "Afaan Oromoo",
+      "category": "bible",
+      "title": "Biblica Open New Oromo Contemporary Version, Latin script",
+      "source": "https://ebible.org/details.php?id=gaz",
+      "rights": "CC BY-SA 4.0; Biblica 2022",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-31",
+      "language": "oromo",
+      "name": "Afaan Oromoo",
+      "category": "bible",
+      "title": "Biblica Open New Oromo Contemporary Version, Ethiopic script",
+      "source": "https://ebible.org/gaze/copyright.htm",
+      "rights": "CC BY-SA 4.0; Biblica 2022",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-32",
+      "language": "oromo",
+      "name": "Guji Oromo",
+      "category": "bible",
+      "title": "Kitaaba Woyyuu",
+      "source": "https://ebible.org/details.php?id=gax",
+      "rights": "CC BY-SA 4.0; The Word for the World International 2025",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-33",
+      "language": "wolaytta",
+      "name": "Wolaytta",
+      "category": "bible",
+      "title": "Wolaytta Bible portions",
+      "source": "https://ebible.org/find/details.php?id=wal",
+      "rights": "CC BY-NC-ND 3.0; unmodified text, noncommercial only",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-34",
+      "language": "dawro",
+      "name": "dawro",
+      "category": "bible",
+      "title": "eBible translation discovery",
+      "source": "https://ebible.org/find/country.php?c=ET",
+      "rights": "Edition-specific permission and scope pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-35",
+      "language": "gamo",
+      "name": "gamo",
+      "category": "bible",
+      "title": "eBible translation discovery",
+      "source": "https://ebible.org/find/country.php?c=ET",
+      "rights": "Edition-specific permission and scope pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-36",
+      "language": "gofa",
+      "name": "gofa",
+      "category": "bible",
+      "title": "eBible translation discovery",
+      "source": "https://ebible.org/find/country.php?c=ET",
+      "rights": "Edition-specific permission and scope pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-37",
+      "language": "somali",
+      "name": "somali",
+      "category": "bible",
+      "title": "eBible translation discovery",
+      "source": "https://ebible.org/find/country.php?c=ET",
+      "rights": "Edition-specific permission and scope pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-38",
+      "language": "banna",
+      "name": "banna",
+      "category": "bible",
+      "title": "eBible translation discovery",
+      "source": "https://ebible.org/find/country.php?c=ET",
+      "rights": "Edition-specific permission and scope pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-39",
+      "language": "maale",
+      "name": "maale",
+      "category": "bible",
+      "title": "eBible translation discovery",
+      "source": "https://ebible.org/find/country.php?c=ET",
+      "rights": "Edition-specific permission and scope pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-40",
+      "language": "melo",
+      "name": "melo",
+      "category": "bible",
+      "title": "eBible translation discovery",
+      "source": "https://ebible.org/find/country.php?c=ET",
+      "rights": "Edition-specific permission and scope pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-41",
+      "language": "murle",
+      "name": "murle",
+      "category": "bible",
+      "title": "eBible translation discovery",
+      "source": "https://ebible.org/find/country.php?c=ET",
+      "rights": "Edition-specific permission and scope pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-42",
+      "language": "oyda",
+      "name": "oyda",
+      "category": "bible",
+      "title": "eBible translation discovery",
+      "source": "https://ebible.org/find/country.php?c=ET",
+      "rights": "Edition-specific permission and scope pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-43",
+      "language": "yemsa",
+      "name": "yemsa",
+      "category": "bible",
+      "title": "eBible translation discovery",
+      "source": "https://ebible.org/find/country.php?c=ET",
+      "rights": "Edition-specific permission and scope pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-44",
+      "language": "gayil",
+      "name": "gayil",
+      "category": "bible",
+      "title": "eBible translation discovery",
+      "source": "https://ebible.org/find/country.php?c=ET",
+      "rights": "Edition-specific permission and scope pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-45",
+      "language": "tigrinya",
+      "name": "tigrinya",
+      "category": "bible",
+      "title": "Ethiopian Bibles XML collection",
+      "source": "https://github.com/wuletawwonte/ethiopian-bibles",
+      "rights": "Uploader claims public domain; original publisher rights unverified",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-46",
+      "language": "sidama",
+      "name": "sidama",
+      "category": "bible",
+      "title": "Ethiopian Bibles XML collection",
+      "source": "https://github.com/wuletawwonte/ethiopian-bibles",
+      "rights": "Uploader claims public domain; original publisher rights unverified",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-47",
+      "language": "hadiyya",
+      "name": "hadiyya",
+      "category": "bible",
+      "title": "Ethiopian Bibles XML collection",
+      "source": "https://github.com/wuletawwonte/ethiopian-bibles",
+      "rights": "Uploader claims public domain; original publisher rights unverified",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-48",
+      "language": "nuer",
+      "name": "nuer",
+      "category": "bible",
+      "title": "Ethiopian Bibles XML collection",
+      "source": "https://github.com/wuletawwonte/ethiopian-bibles",
+      "rights": "Uploader claims public domain; original publisher rights unverified",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-49",
+      "language": "geez",
+      "name": "ግእዝ",
+      "category": "prayer",
+      "title": "Walters Ethiopian prayer book W.784",
+      "source": "https://art.thewalters.org/files/pdf/W784.pdf",
+      "rights": "Facsimile identified; item-level reuse review pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-50",
+      "language": "geez",
+      "name": "ግእዝ",
+      "category": "religious",
+      "title": "Open Ge'ez Heritage Archive",
+      "source": "https://www.abyssinianorthodox.university/open-education/heritage-archive",
+      "rights": "Manuscript-level rights and provenance review pending",
+      "status": "catalog-only"
+    },
+    {
+      "id": "lang-resource-51",
+      "language": "geez",
+      "name": "ግእዝ",
+      "category": "religious",
+      "title": "Ethiopian Orthodox manuscript catalogue",
+      "source": "https://www.ethiopianorthodox.org/amharic/holybooks/microfilmed%20manuscripts_aug2019.pdf",
+      "rights": "Catalogue only; individual manuscript rights pending",
+      "status": "catalog-only"
+    }
+  ]
+}
