@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tewahedo-v77';
+const CACHE_NAME = 'tewahedo-v78';
 const ASSETS = [
   "./",
   "./index.html",
@@ -8,7 +8,7 @@ const ASSETS = [
   "./content/churches/us-directory.json",
   "./content/churches/us-leadership.json",
   "./assistant.js?v=72",
-  "./courses.js?v=75",
+  "./courses.js?v=78",
   "./feedback.js?v=57",
   "./content/courses/pillars.json",
   "./content/courses/fidel.json",
