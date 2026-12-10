@@ -256,7 +256,7 @@ struct AcademyNative: View {
         .task { loadPacks() }
     }
     private func loadPacks() {
-        let ids = ["pillars","sacraments","fidel","ethiopic-numbers","amharic-beginner","geez-foundations"]
+        let ids = ["pillars","sacraments","fidel","ethiopic-numbers","amharic-beginner","geez-foundations","oromo-beginner","tigrinya-beginner","somali-beginner"]
         packs = ids.compactMap { id in
             try? LocalContent.load("courses/" + id + ".json", as: CoursePack.self)
         }
