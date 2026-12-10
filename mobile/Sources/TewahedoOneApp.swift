@@ -204,6 +204,7 @@ struct PrayerView: View {
     @AppStorage("readerScale") private var scale = 1.0
     var body: some View {
         VStack {
+            NavigationLink("ውዳሴ ማርያም · Praise of Mary") { WudaseWeekNative() }.padding(.horizontal)
             Picker("Language", selection: $language) {
                 Text("ግዕዝ").tag("gez"); Text("አማርኛ").tag("am"); Text("English").tag("en")
             }.pickerStyle(.segmented).padding()
