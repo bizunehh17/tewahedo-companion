@@ -248,6 +248,7 @@ struct AcademyNative: View {
     var body: some View {
         List {
             NavigationLink("Ethiopian language resources · የቋንቋ ምንጮች") { LanguageResourcesNative() }
+            NavigationLink("Multilingual Scripture and prayers") { ReligiousLanguageLibrary() }
             ForEach(packs, id: \.id) { pack in
                 AcademyCourseSection(pack: pack)
             }
