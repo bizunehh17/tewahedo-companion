@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "tigrinya-beginner",
+  "title": "Beginner Tigrinya",
+  "titleAm": "ትግርኛ",
+  "language": "ti",
+  "attribution": "Original Tewahedo One beginner learning draft. Not a translation of a published textbook. Native-speaker review pending.",
+  "reviewStatus": "Editorial draft",
+  "lessons": [
+    {
+      "id": "tigrinya-beginner-1",
+      "week": "01",
+      "title": "Greetings",
+      "body": "ሰላም — hello / peace\nከመይ ኣለኻ? — How are you? (to a male)\nከመይ ኣለኺ? — How are you? (to a female)\nየቐንየለይ — Thank you.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "Which is a greeting?",
+          "options": [
+            "ሰላም",
+            "ማይ",
+            "ገዛ",
+            "መጽሓፍ"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Which is a thank-you expression?",
+          "options": [
+            "ሰላም",
+            "የቐንየለይ",
+            "ማይ",
+            "ገዛ"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "tigrinya-beginner-2",
+      "week": "02",
+      "title": "Ethiopic script",
+      "body": "Tigrinya is written in Ethiopic script. Familiar Amharic glyphs may have different sound values or spelling conventions in Tigrinya. Practice copying ሀ ለ መ ሰ ረ and review pronunciation with a speaker.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "Which writing system is used?",
+          "options": [
+            "Ethiopic",
+            "Cyrillic",
+            "Greek",
+            "Hangul"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Which is an Ethiopic character?",
+          "options": [
+            "B",
+            "ለ",
+            "K",
+            "Z"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "tigrinya-beginner-3",
+      "week": "03",
+      "title": "Family",
+      "body": "ኣደ — mother\nኣቦ — father\nሓው — brother\nሓፍቲ — sister\nPractice identifying family words.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "Which means father?",
+          "options": [
+            "ኣደ",
+            "ሓው",
+            "ኣቦ",
+            "ሓፍቲ"
+          ],
+          "answer": 2
+        },
+        {
+          "prompt": "Which means sister?",
+          "options": [
+            "ሓፍቲ",
+            "ኣቦ",
+            "ኣደ",
+            "ሓው"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "tigrinya-beginner-4",
+      "week": "04",
+      "title": "Everyday words",
+      "body": "ገዛ — house\nማይ — water\nመጽሓፍ — book\nበሪ — door\nCopy the words and match them to objects.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "Which means water?",
+          "options": [
+            "ገዛ",
+            "ማይ",
+            "በሪ",
+            "መጽሓፍ"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Which means book?",
+          "options": [
+            "በሪ",
+            "ገዛ",
+            "መጽሓፍ",
+            "ማይ"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "tigrinya-beginner-5",
+      "week": "05",
+      "title": "Numbers 1–5",
+      "body": "ሓደ — 1\nክልተ — 2\nሰለስተ — 3\nኣርባዕተ — 4\nሓሙሽተ — 5\nPractice counting.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "What number is ክልተ?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "5"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Which means five?",
+          "options": [
+            "ሓደ",
+            "ሰለስተ",
+            "ሓሙሽተ",
+            "ኣርባዕተ"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "tigrinya-beginner-6",
+      "week": "06",
+      "title": "Pronouns",
+      "body": "ኣነ — I\nንስኻ — you (male singular)\nንስኺ — you (female singular)\nንሱ — he\nንሳ — she\nንሕና — we.",
+      "source": "Original Tewahedo One exercise; native-speaker review pending",
+      "questions": [
+        {
+          "prompt": "Which means I?",
+          "options": [
+            "ንሱ",
+            "ኣነ",
+            "ንሳ",
+            "ንሕና"
+          ],
+          "answer": 1
+        },
+        {
+          "prompt": "Which means we?",
+          "options": [
+            "ንሕና",
+            "ንስኻ",
+            "ኣነ",
+            "ንሳ"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
