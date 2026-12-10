@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tewahedo-v70';
+const CACHE_NAME = 'tewahedo-v71';
 const ASSETS = [
   "./",
   "./index.html",
@@ -7,8 +7,8 @@ const ASSETS = [
   "./content/mezmur/catalog.json",
   "./content/churches/us-directory.json",
   "./content/churches/us-leadership.json",
-  "./assistant.js?v=59",
-  "./courses.js?v=70",
+  "./assistant.js?v=71",
+  "./courses.js?v=71",
   "./feedback.js?v=57",
   "./content/courses/pillars.json",
   "./content/courses/fidel.json",
@@ -175,7 +175,7 @@ const ASSETS = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(["./index.html","./assistant.js?v=59","./app.js?v=57","./architecture.js?v=58","./ui.css?v=57"]);
+    await cache.addAll(["./index.html","./assistant.js?v=71","./app.js?v=57","./architecture.js?v=58","./ui.css?v=57"]);
     await Promise.allSettled(ASSETS.map(async path=>{if(!await cache.match(path))await cache.add(path);}));
   }).then(() => self.skipWaiting()));
 });
