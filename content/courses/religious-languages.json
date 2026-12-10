@@ -81,6 +81,16 @@
       "license": "CC BY-NC-ND; additional review required",
       "source": "https://ebible.org/details.php?id=wal",
       "status": "review-required"
+    },
+    {
+      "id": "mdyeth",
+      "language": "Maale",
+      "title": "ጌኤዦ ማፃኣፖ — Maale Bible",
+      "scope": "Bible",
+      "copyright": "Bible Society of Ethiopia; see publisher copyright notice",
+      "license": "CC BY-SA 4.0",
+      "source": "https://ebible.org/find/details.php?id=mdyeth",
+      "status": "approved-license-import-pending"
     }
   ],
   "readings": [
