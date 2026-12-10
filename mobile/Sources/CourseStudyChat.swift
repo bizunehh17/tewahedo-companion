@@ -21,6 +21,9 @@ struct CourseStudyChat: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             Text(pack.titleAm).font(.headline)
+            NavigationLink("Online EzraGPT (private beta)") {
+                EzraOnlineChat(context: ["fidel","ethiopic-numbers","amharic-beginner","geez-foundations"].contains(pack.id) && pack.lessons.indices.contains(lessonIndex) ? pack.title + "\n" + String(pack.lessons[lessonIndex].body.prefix(5500)) : "")
+            }
             Text("EzraGPT currently uses offline source lookup, not generative AI. Answers quote the course text. Do not enter private information.").font(.caption).foregroundStyle(.secondary)
             if !pack.lessons.isEmpty {
                 Picker("Lesson", selection: $lessonIndex) {
