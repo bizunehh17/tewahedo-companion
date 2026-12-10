@@ -231,18 +231,21 @@ const DAY_FILES = {1:'01-monday',2:'02-tuesday',3:'03-wednesday',4:'04-thursday'
 async function loadWudase() {
   const el = document.getElementById('wudaseContent');
   const key = `${wudaseTextLang}-${DAY_FILES[currentWudaseDay]}`;
+  if(['ti','om','so','de'].includes(wudaseTextLang)){el.textContent='This language is planned. An authorized complete Wudase Mariam translation has not been acquired. Please select an available language.';return;}
   if(currentWudaseDay>=8&&wudaseTextLang==='en'){el.innerHTML='<p>English translation is not available in this source. Select ግዕዝ or አማርኛ.</p>';return;}
   if (wudaseCache[key]) { renderWudase(wudaseCache[key]); return; }
   el.innerHTML = '<div class="loading"><div class="spinner"></div></div>';
   try {
     const url = `https://raw.githubusercontent.com/EOTCOpenSource/store/main/prayers/wudasie-maryam/${wudaseTextLang}/${DAY_FILES[currentWudaseDay]}.json`;
-    const res = await fetch(currentWudaseDay>=8 ? './content/prayers/'+DAY_FILES[currentWudaseDay]+'-'+wudaseTextLang+'.json' : key === 'en-01-monday' ? './content/prayers/wudase-monday-en.json' : url);
+    const res = await fetch(currentWudaseDay>=8 ? './content/prayers/'+DAY_FILES[currentWudaseDay]+'-'+wudaseTextLang+'.json' : wudaseTextLang === 'en' ? './content/prayers/wudase-week-en.json' : url);
     if (!res.ok) throw new Error('Not found');
-    const data = await res.json();
+    const raw = await res.json();
+    const data = wudaseTextLang === 'en' && raw.days ? {...raw.days[DAY_FILES[currentWudaseDay]], source:raw.source, notice:raw.notice} : raw;
+    if(!data.content)throw new Error('Prayer unavailable');
     wudaseCache[key] = data;
     if (key === `${wudaseTextLang}-${DAY_FILES[currentWudaseDay]}`) renderWudase(data);
   } catch(err) {
-    el.innerHTML = `<div class="error">Could not load.<br><small>${err.message}</small></div>`;
+    if(key===`${wudaseTextLang}-${DAY_FILES[currentWudaseDay]}`)el.textContent='Could not load this prayer.';
   }
 }
 function renderWudase(data) {
@@ -257,6 +260,7 @@ function renderWudase(data) {
         html += `<div class="verse"><span class="verse-num">${k}.</span>${esc(content[k])}</div>`;
     });
   }
+  if(data.notice)html+='<p class="citation">'+esc(data.notice)+'</p>';
   if(data.source)html+='<p class="citation">Source: <a href="'+esc(data.source)+'" target="_blank" rel="noopener noreferrer">Widase Mariam Data</a> · Source transcription; review pending.</p>';
   html += '</div>';
   el.innerHTML = html;
