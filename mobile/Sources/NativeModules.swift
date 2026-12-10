@@ -248,6 +248,7 @@ struct AcademyNative: View {
     @AppStorage("completedLessons") private var completed = ""
     var body: some View {
         List {
+            NavigationLink("Ethiopian language resources · የቋንቋ ምንጮች") { LanguageResourcesNative() }
             ForEach(packs, id: \.id) { p in Section(p.titleAm) {
                 Text(p.attribution).font(.caption)
                 NavigationLink("EzraGPT · የትምህርት ውይይት") { CourseStudyChat(pack: p, initialLesson: 0, wholeCourse: true) }
