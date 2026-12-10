@@ -32,6 +32,10 @@ struct ReligiousLanguageLibrary: View {
             Picker("Language", selection: $language) {
                 ForEach(languages, id: \.self) { Text($0).tag($0) }
             }
+            Section("Bible stories") {
+                NavigationLink("Afaan Oromoo · Bible stories") { OpenBibleStoriesNative(language: "om") }
+                NavigationLink("ትግርኛ · Bible stories") { OpenBibleStoriesNative(language: "ti") }
+            }
             Section("Scripture editions") {
                 ForEach(editions) { edition in
                     ReligiousEditionRow(edition: edition)
