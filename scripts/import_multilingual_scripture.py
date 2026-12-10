@@ -6,7 +6,7 @@ from html.parser import HTMLParser
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 BASE=ROOT/"content"/"religious-languages"
 CAT=json.loads((ROOT/"content/courses/religious-languages.json").read_text(encoding="utf-8"))
-ALLOWED={"gaz","gaze","gax","dwrl","gofwftw","jnje"}
+ALLOWED={"gaz","gaze","gax","dwrl","gofwftw","jnje","mdyeth"}
 
 def download(url, limit):
     req=urllib.request.Request(url,headers={"User-Agent":"Tewahedo-One-Archive-Importer/1.0"})
