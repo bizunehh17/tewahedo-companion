@@ -1,0 +1,70 @@
+{
+  "notice": "Original draft translations from the bundled historical English transcription, NOT approved liturgical editions. Certified translator and clergy review pending. Only Monday has been translated; other days are absent, not silently substituted.",
+  "source": "https://github.com/EOTCOpenSource/store/tree/main/prayers/wudasie-maryam/en",
+  "languages": {
+    "ti": {
+      "01-monday": {
+        "title": "ሰኑይ — ውዳሴ ማርያም",
+        "content": {
+          "1": "እግዚኣብሔር ንኣዳም፣ ልቡ ዝሓዘነን ዝጐሃየን፣ ሓራ ከውጽኦን ብዓቢ ርኅራኄኡን ምሕረቱን ናብቲ ቀደም ዝነበሮ ኩነታት ክመልሶን ፈቐደ።",
+          "2": "ብዘርኢ ሰብኣይ ዘይኮነ ካብ ድንግል ሥጋ ለበሰ። መጸ፣ ኣድኃነና። እግዚኣብሔር ነታ ተመን ዘስሓታ ሔዋን፣ «ሥቓይክን መከራኽን ኣዝየ ከብዝኅ እየ» ኢሉ ፈረደላ (ዘፍጥረት 3፡16)። ግና ልቡ ናብ ፍቕሪ ሰብ ዘንቢሉ ሓራ ኣውጽኦ። ተገልጸ።",
+          "3": "ኢየሱስ ክርስቶስ፣ ሥጋ ዝኾነ ቃል፣ ምሳና ነበረ፤ ክብሩ ድማ ከም ክብሪ ሓደ ወልደ ኣብ ረኣና (ዮሐንስ 1፡14)። ንዓና ክርኅርኅ ፈቐደ። ተገልጸ።",
+          "4": "ኣቱም ደቂ ሰብ፣ ተሓጐሱን ደስ ይበልኩምን፤ እግዚኣብሔር ንዓለም ኣፍቂሩ፣ ብእኡ ዝኣምን ዘበለ ናይ ዘለዓለም ሕይወት ክረክብ፣ ሓደ ወዱ ሃበ (ዮሐንስ 3፡16)። ልዑል ቅልጽሙ ሰደደልና። ተገልጸ።",
+          "5": "እቲ ዝነበረን ዝኸውንን፣ ዝመጸን ዳግማይ ዝመጽእን፣ ኢየሱስ ክርስቶስ፣ ብዘይ ለውጢ ሥጋ ዝኾነ ቃል እዩ። ፍጹም ሰብ፣ ብዘይ ምክፍፋልን ምፍልላይን፣ ብዅሉ ግብሩ ሓደ ወልድ፣ ሓደ መልክዕ፣ ሓደ ህላዌ፣ ሓደ መለኮት፣ እግዚኣብሔር ቃል እዩ። ተገልጸ።",
+          "6": "እቲ ዝነበረን ዝኸውንን፣ ዝመጸን ዳግማይ ዝመጽእን፣ ኢየሱስ ክርስቶስ፣ ብዘይ ለውጢ ሥጋ ዝኾነ ቃል እዩ። ፍጹም ሰብ፣ ብዘይ ምክፍፋልን ምፍልላይን፣ ብዅሉ ግብሩ ሓደ ወልድ፣ ሓደ መልክዕ፣ ሓደ ህላዌ፣ ሓደ መለኮት፣ እግዚኣብሔር ቃል እዩ። ተገልጸ።",
+          "7": "ኦ ቤተልሔም፣ ከተማ ነቢያት፣ ተሓጐሲ፤ ክርስቶስ ካልኣይ ኣዳም ኣባኺ ተወልደ፣ ነቲ ቀዳማይ ኣዳም ካብ ምድሪ ናብ ገነት ከእትዎን ፍርዲ ሞት ከፍርስን። ኦ ኣዳም፣ ሓመድ ኢኻ፣ ናብ ሓመድ ድማ ክትምለስ ኢኻ። ኃጢኣት ኣብ ዝበዝኃሉ ጸጋ እግዚኣብሔር ከኣ በዝኀ (ሮሜ 5፡20)። ተገልጸ።",
+          "8": "ኵለን ነፍሳት ሰብ ምስ መላእኽቲ ይሓጐሳ፣ ንለዋህ ክርስቶስ የመስግና፣ «ክብሪ ንእግዚኣብሔር ኣብ ሰማያት፣ ሰላም ኣብ ምድሪ፣ ሠናይ ፍቓዱ ንሰብ» ይበላ (ሉቃስ 2፡14)። ናይ ቀደም ነገራት ኣጥፍአ፣ ውዲት ጸላኢ ኣፍረሰ፣ ናይ ኣዳምን ሔዋንን መዝገብ ክሲ ቀደደ (ኤፌሶን 2፡15)፣ ሓራ ኣውጽኦም። ኣብ ከተማ ዳዊት ምእንታና ዝተወልደ መድኃኒና ኢየሱስ ክርስቶስ እዚ ገበረ። ተገልጸ።",
+          "9": "ኦ ብርሃን፣ ኣብ ዓለም ንዝነብሩ ሰባት ብሓቂ እተብርህ፣ ብፍቕሪ ሰብ ናብ ዓለም መጻእካ፣ ብፍቕሪ ሰብ ናብ ዓለም መጻእካ። ንኣዳም ካብ ስሕተቱ፣ ንሔዋን ካብ ሥቓይ ሞት ሓራ ስለ ዘውጻእካ፣ ናይ ትንቢት ነፍሲ ስለ ዝሃብካና፣ ኵሉ ፍጥረት ብምምጻእካ ተሓጐሰ። ምስ መላእኽትኻ ንባርኸካ። [ኣብ ጾም] ክርስቶስ ካብ ድንግል ሥጋ ለበሰ፤ ንዓና ከድኅን ኣርብዓ መዓልትን ኣርብዓ ለይትን ጾመ።"
+        }
+      }
+    },
+    "om": {
+      "01-monday": {
+        "title": "Wiixata — Faarfannaa Maariyaam",
+        "content": {
+          "1": "Waaqayyo Addaamiin, kan garaan isaa gaddaa fi dhiphinaan guutame, bilisa baasuuf, gara laafinaafi araara isaa guddaadhaan gara haala isaa duraaniitti isa deebisuuf fedhe.",
+          "2": "Inni sanyii dhiiraa malee foon Durbaa uffate. Dhufe; nu fayyise. Waaqayyo Hewaan ishee bofni dogoggorse irratti, “Dhukkubaafi dhiphina kee baay'inaan nan dabala” jedhee murteesse (Uumama 3:16). Haa ta'u malee garaan isaa jaalala namaatti garagalee isa bilisa baase. Inni mul'ate.",
+          "3": "Iyyasuus Kiristoos, Dubbiin foon ta'e, nu wajjin jiraate; ulfina isaa, ulfina Ilma tokkicha Abbaa fakkaatu, argine (Yohaannis 1:14). Inni nuuf garaa laafuu fedhe. Inni mul'ate.",
+          "4": "Ilmaan namootaa, gammadaa, ililchaa; Waaqayyo biyya lafaa jaallatee, namni isatti amanu hundi jireenya bara baraa akka argatuuf Ilma isaa tokkicha kenne (Yohaannis 3:16). Waaqni Ol'aanaan irree isaa nuuf erge. Inni mul'ate.",
+          "5": "Inni ture, inni jiraatu, inni dhufe, inni deebi'ee dhufu, Iyyasuus Kiristoos, Dubbii jijjiirama malee foon ta'e dha. Inni nama guutuu, qoodamuu fi adda ba'uu malee hojii isaa hundaan Ilma tokkicha; bifa tokko, jiraachuu tokko, Waaqummaa tokko qabu, Waaqayyo Dubbii dha. Inni mul'ate.",
+          "6": "Inni ture, inni jiraatu, inni dhufe, inni deebi'ee dhufu, Iyyasuus Kiristoos, Dubbii jijjiirama malee foon ta'e dha. Inni nama guutuu, qoodamuu fi adda ba'uu malee hojii isaa hundaan Ilma tokkicha; bifa tokko, jiraachuu tokko, Waaqummaa tokko qabu, Waaqayyo Dubbii dha. Inni mul'ate.",
+          "7": "Yaa Beetaliheem, magaalaa raajotaa, gammadi; Kiristoos, Addaam inni lammaffaan, Addaam isa jalqabaa lafa irraa gara Jannataatti deebisuuf, murtii du'aa balleessuuf si keessatti dhalate. Yaa Addaam, ati biyyoo dha; gara biyyootti deebita. Bakka cubbuun baay'atetti ayyaanni Waaqayyoos baay'ate (Roomaa 5:20). Inni mul'ate.",
+          "8": "Lubbuuwwan namootaa hundi ergamoota wajjin haa gammadan, Kiristoos isa gaarummaa qabu haa galateeffatan; “Waaqayyoof samii irratti ulfinni, lafa irratti nagaan, namootaaf fedha gaarii isaa haa ta'u” haa jedhan (Luqaas 2:14). Wantoota durii balleesse, shira diinaa diige, galmee himannaa Addaamiifi Hewaan ciccire (Efesoon 2:15), bilisa isaan baase. Fayyisaan keenya Iyyasuus Kiristoos magaalaa Daawit keessatti nuuf dhalate kana raawwate. Inni mul'ate.",
+          "9": "Yaa Ifa, ati dhugumaan namoota biyya lafaa keessa jiraatan hunda ifa goota; jaalala namaatiif gara biyya lafaa dhufte, jaalala namaatiif gara biyya lafaa dhufte. Addaamiin dogoggora isaa irraa, Hewaanin dhiphina du'aa irraa bilisa baastee, lubbuu raajummaa nuuf kennite waan ta'eef uumamni hundi dhufaatii keetiin gammade. Ergamoota kee wajjin si eebbifna. [Guyyoota soomaa] Kiristoos foon Durbaa uffate; nu fayyisuuf guyyaa afurtamaa fi halkan afurtama soome."
+        }
+      }
+    },
+    "so": {
+      "01-monday": {
+        "title": "Isniin — Ammaanta Maryan",
+        "content": {
+          "1": "Ilaah wuxuu doonayay inuu xoreeyo Aadan oo qalbigiisu murugooday, oo naxariistiisa iyo raxmaddiisa weyn dib ugu celiyo xaaladdii uu markii hore ku jiray.",
+          "2": "Wuxuu jidh ka qaatay Bikradda iyada oo aan abuur nin jirin. Wuu yimid, wuuna ina badbaadiyey. Ilaah wuxuu Xaawa oo masku marin habaabiyey ku xukumay: ‘Aad baan u badin doonaa xanuunkaaga iyo dhibaatadaada’ (Bilowgii 3:16). Hase yeeshee qalbigiisu wuxuu u janjeedhay jacaylka aadanaha, wuuna xoreeyey. Wuu muuqday.",
+          "3": "Ciise Masiix, Eraygii jidh noqday, waa inala degganaa, waxaanan aragnay ammaantiisa oo la mid ah ammaanta Wiilka keliya ee Aabbaha (Yooxanaa 1:14). Wuxuu jeclaystay inuu inoo naxariisto. Wuu muuqday.",
+          "4": "Farxa oo reyreeya, carruurta aadanahow, waayo Ilaah dunida ayuu jeclaaday, wuxuuna bixiyey Wiilkiisa keliya si qof kasta oo isaga rumaystaa u helo nolosha weligeed ah (Yooxanaa 3:16). Kan Sarreeya gacantiisa ayuu inoo soo diray. Wuu muuqday.",
+          "5": "Kan jiray oo jiri doona, kan yimid oo haddana iman doona, waa Ciise Masiix, Eraygii jidh noqday isagoon isbeddelin. Wuxuu ahaa nin kaamil ah, kala qaybsanaan iyo kala go'id la'aan; shuqulkiisa oo dhan waa Wiilka keliya, leh hal qaab, hal jiritaan iyo hal ilaahnimo — Ilaaha Erayga ah. Wuu muuqday.",
+          "6": "Kan jiray oo jiri doona, kan yimid oo haddana iman doona, waa Ciise Masiix, Eraygii jidh noqday isagoon isbeddelin. Wuxuu ahaa nin kaamil ah, kala qaybsanaan iyo kala go'id la'aan; shuqulkiisa oo dhan waa Wiilka keliya, leh hal qaab, hal jiritaan iyo hal ilaahnimo — Ilaaha Erayga ah. Wuu muuqday.",
+          "7": "Reyrey, Beytlaxam, magaalada nebiyada, waayo Masiix, Aadan kii labaad, ayaa kugu dhashay si uu Aadan kii hore dhulka uga soo celiyo Jannada, una baabi'iyo xukunka dhimashada. Aadanow, ciid baad tahay, ciidna waad ku noqon doontaa. Meeshii dembigu ku batay, nimcada Ilaahna way ku badatay (Rooma 5:20). Wuu muuqday.",
+          "8": "Naftaha aadanaha oo dhan malaa'igaha ha la farxaan, Masiixa naxariista lehna ha ammaanaan, hana yidhaahdaan: ‘Ilaah ammaanu ha uga sugnaato samooyinka, nabaduna dhulka ha ahaato, raalli ahaanshihiisuna dadka ha u ahaado’ (Luukos 2:14). Wuxuu baabi'iyey waxyaalihii hore, dumiyey shirqoolkii cadowga, jeexjeexay qoraalkii eedaynta Aadan iyo Xaawa (Efesos 2:15), wuuna xoreeyey. Ciise Masiix, Bixiyahayaga magaalada Daa'uud inoogu dhashay, ayaa tan sameeyey. Wuu muuqday.",
+          "9": "Iftiinkow, kan si run ah u iftiimiya dadka dunida ku nool oo dhan, jacaylka aad dadka u qabto ayaad dunida u timid, jacaylka aad dadka u qabto ayaad dunida u timid. Uunka oo dhan imaatinkaaga ayuu ku farxay, waayo Aadan qaladkiisa ayaad ka samatabbixisay, Xaawana dhibaatada dhimashada ayaad ka xoraysay, waxaadna na siisay ruuxa wax sii sheegidda. Malaa'igahaaga ayaan kula barakaynaynaa. [Maalmaha soonka] Masiix wuxuu jidh ka qaatay Bikradda; afartan maalmood iyo afartan habeen ayuu soomay si uu inoo badbaadiyo."
+        }
+      }
+    },
+    "de": {
+      "01-monday": {
+        "title": "Montag — Lobpreis Mariens",
+        "content": {
+          "1": "Gott wollte Adam, dessen Herz traurig und betrübt war, befreien und ihn in der Größe seines Erbarmens und seiner Barmherzigkeit in seinen früheren Zustand zurückführen.",
+          "2": "Er nahm Fleisch von der Jungfrau an, ohne den Samen eines Mannes. Er kam, er rettete uns. Gott sprach über Eva, die von der Schlange verführt worden war, das Urteil: „Ich werde deinen Schmerz und dein Leid sehr vermehren“ (Genesis 3,16). Dennoch neigte sich sein Herz der Menschenliebe zu, und er befreite ihn. Er ist erschienen.",
+          "3": "Jesus Christus, das fleischgewordene Wort, wohnte unter uns, und wir sahen seine Herrlichkeit, die Herrlichkeit des Eingeborenen vom Vater (Johannes 1,14). Er wollte uns sein Erbarmen erweisen. Er ist erschienen.",
+          "4": "Freut euch und jubelt, ihr Menschenkinder, denn Gott hat die Welt geliebt und seinen einzigen Sohn gegeben, damit alle, die an ihn glauben, das ewige Leben haben (Johannes 3,16). Der Allerhöchste hat uns seinen Arm gesandt. Er ist erschienen.",
+          "5": "Der war und sein wird, der gekommen ist und wiederkommen wird, ist Jesus Christus, das Wort, das ohne Veränderung Fleisch wurde. Er war vollkommener Mensch, ohne Teilung und ohne Trennung, in all seinem Wirken der Eingeborene, doch mit einer Gestalt, einem Sein und einer Gottheit – Gott das Wort. Er ist erschienen.",
+          "6": "Der war und sein wird, der gekommen ist und wiederkommen wird, ist Jesus Christus, das Wort, das ohne Veränderung Fleisch wurde. Er war vollkommener Mensch, ohne Teilung und ohne Trennung, in all seinem Wirken der Eingeborene, doch mit einer Gestalt, einem Sein und einer Gottheit – Gott das Wort. Er ist erschienen.",
+          "7": "Freue dich, Bethlehem, Stadt der Propheten, denn in dir wurde Christus, der zweite Adam, geboren, um den ersten Adam von der Erde in den Garten (das Paradies) zu führen und das Todesurteil zu vernichten. O Adam, Staub bist du, und zum Staub wirst du zurückkehren. Wo die Sünde überreich wurde, wurde auch Gottes Gnade überreich (Römer 5,20). Er ist erschienen.",
+          "8": "Alle Menschenseelen mögen sich mit den Engeln freuen und jubeln, den gütigen Christus loben und ausrufen: „Ehre sei Gott in den Himmeln, Friede auf Erden und sein Wohlgefallen den Menschen“ (Lukas 2,14). Er hat das Alte aufgehoben, den Anschlag des Feindes vereitelt, die Anklageschrift gegen Adam und Eva zerrissen (Epheser 2,15) und sie befreit. Jesus Christus, unser Erlöser, der für uns in der Stadt Davids geboren wurde, hat dies getan. Er ist erschienen.",
+          "9": "Du Licht, das in Wahrheit alle Menschen erleuchtet, die in der Welt wohnen, aus Menschenliebe bist du in die Welt gekommen, aus Menschenliebe bist du in die Welt gekommen. Alle Geschöpfe freuten sich über dein Kommen, weil du Adam aus seinem Irrtum erlöst, Eva vom Leiden des Todes befreit und uns die Seele der Prophetie gegeben hast. Wir preisen dich mit deinen Engeln. [Anweisung für Fastentage] Christus nahm Fleisch von der Jungfrau an; er fastete vierzig Tage und vierzig Nächte, um uns zu erlösen."
+        }
+      }
+    }
+  }
+}
