@@ -20,7 +20,7 @@ struct ModuleList: View {
             NavigationLink("ባሕረ ሐሳብ · Feast reference") { FeastNative() }
             NavigationLink("ትምህርት · Learning Academy") { AcademyNative() }
             NavigationLink("ጥያቄዎች · Quizzes") { QuizNative() }
-            NavigationLink("ተዋሕዶ ረዳት · Ask") { AskNative() }
+            NavigationLink("EzraGPT · ረዳት") { AskNative() }
             NavigationLink("አስተያየት · Feedback") { FeedbackNative() }
         }.navigationTitle("Explore · ተጨማሪ")
     }
@@ -250,12 +250,12 @@ struct AcademyNative: View {
         List {
             ForEach(packs, id: \.id) { p in Section(p.titleAm) {
                 Text(p.attribution).font(.caption)
-                NavigationLink("Course study chat · የትምህርት ውይይት") { CourseStudyChat(pack: p, initialLesson: 0, wholeCourse: true) }
+                NavigationLink("EzraGPT · የትምህርት ውይይት") { CourseStudyChat(pack: p, initialLesson: 0, wholeCourse: true) }
                 Text("\(p.lessons.filter { completed.split(separator: "|").contains(Substring($0.id)) }.count) / \(p.lessons.count) completed")
                 ForEach(p.lessons) { l in NavigationLink("Week " + l.week + " · " + l.title) {
                     VStack {
                         NativeText(title: l.title, bodyText: l.source + "\n\n" + l.body)
-                        NavigationLink("Chat with lesson tutor · መምህር ጠይቅ") { CourseStudyChat(pack: p, initialLesson: p.lessons.firstIndex(where: { $0.id == l.id }) ?? 0, wholeCourse: false) }.padding(.horizontal)
+                        NavigationLink("Ask EzraGPT · መምህር ጠይቅ") { CourseStudyChat(pack: p, initialLesson: p.lessons.firstIndex(where: { $0.id == l.id }) ?? 0, wholeCourse: false) }.padding(.horizontal)
                         if p.id == "fidel" {
                             NavigationLink("Practice Fidel · ፊደል ልምምድ") { FidelNativeQuiz(families: l.families ?? p.families ?? []) }.padding(.horizontal)
                             NavigationLink("Trace letters · ፊደል ጻፍ") { FidelNativeTrace(glyphs: (l.families ?? p.families ?? []).flatMap { $0.forms }) }.padding(.horizontal)
@@ -331,8 +331,8 @@ struct AskNative: View {
                 TextField("ጥያቄዎን ይጻፉ", text: $query)
                 Button("Find source answer") { search() }.disabled(query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
             }
-            Section("Source-based result") { Text(answer.isEmpty ? "Searches the local study bank. Not a generative AI or clergy substitute." : answer).textSelection(.enabled) }
-        }.navigationTitle("Ask Tewahedo").task { groups = QuizPack.groups() }
+            Section("Source-based result") { Text(answer.isEmpty ? "EzraGPT searches the local study bank. Not a generative AI or clergy substitute." : answer).textSelection(.enabled) }
+        }.navigationTitle("EzraGPT").task { groups = QuizPack.groups() }
     }
     func norm(_ s: String) -> String {
         s.lowercased().precomposedStringWithCanonicalMapping.replacingOccurrences(of: "ሥ", with: "ስ").replacingOccurrences(of: "ሚስጢራ", with: "ምስጢራ").filter { $0.isLetter || $0.isNumber }
