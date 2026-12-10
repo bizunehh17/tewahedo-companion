@@ -511,6 +511,196 @@
       "source": "https://www.ethiopianorthodox.org/amharic/holybooks/microfilmed%20manuscripts_aug2019.pdf",
       "rights": "Catalogue only; individual manuscript rights pending",
       "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-1",
+      "language": "oromo",
+      "name": "Afaan Oromoo",
+      "category": "prayer",
+      "title": "Ortodoksawaa — Wudase Mariam, Wudase Amlak and Psalms",
+      "source": "https://orthodoxtewahdo.site/om/",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-2",
+      "language": "oromo",
+      "name": "Afaan Oromoo",
+      "category": "religious",
+      "title": "Galmee Amantaa — Orthodox book collection",
+      "source": "https://play.google.com/store/apps/details?id=org.goranda.galmeeamantaa",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-3",
+      "language": "oromo",
+      "name": "Afaan Oromoo",
+      "category": "religious",
+      "title": "Utubaa Amantaa — Orthodox teachings",
+      "source": "https://play.google.com/store/apps/details?id=org.goranda.utubaamantaatrial",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-4",
+      "language": "oromo",
+      "name": "Afaan Oromoo",
+      "category": "religious",
+      "title": "Faarsaa Ortodooksii Tawaahidoo — hymn lyrics",
+      "source": "https://faarsaa.yoosaad.com/",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-5",
+      "language": "tigrinya",
+      "name": "ትግርኛ",
+      "category": "prayer",
+      "title": "Tigrinya Wudase Mariam — Geez Academy",
+      "source": "https://geezacademy.com/wudassie-mariam-privacy-policy",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-6",
+      "language": "tigrinya",
+      "name": "ትግርኛ",
+      "category": "bible",
+      "title": "Tigrinya Common Language Bible",
+      "source": "https://arc.dbs.org/data/scripture/TIRTBI/index.html",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-7",
+      "language": "tigrinya",
+      "name": "ትግርኛ",
+      "category": "religious",
+      "title": "ድርሳን ዘ፯ቱ ሊቃነ መላእክት ምስለ ድርሳነ ዑራኤል",
+      "source": "https://myorthodoxbooks.org/tigrinya/",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-8",
+      "language": "tigrinya",
+      "name": "ትግርኛ",
+      "category": "religious",
+      "title": "መጽሓፈ ብርሃን ዘደብረቢዘን",
+      "source": "https://myorthodoxbooks.org/tigrinya/",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-9",
+      "language": "tigrinya",
+      "name": "ትግርኛ",
+      "category": "religious",
+      "title": "መዓልታዊ ሾብዓተ ሰዓታት ጸሎት",
+      "source": "https://myorthodoxbooks.org/tigrinya/",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-10",
+      "language": "tigrinya",
+      "name": "ትግርኛ",
+      "category": "religious",
+      "title": "ታሪኽ ኦርቶዶክስ ተዋህዶ ቤተ ክርስቲያን ኤርትራ",
+      "source": "https://myorthodoxbooks.org/tigrinya/",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-11",
+      "language": "tigrinya",
+      "name": "ትግርኛ",
+      "category": "religious",
+      "title": "አርጋኖን ዘእግዝእትነ ማርያም ብትግርኛ",
+      "source": "https://myorthodoxbooks.org/tigrinya/",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-12",
+      "language": "tigrinya",
+      "name": "ትግርኛ",
+      "category": "religious",
+      "title": "ገድለ ሐዋርያት",
+      "source": "https://myorthodoxbooks.org/tigrinya/",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-13",
+      "language": "tigrinya",
+      "name": "ትግርኛ",
+      "category": "religious",
+      "title": "ትምህርተ ንስሓ",
+      "source": "https://myorthodoxbooks.org/tigrinya/",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-14",
+      "language": "tigrinya",
+      "name": "ትግርኛ",
+      "category": "religious",
+      "title": "ሥርዓተ ቅዳሴ ብግእዝን ትግርኛን",
+      "source": "https://myorthodoxbooks.org/tigrinya/",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-15",
+      "language": "tigrinya",
+      "name": "ትግርኛ",
+      "category": "religious",
+      "title": "ያሬዳዊ መጽሐፈ መዝሙር",
+      "source": "https://myorthodoxbooks.org/tigrinya/",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-16",
+      "language": "tigrinya",
+      "name": "ትግርኛ",
+      "category": "religious",
+      "title": "አእማደ ምስጢር",
+      "source": "https://myorthodoxbooks.org/tigrinya/",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-17",
+      "language": "tigrinya",
+      "name": "ትግርኛ",
+      "category": "religious",
+      "title": "ምኽሪ ንፈታዊ",
+      "source": "https://myorthodoxbooks.org/tigrinya/",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-18",
+      "language": "tigrinya",
+      "name": "ትግርኛ",
+      "category": "religious",
+      "title": "ትርጓሜ ወንጌል ብትግርኛ",
+      "source": "https://myorthodoxbooks.org/tigrinya/",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
+    },
+    {
+      "id": "religious-source-19",
+      "language": "tigrinya",
+      "name": "ትግርኛ",
+      "category": "religious",
+      "title": "ገድሊ አባ በግዑ ትግርኛ",
+      "source": "https://myorthodoxbooks.org/tigrinya/",
+      "rights": "Access identified; redistribution permission not established.",
+      "status": "catalog-only"
     }
   ]
 }
