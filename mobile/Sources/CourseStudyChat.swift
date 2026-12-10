@@ -21,7 +21,7 @@ struct CourseStudyChat: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             Text(pack.titleAm).font(.headline)
-            Text("Offline source-based tutor, not generative AI. Answers quote the course text. Do not enter private information.").font(.caption).foregroundStyle(.secondary)
+            Text("EzraGPT currently uses offline source lookup, not generative AI. Answers quote the course text. Do not enter private information.").font(.caption).foregroundStyle(.secondary)
             if !pack.lessons.isEmpty {
                 Picker("Lesson", selection: $lessonIndex) {
                     ForEach(pack.lessons.indices, id: \.self) { i in
@@ -59,7 +59,7 @@ struct CourseStudyChat: View {
                     }
                 }
             } else { Text("No lessons available") }
-        }.padding().navigationTitle("Study chat").navigationBarTitleDisplayMode(.inline)
+        }.padding().navigationTitle("EzraGPT").navigationBarTitleDisplayMode(.inline)
          .onAppear { if pack.lessons.indices.contains(initialLesson) { lessonIndex = initialLesson } }
     }
     func tokens(_ s: String) -> Set<String> {
