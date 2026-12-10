@@ -231,7 +231,7 @@ const DAY_FILES = {1:'01-monday',2:'02-tuesday',3:'03-wednesday',4:'04-thursday'
 async function loadWudase() {
   const el = document.getElementById('wudaseContent');
   const key = `${wudaseTextLang}-${DAY_FILES[currentWudaseDay]}`;
-  if(['ti','om','so','de'].includes(wudaseTextLang)){el.textContent='This language is planned. An authorized complete Wudase Mariam translation has not been acquired. Please select an available language.';return;}
+  if(['ti','om','so','de'].includes(wudaseTextLang)){const lang=wudaseTextLang,day=DAY_FILES[currentWudaseDay];el.textContent='Loading draft translation…';try{const res=await fetch('./content/prayers/wudase-draft-translations.json');if(!res.ok)throw Error();const pack=await res.json();if(key!==`${wudaseTextLang}-${DAY_FILES[currentWudaseDay]}`)return;const reading=pack.languages?.[lang]?.[day];if(reading)renderWudase({...reading,notice:pack.notice,source:pack.source});else el.textContent='Draft translation for this day is not yet available. Monday is available.';}catch{if(key===`${wudaseTextLang}-${DAY_FILES[currentWudaseDay]}`)el.textContent='Draft translation unavailable.';}return;}
   if(currentWudaseDay>=8&&wudaseTextLang==='en'){el.innerHTML='<p>English translation is not available in this source. Select ግዕዝ or አማርኛ.</p>';return;}
   if (wudaseCache[key]) { renderWudase(wudaseCache[key]); return; }
   el.innerHTML = '<div class="loading"><div class="spinner"></div></div>';
