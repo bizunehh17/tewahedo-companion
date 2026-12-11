@@ -393,5 +393,55 @@
     "source": "geez",
     "file": "editions/geez/2_Kings.json",
     "number": 12
+  },
+  {
+    "id": "Ecclesiastes",
+    "name": "Ecclesiastes",
+    "usfm": "ECC",
+    "testament": "old",
+    "chapters_count": 12,
+    "source": "geez",
+    "file": "editions/geez/Ecclesiastes.json",
+    "number": 21
+  },
+  {
+    "id": "Song_of_Solomon",
+    "name": "Song_of_Solomon",
+    "usfm": "SNG",
+    "testament": "old",
+    "chapters_count": 8,
+    "source": "geez",
+    "file": "editions/geez/Song_of_Solomon.json",
+    "number": 22
+  },
+  {
+    "id": "Joel",
+    "name": "Joel",
+    "usfm": "JOL",
+    "testament": "old",
+    "chapters_count": 4,
+    "source": "geez",
+    "file": "editions/geez/Joel.json",
+    "number": 29
+  },
+  {
+    "id": "Amos",
+    "name": "Amos",
+    "usfm": "AMO",
+    "testament": "old",
+    "chapters_count": 9,
+    "source": "geez",
+    "file": "editions/geez/Amos.json",
+    "number": 30
+  },
+  {
+    "id": "Obadiah",
+    "name": "Obadiah",
+    "usfm": "OBA",
+    "testament": "old",
+    "chapters_count": 1,
+    "source": "geez",
+    "file": "editions/geez/Obadiah.json",
+    "number": 31
   }
 ]
