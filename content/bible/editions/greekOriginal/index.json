@@ -1,0 +1,52 @@
+[
+  {
+    "id": "Matthew",
+    "name": "Matthew",
+    "usfm": "MAT",
+    "testament": "new",
+    "chapters_count": 28,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/Matthew.json",
+    "number": 40
+  },
+  {
+    "id": "Mark",
+    "name": "Mark",
+    "usfm": "MRK",
+    "testament": "new",
+    "chapters_count": 16,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/Mark.json",
+    "number": 41
+  },
+  {
+    "id": "Luke",
+    "name": "Luke",
+    "usfm": "LUK",
+    "testament": "new",
+    "chapters_count": 24,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/Luke.json",
+    "number": 42
+  },
+  {
+    "id": "John",
+    "name": "John",
+    "usfm": "JHN",
+    "testament": "new",
+    "chapters_count": 21,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/John.json",
+    "number": 43
+  },
+  {
+    "id": "Acts",
+    "name": "Acts",
+    "usfm": "ACT",
+    "testament": "new",
+    "chapters_count": 28,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/Acts.json",
+    "number": 44
+  }
+]
