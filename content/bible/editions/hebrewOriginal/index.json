@@ -348,5 +348,45 @@
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Habakkuk.json",
     "number": 35
+  },
+  {
+    "id": "Zephaniah",
+    "name": "Zephaniah",
+    "usfm": "ZEP",
+    "testament": "old",
+    "chapters_count": 3,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Zephaniah.json",
+    "number": 36
+  },
+  {
+    "id": "Haggai",
+    "name": "Haggai",
+    "usfm": "HAG",
+    "testament": "old",
+    "chapters_count": 2,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Haggai.json",
+    "number": 37
+  },
+  {
+    "id": "Zechariah",
+    "name": "Zechariah",
+    "usfm": "ZEC",
+    "testament": "old",
+    "chapters_count": 14,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Zechariah.json",
+    "number": 38
+  },
+  {
+    "id": "Malachi",
+    "name": "Malachi",
+    "usfm": "MAL",
+    "testament": "old",
+    "chapters_count": 4,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Malachi.json",
+    "number": 39
   }
 ]
