@@ -1,0 +1,52 @@
+[
+  {
+    "id": "Genesis",
+    "name": "Genesis",
+    "usfm": "GEN",
+    "testament": "old",
+    "chapters_count": 50,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Genesis.json",
+    "number": 1
+  },
+  {
+    "id": "Exodus",
+    "name": "Exodus",
+    "usfm": "EXO",
+    "testament": "old",
+    "chapters_count": 40,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Exodus.json",
+    "number": 2
+  },
+  {
+    "id": "Leviticus",
+    "name": "Leviticus",
+    "usfm": "LEV",
+    "testament": "old",
+    "chapters_count": 27,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Leviticus.json",
+    "number": 3
+  },
+  {
+    "id": "Numbers",
+    "name": "Numbers",
+    "usfm": "NUM",
+    "testament": "old",
+    "chapters_count": 36,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Numbers.json",
+    "number": 4
+  },
+  {
+    "id": "Deuteronomy",
+    "name": "Deuteronomy",
+    "usfm": "DEU",
+    "testament": "old",
+    "chapters_count": 34,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Deuteronomy.json",
+    "number": 5
+  }
+]
