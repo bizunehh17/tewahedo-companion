@@ -93,5 +93,55 @@
     "source": "geez",
     "file": "editions/geez/Galatians.json",
     "number": 48
+  },
+  {
+    "id": "Ephesians",
+    "name": "Ephesians",
+    "usfm": "EPH",
+    "testament": "new",
+    "chapters_count": 6,
+    "source": "geez",
+    "file": "editions/geez/Ephesians.json",
+    "number": 49
+  },
+  {
+    "id": "Philippians",
+    "name": "Philippians",
+    "usfm": "PHP",
+    "testament": "new",
+    "chapters_count": 4,
+    "source": "geez",
+    "file": "editions/geez/Philippians.json",
+    "number": 50
+  },
+  {
+    "id": "Colossians",
+    "name": "Colossians",
+    "usfm": "COL",
+    "testament": "new",
+    "chapters_count": 4,
+    "source": "geez",
+    "file": "editions/geez/Colossians.json",
+    "number": 51
+  },
+  {
+    "id": "1_Thessalonians",
+    "name": "1_Thessalonians",
+    "usfm": "1TH",
+    "testament": "new",
+    "chapters_count": 5,
+    "source": "geez",
+    "file": "editions/geez/1_Thessalonians.json",
+    "number": 52
+  },
+  {
+    "id": "2_Thessalonians",
+    "name": "2_Thessalonians",
+    "usfm": "2TH",
+    "testament": "new",
+    "chapters_count": 3,
+    "source": "geez",
+    "file": "editions/geez/2_Thessalonians.json",
+    "number": 53
   }
 ]
