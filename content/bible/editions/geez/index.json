@@ -293,5 +293,55 @@
     "source": "geez",
     "file": "editions/geez/Exodus.json",
     "number": 2
+  },
+  {
+    "id": "Leviticus",
+    "name": "Leviticus",
+    "usfm": "LEV",
+    "testament": "old",
+    "chapters_count": 27,
+    "source": "geez",
+    "file": "editions/geez/Leviticus.json",
+    "number": 3
+  },
+  {
+    "id": "Numbers",
+    "name": "Numbers",
+    "usfm": "NUM",
+    "testament": "old",
+    "chapters_count": 36,
+    "source": "geez",
+    "file": "editions/geez/Numbers.json",
+    "number": 4
+  },
+  {
+    "id": "Deuteronomy",
+    "name": "Deuteronomy",
+    "usfm": "DEU",
+    "testament": "old",
+    "chapters_count": 34,
+    "source": "geez",
+    "file": "editions/geez/Deuteronomy.json",
+    "number": 5
+  },
+  {
+    "id": "Joshua",
+    "name": "Joshua",
+    "usfm": "JOS",
+    "testament": "old",
+    "chapters_count": 24,
+    "source": "geez",
+    "file": "editions/geez/Joshua.json",
+    "number": 6
+  },
+  {
+    "id": "Judges",
+    "name": "Judges",
+    "usfm": "JDG",
+    "testament": "old",
+    "chapters_count": 21,
+    "source": "geez",
+    "file": "editions/geez/Judges.json",
+    "number": 7
   }
 ]
