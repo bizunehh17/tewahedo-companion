@@ -298,5 +298,55 @@
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Amos.json",
     "number": 30
+  },
+  {
+    "id": "Obadiah",
+    "name": "Obadiah",
+    "usfm": "OBA",
+    "testament": "old",
+    "chapters_count": 1,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Obadiah.json",
+    "number": 31
+  },
+  {
+    "id": "Jonah",
+    "name": "Jonah",
+    "usfm": "JON",
+    "testament": "old",
+    "chapters_count": 4,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Jonah.json",
+    "number": 32
+  },
+  {
+    "id": "Micah",
+    "name": "Micah",
+    "usfm": "MIC",
+    "testament": "old",
+    "chapters_count": 7,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Micah.json",
+    "number": 33
+  },
+  {
+    "id": "Nahum",
+    "name": "Nahum",
+    "usfm": "NAM",
+    "testament": "old",
+    "chapters_count": 3,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Nahum.json",
+    "number": 34
+  },
+  {
+    "id": "Habakkuk",
+    "name": "Habakkuk",
+    "usfm": "HAB",
+    "testament": "old",
+    "chapters_count": 3,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Habakkuk.json",
+    "number": 35
   }
 ]
