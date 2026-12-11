@@ -1,5 +1,11 @@
-const CACHE_NAME = 'tewahedo-v82';
+const CACHE_NAME = 'tewahedo-v83';
 const ASSETS = [
+  "./gitsawe-extended.js?v=1",
+  "./content/gitsawe/02-movable-feasts.json",
+  "./content/gitsawe/03-sunday-hymns.json",
+  "./content/gitsawe/04-atnatewos.json",
+  "./content/gitsawe/05-bahre-hasab.json",
+  "./content/prayers/wudase-week-am-geez.json",
   "./beta-masaheft-reader.js?v=1",
   "./content/references/beta-masaheft.json",
   "./",
@@ -60,7 +66,7 @@ const ASSETS = [
   "./content/textbooks/catalog.json",
   "./content/references/catalog.json",
   "./content/references/eotc-sources.json",
-  "./app.js?v=81",
+  "./app.js?v=83",
   "./quiz-bank.js?v=57",
   "./reference-quiz.js?v=57",
   "./content/quizzes/doctrine.json",
@@ -184,7 +190,7 @@ const ASSETS = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(["./index.html","./assistant.js?v=72","./app.js?v=81","./architecture.js?v=58","./ui.css?v=57"]);
+    await cache.addAll(["./index.html","./assistant.js?v=72","./app.js?v=83","./architecture.js?v=58","./ui.css?v=57"]);
     await Promise.allSettled(ASSETS.map(async path=>{if(!await cache.match(path))await cache.add(path);}));
   }).then(() => self.skipWaiting()));
 });
