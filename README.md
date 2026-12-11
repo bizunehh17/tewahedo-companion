@@ -2,7 +2,7 @@
 
 **ተዋሕዶ ዋን · Ethiopian Orthodox Digital Library**
 
-A free, offline-capable spiritual companion for the Ethiopian Orthodox Tewahedo Church (EOTC): daily readings, Bible, liturgy, prayers, courses, and study tools — in Amharic, English, and Geʽez.
+A free, offline-capable spiritual companion for the Ethiopian Orthodox Tewahedo Church (EOTC): daily readings, Bible, liturgy, prayers, courses, and study tools — with seven-language prayer and vocabulary resources.
 
 **Live app:** [https://bizunehh17.github.io/tewahedo-companion/](https://bizunehh17.github.io/tewahedo-companion/)
 
@@ -28,6 +28,12 @@ Install from the browser (PWA) for offline use on phone or desktop.
 - **Full Bible** — ~81-book EOTC collection (Amharic), book → chapter → verse  
 - **Andemta**, Church Fathers, **Gedlat**, Geʽez study materials  
 - Beta Maṣāḥǝft manuscript records  
+
+### Language & literature
+- Seven-language starter dictionary: Amharic, Geʽez, English, Oromo, Tigrinya, Somali and German.
+- Offline word and known-phrase translation; not a general sentence translator.
+- Six introductory Qine lessons and links to existing Geʽez learning resources.
+- EzraGPT lexical lookup; AI-assisted starter content awaits specialist review.
 
 ### Learn & explore
 - **Learning Academy** — Five Pillars, Seven Sacraments, Ethiopian letters (ፊደል)  
