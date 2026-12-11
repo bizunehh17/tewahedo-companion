@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "notice": "Original AI-assisted starter vocabulary, not a scholarly dictionary. Equivalents depend on context; native-speaker and Geʽez specialist review pending.",
+  "notice": "Original AI-assisted starter vocabulary, not a scholarly dictionary. Equivalents depend on context; native-speaker and Geʽez specialist review pending. Missing languages are intentionally left blank.",
   "languages": [
     "en",
     "am",
@@ -490,6 +490,264 @@
         "so": "jid",
         "de": "Weg"
       }
+    },
+    {
+      "id": 41,
+      "terms": {
+        "en": "child",
+        "am": "ልጅ",
+        "gez": "ሕፃን",
+        "om": "daa'ima",
+        "ti": "ቈልዓ",
+        "so": "ilmo",
+        "de": "Kind"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 42,
+      "terms": {
+        "en": "woman",
+        "am": "ሴት",
+        "gez": "ብእሲት",
+        "om": "dubartii",
+        "ti": "ሰበይቲ",
+        "so": "haweeney",
+        "de": "Frau"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 43,
+      "terms": {
+        "en": "man",
+        "am": "ወንድ",
+        "gez": "ብእሲ",
+        "om": "dhiira",
+        "ti": "ሰብኣይ",
+        "so": "nin",
+        "de": "Mann"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 44,
+      "terms": {
+        "en": "brother",
+        "am": "ወንድም",
+        "gez": "እኁ",
+        "om": "obboleessa",
+        "ti": "ሓው",
+        "so": "walaal",
+        "de": "Bruder"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 45,
+      "terms": {
+        "en": "sister",
+        "am": "እህት",
+        "gez": "እኅት",
+        "om": "obboleettii",
+        "ti": "ሓፍቲ",
+        "so": "walaal",
+        "de": "Schwester"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 46,
+      "terms": {
+        "en": "teacher",
+        "am": "መምህር",
+        "gez": "መምህር",
+        "om": "barsiisaa",
+        "ti": "መምህር",
+        "so": "macallin",
+        "de": "Lehrer"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 47,
+      "terms": {
+        "en": "student",
+        "am": "ተማሪ",
+        "om": "barataa",
+        "ti": "ተማሃራይ",
+        "so": "arday",
+        "de": "Schüler"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 48,
+      "terms": {
+        "en": "school",
+        "am": "ትምህርት ቤት",
+        "om": "mana barumsaa",
+        "ti": "ቤት ትምህርቲ",
+        "so": "dugsi",
+        "de": "Schule"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 49,
+      "terms": {
+        "en": "language",
+        "am": "ቋንቋ",
+        "gez": "ልሳን",
+        "om": "afaan",
+        "ti": "ቋንቋ",
+        "so": "af",
+        "de": "Sprache"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 50,
+      "terms": {
+        "en": "word",
+        "am": "ቃል",
+        "gez": "ቃል",
+        "om": "jecha",
+        "ti": "ቃል",
+        "so": "eray",
+        "de": "Wort"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 51,
+      "terms": {
+        "en": "song",
+        "am": "መዝሙር",
+        "gez": "መዝሙር",
+        "om": "sirba",
+        "ti": "መዝሙር",
+        "so": "hees",
+        "de": "Lied"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 52,
+      "terms": {
+        "en": "voice",
+        "am": "ድምፅ",
+        "gez": "ቃል",
+        "om": "sagalee",
+        "ti": "ድምጺ",
+        "so": "cod",
+        "de": "Stimme"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 53,
+      "terms": {
+        "en": "fire",
+        "am": "እሳት",
+        "gez": "እሳት",
+        "om": "ibidda",
+        "ti": "ሓዊ",
+        "so": "dab",
+        "de": "Feuer"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 54,
+      "terms": {
+        "en": "rain",
+        "am": "ዝናብ",
+        "gez": "ዝናም",
+        "om": "rooba",
+        "ti": "ዝናብ",
+        "so": "roob",
+        "de": "Regen"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 55,
+      "terms": {
+        "en": "river",
+        "am": "ወንዝ",
+        "gez": "ፈለግ",
+        "om": "laga",
+        "ti": "ሩባ",
+        "so": "webi",
+        "de": "Fluss"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 56,
+      "terms": {
+        "en": "sea",
+        "am": "ባሕር",
+        "gez": "ባሕር",
+        "om": "galaana",
+        "ti": "ባሕሪ",
+        "so": "bad",
+        "de": "Meer"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 57,
+      "terms": {
+        "en": "city",
+        "am": "ከተማ",
+        "gez": "ሀገር",
+        "om": "magaalaa",
+        "ti": "ከተማ",
+        "so": "magaalo",
+        "de": "Stadt"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 58,
+      "terms": {
+        "en": "door",
+        "am": "በር",
+        "gez": "ኆኅት",
+        "om": "balbala",
+        "ti": "ማዕጾ",
+        "so": "albaab",
+        "de": "Tür"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 59,
+      "terms": {
+        "en": "food",
+        "am": "ምግብ",
+        "gez": "ምግብ",
+        "om": "nyaata",
+        "ti": "መግቢ",
+        "so": "cunto",
+        "de": "Essen"
+      },
+      "reviewStatus": "draft"
+    },
+    {
+      "id": 60,
+      "terms": {
+        "en": "new",
+        "am": "አዲስ",
+        "gez": "ሐዲስ",
+        "om": "haaraa",
+        "ti": "ሓድሽ",
+        "so": "cusub",
+        "de": "neu"
+      },
+      "reviewStatus": "draft"
     }
   ],
   "phrases": [

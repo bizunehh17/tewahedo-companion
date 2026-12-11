@@ -1,6 +1,6 @@
-const CACHE_NAME = 'tewahedo-v92';
+const CACHE_NAME = 'tewahedo-v93';
 const ASSETS = [
-  "./language-reader.js?v=92",
+  "./language-reader.js?v=93",
   "./content/languages/starter-dictionary.json",
   "./content/languages/qine-foundations.json",
   "./content/religious-languages/gaz/index.json",
@@ -328,7 +328,7 @@ const ASSETS = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(["./index.html","./language-reader.js?v=92","./assistant.js?v=92","./app.js?v=87","./architecture.js?v=92","./ui.css?v=57"]);
+    await cache.addAll(["./index.html","./language-reader.js?v=93","./assistant.js?v=92","./app.js?v=87","./architecture.js?v=92","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
     await Promise.allSettled(ASSETS.map(async path=>{if(!await cache.match(path))await cache.add(path);}));
   }).then(() => self.skipWaiting()));
 });
