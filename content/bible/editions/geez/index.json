@@ -193,5 +193,55 @@
     "source": "geez",
     "file": "editions/geez/Hebrews.json",
     "number": 58
+  },
+  {
+    "id": "James",
+    "name": "James",
+    "usfm": "JAS",
+    "testament": "new",
+    "chapters_count": 5,
+    "source": "geez",
+    "file": "editions/geez/James.json",
+    "number": 59
+  },
+  {
+    "id": "1_Peter",
+    "name": "1_Peter",
+    "usfm": "1PE",
+    "testament": "new",
+    "chapters_count": 5,
+    "source": "geez",
+    "file": "editions/geez/1_Peter.json",
+    "number": 60
+  },
+  {
+    "id": "2_Peter",
+    "name": "2_Peter",
+    "usfm": "2PE",
+    "testament": "new",
+    "chapters_count": 3,
+    "source": "geez",
+    "file": "editions/geez/2_Peter.json",
+    "number": 61
+  },
+  {
+    "id": "1_John",
+    "name": "1_John",
+    "usfm": "1JN",
+    "testament": "new",
+    "chapters_count": 5,
+    "source": "geez",
+    "file": "editions/geez/1_John.json",
+    "number": 62
+  },
+  {
+    "id": "2_John",
+    "name": "2_John",
+    "usfm": "2JN",
+    "testament": "new",
+    "chapters_count": 1,
+    "source": "geez",
+    "file": "editions/geez/2_John.json",
+    "number": 63
   }
 ]
