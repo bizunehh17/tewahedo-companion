@@ -343,5 +343,55 @@
     "source": "geez",
     "file": "editions/geez/Judges.json",
     "number": 7
+  },
+  {
+    "id": "Ruth",
+    "name": "Ruth",
+    "usfm": "RUT",
+    "testament": "old",
+    "chapters_count": 4,
+    "source": "geez",
+    "file": "editions/geez/Ruth.json",
+    "number": 8
+  },
+  {
+    "id": "1_Samuel",
+    "name": "1_Samuel",
+    "usfm": "1SA",
+    "testament": "old",
+    "chapters_count": 31,
+    "source": "geez",
+    "file": "editions/geez/1_Samuel.json",
+    "number": 9
+  },
+  {
+    "id": "2_Samuel",
+    "name": "2_Samuel",
+    "usfm": "2SA",
+    "testament": "old",
+    "chapters_count": 24,
+    "source": "geez",
+    "file": "editions/geez/2_Samuel.json",
+    "number": 10
+  },
+  {
+    "id": "1_Kings",
+    "name": "1_Kings",
+    "usfm": "1KI",
+    "testament": "old",
+    "chapters_count": 22,
+    "source": "geez",
+    "file": "editions/geez/1_Kings.json",
+    "number": 11
+  },
+  {
+    "id": "2_Kings",
+    "name": "2_Kings",
+    "usfm": "2KI",
+    "testament": "old",
+    "chapters_count": 25,
+    "source": "geez",
+    "file": "editions/geez/2_Kings.json",
+    "number": 12
   }
 ]
