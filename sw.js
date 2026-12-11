@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tewahedo-v89';
+const CACHE_NAME = 'tewahedo-v90';
 const ASSETS = [
   "./content/religious-languages/gaz/index.json",
   "./content/religious-languages/gaze/index.json",
