@@ -198,5 +198,55 @@
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Proverbs.json",
     "number": 20
+  },
+  {
+    "id": "Ecclesiastes",
+    "name": "Ecclesiastes",
+    "usfm": "ECC",
+    "testament": "old",
+    "chapters_count": 12,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Ecclesiastes.json",
+    "number": 21
+  },
+  {
+    "id": "Song_of_Solomon",
+    "name": "Song_of_Solomon",
+    "usfm": "SNG",
+    "testament": "old",
+    "chapters_count": 8,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Song_of_Solomon.json",
+    "number": 22
+  },
+  {
+    "id": "Isaiah",
+    "name": "Isaiah",
+    "usfm": "ISA",
+    "testament": "old",
+    "chapters_count": 66,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Isaiah.json",
+    "number": 23
+  },
+  {
+    "id": "Jeremiah",
+    "name": "Jeremiah",
+    "usfm": "JER",
+    "testament": "old",
+    "chapters_count": 52,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Jeremiah.json",
+    "number": 24
+  },
+  {
+    "id": "Lamentations",
+    "name": "Lamentations",
+    "usfm": "LAM",
+    "testament": "old",
+    "chapters_count": 5,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Lamentations.json",
+    "number": 25
   }
 ]
