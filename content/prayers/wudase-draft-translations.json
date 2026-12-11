@@ -1,5 +1,5 @@
 {
-  "notice": "Original draft translations from the bundled historical English transcription, NOT approved liturgical editions. Certified translator and clergy review pending. Only Monday has been translated; other days are absent, not silently substituted.",
+  "notice": "Draft translations from the bundled historical English transcription, not approved liturgical editions. Native-speaker and clergy review pending. Afaan Oromoo, Soomaali and Deutsch: Monday and Tuesday available. Tigrinya: Monday available. Other days are absent, not silently substituted. Tuesday drafts are AI-assisted; no claim of published source translation.",
   "source": "https://github.com/EOTCOpenSource/store/tree/main/prayers/wudasie-maryam/en",
   "languages": {
     "ti": {
@@ -32,6 +32,26 @@
           "8": "Lubbuuwwan namootaa hundi ergamoota wajjin haa gammadan, Kiristoos isa gaarummaa qabu haa galateeffatan; “Waaqayyoof samii irratti ulfinni, lafa irratti nagaan, namootaaf fedha gaarii isaa haa ta'u” haa jedhan (Luqaas 2:14). Wantoota durii balleesse, shira diinaa diige, galmee himannaa Addaamiifi Hewaan ciccire (Efesoon 2:15), bilisa isaan baase. Fayyisaan keenya Iyyasuus Kiristoos magaalaa Daawit keessatti nuuf dhalate kana raawwate. Inni mul'ate.",
           "9": "Yaa Ifa, ati dhugumaan namoota biyya lafaa keessa jiraatan hunda ifa goota; jaalala namaatiif gara biyya lafaa dhufte, jaalala namaatiif gara biyya lafaa dhufte. Addaamiin dogoggora isaa irraa, Hewaanin dhiphina du'aa irraa bilisa baastee, lubbuu raajummaa nuuf kennite waan ta'eef uumamni hundi dhufaatii keetiin gammade. Ergamoota kee wajjin si eebbifna. [Guyyoota soomaa] Kiristoos foon Durbaa uffate; nu fayyisuuf guyyaa afurtamaa fi halkan afurtama soome."
         }
+      },
+      "02-tuesday": {
+        "title": "Kibxata — Faarfannaa Maariyaam",
+        "content": {
+          "1": "Faaruun ulfina keenyaa, maddi fayyina keenyaa fi hundeen qulqullina keenyaa Maariyaam Durbaa keessatti argame. Isheen Waaqayyo Dubbii, isa fayyina keenyaaf foon uffate, nuuf deesse. Inni dhugumaan nama erga ta'ee booda Waaqayyo guutuu ture. Kanaaf isheen durba taatee isa deesse. Humni da'umsa ishee dinqii ibsamuu hin dandeenye dha. Fedhii ofii isaatiin, fedhii gaarii Abbaa isaa fi Hafuura Qulqulluutiin dhufe; nu fayyise.",
+          "2": "Yaa Maariyaam, durba guutuu, galanni durbummaa keetii guddaa dha. Ayyaana argatte; Waaqayyo si wajjin ture. Ati sadarkaa Yaaqoob lafa irraa hamma samii ga'u, ergamoonni Waaqayyoo irra ol ba'anii fi gad bu'an arge sana dha (Uumama 28:12). Kanaaf.",
+          "3": "Ati daggala Museen ibiddaan boba'u, mukni isaa garuu hin gubanne arge sana dha (Ba'uu 3:2). Ilmi Waaqayyoo gadameessa kee keessa jiraate; ibiddi Waaqummaa isaa foon kee hin gubne. Kanaaf.",
+          "4": "Ati lafa sanyiin irratti hin facaafamne sana dha; ta'us firii jireenyaa si keessaa ba'e. Ati mana qabeenyaa Yoseef bite, kan inni keessatti callee gatii guddaa, jechuunis Fayyisaa keenya Yesuus Kiristoos, argate sana dha. Gadameessa kee keessatti isa baattee gara biyya lafaa isa deesse. Kanaaf.",
+          "5": "Yaa Haadha Waaqayyoo, gammachuu ergamootaa, gammadi. Yaa dubartii raajonni dursee waa'ee kee dubbatan, gammadi. Ayyaana argatte, Waaqayyo si wajjin ture; gammadi. Sagalee ergamaa Gabri'eel, gammachuu biyya lafaa hundaa, waan fudhatteef gammadi. Yaa ishee Uumaa biyya lafaa hundaa deesse, gammadi. Kanaaf.",
+          "6": "Haadha Waaqayyoo jedhamtee waamamuun siif waan maluuf gammadi. Yaa dubartii Hewaan bilisa baaste, gammadi. Isa uumama hundaa sooru waan hoosifteef gammadi. Yaa dubartii qulqulleettii, haadha warra jiraatan hundaa, gammadi. Akka nuuf kadhattu si kadhachaa ija keenya gara keetti ol kaasna. Kanaaf.",
+          "7": "Yaa Durba, yaa Qulqulleettii, yaa Haadha Waaqayyoo, Mooticha waan deesseef iccitiin dinqisiisaan fayyina keenyaaf si irra bu'e. Akka guddina isaatti guutumaan guutuutti qorachuu waan hin dandeenyeef ni cal'isna; garuu dinqii mul'achuu isaa isa guddaa sanaan isa hojii gaarii hojjetu ni ibsina. Kanaaf.",
+          "8": "Inni Dubbii Abbaa jiraataa, gara gaara Siinaa gad bu'ee Museef seera kenne dha (Ba'uu 19:16 fi itti aanan). Yeroo sana fiixeen gaarichaa hurrii, aara, dukkana fi obomboleettiin haguugamee, sagaleen malakataa sodaachisaan dhaga'ame. Warra achi sodaan dhaabatan gorse. Kanaaf.",
+          "9": "Inni nama jaallatu sun gad of qabuudhaan gara kee, yaa gaara hubannaa qabu, gad bu'e. Utuu hin jijjiiramin si irraa foon uffatee, hafuura ogummaatiin qaama guutuu, hubannaa qabu, kan akka keenyaatti fudhate. Waaqayyo ishee keessa jiraatee nama guutuu ta'e; Addaamiin fayyisuuf, cubbuu isaa dhiisuuf, samii keessa isa jiraachisuuf, araaraa fi gara laafina isaa baay'eedhaan gara haala isaa duraaniitti isa deebisuuf. [Irra-deebiin dhumaa barruu Ingiliffaa keessatti miidhameera.]",
+          "10": "Guddina Durbattii namni ibsuu danda'u hin jiru. Waaqayyo ishee filatee dhufee ishee keessa jiraate. Isa ifa namni itti dhihaachuu hin dandeenye keessa jiraatu ji'a sagal gadameessa ishee keessatti baatte. Isa hin mul'anne, isa hubachuun hin danda'amne, Maariyaam durba taatee deesse. Kanaaf.",
+          "11": "Ati damee qulqulluu fi mi'a sirrii amantii dhugaa abbootii keenya qulqullootaa ti. Yaa Haadha Waaqayyoo qulqulleettii, yaa Durba chaappeffamte, Dubbii Abbaa, Yesuus Kiristoos, nuuf deesse. Inni dhufe; nu fayyise. Kanaaf.",
+          "12": "Yaa Haadha Waaqayyoo, ati Haadha Ifa Ulfina Qabuu ti. Dubbii hin mul'anne baatte; isa erga deessee boodas durba taatee turte. Namoonni galataa fi eebbaan si jajatu. Kanaaf.",
+          "13": "Yaa Durba qulqulleettii, Haadha Ifaa, Dubbii Abbaa, arrabni waa'ee kee dubbatamuu qabu dubbachuu danda'u isa kami? Ati teessoo Mooticha Kiruubel baatanii ti. Yaa dubartii eebbifamte, si eebbifna; maqaa kee dhalootaa dhalootatti ni yaadanna. Yaa gugee bareedduu, Haadha Gooftaa keenya Yesuus Kiristoos. Kanaaf.",
+          "14": "Yaa Maariyaam, Haadha fi Durba, gammadi; isa qoma kee keessa jiru ergamoonni ni jajatu, Kiruubel sodaan sagadanii isa waaqeffatu, Suraafeel immoo baallee isaanii bal'isanii yeroo hunda, ‘Inni Mootii Ulfinaa ti’ jedhu. Inni araara isaa guddaadhaan cubbuu biyya lafaa dhiisuuf dhufe."
+        },
+        "notice": "AI-assisted draft translation of the bundled historical English transcription, not an approved liturgical text. Native-speaker and clergy review pending. Source numbering retained; damaged final refrain in section 9 marked."
       }
     },
     "so": {
@@ -48,6 +68,26 @@
           "8": "Naftaha aadanaha oo dhan malaa'igaha ha la farxaan, Masiixa naxariista lehna ha ammaanaan, hana yidhaahdaan: ‘Ilaah ammaanu ha uga sugnaato samooyinka, nabaduna dhulka ha ahaato, raalli ahaanshihiisuna dadka ha u ahaado’ (Luukos 2:14). Wuxuu baabi'iyey waxyaalihii hore, dumiyey shirqoolkii cadowga, jeexjeexay qoraalkii eedaynta Aadan iyo Xaawa (Efesos 2:15), wuuna xoreeyey. Ciise Masiix, Bixiyahayaga magaalada Daa'uud inoogu dhashay, ayaa tan sameeyey. Wuu muuqday.",
           "9": "Iftiinkow, kan si run ah u iftiimiya dadka dunida ku nool oo dhan, jacaylka aad dadka u qabto ayaad dunida u timid, jacaylka aad dadka u qabto ayaad dunida u timid. Uunka oo dhan imaatinkaaga ayuu ku farxay, waayo Aadan qaladkiisa ayaad ka samatabbixisay, Xaawana dhibaatada dhimashada ayaad ka xoraysay, waxaadna na siisay ruuxa wax sii sheegidda. Malaa'igahaaga ayaan kula barakaynaynaa. [Maalmaha soonka] Masiix wuxuu jidh ka qaatay Bikradda; afartan maalmood iyo afartan habeen ayuu soomay si uu inoo badbaadiyo."
         }
+      },
+      "02-tuesday": {
+        "title": "Talaado — Ammaanta Maryan",
+        "content": {
+          "1": "Taajka ammaanteenna, asalka badbaadadeenna iyo aasaaska quduusnaanteennu waxay ka soo muuqdeen Maryan Bikradda ah, taas oo inoo dhashay Ilaah Ereyga ah ee jidh u qaatay badbaadadeenna. Markuu run ahaan dad noqday wuxuu ahaa Ilaah dhammaystiran. Sidaas darteed iyada oo bikrad ah ayay dhashay. Awoodda dhalmadeedu waa yaab aan la tilmaami karin. Doonistiisa xorta ah iyo raallinimada Aabbihiis iyo Ruuxa Quduuska ah ayuu ku yimid oo inaga badbaadiyey.",
+          "2": "Ammaanta bikranimadaadu waa weyn tahay, Maryanay, bikradda dhammaystiranay. Nimco ayaad heshay; Ilaah baa kula jiray. Adigu waxaad tahay jaranjaradii Yacquub arkay oo dhulka ka gaadhaysay samada, malaa'igaha Ilaahna ay ku korayeen kuna soo degayeen (Bilowgii 28:12). Sidaas darteed.",
+          "3": "Adigu waxaad tahay geedkii Muuse arkay oo dab ku ololaya, laakiin aan qoryihiisu guban (Baxniintii 3:2). Wiilka Ilaah ayaa uurkaaga ku jiray, dabka Ilaahnimadiisuna ma gubin jidhkaaga. Sidaas darteed.",
+          "4": "Adigu waxaad tahay beertii aan iniin lagu beerin, haddana midhihii nolosha ayaa kaa soo baxay. Adigu waxaad tahay kaydkii Yuusuf iibsaday, ee uu ka helay luul qaali ah, kaas oo ah Badbaadiyeheenna Ciise Masiix. Uurkaaga ayaad ku sidday oo dunida ayaad u dhashay. Sidaas darteed.",
+          "5": "Farax, hooyadii Ilaahow, farxadda malaa'igahay. Farax, haweeneydii nebiyadu sii sheegeen. Farax, waayo nimco ayaad heshay, Ilaahna wuu kula jiray. Farax, waayo waxaad maqashay codkii malaa'ig Jibriil, farxadda dunida oo dhan. Farax, hooyadii Abuuraha dunida oo dhan. Sidaas darteed.",
+          "6": "Farax, waayo waxaa kugu habboon in laguugu yeedho hooyada Ilaah. Farax, haweeneydii Xaawo xoraysay. Farax, waayo waxaad nuujisay kii u quudiya uunka oo dhan. Farax, haweeney quduus ah, hooyada inta nool oo dhan. Indhahayaga ayaan kuu taagaynaa annagoo kaa baryayna inaad noo ducayso. Sidaas darteed.",
+          "7": "Bikradday, quduusadday, hooyadii Ilaahow, maadaama aad Boqorka dhashay, qarsoodi yaab leh ayaa kugu degtay badbaadadeenna aawadeed. Waan aamusaynaa, maxaa yeelay ma awoodno inaan arrintan si buuxda u baadhno sida weynaanteedu u baahan tahay; hase yeeshee waxaan tilmaami doonnaa kii wanaagga sameeya, yaabka aadka u weyn ee muujintiisa aawadiis. Sidaas darteed.",
+          "8": "Wuxuu ahaa Ereyga nool ee Aabbaha, kii ku soo degay buurta Siinay oo Muuse sharciga siiyey (Baxniintii 19:16 iyo wixii ka dambeeya), xilliga buurta dusheeda ay ceeryaamo, qiiq, gudcur iyo duufaan qariyeen, dhawaaqyada buunankuna cabsi geliyeen. Wuxuu waaniyey kuwii halkaas cabsi ku taagnaa. Sidaas darteed.",
+          "9": "Isagaa kuugu soo degay, buurta garashada lehay, isagoo leh is-hoosaysiinta kan dadka jecel. Isagoon isbeddelin ayuu jidh kaa qaatay, wuxuuna Ruuxa xigmadda ku qaatay jidh dhammaystiran oo garasho leh, oo keenna la mid ah. Ilaah ayaa iyada dhexdeeda degay oo noqday dad dhammaystiran, si uu Aadan u badbaadiyo, dembigiisa u dhaafo, samada u dejiyo, uguna celiyo xaaladdiisii hore naxariistiisa iyo raxmaddiisa badan. [Weedha celceliska ee dhammaadka waxay ku dhaawacan tahay qoraalka Ingiriisiga.]",
+          "10": "Qofna ma tilmaami karo weynaanta Bikradda. Ilaah baa doortay, wuuna yimid oo iyada dhexdeeda degay. Kii ku noolaa nuurka aan loo dhowaan karin waxay uurkeeda ku sidday sagaal bilood. Kii aan la arki karin, kii aan la koobi karin, ayay Maryan dhashay iyadoo bikrad ah. Sidaas darteed.",
+          "11": "Adigu waxaad tahay laanta daahirka ah iyo weelka toosan ee iimaanka runta ah ee awowayaasheenna quduuska ah. Hooyadii Ilaah ee daahirka ahayday, bikraddii la shaabadeeyeyay, waxaad inoo dhashay Ereyga Aabbaha, Ciise Masiix. Wuu yimid oo inaga badbaadiyey. Sidaas darteed.",
+          "12": "Adigu waxaad tahay hooyada Nuurka sharafta leh, hooyadii Ilaahow. Waxaad sidday Ereyga aan la arki karin, markii aad dhashay ka dibna bikrad ayaad sii ahayd. Dadku ammaan iyo barako ayay kugu weynayn doonaan. Sidaas darteed.",
+          "13": "Carrashee sheegi karta waxa kugu saabsan ee ay tahay in la sheego, bikradda daahirka ahay, hooyada Nuurka, Ereyga Aabbaha? Waxaad ahayd carshiga Boqorka ay keruubiintu sidaan. Barako ayaannu kuu nisbaynaynaa, haweeneyda barakaysanay, magacaagana jiilba jiilka ka dambeeya ayaannu xusuusan doonnaa, qoolleyda quruxda badanay, hooyada Rabbigeenna Ciise Masiix. Sidaas darteed.",
+          "14": "Farax, Maryanay, hooyo iyo bikrad, waayo kan laabtaada ku jira ayay malaa'igtu ammaan u soo jeediyaan, keruubiintuna cabsi iyo xushmad ayay ugu sujuudaan oo caabudaan, seraafiintuna baalashooda ayay fidiyaan, iyagoo aan kala joogsi lahayn ka leh: ‘Kanu waa Boqorka ammaanta.’ Wuxuu u yimid inuu dembiyada dunida cafiyo naxariistiisa weyn aawadeed."
+        },
+        "notice": "AI-assisted draft translation of the bundled historical English transcription, not an approved liturgical text. Native-speaker and clergy review pending. Source numbering retained; damaged final refrain in section 9 marked."
       }
     },
     "de": {
@@ -64,7 +104,42 @@
           "8": "Alle Menschenseelen mögen sich mit den Engeln freuen und jubeln, den gütigen Christus loben und ausrufen: „Ehre sei Gott in den Himmeln, Friede auf Erden und sein Wohlgefallen den Menschen“ (Lukas 2,14). Er hat das Alte aufgehoben, den Anschlag des Feindes vereitelt, die Anklageschrift gegen Adam und Eva zerrissen (Epheser 2,15) und sie befreit. Jesus Christus, unser Erlöser, der für uns in der Stadt Davids geboren wurde, hat dies getan. Er ist erschienen.",
           "9": "Du Licht, das in Wahrheit alle Menschen erleuchtet, die in der Welt wohnen, aus Menschenliebe bist du in die Welt gekommen, aus Menschenliebe bist du in die Welt gekommen. Alle Geschöpfe freuten sich über dein Kommen, weil du Adam aus seinem Irrtum erlöst, Eva vom Leiden des Todes befreit und uns die Seele der Prophetie gegeben hast. Wir preisen dich mit deinen Engeln. [Anweisung für Fastentage] Christus nahm Fleisch von der Jungfrau an; er fastete vierzig Tage und vierzig Nächte, um uns zu erlösen."
         }
+      },
+      "02-tuesday": {
+        "title": "Dienstag — Lobpreis Mariens",
+        "content": {
+          "1": "Die Krone unserer Herrlichkeit, der Ursprung unserer Erlösung und das Fundament unserer Heiligung wurden in der Jungfrau Maria offenbar, die uns Gott das Wort gebar, das zu unserem Heil Fleisch wurde. Als er wahrhaft Mensch geworden war, war er vollkommener Gott. Darum gebar sie ihn als Jungfrau. Die Kraft ihrer Geburt ist ein unbeschreibliches Wunder. Aus freiem Willen und nach dem Wohlgefallen seines Vaters und des Heiligen Geistes kam er hervor und hat uns erlöst.",
+          "2": "Groß ist das Lob deiner Jungfräulichkeit, o Maria, du vollkommene Jungfrau. Du hast Gnade empfangen, Gott war mit dir. Du bist die Leiter, die Jakob von der Erde bis zum Himmel reichen sah, auf der die Engel Gottes hinauf- und hinabstiegen (Genesis 28,12). So denn.",
+          "3": "Du bist der Dornbusch, den Mose im Feuer brennen sah, dessen Holz aber nicht verzehrt wurde (Exodus 3,2). Der Sohn Gottes wohnte in deinem Schoß, und das Feuer seiner Gottheit verzehrte dein Fleisch nicht. So denn.",
+          "4": "Du bist jenes Feld, auf dem kein Same gesät wurde, und doch ging aus dir die Frucht des Lebens hervor. Du bist jene Schatzkammer, die Josef kaufte, und darin fand er eine Perle, einen kostbaren Edelstein, nämlich unseren Erlöser Jesus Christus. Du trugst ihn in deinem Schoß und brachtest ihn zur Welt. So denn.",
+          "5": "Freue dich, Gottesgebärerin, Freude der Engel. Freue dich, du von den Propheten vorausgesagte Frau. Freue dich, denn du hast Gnade gefunden, Gott war mit dir. Freue dich, denn du hast die Stimme des Engels Gabriel empfangen, die Freude der ganzen Welt. Freue dich, du Gebärerin des Schöpfers der ganzen Welt. So denn.",
+          "6": "Freue dich, denn es gebührt dir, Gottesgebärerin genannt zu werden. Freue dich, du Frau, die Eva befreit hat. Freue dich, denn du hast den gestillt, der die ganze Schöpfung nährt. Freue dich, heilige Frau, Mutter aller Lebenden. Wir erheben unsere Augen zu dir und bitten dich, für uns zu beten. So denn.",
+          "7": "O Jungfrau, o Heilige, o Gottesgebärerin! Da du den König geboren hast, ruhte auf dir ein wunderbares Geheimnis zu unserem Heil. Wir wollen schweigen, denn wir vermögen die Sache nicht vollständig zu ergründen, wie es ihrer Größe entspräche. Wir wollen aber den Wohltäter angesichts des überaus großen Wunders seiner Offenbarung beschreiben. So denn.",
+          "8": "Er war das lebendige Wort des Vaters, das auf den Berg Sinai herabkam und Mose das Gesetz gab (Exodus 19,16 ff.), als der Gipfel des Berges mit Nebel, Rauch, Finsternis und Sturm bedeckt war und die erschreckenden Posaunen erklangen. Er ermahnte jene, die dort in Furcht standen. So denn.",
+          "9": "Er war es, der zu dir, o vernunftbegabter Berg, in der Demut des Menschenfreundes herabkam. Ohne Veränderung nahm er aus dir Fleisch an und empfing durch den Geist der Weisheit einen vollkommenen, mit Vernunft begabten Leib wie den unseren. Gott nahm in ihr Wohnung und wurde vollkommener Mensch, um Adam zu erlösen, ihm seine Sünde zu vergeben, ihn im Himmel wohnen zu lassen und ihn in seiner reichen Barmherzigkeit wieder in seinen früheren Zustand zu versetzen. [Der Schlussrefrain ist in der englischen Vorlage beschädigt.]",
+          "10": "Niemand kann die Größe der Jungfrau beschreiben. Denn Gott erwählte sie, kam und wohnte auf ihr. Den, der im unzugänglichen Licht wohnte, trug sie neun Monate in ihrem Schoß. Den Unsichtbaren, den Unbegreiflichen gebar Maria als Jungfrau. So denn.",
+          "11": "Du bist der reine Zweig und das rechte Gefäß des wahren Glaubens unserer heiligen Väter. O reine Gottesgebärerin, o versiegelte Jungfrau, du hast uns das Wort des Vaters, Jesus Christus, geboren. Er kam und hat uns erlöst. So denn.",
+          "12": "Du bist die Mutter des herrlichen Lichtes, o Gottesgebärerin. Du trugst das unsichtbare Wort, und nachdem du es geboren hattest, bliebst du Jungfrau. Mit Lob und Segen werden dich die Menschen preisen. So denn.",
+          "13": "Welche Zunge vermag zu verkünden, was von dir gesagt werden soll, o reine Jungfrau, Mutter des Lichtes, des Wortes des Vaters? Du warst der Thron des Königs, den die Cherubim tragen. Wir sprechen dir Segen zu, o gesegnete Frau, und werden deines Namens von Geschlecht zu Geschlecht gedenken, o schöne Taube, Mutter unseres Herrn Jesus Christus. So denn.",
+          "14": "Freue dich, o Maria, Mutter und Jungfrau, denn dem, der in deinem Schoß ist, bringen die Engel Lob dar; die Cherubim verneigen sich und beten ihn in Ehrfurcht an, und die Seraphim breiten ihre Flügel aus und sagen unaufhörlich von ihm: »Dies ist der König der Herrlichkeit.« Er kam, um in seiner großen Barmherzigkeit die Sünden der Welt zu vergeben."
+        },
+        "notice": "AI-assisted draft translation of the bundled historical English transcription, not an approved liturgical text. Native-speaker and clergy review pending. Source numbering retained; damaged final refrain in section 9 marked."
       }
+    }
+  },
+  "research": {
+    "de": {
+      "title": "Weddâsê Mârjâm: ein äthiopischer Lobgesang an Maria",
+      "author": "Karl Fries",
+      "year": 1892,
+      "source": "https://books.google.com/books/about/Weddase_Marjam_ein_aethiopischer_Lobgesa.html?id=9wm0oeD-oMMC",
+      "status": "Historical edition identified; original public domain in US; not transcribed or used as Tuesday translation."
+    },
+    "om": {
+      "status": "No complete openly licensed Wudase Mariam edition verified."
+    },
+    "so": {
+      "status": "No complete openly licensed Wudase Mariam edition verified."
     }
   }
 }
