@@ -1,0 +1,31 @@
+{
+  "title": "ቅኔ · Qine Foundations",
+  "notice": "Original introductory educational notes, not an authorized traditional Qine curriculum. A qualified Qine teacher should review terminology, genre classification, meter and interpretations.",
+  "lessons": [
+    {
+      "title": "Introduction to ቅኔ",
+      "body": "Qine is a learned Ethiopian poetic tradition closely associated with Geʽez study and Ethiopian Orthodox education. Composition and interpretation require linguistic knowledge, grammar, literary convention and sustained instruction."
+    },
+    {
+      "title": "ሰምና ወርቅ — Wax and Gold",
+      "body": "A poetic expression may have a surface meaning (wax) and a deeper intended meaning (gold). The reader studies ambiguity, context and allusion rather than assuming that every phrase contains a hidden meaning.",
+      "example": "Original English analogy, not a traditional Qine: ‘The lamp shines in the house.’ Surface: a lamp illuminates a room. Possible figurative meaning: knowledge illuminates a community. The example illustrates layers of meaning, not Geʽez meter."
+    },
+    {
+      "title": "Geʽez language preparation",
+      "body": "Study vocabulary, morphology, syntax, verbal forms and biblical allusions before attempting formal composition. Word-by-word dictionary lookup is not a substitute for grammatical analysis."
+    },
+    {
+      "title": "Traditional forms",
+      "body": "Names encountered in Qine education include ጉባኤ ቃና, ዘአምላኪየ, ሚበዝኁ, ዋዜማ and ሰላም. Their formal rules and contextual use should be learned from a qualified teacher. This starter lesson does not prescribe meter or syllable counts."
+    },
+    {
+      "title": "Interpretation practice",
+      "body": "Read a teacher-approved poem, identify unfamiliar words, establish the literal sense, examine scriptural or historical references, and propose a deeper reading. Explain the evidence for your interpretation and discuss it with a teacher."
+    },
+    {
+      "title": "Composition and review",
+      "body": "Choose a theme, collect relevant words and scriptural references, prepare a literal and figurative interpretation, then consult a teacher about the appropriate poetic form, grammatical correctness and meter. Do not present unreviewed AI compositions as traditional Qine."
+    }
+  ]
+}
