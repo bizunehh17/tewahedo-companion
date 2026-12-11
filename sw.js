@@ -1,5 +1,8 @@
-const CACHE_NAME = 'tewahedo-v91';
+const CACHE_NAME = 'tewahedo-v92';
 const ASSETS = [
+  "./language-reader.js?v=92",
+  "./content/languages/starter-dictionary.json",
+  "./content/languages/qine-foundations.json",
   "./content/religious-languages/gaz/index.json",
   "./content/religious-languages/gaze/index.json",
   "./content/religious-languages/gax/index.json",
@@ -150,7 +153,7 @@ const ASSETS = [
   "./content/mezmur/catalog.json",
   "./content/churches/us-directory.json",
   "./content/churches/us-leadership.json",
-  "./assistant.js?v=89",
+  "./assistant.js?v=92",
   "./courses.js?v=88",
   "./feedback.js?v=57",
   "./content/courses/pillars.json",
@@ -188,7 +191,7 @@ const ASSETS = [
   "./content/heritage/synaxarium.json",
   "./seatat-reader.js?v=57",
   "./content/heritage/seatat.json",
-  "./architecture.js?v=58",
+  "./architecture.js?v=92",
   "./content/prayers/melkiat/mariam.json",
   "./content/prayers/melkiat/eyesus.json",
   "./content/prayers/melkiat/catalog.json",
@@ -325,7 +328,7 @@ const ASSETS = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(["./index.html","./assistant.js?v=89","./app.js?v=87","./architecture.js?v=58","./ui.css?v=57"]);
+    await cache.addAll(["./index.html","./language-reader.js?v=92","./assistant.js?v=92","./app.js?v=87","./architecture.js?v=92","./ui.css?v=57"]);
     await Promise.allSettled(ASSETS.map(async path=>{if(!await cache.match(path))await cache.add(path);}));
   }).then(() => self.skipWaiting()));
 });
