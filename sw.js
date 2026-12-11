@@ -1,5 +1,7 @@
-const CACHE_NAME = 'tewahedo-v81';
+const CACHE_NAME = 'tewahedo-v82';
 const ASSETS = [
+  "./beta-masaheft-reader.js?v=1",
+  "./content/references/beta-masaheft.json",
   "./",
   "./index.html",
   "./mezmur.js?v=5",
