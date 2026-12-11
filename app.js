@@ -342,7 +342,7 @@ async function loadBibleIndex() {
   }
   try {
     const edition=bibleEdition, generation=bibleGeneration;
-    const res = await fetch(edition==='geez'?'./content/bible/editions/geez/index.json':'./content/bible/all_books.json');
+    const res = await fetch(edition==='am2000'?'./content/bible/all_books.json':'./content/bible/editions/'+edition+'/index.json');
     if (!res.ok) throw new Error('HTTP ' + res.status + ' – is content/bible uploaded?');
     const loaded = await res.json();
     if(generation!==bibleGeneration)return bibleBooks;
@@ -374,7 +374,7 @@ async function loadBibleBook(file) {
   const name = String(file || '').split('/').pop();
   try {
     const relative=String(file||'');
-    const local=relative.match(/^editions\/geez\/[A-Za-z0-9_]+\.json$/)?relative:'books/'+encodeURIComponent(name);
+    const local=relative.match(/^editions\/(?:geez|greekOriginal)\/[A-Za-z0-9_]+\.json$/)?relative:'books/'+encodeURIComponent(name);
     const res = await fetch('./content/bible/' + local);
     if (!res.ok) throw new Error('HTTP ' + res.status + ' for ' + name);
     return await res.json();
@@ -541,7 +541,7 @@ function initBible() {
     });
   }
   const edition=document.getElementById('bibleEdition'), note=document.getElementById('bibleEditionNote');
-  if(edition)edition.addEventListener('change',async()=>{bibleEdition=edition.value==='geez'?'geez':'am2000';bibleGeneration++;const generation=bibleGeneration;bibleBooks=[];bibleState={view:'books',book:null,chapter:1,data:null,file:null};if(search)search.value='';if(note)note.textContent=bibleEdition==='geez'?'Historical Geʽez source: EOTCOpenSource/bible-dataset (Dillmann edition as identified upstream). All 59 books available in the upstream Geʽez dataset are included; this is not the full Ethiopian Orthodox canon.':'Existing Amharic collection.';await loadBibleIndex();if(generation===bibleGeneration&&bibleBooks.length)renderBibleBooks();});
+  if(edition)edition.addEventListener('change',async()=>{bibleEdition=['geez','greekOriginal'].includes(edition.value)?edition.value:'am2000';bibleGeneration++;const generation=bibleGeneration;bibleBooks=[];bibleState={view:'books',book:null,chapter:1,data:null,file:null};if(search)search.value='';if(note)note.textContent=bibleEdition==='geez'?'Historical Geʽez source: EOTCOpenSource/bible-dataset (Dillmann edition as identified upstream). All 59 books available in the upstream Geʽez dataset are included; this is not the full Ethiopian Orthodox canon.':bibleEdition==='greekOriginal'?'Historical Greek New Testament (27 books); source: EOTCOpenSource/bible-dataset.':'Existing Amharic collection.';await loadBibleIndex();if(generation===bibleGeneration&&bibleBooks.length)renderBibleBooks();});
   // Preload index so first open is fast
   loadBibleIndex().then(function () {
     const view = document.getElementById('bibleView');

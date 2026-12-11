@@ -1,5 +1,33 @@
-const CACHE_NAME = 'tewahedo-v85';
+const CACHE_NAME = 'tewahedo-v86';
 const ASSETS = [
+  "./content/bible/editions/greekOriginal/index.json",
+  "./content/bible/editions/greekOriginal/Matthew.json",
+  "./content/bible/editions/greekOriginal/Mark.json",
+  "./content/bible/editions/greekOriginal/Luke.json",
+  "./content/bible/editions/greekOriginal/John.json",
+  "./content/bible/editions/greekOriginal/Acts.json",
+  "./content/bible/editions/greekOriginal/Romans.json",
+  "./content/bible/editions/greekOriginal/1_Corinthians.json",
+  "./content/bible/editions/greekOriginal/2_Corinthians.json",
+  "./content/bible/editions/greekOriginal/Galatians.json",
+  "./content/bible/editions/greekOriginal/Ephesians.json",
+  "./content/bible/editions/greekOriginal/Philippians.json",
+  "./content/bible/editions/greekOriginal/Colossians.json",
+  "./content/bible/editions/greekOriginal/1_Thessalonians.json",
+  "./content/bible/editions/greekOriginal/2_Thessalonians.json",
+  "./content/bible/editions/greekOriginal/1_Timothy.json",
+  "./content/bible/editions/greekOriginal/2_Timothy.json",
+  "./content/bible/editions/greekOriginal/Titus.json",
+  "./content/bible/editions/greekOriginal/Philemon.json",
+  "./content/bible/editions/greekOriginal/Hebrews.json",
+  "./content/bible/editions/greekOriginal/James.json",
+  "./content/bible/editions/greekOriginal/1_Peter.json",
+  "./content/bible/editions/greekOriginal/2_Peter.json",
+  "./content/bible/editions/greekOriginal/1_John.json",
+  "./content/bible/editions/greekOriginal/2_John.json",
+  "./content/bible/editions/greekOriginal/3_John.json",
+  "./content/bible/editions/greekOriginal/Jude.json",
+  "./content/bible/editions/greekOriginal/Revelation.json",
   "./content/bible/editions/geez/Genesis.json",
   "./content/bible/editions/geez/Exodus.json",
   "./content/bible/editions/geez/Leviticus.json",
@@ -126,7 +154,7 @@ const ASSETS = [
   "./content/textbooks/catalog.json",
   "./content/references/catalog.json",
   "./content/references/eotc-sources.json",
-  "./app.js?v=85",
+  "./app.js?v=86",
   "./quiz-bank.js?v=57",
   "./reference-quiz.js?v=57",
   "./content/quizzes/doctrine.json",
@@ -250,7 +278,7 @@ const ASSETS = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(["./index.html","./assistant.js?v=72","./app.js?v=85","./architecture.js?v=58","./ui.css?v=57"]);
+    await cache.addAll(["./index.html","./assistant.js?v=72","./app.js?v=86","./architecture.js?v=58","./ui.css?v=57"]);
     await Promise.allSettled(ASSETS.map(async path=>{if(!await cache.match(path))await cache.add(path);}));
   }).then(() => self.skipWaiting()));
 });

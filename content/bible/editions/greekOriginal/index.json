@@ -7,7 +7,8 @@
     "chapters_count": 28,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/Matthew.json",
-    "number": 40
+    "number": 40,
+    "amharic_name": "የማቴዎስ ወንጌል"
   },
   {
     "id": "Mark",
@@ -17,7 +18,8 @@
     "chapters_count": 16,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/Mark.json",
-    "number": 41
+    "number": 41,
+    "amharic_name": "የማርቆስ ወንጌል"
   },
   {
     "id": "Luke",
@@ -27,7 +29,8 @@
     "chapters_count": 24,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/Luke.json",
-    "number": 42
+    "number": 42,
+    "amharic_name": "የሉቃስ ወንጌል"
   },
   {
     "id": "John",
@@ -37,7 +40,8 @@
     "chapters_count": 21,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/John.json",
-    "number": 43
+    "number": 43,
+    "amharic_name": "የዮሐንስ ወንጌል"
   },
   {
     "id": "Acts",
@@ -47,7 +51,8 @@
     "chapters_count": 28,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/Acts.json",
-    "number": 44
+    "number": 44,
+    "amharic_name": "የሐዋርያት ሥራ"
   },
   {
     "id": "Romans",
@@ -57,7 +62,8 @@
     "chapters_count": 16,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/Romans.json",
-    "number": 45
+    "number": 45,
+    "amharic_name": "ሮሜ"
   },
   {
     "id": "1_Corinthians",
@@ -67,7 +73,8 @@
     "chapters_count": 16,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/1_Corinthians.json",
-    "number": 46
+    "number": 46,
+    "amharic_name": "1 ቆሮንቶስ"
   },
   {
     "id": "2_Corinthians",
@@ -77,7 +84,8 @@
     "chapters_count": 13,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/2_Corinthians.json",
-    "number": 47
+    "number": 47,
+    "amharic_name": "2 ቆሮንቶስ"
   },
   {
     "id": "Galatians",
@@ -87,7 +95,8 @@
     "chapters_count": 6,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/Galatians.json",
-    "number": 48
+    "number": 48,
+    "amharic_name": "ገላትያ"
   },
   {
     "id": "Ephesians",
@@ -97,7 +106,8 @@
     "chapters_count": 6,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/Ephesians.json",
-    "number": 49
+    "number": 49,
+    "amharic_name": "ኤፌሶን"
   },
   {
     "id": "Philippians",
@@ -107,7 +117,8 @@
     "chapters_count": 4,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/Philippians.json",
-    "number": 50
+    "number": 50,
+    "amharic_name": "ፊልጵስዩስ"
   },
   {
     "id": "Colossians",
@@ -117,7 +128,8 @@
     "chapters_count": 4,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/Colossians.json",
-    "number": 51
+    "number": 51,
+    "amharic_name": "ቆላስይስ"
   },
   {
     "id": "1_Thessalonians",
@@ -127,7 +139,8 @@
     "chapters_count": 5,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/1_Thessalonians.json",
-    "number": 52
+    "number": 52,
+    "amharic_name": "1 ተሰሎንቄ"
   },
   {
     "id": "2_Thessalonians",
@@ -137,7 +150,8 @@
     "chapters_count": 3,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/2_Thessalonians.json",
-    "number": 53
+    "number": 53,
+    "amharic_name": "2 ተሰሎንቄ"
   },
   {
     "id": "1_Timothy",
@@ -147,7 +161,8 @@
     "chapters_count": 6,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/1_Timothy.json",
-    "number": 54
+    "number": 54,
+    "amharic_name": "1 ጢሞቴዎስ"
   },
   {
     "id": "2_Timothy",
@@ -157,7 +172,8 @@
     "chapters_count": 4,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/2_Timothy.json",
-    "number": 55
+    "number": 55,
+    "amharic_name": "2 ጢሞቴዎስ"
   },
   {
     "id": "Titus",
@@ -167,7 +183,8 @@
     "chapters_count": 3,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/Titus.json",
-    "number": 56
+    "number": 56,
+    "amharic_name": "ቲቶ"
   },
   {
     "id": "Philemon",
@@ -177,7 +194,8 @@
     "chapters_count": 1,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/Philemon.json",
-    "number": 57
+    "number": 57,
+    "amharic_name": "ፊልሞና"
   },
   {
     "id": "Hebrews",
@@ -187,7 +205,8 @@
     "chapters_count": 13,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/Hebrews.json",
-    "number": 58
+    "number": 58,
+    "amharic_name": "ዕብራውያን"
   },
   {
     "id": "James",
@@ -197,7 +216,8 @@
     "chapters_count": 5,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/James.json",
-    "number": 59
+    "number": 59,
+    "amharic_name": "ያዕቆብ"
   },
   {
     "id": "1_Peter",
@@ -207,7 +227,8 @@
     "chapters_count": 5,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/1_Peter.json",
-    "number": 60
+    "number": 60,
+    "amharic_name": "1 ጴጥሮስ"
   },
   {
     "id": "2_Peter",
@@ -217,7 +238,8 @@
     "chapters_count": 3,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/2_Peter.json",
-    "number": 61
+    "number": 61,
+    "amharic_name": "2 ጴጥሮስ"
   },
   {
     "id": "1_John",
@@ -227,7 +249,8 @@
     "chapters_count": 5,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/1_John.json",
-    "number": 62
+    "number": 62,
+    "amharic_name": "1 ዮሐንስ"
   },
   {
     "id": "2_John",
@@ -237,7 +260,8 @@
     "chapters_count": 1,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/2_John.json",
-    "number": 63
+    "number": 63,
+    "amharic_name": "2 ዮሐንስ"
   },
   {
     "id": "3_John",
@@ -247,7 +271,8 @@
     "chapters_count": 1,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/3_John.json",
-    "number": 64
+    "number": 64,
+    "amharic_name": "3 ዮሐንስ"
   },
   {
     "id": "Jude",
@@ -257,7 +282,8 @@
     "chapters_count": 1,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/Jude.json",
-    "number": 65
+    "number": 65,
+    "amharic_name": "ይሁዳ"
   },
   {
     "id": "Revelation",
@@ -267,6 +293,7 @@
     "chapters_count": 22,
     "source": "greekOriginal",
     "file": "editions/greekOriginal/Revelation.json",
-    "number": 66
+    "number": 66,
+    "amharic_name": "የዮሐንስ ራእይ"
   }
 ]
