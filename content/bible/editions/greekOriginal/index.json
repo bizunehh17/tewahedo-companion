@@ -98,5 +98,55 @@
     "source": "greekOriginal",
     "file": "editions/greekOriginal/Ephesians.json",
     "number": 49
+  },
+  {
+    "id": "Philippians",
+    "name": "Philippians",
+    "usfm": "PHP",
+    "testament": "new",
+    "chapters_count": 4,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/Philippians.json",
+    "number": 50
+  },
+  {
+    "id": "Colossians",
+    "name": "Colossians",
+    "usfm": "COL",
+    "testament": "new",
+    "chapters_count": 4,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/Colossians.json",
+    "number": 51
+  },
+  {
+    "id": "1_Thessalonians",
+    "name": "1_Thessalonians",
+    "usfm": "1TH",
+    "testament": "new",
+    "chapters_count": 5,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/1_Thessalonians.json",
+    "number": 52
+  },
+  {
+    "id": "2_Thessalonians",
+    "name": "2_Thessalonians",
+    "usfm": "2TH",
+    "testament": "new",
+    "chapters_count": 3,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/2_Thessalonians.json",
+    "number": 53
+  },
+  {
+    "id": "1_Timothy",
+    "name": "1_Timothy",
+    "usfm": "1TI",
+    "testament": "new",
+    "chapters_count": 6,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/1_Timothy.json",
+    "number": 54
   }
 ]
