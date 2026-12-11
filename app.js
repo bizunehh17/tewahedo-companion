@@ -330,6 +330,8 @@ loadGitsawe();
 
 /* ========== FULL BIBLE READER (offline) ========== */
 let bibleBooks = [];
+let bibleEdition = 'am2000';
+let bibleGeneration = 0;
 let bibleState = { view: 'books', book: null, chapter: 1, data: null, file: null };
 
 async function loadBibleIndex() {
@@ -339,9 +341,12 @@ async function loadBibleIndex() {
     view.innerHTML = '<div class="loading"><div class="spinner"></div><span>Loading books… መጻሕፍት በመጫን ላይ…</span></div>';
   }
   try {
-    const res = await fetch('./content/bible/all_books.json');
+    const edition=bibleEdition, generation=bibleGeneration;
+    const res = await fetch(edition==='geez'?'./content/bible/editions/geez/index.json':'./content/bible/all_books.json');
     if (!res.ok) throw new Error('HTTP ' + res.status + ' – is content/bible uploaded?');
-    bibleBooks = await res.json();
+    const loaded = await res.json();
+    if(generation!==bibleGeneration)return bibleBooks;
+    bibleBooks = loaded;
     if (!Array.isArray(bibleBooks) || !bibleBooks.length) throw new Error('Empty book list');
   } catch (e) {
     console.error('Bible index load failed', e);
@@ -368,7 +373,9 @@ async function loadBibleIndex() {
 async function loadBibleBook(file) {
   const name = String(file || '').split('/').pop();
   try {
-    const res = await fetch('./content/bible/books/' + encodeURIComponent(name));
+    const relative=String(file||'');
+    const local=relative.match(/^editions\/geez\/[A-Za-z0-9_]+\.json$/)?relative:'books/'+encodeURIComponent(name);
+    const res = await fetch('./content/bible/' + local);
     if (!res.ok) throw new Error('HTTP ' + res.status + ' for ' + name);
     return await res.json();
   } catch (e) {
@@ -439,7 +446,9 @@ async function openBibleBook(id, file) {
   const back = document.getElementById('bibleBack');
   if (!view) return;
   view.innerHTML = '<div class="loading"><div class="spinner"></div><span>Loading…</span></div>';
+  const generation=bibleGeneration;
   const data = await loadBibleBook(file);
+  if(generation!==bibleGeneration)return;
   if (!data) {
     view.innerHTML = '<p style="color:#e74c3c;">Could not load this book. File may be missing on the server.</p>'
       + '<button type="button" onclick="renderBibleBooks()" style="margin-top:0.5rem;background:var(--surface2);border:1px solid var(--border);color:var(--text);padding:0.5rem 1rem;border-radius:8px;cursor:pointer;">← Back to books</button>';
@@ -531,6 +540,8 @@ function initBible() {
       }
     });
   }
+  const edition=document.getElementById('bibleEdition'), note=document.getElementById('bibleEditionNote');
+  if(edition)edition.addEventListener('change',async()=>{bibleEdition=edition.value==='geez'?'geez':'am2000';bibleGeneration++;const generation=bibleGeneration;bibleBooks=[];bibleState={view:'books',book:null,chapter:1,data:null,file:null};if(search)search.value='';if(note)note.textContent=bibleEdition==='geez'?'Historical Geʽez source: EOTCOpenSource/bible-dataset (Dillmann edition as identified upstream). Partial collection; remaining books not yet imported.':'Existing Amharic collection.';await loadBibleIndex();if(generation===bibleGeneration&&bibleBooks.length)renderBibleBooks();});
   // Preload index so first open is fast
   loadBibleIndex().then(function () {
     const view = document.getElementById('bibleView');
