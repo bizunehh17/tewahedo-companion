@@ -1,280 +1,5 @@
 [
   {
-    "id": "Matthew",
-    "name": "Matthew",
-    "usfm": "MAT",
-    "testament": "new",
-    "chapters_count": 28,
-    "source": "geez",
-    "file": "editions/geez/Matthew.json"
-  },
-  {
-    "id": "Mark",
-    "name": "Mark",
-    "usfm": "MRK",
-    "testament": "new",
-    "chapters_count": 16,
-    "source": "geez",
-    "file": "editions/geez/Mark.json"
-  },
-  {
-    "id": "Luke",
-    "name": "Luke",
-    "usfm": "LUK",
-    "testament": "new",
-    "chapters_count": 24,
-    "source": "geez",
-    "file": "editions/geez/Luke.json"
-  },
-  {
-    "id": "John",
-    "name": "John",
-    "usfm": "JHN",
-    "testament": "new",
-    "chapters_count": 21,
-    "source": "geez",
-    "file": "editions/geez/John.json"
-  },
-  {
-    "id": "Psalms",
-    "name": "Psalms",
-    "usfm": "PSA",
-    "testament": "old",
-    "chapters_count": 151,
-    "source": "geez",
-    "file": "editions/geez/Psalms.json"
-  },
-  {
-    "id": "Acts",
-    "name": "Acts",
-    "usfm": "ACT",
-    "testament": "new",
-    "chapters_count": 28,
-    "source": "geez",
-    "file": "editions/geez/Acts.json",
-    "number": 44
-  },
-  {
-    "id": "Romans",
-    "name": "Romans",
-    "usfm": "ROM",
-    "testament": "new",
-    "chapters_count": 16,
-    "source": "geez",
-    "file": "editions/geez/Romans.json",
-    "number": 45
-  },
-  {
-    "id": "1_Corinthians",
-    "name": "1_Corinthians",
-    "usfm": "1CO",
-    "testament": "new",
-    "chapters_count": 16,
-    "source": "geez",
-    "file": "editions/geez/1_Corinthians.json",
-    "number": 46
-  },
-  {
-    "id": "2_Corinthians",
-    "name": "2_Corinthians",
-    "usfm": "2CO",
-    "testament": "new",
-    "chapters_count": 13,
-    "source": "geez",
-    "file": "editions/geez/2_Corinthians.json",
-    "number": 47
-  },
-  {
-    "id": "Galatians",
-    "name": "Galatians",
-    "usfm": "GAL",
-    "testament": "new",
-    "chapters_count": 6,
-    "source": "geez",
-    "file": "editions/geez/Galatians.json",
-    "number": 48
-  },
-  {
-    "id": "Ephesians",
-    "name": "Ephesians",
-    "usfm": "EPH",
-    "testament": "new",
-    "chapters_count": 6,
-    "source": "geez",
-    "file": "editions/geez/Ephesians.json",
-    "number": 49
-  },
-  {
-    "id": "Philippians",
-    "name": "Philippians",
-    "usfm": "PHP",
-    "testament": "new",
-    "chapters_count": 4,
-    "source": "geez",
-    "file": "editions/geez/Philippians.json",
-    "number": 50
-  },
-  {
-    "id": "Colossians",
-    "name": "Colossians",
-    "usfm": "COL",
-    "testament": "new",
-    "chapters_count": 4,
-    "source": "geez",
-    "file": "editions/geez/Colossians.json",
-    "number": 51
-  },
-  {
-    "id": "1_Thessalonians",
-    "name": "1_Thessalonians",
-    "usfm": "1TH",
-    "testament": "new",
-    "chapters_count": 5,
-    "source": "geez",
-    "file": "editions/geez/1_Thessalonians.json",
-    "number": 52
-  },
-  {
-    "id": "2_Thessalonians",
-    "name": "2_Thessalonians",
-    "usfm": "2TH",
-    "testament": "new",
-    "chapters_count": 3,
-    "source": "geez",
-    "file": "editions/geez/2_Thessalonians.json",
-    "number": 53
-  },
-  {
-    "id": "1_Timothy",
-    "name": "1_Timothy",
-    "usfm": "1TI",
-    "testament": "new",
-    "chapters_count": 6,
-    "source": "geez",
-    "file": "editions/geez/1_Timothy.json",
-    "number": 54
-  },
-  {
-    "id": "2_Timothy",
-    "name": "2_Timothy",
-    "usfm": "2TI",
-    "testament": "new",
-    "chapters_count": 4,
-    "source": "geez",
-    "file": "editions/geez/2_Timothy.json",
-    "number": 55
-  },
-  {
-    "id": "Titus",
-    "name": "Titus",
-    "usfm": "TIT",
-    "testament": "new",
-    "chapters_count": 3,
-    "source": "geez",
-    "file": "editions/geez/Titus.json",
-    "number": 56
-  },
-  {
-    "id": "Philemon",
-    "name": "Philemon",
-    "usfm": "PHM",
-    "testament": "new",
-    "chapters_count": 1,
-    "source": "geez",
-    "file": "editions/geez/Philemon.json",
-    "number": 57
-  },
-  {
-    "id": "Hebrews",
-    "name": "Hebrews",
-    "usfm": "HEB",
-    "testament": "new",
-    "chapters_count": 13,
-    "source": "geez",
-    "file": "editions/geez/Hebrews.json",
-    "number": 58
-  },
-  {
-    "id": "James",
-    "name": "James",
-    "usfm": "JAS",
-    "testament": "new",
-    "chapters_count": 5,
-    "source": "geez",
-    "file": "editions/geez/James.json",
-    "number": 59
-  },
-  {
-    "id": "1_Peter",
-    "name": "1_Peter",
-    "usfm": "1PE",
-    "testament": "new",
-    "chapters_count": 5,
-    "source": "geez",
-    "file": "editions/geez/1_Peter.json",
-    "number": 60
-  },
-  {
-    "id": "2_Peter",
-    "name": "2_Peter",
-    "usfm": "2PE",
-    "testament": "new",
-    "chapters_count": 3,
-    "source": "geez",
-    "file": "editions/geez/2_Peter.json",
-    "number": 61
-  },
-  {
-    "id": "1_John",
-    "name": "1_John",
-    "usfm": "1JN",
-    "testament": "new",
-    "chapters_count": 5,
-    "source": "geez",
-    "file": "editions/geez/1_John.json",
-    "number": 62
-  },
-  {
-    "id": "2_John",
-    "name": "2_John",
-    "usfm": "2JN",
-    "testament": "new",
-    "chapters_count": 1,
-    "source": "geez",
-    "file": "editions/geez/2_John.json",
-    "number": 63
-  },
-  {
-    "id": "3_John",
-    "name": "3_John",
-    "usfm": "3JN",
-    "testament": "new",
-    "chapters_count": 1,
-    "source": "geez",
-    "file": "editions/geez/3_John.json",
-    "number": 64
-  },
-  {
-    "id": "Jude",
-    "name": "Jude",
-    "usfm": "JUD",
-    "testament": "new",
-    "chapters_count": 1,
-    "source": "geez",
-    "file": "editions/geez/Jude.json",
-    "number": 65
-  },
-  {
-    "id": "Revelation",
-    "name": "Revelation",
-    "usfm": "REV",
-    "testament": "new",
-    "chapters_count": 22,
-    "source": "geez",
-    "file": "editions/geez/Revelation.json",
-    "number": 66
-  },
-  {
     "id": "Genesis",
     "name": "Genesis",
     "usfm": "GEN",
@@ -282,7 +7,8 @@
     "chapters_count": 50,
     "source": "geez",
     "file": "editions/geez/Genesis.json",
-    "number": 1
+    "number": 1,
+    "amharic_name": "ዘፍጥረት"
   },
   {
     "id": "Exodus",
@@ -292,7 +18,8 @@
     "chapters_count": 40,
     "source": "geez",
     "file": "editions/geez/Exodus.json",
-    "number": 2
+    "number": 2,
+    "amharic_name": "ዘጸአት"
   },
   {
     "id": "Leviticus",
@@ -302,7 +29,8 @@
     "chapters_count": 27,
     "source": "geez",
     "file": "editions/geez/Leviticus.json",
-    "number": 3
+    "number": 3,
+    "amharic_name": "ዘሌዋውያን"
   },
   {
     "id": "Numbers",
@@ -312,7 +40,8 @@
     "chapters_count": 36,
     "source": "geez",
     "file": "editions/geez/Numbers.json",
-    "number": 4
+    "number": 4,
+    "amharic_name": "ዘኍልቍ"
   },
   {
     "id": "Deuteronomy",
@@ -322,7 +51,8 @@
     "chapters_count": 34,
     "source": "geez",
     "file": "editions/geez/Deuteronomy.json",
-    "number": 5
+    "number": 5,
+    "amharic_name": "ዘዳግም"
   },
   {
     "id": "Joshua",
@@ -332,7 +62,8 @@
     "chapters_count": 24,
     "source": "geez",
     "file": "editions/geez/Joshua.json",
-    "number": 6
+    "number": 6,
+    "amharic_name": "ኢያሱ"
   },
   {
     "id": "Judges",
@@ -342,7 +73,8 @@
     "chapters_count": 21,
     "source": "geez",
     "file": "editions/geez/Judges.json",
-    "number": 7
+    "number": 7,
+    "amharic_name": "መሳፍንት"
   },
   {
     "id": "Ruth",
@@ -352,7 +84,8 @@
     "chapters_count": 4,
     "source": "geez",
     "file": "editions/geez/Ruth.json",
-    "number": 8
+    "number": 8,
+    "amharic_name": "ሩት"
   },
   {
     "id": "1_Samuel",
@@ -362,7 +95,8 @@
     "chapters_count": 31,
     "source": "geez",
     "file": "editions/geez/1_Samuel.json",
-    "number": 9
+    "number": 9,
+    "amharic_name": "1 ሳሙኤል"
   },
   {
     "id": "2_Samuel",
@@ -372,7 +106,8 @@
     "chapters_count": 24,
     "source": "geez",
     "file": "editions/geez/2_Samuel.json",
-    "number": 10
+    "number": 10,
+    "amharic_name": "2 ሳሙኤል"
   },
   {
     "id": "1_Kings",
@@ -382,7 +117,8 @@
     "chapters_count": 22,
     "source": "geez",
     "file": "editions/geez/1_Kings.json",
-    "number": 11
+    "number": 11,
+    "amharic_name": "1 ነገሥት"
   },
   {
     "id": "2_Kings",
@@ -392,7 +128,19 @@
     "chapters_count": 25,
     "source": "geez",
     "file": "editions/geez/2_Kings.json",
-    "number": 12
+    "number": 12,
+    "amharic_name": "2 ነገሥት"
+  },
+  {
+    "id": "Psalms",
+    "name": "Psalms",
+    "usfm": "PSA",
+    "testament": "old",
+    "chapters_count": 151,
+    "source": "geez",
+    "file": "editions/geez/Psalms.json",
+    "amharic_name": "መዝሙረ ዳዊት",
+    "number": 19
   },
   {
     "id": "Ecclesiastes",
@@ -402,7 +150,8 @@
     "chapters_count": 12,
     "source": "geez",
     "file": "editions/geez/Ecclesiastes.json",
-    "number": 21
+    "number": 21,
+    "amharic_name": "መክብብ"
   },
   {
     "id": "Song_of_Solomon",
@@ -412,7 +161,8 @@
     "chapters_count": 8,
     "source": "geez",
     "file": "editions/geez/Song_of_Solomon.json",
-    "number": 22
+    "number": 22,
+    "amharic_name": "መኃልየ መኃልይ ዘሰሎሞን"
   },
   {
     "id": "Joel",
@@ -422,7 +172,8 @@
     "chapters_count": 4,
     "source": "geez",
     "file": "editions/geez/Joel.json",
-    "number": 29
+    "number": 29,
+    "amharic_name": "ኢዩኤል"
   },
   {
     "id": "Amos",
@@ -432,7 +183,8 @@
     "chapters_count": 9,
     "source": "geez",
     "file": "editions/geez/Amos.json",
-    "number": 30
+    "number": 30,
+    "amharic_name": "አሞጽ"
   },
   {
     "id": "Obadiah",
@@ -442,7 +194,8 @@
     "chapters_count": 1,
     "source": "geez",
     "file": "editions/geez/Obadiah.json",
-    "number": 31
+    "number": 31,
+    "amharic_name": "አብድዩ"
   },
   {
     "id": "Jonah",
@@ -452,7 +205,8 @@
     "chapters_count": 4,
     "source": "geez",
     "file": "editions/geez/Jonah.json",
-    "number": 32
+    "number": 32,
+    "amharic_name": "ዮናስ"
   },
   {
     "id": "Micah",
@@ -462,7 +216,8 @@
     "chapters_count": 7,
     "source": "geez",
     "file": "editions/geez/Micah.json",
-    "number": 33
+    "number": 33,
+    "amharic_name": "ሚክያስ"
   },
   {
     "id": "Nahum",
@@ -472,7 +227,8 @@
     "chapters_count": 3,
     "source": "geez",
     "file": "editions/geez/Nahum.json",
-    "number": 34
+    "number": 34,
+    "amharic_name": "ናሆም"
   },
   {
     "id": "Habakkuk",
@@ -482,7 +238,8 @@
     "chapters_count": 3,
     "source": "geez",
     "file": "editions/geez/Habakkuk.json",
-    "number": 35
+    "number": 35,
+    "amharic_name": "ዕንባቆም"
   },
   {
     "id": "Zephaniah",
@@ -492,7 +249,8 @@
     "chapters_count": 3,
     "source": "geez",
     "file": "editions/geez/Zephaniah.json",
-    "number": 36
+    "number": 36,
+    "amharic_name": "ሶፎንያስ"
   },
   {
     "id": "Haggai",
@@ -502,7 +260,8 @@
     "chapters_count": 2,
     "source": "geez",
     "file": "editions/geez/Haggai.json",
-    "number": 37
+    "number": 37,
+    "amharic_name": "ሐጌ"
   },
   {
     "id": "Zechariah",
@@ -512,7 +271,8 @@
     "chapters_count": 14,
     "source": "geez",
     "file": "editions/geez/Zechariah.json",
-    "number": 38
+    "number": 38,
+    "amharic_name": "ዘካርያስ"
   },
   {
     "id": "Malachi",
@@ -522,27 +282,305 @@
     "chapters_count": 4,
     "source": "geez",
     "file": "editions/geez/Malachi.json",
-    "number": 39
+    "number": 39,
+    "amharic_name": "ሚልክያስ"
   },
   {
-    "id": "Baruch",
-    "name": "Baruch",
-    "usfm": "BAR",
-    "testament": "deuterocanonical",
+    "id": "Matthew",
+    "name": "Matthew",
+    "usfm": "MAT",
+    "testament": "new",
+    "chapters_count": 28,
+    "source": "geez",
+    "file": "editions/geez/Matthew.json",
+    "amharic_name": "የማቴዎስ ወንጌል",
+    "number": 40
+  },
+  {
+    "id": "Mark",
+    "name": "Mark",
+    "usfm": "MRK",
+    "testament": "new",
+    "chapters_count": 16,
+    "source": "geez",
+    "file": "editions/geez/Mark.json",
+    "amharic_name": "የማርቆስ ወንጌል",
+    "number": 41
+  },
+  {
+    "id": "Luke",
+    "name": "Luke",
+    "usfm": "LUK",
+    "testament": "new",
+    "chapters_count": 24,
+    "source": "geez",
+    "file": "editions/geez/Luke.json",
+    "amharic_name": "የሉቃስ ወንጌል",
+    "number": 42
+  },
+  {
+    "id": "John",
+    "name": "John",
+    "usfm": "JHN",
+    "testament": "new",
+    "chapters_count": 21,
+    "source": "geez",
+    "file": "editions/geez/John.json",
+    "amharic_name": "የዮሐንስ ወንጌል",
+    "number": 43
+  },
+  {
+    "id": "Acts",
+    "name": "Acts",
+    "usfm": "ACT",
+    "testament": "new",
+    "chapters_count": 28,
+    "source": "geez",
+    "file": "editions/geez/Acts.json",
+    "number": 44,
+    "amharic_name": "የሐዋርያት ሥራ"
+  },
+  {
+    "id": "Romans",
+    "name": "Romans",
+    "usfm": "ROM",
+    "testament": "new",
+    "chapters_count": 16,
+    "source": "geez",
+    "file": "editions/geez/Romans.json",
+    "number": 45,
+    "amharic_name": "ሮሜ"
+  },
+  {
+    "id": "1_Corinthians",
+    "name": "1_Corinthians",
+    "usfm": "1CO",
+    "testament": "new",
+    "chapters_count": 16,
+    "source": "geez",
+    "file": "editions/geez/1_Corinthians.json",
+    "number": 46,
+    "amharic_name": "1 ቆሮንቶስ"
+  },
+  {
+    "id": "2_Corinthians",
+    "name": "2_Corinthians",
+    "usfm": "2CO",
+    "testament": "new",
+    "chapters_count": 13,
+    "source": "geez",
+    "file": "editions/geez/2_Corinthians.json",
+    "number": 47,
+    "amharic_name": "2 ቆሮንቶስ"
+  },
+  {
+    "id": "Galatians",
+    "name": "Galatians",
+    "usfm": "GAL",
+    "testament": "new",
+    "chapters_count": 6,
+    "source": "geez",
+    "file": "editions/geez/Galatians.json",
+    "number": 48,
+    "amharic_name": "ገላትያ"
+  },
+  {
+    "id": "Ephesians",
+    "name": "Ephesians",
+    "usfm": "EPH",
+    "testament": "new",
+    "chapters_count": 6,
+    "source": "geez",
+    "file": "editions/geez/Ephesians.json",
+    "number": 49,
+    "amharic_name": "ኤፌሶን"
+  },
+  {
+    "id": "Philippians",
+    "name": "Philippians",
+    "usfm": "PHP",
+    "testament": "new",
+    "chapters_count": 4,
+    "source": "geez",
+    "file": "editions/geez/Philippians.json",
+    "number": 50,
+    "amharic_name": "ፊልጵስዩስ"
+  },
+  {
+    "id": "Colossians",
+    "name": "Colossians",
+    "usfm": "COL",
+    "testament": "new",
+    "chapters_count": 4,
+    "source": "geez",
+    "file": "editions/geez/Colossians.json",
+    "number": 51,
+    "amharic_name": "ቆላስይስ"
+  },
+  {
+    "id": "1_Thessalonians",
+    "name": "1_Thessalonians",
+    "usfm": "1TH",
+    "testament": "new",
     "chapters_count": 5,
     "source": "geez",
-    "file": "editions/geez/Baruch.json",
-    "number": 79
+    "file": "editions/geez/1_Thessalonians.json",
+    "number": 52,
+    "amharic_name": "1 ተሰሎንቄ"
   },
   {
-    "id": "Enoch",
-    "name": "Enoch",
-    "usfm": "ENO",
-    "testament": "deuterocanonical",
-    "chapters_count": 108,
+    "id": "2_Thessalonians",
+    "name": "2_Thessalonians",
+    "usfm": "2TH",
+    "testament": "new",
+    "chapters_count": 3,
     "source": "geez",
-    "file": "editions/geez/Enoch.json",
-    "number": 68
+    "file": "editions/geez/2_Thessalonians.json",
+    "number": 53,
+    "amharic_name": "2 ተሰሎንቄ"
+  },
+  {
+    "id": "1_Timothy",
+    "name": "1_Timothy",
+    "usfm": "1TI",
+    "testament": "new",
+    "chapters_count": 6,
+    "source": "geez",
+    "file": "editions/geez/1_Timothy.json",
+    "number": 54,
+    "amharic_name": "1 ጢሞቴዎስ"
+  },
+  {
+    "id": "2_Timothy",
+    "name": "2_Timothy",
+    "usfm": "2TI",
+    "testament": "new",
+    "chapters_count": 4,
+    "source": "geez",
+    "file": "editions/geez/2_Timothy.json",
+    "number": 55,
+    "amharic_name": "2 ጢሞቴዎስ"
+  },
+  {
+    "id": "Titus",
+    "name": "Titus",
+    "usfm": "TIT",
+    "testament": "new",
+    "chapters_count": 3,
+    "source": "geez",
+    "file": "editions/geez/Titus.json",
+    "number": 56,
+    "amharic_name": "ቲቶ"
+  },
+  {
+    "id": "Philemon",
+    "name": "Philemon",
+    "usfm": "PHM",
+    "testament": "new",
+    "chapters_count": 1,
+    "source": "geez",
+    "file": "editions/geez/Philemon.json",
+    "number": 57,
+    "amharic_name": "ፊልሞና"
+  },
+  {
+    "id": "Hebrews",
+    "name": "Hebrews",
+    "usfm": "HEB",
+    "testament": "new",
+    "chapters_count": 13,
+    "source": "geez",
+    "file": "editions/geez/Hebrews.json",
+    "number": 58,
+    "amharic_name": "ዕብራውያን"
+  },
+  {
+    "id": "James",
+    "name": "James",
+    "usfm": "JAS",
+    "testament": "new",
+    "chapters_count": 5,
+    "source": "geez",
+    "file": "editions/geez/James.json",
+    "number": 59,
+    "amharic_name": "ያዕቆብ"
+  },
+  {
+    "id": "1_Peter",
+    "name": "1_Peter",
+    "usfm": "1PE",
+    "testament": "new",
+    "chapters_count": 5,
+    "source": "geez",
+    "file": "editions/geez/1_Peter.json",
+    "number": 60,
+    "amharic_name": "1 ጴጥሮስ"
+  },
+  {
+    "id": "2_Peter",
+    "name": "2_Peter",
+    "usfm": "2PE",
+    "testament": "new",
+    "chapters_count": 3,
+    "source": "geez",
+    "file": "editions/geez/2_Peter.json",
+    "number": 61,
+    "amharic_name": "2 ጴጥሮስ"
+  },
+  {
+    "id": "1_John",
+    "name": "1_John",
+    "usfm": "1JN",
+    "testament": "new",
+    "chapters_count": 5,
+    "source": "geez",
+    "file": "editions/geez/1_John.json",
+    "number": 62,
+    "amharic_name": "1 ዮሐንስ"
+  },
+  {
+    "id": "2_John",
+    "name": "2_John",
+    "usfm": "2JN",
+    "testament": "new",
+    "chapters_count": 1,
+    "source": "geez",
+    "file": "editions/geez/2_John.json",
+    "number": 63,
+    "amharic_name": "2 ዮሐንስ"
+  },
+  {
+    "id": "3_John",
+    "name": "3_John",
+    "usfm": "3JN",
+    "testament": "new",
+    "chapters_count": 1,
+    "source": "geez",
+    "file": "editions/geez/3_John.json",
+    "number": 64,
+    "amharic_name": "3 ዮሐንስ"
+  },
+  {
+    "id": "Jude",
+    "name": "Jude",
+    "usfm": "JUD",
+    "testament": "new",
+    "chapters_count": 1,
+    "source": "geez",
+    "file": "editions/geez/Jude.json",
+    "number": 65,
+    "amharic_name": "ይሁዳ"
+  },
+  {
+    "id": "Revelation",
+    "name": "Revelation",
+    "usfm": "REV",
+    "testament": "new",
+    "chapters_count": 22,
+    "source": "geez",
+    "file": "editions/geez/Revelation.json",
+    "number": 66,
+    "amharic_name": "የዮሐንስ ራእይ"
   },
   {
     "id": "Jubilees",
@@ -552,27 +590,19 @@
     "chapters_count": 50,
     "source": "geez",
     "file": "editions/geez/Jubilees.json",
-    "number": 67
+    "number": 71,
+    "amharic_name": "መጽሐፈ ኩፋሌ"
   },
   {
-    "id": "Rest_of_Baruch",
-    "name": "Rest_of_Baruch",
-    "usfm": "4BA",
+    "id": "Enoch",
+    "name": "Enoch",
+    "usfm": "ENO",
     "testament": "deuterocanonical",
-    "chapters_count": 1,
+    "chapters_count": 108,
     "source": "geez",
-    "file": "editions/geez/Rest_of_Baruch.json",
-    "number": 81
-  },
-  {
-    "id": "Sirach",
-    "name": "Sirach",
-    "usfm": "SIR",
-    "testament": "deuterocanonical",
-    "chapters_count": 51,
-    "source": "geez",
-    "file": "editions/geez/Sirach.json",
-    "number": 78
+    "file": "editions/geez/Enoch.json",
+    "number": 72,
+    "amharic_name": "መጽሐፈ ሄኖክ"
   },
   {
     "id": "Wisdom_of_Solomon",
@@ -582,6 +612,40 @@
     "chapters_count": 19,
     "source": "geez",
     "file": "editions/geez/Wisdom_of_Solomon.json",
-    "number": 77
+    "number": 77,
+    "amharic_name": "መጽሐፈ ጥበብ"
+  },
+  {
+    "id": "Sirach",
+    "name": "Sirach",
+    "usfm": "SIR",
+    "testament": "deuterocanonical",
+    "chapters_count": 51,
+    "source": "geez",
+    "file": "editions/geez/Sirach.json",
+    "number": 78,
+    "amharic_name": "መጽሐፈ ሲራክ"
+  },
+  {
+    "id": "Baruch",
+    "name": "Baruch",
+    "usfm": "BAR",
+    "testament": "deuterocanonical",
+    "chapters_count": 5,
+    "source": "geez",
+    "file": "editions/geez/Baruch.json",
+    "number": 79,
+    "amharic_name": "መጽሐፈ ባሮክ"
+  },
+  {
+    "id": "Rest_of_Baruch",
+    "name": "Rest_of_Baruch",
+    "usfm": "4BA",
+    "testament": "deuterocanonical",
+    "chapters_count": 1,
+    "source": "geez",
+    "file": "editions/geez/Rest_of_Baruch.json",
+    "number": 81,
+    "amharic_name": "ተረፈ ባሮክ"
   }
 ]

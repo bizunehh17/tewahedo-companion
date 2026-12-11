@@ -541,7 +541,7 @@ function initBible() {
     });
   }
   const edition=document.getElementById('bibleEdition'), note=document.getElementById('bibleEditionNote');
-  if(edition)edition.addEventListener('change',async()=>{bibleEdition=edition.value==='geez'?'geez':'am2000';bibleGeneration++;const generation=bibleGeneration;bibleBooks=[];bibleState={view:'books',book:null,chapter:1,data:null,file:null};if(search)search.value='';if(note)note.textContent=bibleEdition==='geez'?'Historical Geʽez source: EOTCOpenSource/bible-dataset (Dillmann edition as identified upstream). Partial collection; remaining books not yet imported.':'Existing Amharic collection.';await loadBibleIndex();if(generation===bibleGeneration&&bibleBooks.length)renderBibleBooks();});
+  if(edition)edition.addEventListener('change',async()=>{bibleEdition=edition.value==='geez'?'geez':'am2000';bibleGeneration++;const generation=bibleGeneration;bibleBooks=[];bibleState={view:'books',book:null,chapter:1,data:null,file:null};if(search)search.value='';if(note)note.textContent=bibleEdition==='geez'?'Historical Geʽez source: EOTCOpenSource/bible-dataset (Dillmann edition as identified upstream). All 59 books available in the upstream Geʽez dataset are included; this is not the full Ethiopian Orthodox canon.':'Existing Amharic collection.';await loadBibleIndex();if(generation===bibleGeneration&&bibleBooks.length)renderBibleBooks();});
   // Preload index so first open is fast
   loadBibleIndex().then(function () {
     const view = document.getElementById('bibleView');
