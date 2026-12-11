@@ -148,5 +148,55 @@
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Ezra.json",
     "number": 15
+  },
+  {
+    "id": "Nehemiah",
+    "name": "Nehemiah",
+    "usfm": "NEH",
+    "testament": "old",
+    "chapters_count": 13,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Nehemiah.json",
+    "number": 16
+  },
+  {
+    "id": "Esther",
+    "name": "Esther",
+    "usfm": "EST",
+    "testament": "old",
+    "chapters_count": 10,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Esther.json",
+    "number": 17
+  },
+  {
+    "id": "Job",
+    "name": "Job",
+    "usfm": "JOB",
+    "testament": "old",
+    "chapters_count": 42,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Job.json",
+    "number": 18
+  },
+  {
+    "id": "Psalms",
+    "name": "Psalms",
+    "usfm": "PSA",
+    "testament": "old",
+    "chapters_count": 150,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Psalms.json",
+    "number": 19
+  },
+  {
+    "id": "Proverbs",
+    "name": "Proverbs",
+    "usfm": "PRO",
+    "testament": "old",
+    "chapters_count": 31,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Proverbs.json",
+    "number": 20
   }
 ]
