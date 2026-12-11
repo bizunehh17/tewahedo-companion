@@ -443,5 +443,55 @@
     "source": "geez",
     "file": "editions/geez/Obadiah.json",
     "number": 31
+  },
+  {
+    "id": "Jonah",
+    "name": "Jonah",
+    "usfm": "JON",
+    "testament": "old",
+    "chapters_count": 4,
+    "source": "geez",
+    "file": "editions/geez/Jonah.json",
+    "number": 32
+  },
+  {
+    "id": "Micah",
+    "name": "Micah",
+    "usfm": "MIC",
+    "testament": "old",
+    "chapters_count": 7,
+    "source": "geez",
+    "file": "editions/geez/Micah.json",
+    "number": 33
+  },
+  {
+    "id": "Nahum",
+    "name": "Nahum",
+    "usfm": "NAM",
+    "testament": "old",
+    "chapters_count": 3,
+    "source": "geez",
+    "file": "editions/geez/Nahum.json",
+    "number": 34
+  },
+  {
+    "id": "Habakkuk",
+    "name": "Habakkuk",
+    "usfm": "HAB",
+    "testament": "old",
+    "chapters_count": 3,
+    "source": "geez",
+    "file": "editions/geez/Habakkuk.json",
+    "number": 35
+  },
+  {
+    "id": "Zephaniah",
+    "name": "Zephaniah",
+    "usfm": "ZEP",
+    "testament": "old",
+    "chapters_count": 3,
+    "source": "geez",
+    "file": "editions/geez/Zephaniah.json",
+    "number": 36
   }
 ]
