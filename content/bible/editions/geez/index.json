@@ -1,0 +1,47 @@
+[
+  {
+    "id": "Matthew",
+    "name": "Matthew",
+    "usfm": "MAT",
+    "testament": "new",
+    "chapters_count": 28,
+    "source": "geez",
+    "file": "editions/geez/Matthew.json"
+  },
+  {
+    "id": "Mark",
+    "name": "Mark",
+    "usfm": "MRK",
+    "testament": "new",
+    "chapters_count": 16,
+    "source": "geez",
+    "file": "editions/geez/Mark.json"
+  },
+  {
+    "id": "Luke",
+    "name": "Luke",
+    "usfm": "LUK",
+    "testament": "new",
+    "chapters_count": 24,
+    "source": "geez",
+    "file": "editions/geez/Luke.json"
+  },
+  {
+    "id": "John",
+    "name": "John",
+    "usfm": "JHN",
+    "testament": "new",
+    "chapters_count": 21,
+    "source": "geez",
+    "file": "editions/geez/John.json"
+  },
+  {
+    "id": "Psalms",
+    "name": "Psalms",
+    "usfm": "PSA",
+    "testament": "old",
+    "chapters_count": 151,
+    "source": "geez",
+    "file": "editions/geez/Psalms.json"
+  }
+]
