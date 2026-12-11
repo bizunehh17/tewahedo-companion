@@ -543,5 +543,45 @@
     "source": "geez",
     "file": "editions/geez/Enoch.json",
     "number": 68
+  },
+  {
+    "id": "Jubilees",
+    "name": "Jubilees",
+    "usfm": "JUB",
+    "testament": "deuterocanonical",
+    "chapters_count": 50,
+    "source": "geez",
+    "file": "editions/geez/Jubilees.json",
+    "number": 67
+  },
+  {
+    "id": "Rest_of_Baruch",
+    "name": "Rest_of_Baruch",
+    "usfm": "4BA",
+    "testament": "deuterocanonical",
+    "chapters_count": 1,
+    "source": "geez",
+    "file": "editions/geez/Rest_of_Baruch.json",
+    "number": 81
+  },
+  {
+    "id": "Sirach",
+    "name": "Sirach",
+    "usfm": "SIR",
+    "testament": "deuterocanonical",
+    "chapters_count": 51,
+    "source": "geez",
+    "file": "editions/geez/Sirach.json",
+    "number": 78
+  },
+  {
+    "id": "Wisdom_of_Solomon",
+    "name": "Wisdom_of_Solomon",
+    "usfm": "WIS",
+    "testament": "deuterocanonical",
+    "chapters_count": 19,
+    "source": "geez",
+    "file": "editions/geez/Wisdom_of_Solomon.json",
+    "number": 77
   }
 ]
