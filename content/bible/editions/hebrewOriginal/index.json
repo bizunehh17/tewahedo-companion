@@ -7,7 +7,8 @@
     "chapters_count": 50,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Genesis.json",
-    "number": 1
+    "number": 1,
+    "amharic_name": "ዘፍጥረት"
   },
   {
     "id": "Exodus",
@@ -17,7 +18,8 @@
     "chapters_count": 40,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Exodus.json",
-    "number": 2
+    "number": 2,
+    "amharic_name": "ዘጸአት"
   },
   {
     "id": "Leviticus",
@@ -27,7 +29,8 @@
     "chapters_count": 27,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Leviticus.json",
-    "number": 3
+    "number": 3,
+    "amharic_name": "ዘሌዋውያን"
   },
   {
     "id": "Numbers",
@@ -37,7 +40,8 @@
     "chapters_count": 36,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Numbers.json",
-    "number": 4
+    "number": 4,
+    "amharic_name": "ዘኍልቍ"
   },
   {
     "id": "Deuteronomy",
@@ -47,7 +51,8 @@
     "chapters_count": 34,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Deuteronomy.json",
-    "number": 5
+    "number": 5,
+    "amharic_name": "ዘዳግም"
   },
   {
     "id": "Joshua",
@@ -57,7 +62,8 @@
     "chapters_count": 24,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Joshua.json",
-    "number": 6
+    "number": 6,
+    "amharic_name": "ኢያሱ"
   },
   {
     "id": "Judges",
@@ -67,7 +73,8 @@
     "chapters_count": 21,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Judges.json",
-    "number": 7
+    "number": 7,
+    "amharic_name": "መሳፍንት"
   },
   {
     "id": "Ruth",
@@ -77,7 +84,8 @@
     "chapters_count": 4,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Ruth.json",
-    "number": 8
+    "number": 8,
+    "amharic_name": "ሩት"
   },
   {
     "id": "1_Samuel",
@@ -87,7 +95,8 @@
     "chapters_count": 31,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/1_Samuel.json",
-    "number": 9
+    "number": 9,
+    "amharic_name": "1 ሳሙኤል"
   },
   {
     "id": "2_Samuel",
@@ -97,7 +106,8 @@
     "chapters_count": 24,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/2_Samuel.json",
-    "number": 10
+    "number": 10,
+    "amharic_name": "2 ሳሙኤል"
   },
   {
     "id": "1_Kings",
@@ -107,7 +117,8 @@
     "chapters_count": 22,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/1_Kings.json",
-    "number": 11
+    "number": 11,
+    "amharic_name": "1 ነገሥት"
   },
   {
     "id": "2_Kings",
@@ -117,7 +128,8 @@
     "chapters_count": 25,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/2_Kings.json",
-    "number": 12
+    "number": 12,
+    "amharic_name": "2 ነገሥት"
   },
   {
     "id": "1_Chronicles",
@@ -127,7 +139,8 @@
     "chapters_count": 29,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/1_Chronicles.json",
-    "number": 13
+    "number": 13,
+    "amharic_name": "1 ዜና መዋዕል"
   },
   {
     "id": "2_Chronicles",
@@ -137,7 +150,8 @@
     "chapters_count": 36,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/2_Chronicles.json",
-    "number": 14
+    "number": 14,
+    "amharic_name": "2 ዜና መዋዕል"
   },
   {
     "id": "Ezra",
@@ -147,7 +161,8 @@
     "chapters_count": 10,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Ezra.json",
-    "number": 15
+    "number": 15,
+    "amharic_name": "ዕዝራ"
   },
   {
     "id": "Nehemiah",
@@ -157,7 +172,8 @@
     "chapters_count": 13,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Nehemiah.json",
-    "number": 16
+    "number": 16,
+    "amharic_name": "ነህምያ"
   },
   {
     "id": "Esther",
@@ -167,7 +183,8 @@
     "chapters_count": 10,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Esther.json",
-    "number": 17
+    "number": 17,
+    "amharic_name": "አስቴር"
   },
   {
     "id": "Job",
@@ -177,7 +194,8 @@
     "chapters_count": 42,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Job.json",
-    "number": 18
+    "number": 18,
+    "amharic_name": "ኢዮብ"
   },
   {
     "id": "Psalms",
@@ -187,7 +205,8 @@
     "chapters_count": 150,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Psalms.json",
-    "number": 19
+    "number": 19,
+    "amharic_name": "መዝሙረ ዳዊት"
   },
   {
     "id": "Proverbs",
@@ -197,7 +216,8 @@
     "chapters_count": 31,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Proverbs.json",
-    "number": 20
+    "number": 20,
+    "amharic_name": "ምሳሌ"
   },
   {
     "id": "Ecclesiastes",
@@ -207,7 +227,8 @@
     "chapters_count": 12,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Ecclesiastes.json",
-    "number": 21
+    "number": 21,
+    "amharic_name": "መክብብ"
   },
   {
     "id": "Song_of_Solomon",
@@ -217,7 +238,8 @@
     "chapters_count": 8,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Song_of_Solomon.json",
-    "number": 22
+    "number": 22,
+    "amharic_name": "መኃልየ መኃልይ ዘሰሎሞን"
   },
   {
     "id": "Isaiah",
@@ -227,7 +249,8 @@
     "chapters_count": 66,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Isaiah.json",
-    "number": 23
+    "number": 23,
+    "amharic_name": "ኢሳይያስ"
   },
   {
     "id": "Jeremiah",
@@ -237,7 +260,8 @@
     "chapters_count": 52,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Jeremiah.json",
-    "number": 24
+    "number": 24,
+    "amharic_name": "ኤርምያስ"
   },
   {
     "id": "Lamentations",
@@ -247,7 +271,8 @@
     "chapters_count": 5,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Lamentations.json",
-    "number": 25
+    "number": 25,
+    "amharic_name": "ሰቆቃወ ኤርምያስ"
   },
   {
     "id": "Ezekiel",
@@ -257,7 +282,8 @@
     "chapters_count": 48,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Ezekiel.json",
-    "number": 26
+    "number": 26,
+    "amharic_name": "ሕዝቅኤል"
   },
   {
     "id": "Daniel",
@@ -267,7 +293,8 @@
     "chapters_count": 12,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Daniel.json",
-    "number": 27
+    "number": 27,
+    "amharic_name": "ዳንኤል"
   },
   {
     "id": "Hosea",
@@ -277,7 +304,8 @@
     "chapters_count": 14,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Hosea.json",
-    "number": 28
+    "number": 28,
+    "amharic_name": "ሆሴዕ"
   },
   {
     "id": "Joel",
@@ -287,7 +315,8 @@
     "chapters_count": 3,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Joel.json",
-    "number": 29
+    "number": 29,
+    "amharic_name": "ኢዩኤል"
   },
   {
     "id": "Amos",
@@ -297,7 +326,8 @@
     "chapters_count": 9,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Amos.json",
-    "number": 30
+    "number": 30,
+    "amharic_name": "አሞጽ"
   },
   {
     "id": "Obadiah",
@@ -307,7 +337,8 @@
     "chapters_count": 1,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Obadiah.json",
-    "number": 31
+    "number": 31,
+    "amharic_name": "አብድዩ"
   },
   {
     "id": "Jonah",
@@ -317,7 +348,8 @@
     "chapters_count": 4,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Jonah.json",
-    "number": 32
+    "number": 32,
+    "amharic_name": "ዮናስ"
   },
   {
     "id": "Micah",
@@ -327,7 +359,8 @@
     "chapters_count": 7,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Micah.json",
-    "number": 33
+    "number": 33,
+    "amharic_name": "ሚክያስ"
   },
   {
     "id": "Nahum",
@@ -337,7 +370,8 @@
     "chapters_count": 3,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Nahum.json",
-    "number": 34
+    "number": 34,
+    "amharic_name": "ናሆም"
   },
   {
     "id": "Habakkuk",
@@ -347,7 +381,8 @@
     "chapters_count": 3,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Habakkuk.json",
-    "number": 35
+    "number": 35,
+    "amharic_name": "ዕንባቆም"
   },
   {
     "id": "Zephaniah",
@@ -357,7 +392,8 @@
     "chapters_count": 3,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Zephaniah.json",
-    "number": 36
+    "number": 36,
+    "amharic_name": "ሶፎንያስ"
   },
   {
     "id": "Haggai",
@@ -367,7 +403,8 @@
     "chapters_count": 2,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Haggai.json",
-    "number": 37
+    "number": 37,
+    "amharic_name": "ሐጌ"
   },
   {
     "id": "Zechariah",
@@ -377,7 +414,8 @@
     "chapters_count": 14,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Zechariah.json",
-    "number": 38
+    "number": 38,
+    "amharic_name": "ዘካርያስ"
   },
   {
     "id": "Malachi",
@@ -387,6 +425,7 @@
     "chapters_count": 4,
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Malachi.json",
-    "number": 39
+    "number": 39,
+    "amharic_name": "ሚልክያስ"
   }
 ]

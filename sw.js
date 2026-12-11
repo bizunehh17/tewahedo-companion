@@ -1,5 +1,45 @@
-const CACHE_NAME = 'tewahedo-v86';
+const CACHE_NAME = 'tewahedo-v87';
 const ASSETS = [
+  "./content/bible/editions/hebrewOriginal/index.json",
+  "./content/bible/editions/hebrewOriginal/Genesis.json",
+  "./content/bible/editions/hebrewOriginal/Exodus.json",
+  "./content/bible/editions/hebrewOriginal/Leviticus.json",
+  "./content/bible/editions/hebrewOriginal/Numbers.json",
+  "./content/bible/editions/hebrewOriginal/Deuteronomy.json",
+  "./content/bible/editions/hebrewOriginal/Joshua.json",
+  "./content/bible/editions/hebrewOriginal/Judges.json",
+  "./content/bible/editions/hebrewOriginal/Ruth.json",
+  "./content/bible/editions/hebrewOriginal/1_Samuel.json",
+  "./content/bible/editions/hebrewOriginal/2_Samuel.json",
+  "./content/bible/editions/hebrewOriginal/1_Kings.json",
+  "./content/bible/editions/hebrewOriginal/2_Kings.json",
+  "./content/bible/editions/hebrewOriginal/1_Chronicles.json",
+  "./content/bible/editions/hebrewOriginal/2_Chronicles.json",
+  "./content/bible/editions/hebrewOriginal/Ezra.json",
+  "./content/bible/editions/hebrewOriginal/Nehemiah.json",
+  "./content/bible/editions/hebrewOriginal/Esther.json",
+  "./content/bible/editions/hebrewOriginal/Job.json",
+  "./content/bible/editions/hebrewOriginal/Psalms.json",
+  "./content/bible/editions/hebrewOriginal/Proverbs.json",
+  "./content/bible/editions/hebrewOriginal/Ecclesiastes.json",
+  "./content/bible/editions/hebrewOriginal/Song_of_Solomon.json",
+  "./content/bible/editions/hebrewOriginal/Isaiah.json",
+  "./content/bible/editions/hebrewOriginal/Jeremiah.json",
+  "./content/bible/editions/hebrewOriginal/Lamentations.json",
+  "./content/bible/editions/hebrewOriginal/Ezekiel.json",
+  "./content/bible/editions/hebrewOriginal/Daniel.json",
+  "./content/bible/editions/hebrewOriginal/Hosea.json",
+  "./content/bible/editions/hebrewOriginal/Joel.json",
+  "./content/bible/editions/hebrewOriginal/Amos.json",
+  "./content/bible/editions/hebrewOriginal/Obadiah.json",
+  "./content/bible/editions/hebrewOriginal/Jonah.json",
+  "./content/bible/editions/hebrewOriginal/Micah.json",
+  "./content/bible/editions/hebrewOriginal/Nahum.json",
+  "./content/bible/editions/hebrewOriginal/Habakkuk.json",
+  "./content/bible/editions/hebrewOriginal/Zephaniah.json",
+  "./content/bible/editions/hebrewOriginal/Haggai.json",
+  "./content/bible/editions/hebrewOriginal/Zechariah.json",
+  "./content/bible/editions/hebrewOriginal/Malachi.json",
   "./content/bible/editions/greekOriginal/index.json",
   "./content/bible/editions/greekOriginal/Matthew.json",
   "./content/bible/editions/greekOriginal/Mark.json",
@@ -154,7 +194,7 @@ const ASSETS = [
   "./content/textbooks/catalog.json",
   "./content/references/catalog.json",
   "./content/references/eotc-sources.json",
-  "./app.js?v=86",
+  "./app.js?v=87",
   "./quiz-bank.js?v=57",
   "./reference-quiz.js?v=57",
   "./content/quizzes/doctrine.json",
@@ -278,7 +318,7 @@ const ASSETS = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(["./index.html","./assistant.js?v=72","./app.js?v=86","./architecture.js?v=58","./ui.css?v=57"]);
+    await cache.addAll(["./index.html","./assistant.js?v=72","./app.js?v=87","./architecture.js?v=58","./ui.css?v=57"]);
     await Promise.allSettled(ASSETS.map(async path=>{if(!await cache.match(path))await cache.add(path);}));
   }).then(() => self.skipWaiting()));
 });
