@@ -48,5 +48,55 @@
     "source": "greekOriginal",
     "file": "editions/greekOriginal/Acts.json",
     "number": 44
+  },
+  {
+    "id": "Romans",
+    "name": "Romans",
+    "usfm": "ROM",
+    "testament": "new",
+    "chapters_count": 16,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/Romans.json",
+    "number": 45
+  },
+  {
+    "id": "1_Corinthians",
+    "name": "1_Corinthians",
+    "usfm": "1CO",
+    "testament": "new",
+    "chapters_count": 16,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/1_Corinthians.json",
+    "number": 46
+  },
+  {
+    "id": "2_Corinthians",
+    "name": "2_Corinthians",
+    "usfm": "2CO",
+    "testament": "new",
+    "chapters_count": 13,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/2_Corinthians.json",
+    "number": 47
+  },
+  {
+    "id": "Galatians",
+    "name": "Galatians",
+    "usfm": "GAL",
+    "testament": "new",
+    "chapters_count": 6,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/Galatians.json",
+    "number": 48
+  },
+  {
+    "id": "Ephesians",
+    "name": "Ephesians",
+    "usfm": "EPH",
+    "testament": "new",
+    "chapters_count": 6,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/Ephesians.json",
+    "number": 49
   }
 ]
