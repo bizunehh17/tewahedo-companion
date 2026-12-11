@@ -1,5 +1,12 @@
-const CACHE_NAME = 'tewahedo-v87';
+const CACHE_NAME = 'tewahedo-v88';
 const ASSETS = [
+  "./content/religious-languages/gaz/index.json",
+  "./content/religious-languages/gaze/index.json",
+  "./content/religious-languages/gax/index.json",
+  "./content/religious-languages/dwrl/index.json",
+  "./content/religious-languages/gofwftw/index.json",
+  "./content/religious-languages/jnje/index.json",
+  "./content/religious-languages/mdyeth/index.json",
   "./content/bible/editions/hebrewOriginal/index.json",
   "./content/bible/editions/hebrewOriginal/Genesis.json",
   "./content/bible/editions/hebrewOriginal/Exodus.json",
@@ -144,7 +151,7 @@ const ASSETS = [
   "./content/churches/us-directory.json",
   "./content/churches/us-leadership.json",
   "./assistant.js?v=72",
-  "./courses.js?v=78",
+  "./courses.js?v=88",
   "./feedback.js?v=57",
   "./content/courses/pillars.json",
   "./content/courses/fidel.json",
