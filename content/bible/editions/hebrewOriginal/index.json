@@ -48,5 +48,55 @@
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Deuteronomy.json",
     "number": 5
+  },
+  {
+    "id": "Joshua",
+    "name": "Joshua",
+    "usfm": "JOS",
+    "testament": "old",
+    "chapters_count": 24,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Joshua.json",
+    "number": 6
+  },
+  {
+    "id": "Judges",
+    "name": "Judges",
+    "usfm": "JDG",
+    "testament": "old",
+    "chapters_count": 21,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Judges.json",
+    "number": 7
+  },
+  {
+    "id": "Ruth",
+    "name": "Ruth",
+    "usfm": "RUT",
+    "testament": "old",
+    "chapters_count": 4,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Ruth.json",
+    "number": 8
+  },
+  {
+    "id": "1_Samuel",
+    "name": "1_Samuel",
+    "usfm": "1SA",
+    "testament": "old",
+    "chapters_count": 31,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/1_Samuel.json",
+    "number": 9
+  },
+  {
+    "id": "2_Samuel",
+    "name": "2_Samuel",
+    "usfm": "2SA",
+    "testament": "old",
+    "chapters_count": 24,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/2_Samuel.json",
+    "number": 10
   }
 ]
