@@ -260,10 +260,10 @@ async function loadWudase() {
   el.innerHTML = '<div class="loading"><div class="spinner"></div></div>';
   try {
     const url = `https://raw.githubusercontent.com/EOTCOpenSource/store/main/prayers/wudasie-maryam/${wudaseTextLang}/${DAY_FILES[currentWudaseDay]}.json`;
-    const res = await fetch(currentWudaseDay>=8 ? './content/prayers/'+DAY_FILES[currentWudaseDay]+'-'+wudaseTextLang+'.json' : wudaseTextLang === 'en' ? './content/prayers/wudase-week-en.json' : url);
+    const res = await fetch(currentWudaseDay>=8 ? './content/prayers/'+DAY_FILES[currentWudaseDay]+'-'+wudaseTextLang+'.json' : wudaseTextLang === 'en' ? './content/prayers/wudase-week-en.json' : './content/prayers/wudase-week-am-geez.json');
     if (!res.ok) throw new Error('Not found');
     const raw = await res.json();
-    const data = wudaseTextLang === 'en' && raw.days ? {...raw.days[DAY_FILES[currentWudaseDay]], source:raw.source, notice:raw.notice} : raw;
+    const data = currentWudaseDay < 8 && raw.languages ? {...raw.languages[wudaseTextLang]?.[DAY_FILES[currentWudaseDay]], source:raw.source, notice:raw.license} : wudaseTextLang === 'en' && raw.days ? {...raw.days[DAY_FILES[currentWudaseDay]], source:raw.source, notice:raw.notice} : raw;
     if(!data.content)throw new Error('Prayer unavailable');
     wudaseCache[key] = data;
     if (key === `${wudaseTextLang}-${DAY_FILES[currentWudaseDay]}`) renderWudase(data);
