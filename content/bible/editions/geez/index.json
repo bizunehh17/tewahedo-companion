@@ -143,5 +143,55 @@
     "source": "geez",
     "file": "editions/geez/2_Thessalonians.json",
     "number": 53
+  },
+  {
+    "id": "1_Timothy",
+    "name": "1_Timothy",
+    "usfm": "1TI",
+    "testament": "new",
+    "chapters_count": 6,
+    "source": "geez",
+    "file": "editions/geez/1_Timothy.json",
+    "number": 54
+  },
+  {
+    "id": "2_Timothy",
+    "name": "2_Timothy",
+    "usfm": "2TI",
+    "testament": "new",
+    "chapters_count": 4,
+    "source": "geez",
+    "file": "editions/geez/2_Timothy.json",
+    "number": 55
+  },
+  {
+    "id": "Titus",
+    "name": "Titus",
+    "usfm": "TIT",
+    "testament": "new",
+    "chapters_count": 3,
+    "source": "geez",
+    "file": "editions/geez/Titus.json",
+    "number": 56
+  },
+  {
+    "id": "Philemon",
+    "name": "Philemon",
+    "usfm": "PHM",
+    "testament": "new",
+    "chapters_count": 1,
+    "source": "geez",
+    "file": "editions/geez/Philemon.json",
+    "number": 57
+  },
+  {
+    "id": "Hebrews",
+    "name": "Hebrews",
+    "usfm": "HEB",
+    "testament": "new",
+    "chapters_count": 13,
+    "source": "geez",
+    "file": "editions/geez/Hebrews.json",
+    "number": 58
   }
 ]
