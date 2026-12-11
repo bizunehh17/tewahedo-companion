@@ -1,0 +1,550 @@
+{
+  "schemaVersion": 1,
+  "notice": "Original AI-assisted starter vocabulary, not a scholarly dictionary. Equivalents depend on context; native-speaker and Geʽez specialist review pending.",
+  "languages": [
+    "en",
+    "am",
+    "gez",
+    "om",
+    "ti",
+    "so",
+    "de"
+  ],
+  "entries": [
+    {
+      "id": 1,
+      "terms": {
+        "en": "water",
+        "am": "ውኃ",
+        "gez": "ማይ",
+        "om": "bishaan",
+        "ti": "ማይ",
+        "so": "biyo",
+        "de": "Wasser"
+      }
+    },
+    {
+      "id": 2,
+      "terms": {
+        "en": "bread",
+        "am": "ዳቦ",
+        "gez": "ኅብስት",
+        "om": "buddeena",
+        "ti": "እንጌራ",
+        "so": "rooti",
+        "de": "Brot"
+      }
+    },
+    {
+      "id": 3,
+      "terms": {
+        "en": "house",
+        "am": "ቤት",
+        "gez": "ቤት",
+        "om": "mana",
+        "ti": "ቤት",
+        "so": "guri",
+        "de": "Haus"
+      }
+    },
+    {
+      "id": 4,
+      "terms": {
+        "en": "mother",
+        "am": "እናት",
+        "gez": "እም",
+        "om": "haadha",
+        "ti": "ኣደ",
+        "so": "hooyo",
+        "de": "Mutter"
+      }
+    },
+    {
+      "id": 5,
+      "terms": {
+        "en": "father",
+        "am": "አባት",
+        "gez": "አብ",
+        "om": "abbaa",
+        "ti": "ኣቦ",
+        "so": "aabbe",
+        "de": "Vater"
+      }
+    },
+    {
+      "id": 6,
+      "terms": {
+        "en": "sun",
+        "am": "ፀሐይ",
+        "gez": "ፀሐይ",
+        "om": "aduu",
+        "ti": "ፀሓይ",
+        "so": "qorrax",
+        "de": "Sonne"
+      }
+    },
+    {
+      "id": 7,
+      "terms": {
+        "en": "moon",
+        "am": "ጨረቃ",
+        "gez": "ወርኅ",
+        "om": "ji'a",
+        "ti": "ወርሒ",
+        "so": "dayax",
+        "de": "Mond"
+      }
+    },
+    {
+      "id": 8,
+      "terms": {
+        "en": "star",
+        "am": "ኮከብ",
+        "gez": "ኮከብ",
+        "om": "urjii",
+        "ti": "ኮኾብ",
+        "so": "xiddig",
+        "de": "Stern"
+      }
+    },
+    {
+      "id": 9,
+      "terms": {
+        "en": "earth",
+        "am": "ምድር",
+        "gez": "ምድር",
+        "om": "lafa",
+        "ti": "ምድሪ",
+        "so": "dhul",
+        "de": "Erde"
+      }
+    },
+    {
+      "id": 10,
+      "terms": {
+        "en": "heaven",
+        "am": "ሰማይ",
+        "gez": "ሰማይ",
+        "om": "samii",
+        "ti": "ሰማይ",
+        "so": "samo",
+        "de": "Himmel"
+      }
+    },
+    {
+      "id": 11,
+      "terms": {
+        "en": "day",
+        "am": "ቀን",
+        "gez": "መዓልት",
+        "om": "guyyaa",
+        "ti": "መዓልቲ",
+        "so": "maalin",
+        "de": "Tag"
+      }
+    },
+    {
+      "id": 12,
+      "terms": {
+        "en": "night",
+        "am": "ሌሊት",
+        "gez": "ሌሊት",
+        "om": "halkan",
+        "ti": "ለይቲ",
+        "so": "habeen",
+        "de": "Nacht"
+      }
+    },
+    {
+      "id": 13,
+      "terms": {
+        "en": "light",
+        "am": "ብርሃን",
+        "gez": "ብርሃን",
+        "om": "ifa",
+        "ti": "ብርሃን",
+        "so": "iftiin",
+        "de": "Licht"
+      }
+    },
+    {
+      "id": 14,
+      "terms": {
+        "en": "darkness",
+        "am": "ጨለማ",
+        "gez": "ጽልመት",
+        "om": "dukkana",
+        "ti": "ጸልማት",
+        "so": "mugdi",
+        "de": "Dunkelheit"
+      }
+    },
+    {
+      "id": 15,
+      "terms": {
+        "en": "peace",
+        "am": "ሰላም",
+        "gez": "ሰላም",
+        "om": "nagaa",
+        "ti": "ሰላም",
+        "so": "nabad",
+        "de": "Frieden"
+      }
+    },
+    {
+      "id": 16,
+      "terms": {
+        "en": "love",
+        "am": "ፍቅር",
+        "gez": "ፍቅር",
+        "om": "jaalala",
+        "ti": "ፍቕሪ",
+        "so": "jacayl",
+        "de": "Liebe"
+      }
+    },
+    {
+      "id": 17,
+      "terms": {
+        "en": "faith",
+        "am": "እምነት",
+        "gez": "ሃይማኖት",
+        "om": "amantaa",
+        "ti": "እምነት",
+        "so": "iimaan",
+        "de": "Glaube"
+      }
+    },
+    {
+      "id": 18,
+      "terms": {
+        "en": "hope",
+        "am": "ተስፋ",
+        "gez": "ተስፋ",
+        "om": "abdii",
+        "ti": "ተስፋ",
+        "so": "rajo",
+        "de": "Hoffnung"
+      }
+    },
+    {
+      "id": 19,
+      "terms": {
+        "en": "life",
+        "am": "ሕይወት",
+        "gez": "ሕይወት",
+        "om": "jireenya",
+        "ti": "ሕይወት",
+        "so": "nolol",
+        "de": "Leben"
+      }
+    },
+    {
+      "id": 20,
+      "terms": {
+        "en": "death",
+        "am": "ሞት",
+        "gez": "ሞት",
+        "om": "du'a",
+        "ti": "ሞት",
+        "so": "dhimasho",
+        "de": "Tod"
+      }
+    },
+    {
+      "id": 21,
+      "terms": {
+        "en": "God",
+        "am": "እግዚአብሔር",
+        "gez": "እግዚአብሔር",
+        "om": "Waaqayyo",
+        "ti": "እግዚኣብሔር",
+        "so": "Ilaah",
+        "de": "Gott"
+      }
+    },
+    {
+      "id": 22,
+      "terms": {
+        "en": "Lord",
+        "am": "ጌታ",
+        "gez": "እግዚእ",
+        "om": "Gooftaa",
+        "ti": "ጐይታ",
+        "so": "Rabbi",
+        "de": "Herr"
+      }
+    },
+    {
+      "id": 23,
+      "terms": {
+        "en": "prayer",
+        "am": "ጸሎት",
+        "gez": "ጸሎት",
+        "om": "kadhannaa",
+        "ti": "ጸሎት",
+        "so": "duco",
+        "de": "Gebet"
+      }
+    },
+    {
+      "id": 24,
+      "terms": {
+        "en": "cross",
+        "am": "መስቀል",
+        "gez": "መስቀል",
+        "om": "fannoo",
+        "ti": "መስቀል",
+        "so": "iskutallaab",
+        "de": "Kreuz"
+      }
+    },
+    {
+      "id": 25,
+      "terms": {
+        "en": "church",
+        "am": "ቤተ ክርስቲያን",
+        "gez": "ቤተ ክርስቲያን",
+        "om": "mana kiristaanaa",
+        "ti": "ቤተ ክርስቲያን",
+        "so": "kaniisad",
+        "de": "Kirche"
+      }
+    },
+    {
+      "id": 26,
+      "terms": {
+        "en": "book",
+        "am": "መጽሐፍ",
+        "gez": "መጽሐፍ",
+        "om": "kitaaba",
+        "ti": "መጽሓፍ",
+        "so": "buug",
+        "de": "Buch"
+      }
+    },
+    {
+      "id": 27,
+      "terms": {
+        "en": "king",
+        "am": "ንጉሥ",
+        "gez": "ንጉሥ",
+        "om": "mootii",
+        "ti": "ንጉሥ",
+        "so": "boqor",
+        "de": "König"
+      }
+    },
+    {
+      "id": 28,
+      "terms": {
+        "en": "angel",
+        "am": "መልአክ",
+        "gez": "መልአክ",
+        "om": "ergamaa",
+        "ti": "መልኣኽ",
+        "so": "malaa'ig",
+        "de": "Engel"
+      }
+    },
+    {
+      "id": 29,
+      "terms": {
+        "en": "prophet",
+        "am": "ነቢይ",
+        "gez": "ነቢይ",
+        "om": "raajii",
+        "ti": "ነቢይ",
+        "so": "nebi",
+        "de": "Prophet"
+      }
+    },
+    {
+      "id": 30,
+      "terms": {
+        "en": "wisdom",
+        "am": "ጥበብ",
+        "gez": "ጥበብ",
+        "om": "ogummaa",
+        "ti": "ጥበብ",
+        "so": "xigmad",
+        "de": "Weisheit"
+      }
+    },
+    {
+      "id": 31,
+      "terms": {
+        "en": "mercy",
+        "am": "ምሕረት",
+        "gez": "ምሕረት",
+        "om": "araara",
+        "ti": "ምሕረት",
+        "so": "naxariis",
+        "de": "Barmherzigkeit"
+      }
+    },
+    {
+      "id": 32,
+      "terms": {
+        "en": "grace",
+        "am": "ጸጋ",
+        "gez": "ጸጋ",
+        "om": "ayyaana",
+        "ti": "ጸጋ",
+        "so": "nimco",
+        "de": "Gnade"
+      }
+    },
+    {
+      "id": 33,
+      "terms": {
+        "en": "truth",
+        "am": "እውነት",
+        "gez": "ጽድቅ",
+        "om": "dhugaa",
+        "ti": "ሓቂ",
+        "so": "run",
+        "de": "Wahrheit"
+      }
+    },
+    {
+      "id": 34,
+      "terms": {
+        "en": "mountain",
+        "am": "ተራራ",
+        "gez": "ደብር",
+        "om": "gaara",
+        "ti": "ከረን",
+        "so": "buur",
+        "de": "Berg"
+      }
+    },
+    {
+      "id": 35,
+      "terms": {
+        "en": "tree",
+        "am": "ዛፍ",
+        "gez": "ዕፅ",
+        "om": "muka",
+        "ti": "ኦም",
+        "so": "geed",
+        "de": "Baum"
+      }
+    },
+    {
+      "id": 36,
+      "terms": {
+        "en": "hand",
+        "am": "እጅ",
+        "gez": "እድ",
+        "om": "harka",
+        "ti": "ኢድ",
+        "so": "gacan",
+        "de": "Hand"
+      }
+    },
+    {
+      "id": 37,
+      "terms": {
+        "en": "eye",
+        "am": "ዓይን",
+        "gez": "ዓይን",
+        "om": "ija",
+        "ti": "ዓይኒ",
+        "so": "il",
+        "de": "Auge"
+      }
+    },
+    {
+      "id": 38,
+      "terms": {
+        "en": "heart",
+        "am": "ልብ",
+        "gez": "ልብ",
+        "om": "garaa",
+        "ti": "ልቢ",
+        "so": "qalbi",
+        "de": "Herz"
+      }
+    },
+    {
+      "id": 39,
+      "terms": {
+        "en": "name",
+        "am": "ስም",
+        "gez": "ስም",
+        "om": "maqaa",
+        "ti": "ስም",
+        "so": "magac",
+        "de": "Name"
+      }
+    },
+    {
+      "id": 40,
+      "terms": {
+        "en": "road",
+        "am": "መንገድ",
+        "gez": "ፍኖት",
+        "om": "karaa",
+        "ti": "መገዲ",
+        "so": "jid",
+        "de": "Weg"
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "terms": {
+        "en": "Amen",
+        "am": "አሜን",
+        "gez": "አሜን",
+        "om": "Ameen",
+        "ti": "ኣሜን",
+        "so": "Aamiin",
+        "de": "Amen"
+      }
+    },
+    {
+      "terms": {
+        "en": "Peace be with you",
+        "am": "ሰላም ለእናንተ ይሁን",
+        "gez": "ሰላም ለክሙ",
+        "om": "Nagaan isiniif haa ta'u",
+        "ti": "ሰላም ንዓኹም ይኹን",
+        "so": "Nabad korkiinna ha ahaato",
+        "de": "Friede sei mit euch"
+      }
+    },
+    {
+      "terms": {
+        "en": "Glory to God",
+        "am": "ክብር ለእግዚአብሔር",
+        "gez": "ስብሐት ለእግዚአብሔር",
+        "om": "Ulfinni Waaqayyoof haa ta'u",
+        "ti": "ክብሪ ንእግዚኣብሔር",
+        "so": "Ammaan ha u sugnaato Ilaahay",
+        "de": "Ehre sei Gott"
+      }
+    },
+    {
+      "terms": {
+        "en": "Good morning",
+        "am": "እንደምን አደሩ",
+        "om": "Akkam bulte?",
+        "ti": "ከመይ ሓዲርካ?",
+        "so": "Subax wanaagsan",
+        "de": "Guten Morgen"
+      }
+    },
+    {
+      "terms": {
+        "en": "Thank you",
+        "am": "አመሰግናለሁ",
+        "om": "Galatoomi",
+        "ti": "የቐንየለይ",
+        "so": "Mahadsanid",
+        "de": "Danke"
+      }
+    }
+  ]
+}
