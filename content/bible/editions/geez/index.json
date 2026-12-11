@@ -493,5 +493,55 @@
     "source": "geez",
     "file": "editions/geez/Zephaniah.json",
     "number": 36
+  },
+  {
+    "id": "Haggai",
+    "name": "Haggai",
+    "usfm": "HAG",
+    "testament": "old",
+    "chapters_count": 2,
+    "source": "geez",
+    "file": "editions/geez/Haggai.json",
+    "number": 37
+  },
+  {
+    "id": "Zechariah",
+    "name": "Zechariah",
+    "usfm": "ZEC",
+    "testament": "old",
+    "chapters_count": 14,
+    "source": "geez",
+    "file": "editions/geez/Zechariah.json",
+    "number": 38
+  },
+  {
+    "id": "Malachi",
+    "name": "Malachi",
+    "usfm": "MAL",
+    "testament": "old",
+    "chapters_count": 4,
+    "source": "geez",
+    "file": "editions/geez/Malachi.json",
+    "number": 39
+  },
+  {
+    "id": "Baruch",
+    "name": "Baruch",
+    "usfm": "BAR",
+    "testament": "deuterocanonical",
+    "chapters_count": 5,
+    "source": "geez",
+    "file": "editions/geez/Baruch.json",
+    "number": 79
+  },
+  {
+    "id": "Enoch",
+    "name": "Enoch",
+    "usfm": "ENO",
+    "testament": "deuterocanonical",
+    "chapters_count": 108,
+    "source": "geez",
+    "file": "editions/geez/Enoch.json",
+    "number": 68
   }
 ]
