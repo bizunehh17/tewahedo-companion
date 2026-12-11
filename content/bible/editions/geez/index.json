@@ -43,5 +43,55 @@
     "chapters_count": 151,
     "source": "geez",
     "file": "editions/geez/Psalms.json"
+  },
+  {
+    "id": "Acts",
+    "name": "Acts",
+    "usfm": "ACT",
+    "testament": "new",
+    "chapters_count": 28,
+    "source": "geez",
+    "file": "editions/geez/Acts.json",
+    "number": 44
+  },
+  {
+    "id": "Romans",
+    "name": "Romans",
+    "usfm": "ROM",
+    "testament": "new",
+    "chapters_count": 16,
+    "source": "geez",
+    "file": "editions/geez/Romans.json",
+    "number": 45
+  },
+  {
+    "id": "1_Corinthians",
+    "name": "1_Corinthians",
+    "usfm": "1CO",
+    "testament": "new",
+    "chapters_count": 16,
+    "source": "geez",
+    "file": "editions/geez/1_Corinthians.json",
+    "number": 46
+  },
+  {
+    "id": "2_Corinthians",
+    "name": "2_Corinthians",
+    "usfm": "2CO",
+    "testament": "new",
+    "chapters_count": 13,
+    "source": "geez",
+    "file": "editions/geez/2_Corinthians.json",
+    "number": 47
+  },
+  {
+    "id": "Galatians",
+    "name": "Galatians",
+    "usfm": "GAL",
+    "testament": "new",
+    "chapters_count": 6,
+    "source": "geez",
+    "file": "editions/geez/Galatians.json",
+    "number": 48
   }
 ]
