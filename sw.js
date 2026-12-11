@@ -1,7 +1,7 @@
-const CACHE_NAME = 'tewahedo-v94';
+const CACHE_NAME = 'tewahedo-v95';
 const ASSETS = [
-  "./language-academy.js?v=94",
-  "./language-academy.css?v=94",
+  "./language-academy.js?v=95",
+  "./language-academy.css?v=95",
   "./language-reader.js?v=94",
   "./content/languages/starter-dictionary.json",
   "./content/languages/qine-foundations.json",
@@ -330,7 +330,7 @@ const ASSETS = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(["./index.html","./language-academy.js?v=94","./language-academy.css?v=94","./content/courses/fidel.json","./courses.js?v=94","./language-reader.js?v=94","./assistant.js?v=92","./app.js?v=87","./architecture.js?v=94","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
+    await cache.addAll(["./index.html","./language-academy.js?v=95","./language-academy.css?v=95","./content/courses/fidel.json","./courses.js?v=94","./language-reader.js?v=94","./assistant.js?v=92","./app.js?v=87","./architecture.js?v=94","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
     await Promise.allSettled(ASSETS.map(async path=>{if(!await cache.match(path))await cache.add(path);}));
   }).then(() => self.skipWaiting()));
 });
