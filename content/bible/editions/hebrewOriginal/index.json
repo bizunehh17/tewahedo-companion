@@ -248,5 +248,55 @@
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/Lamentations.json",
     "number": 25
+  },
+  {
+    "id": "Ezekiel",
+    "name": "Ezekiel",
+    "usfm": "EZK",
+    "testament": "old",
+    "chapters_count": 48,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Ezekiel.json",
+    "number": 26
+  },
+  {
+    "id": "Daniel",
+    "name": "Daniel",
+    "usfm": "DAN",
+    "testament": "old",
+    "chapters_count": 12,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Daniel.json",
+    "number": 27
+  },
+  {
+    "id": "Hosea",
+    "name": "Hosea",
+    "usfm": "HOS",
+    "testament": "old",
+    "chapters_count": 14,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Hosea.json",
+    "number": 28
+  },
+  {
+    "id": "Joel",
+    "name": "Joel",
+    "usfm": "JOL",
+    "testament": "old",
+    "chapters_count": 3,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Joel.json",
+    "number": 29
+  },
+  {
+    "id": "Amos",
+    "name": "Amos",
+    "usfm": "AMO",
+    "testament": "old",
+    "chapters_count": 9,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Amos.json",
+    "number": 30
   }
 ]
