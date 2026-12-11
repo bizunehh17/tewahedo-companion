@@ -10,7 +10,7 @@
       "copyright": "Biblica, Inc. © 2022",
       "license": "CC BY-SA 4.0",
       "source": "https://ebible.org/details.php?id=gaz",
-      "status": "approved-license-import-pending"
+      "status": "local-archive-installed"
     },
     {
       "id": "gaze",
@@ -20,7 +20,7 @@
       "copyright": "Biblica, Inc. © 2022",
       "license": "CC BY-SA 4.0",
       "source": "https://ebible.org/details.php?id=gaze",
-      "status": "approved-license-import-pending"
+      "status": "local-archive-installed"
     },
     {
       "id": "gax",
@@ -30,7 +30,7 @@
       "copyright": "The Word for the World International © 2025; contributor Bible Society of Ethiopia",
       "license": "CC BY-SA 4.0",
       "source": "https://ebible.org/details.php?id=gax",
-      "status": "approved-license-import-pending"
+      "status": "local-archive-installed"
     },
     {
       "id": "dwrl",
@@ -40,7 +40,7 @@
       "copyright": "The Word for the World International © 2024",
       "license": "CC BY-SA 4.0",
       "source": "https://ebible.org/details.php?id=dwrl",
-      "status": "approved-license-import-pending"
+      "status": "local-archive-installed"
     },
     {
       "id": "gofwftw",
@@ -50,7 +50,7 @@
       "copyright": "The Word for the World International © 2011–2013",
       "license": "CC BY 4.0",
       "source": "https://ebible.org/details.php?id=gofwftw",
-      "status": "approved-license-import-pending"
+      "status": "local-archive-installed"
     },
     {
       "id": "jnje",
@@ -60,7 +60,7 @@
       "copyright": "The Word for the World International © 2025",
       "license": "CC BY-SA 4.0",
       "source": "https://ebible.org/details.php?id=jnje",
-      "status": "approved-license-import-pending"
+      "status": "local-archive-installed"
     },
     {
       "id": "som",
@@ -90,7 +90,7 @@
       "copyright": "Bible Society of Ethiopia; see publisher copyright notice",
       "license": "CC BY-SA 4.0",
       "source": "https://ebible.org/find/details.php?id=mdyeth",
-      "status": "approved-license-import-pending"
+      "status": "local-archive-installed"
     }
   ],
   "readings": [
