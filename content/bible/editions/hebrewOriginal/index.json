@@ -98,5 +98,55 @@
     "source": "hebrewOriginal",
     "file": "editions/hebrewOriginal/2_Samuel.json",
     "number": 10
+  },
+  {
+    "id": "1_Kings",
+    "name": "1_Kings",
+    "usfm": "1KI",
+    "testament": "old",
+    "chapters_count": 22,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/1_Kings.json",
+    "number": 11
+  },
+  {
+    "id": "2_Kings",
+    "name": "2_Kings",
+    "usfm": "2KI",
+    "testament": "old",
+    "chapters_count": 25,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/2_Kings.json",
+    "number": 12
+  },
+  {
+    "id": "1_Chronicles",
+    "name": "1_Chronicles",
+    "usfm": "1CH",
+    "testament": "old",
+    "chapters_count": 29,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/1_Chronicles.json",
+    "number": 13
+  },
+  {
+    "id": "2_Chronicles",
+    "name": "2_Chronicles",
+    "usfm": "2CH",
+    "testament": "old",
+    "chapters_count": 36,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/2_Chronicles.json",
+    "number": 14
+  },
+  {
+    "id": "Ezra",
+    "name": "Ezra",
+    "usfm": "EZR",
+    "testament": "old",
+    "chapters_count": 10,
+    "source": "hebrewOriginal",
+    "file": "editions/hebrewOriginal/Ezra.json",
+    "number": 15
   }
 ]
