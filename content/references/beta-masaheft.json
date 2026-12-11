@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "notice": "Source records licensed CC BY-SA 4.0. Extracted excerpts are adaptations under the same license; brackets identify supplied text. Catalog records do not imply full text. No manuscript images included.",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "records": [
+    {
+      "id": "LIT2509Weddas",
+      "category": "wudase",
+      "title": "ውዳሴ፡ ማርያም",
+      "english": "Praise of Mary",
+      "source": "https://github.com/BetaMasaheft/Works/blob/master/2001-3000/LIT2509Weddas.xml",
+      "sourceBlob": "6ecda93572c03de1ab9654076be113a1ac6e625e",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Beta Maṣāḥǝft project; individual record contributors credited in original TEI",
+      "availability": "excerpt",
+      "blocks": [
+        {
+          "label": "Source excerpt",
+          "text": "ተሰመይኪ፡ ፍቅርተ፡ ኦቡርክት፡ እምአንስት፡ አንቲ፡ ውእቱ፡ ዳግሚት፡ ቀመር፡"
+        }
+      ]
+    },
+    {
+      "id": "LIT0101Malke",
+      "category": "melka",
+      "title": "መልክአ፡ ሚናስ፡",
+      "english": "Image of Menas",
+      "source": "https://github.com/BetaMasaheft/Works/blob/master/1-1000/LIT0101Malke.xml",
+      "sourceBlob": "54b7c89b306a0de28dfc033faf708c59f98f235e",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Beta Maṣāḥǝft project; individual record contributors credited in original TEI",
+      "availability": "excerpt",
+      "blocks": [
+        {
+          "label": "Stanza 1",
+          "text": "[ሥሉስ፡ ቅዱስ፡] ግሩማነ፡ አካል፡ በዕሪና፨\nዘይቄድስዎ፡ ዘልፈ፡ እስመ፡ በአሐዱ፡ መልክና፨\nሚናስ፡ እወጥን፡ እንተ፡ ዘውዳሴከ፡ ዜና፨\nዲበ፡ እንግድኣየ፡ አክብድ፡ ልቡና፨\nከመ፡ ያስልጠኒ፡ ፈጽሞቶ፡ በንጹሕ፡ ኅሊና፨"
+        },
+        {
+          "label": "Stanza 2",
+          "text": "ሰላም፡ ለዝክረ፡ ስምከ፡ ኀበ፡ ዐምደ፡ ብርሃን፡ ጽሑፍ፨\nውስተ፡ ቤተ፡ አምላክ፡ ግሩም፡ እንበለ፡ ድምሳሴ፡ ወኀሊፍ፨\nሚናስ፡ ሐራ፡ ዘባጤ፡ ረሲዓን፡ በሰይፍ፨\nተማሕፀንኩ፡ በትንባሌከ፡ እምአርዌ፡ ዐመፃ፡ ጽሩፍ፨\nለለ፡ ጊዜ፡ ዕለት፡ እትዐቀብ፡ ወዓዲ፡ ለዘልፍ፨"
+        },
+        {
+          "label": "Stanza 16",
+          "text": "ሰላም፡ ለፀአተ፡ ነፍስከ፡ ወለበድነ፡ ሥጋከ፡ ርጢን፨\nለግንዘትከ፡ ሰላም፡ ወለመቃብሪከ፡ ሙዳየ፡ ዕፍረት፡ ቀታሌ፡ ተመን፨\nላዕሌሁ፡ እንተ፡ ኀደረ፡ ሰይጣን፨\nሚናስ፡ ወልደ፡ ብርሃን፤ በዘዚአከ፡ ሥልጣን፨\nናዛዜ፡ ኵነኒ፡ እምኀዘን፡ ክቡድ፡ ኀዘን፨"
+        },
+        {
+          "label": "Stanza 17",
+          "text": "አብኡ፡ እምተረፎሙ፡ በከመ፡ በወንጌል፡ ተነግረ፨\nአመ፡ ነበረ፡ እግዚእነ፡ ዘሙዳየ፡ ምጽዋት፡ መንጸረ፨\nጸሪቀ፡ መበለት፡ አሐቲ፡ ከመ፡ ተወከፈ፡ ወሠምረ፨\nውኩፈ፡ ይኩን፡ በቅድሜከ፡ መሥዋዕተ፡ ሰላምየ፡ ወትረ፨\nእስከ፡ የኀልፍ፡ ትውልድ፡ ከመ፡ ይኩን፡ ተዝካረ፨\nሚናስ፡ ሰለጥከ፡ ወፈጸምከ፡ በድረ፨"
+        }
+      ]
+    },
+    {
+      "id": "LIT3178Deggwa",
+      "category": "degwa",
+      "title": "ድጓ፡",
+      "english": "Antiphonary (general record for multiple-type collections)",
+      "source": "https://github.com/BetaMasaheft/Works/blob/master/3001-4000/LIT3178Deggwa.xml",
+      "sourceBlob": "f18cdacd2068f00a8c94019c4392d9f633c6f6a1",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Beta Maṣāḥǝft project; individual record contributors credited in original TEI",
+      "availability": "catalog-only",
+      "blocks": []
+    },
+    {
+      "id": "LIT2361somade",
+      "category": "tsome-degwa",
+      "title": "ጾመ፡ ድጓ፡",
+      "english": "Antiphonary for Lent",
+      "source": "https://github.com/BetaMasaheft/Works/blob/master/2001-3000/LIT2361somade.xml",
+      "sourceBlob": "8bbafc130d295a2464d7bf41833995b902b3f299",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Beta Maṣāḥǝft project; individual record contributors credited in original TEI",
+      "availability": "catalog-only",
+      "blocks": []
+    },
+    {
+      "id": "LIT2231Saatat",
+      "category": "seatat",
+      "title": "ሰዓታት፡ ዘመዓልት፡",
+      "english": "Horologium for the Day",
+      "source": "https://github.com/BetaMasaheft/Works/blob/master/2001-3000/LIT2231Saatat.xml",
+      "sourceBlob": "c3b9d7e5b627420ea10fd3347cfc4c0888f5126e",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Beta Maṣāḥǝft project; individual record contributors credited in original TEI",
+      "availability": "catalog-only",
+      "blocks": []
+    },
+    {
+      "id": "LIT3336Qeddase",
+      "category": "kidase",
+      "title": "ቅዳሴ፡ ሰንበት፡",
+      "english": "",
+      "source": "https://github.com/BetaMasaheft/Works/blob/master/3001-4000/LIT3336Qeddase.xml",
+      "sourceBlob": "6b06c8908f5308f386b31b776171cbd375a823d3",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Beta Maṣāḥǝft project; individual record contributors credited in original TEI",
+      "availability": "catalog-only",
+      "blocks": []
+    },
+    {
+      "id": "LIT2375Synaxa",
+      "category": "synaxarion",
+      "title": "ስንክሳር፡",
+      "english": "Synaxarion",
+      "source": "https://github.com/BetaMasaheft/Works/blob/master/2001-3000/LIT2375Synaxa.xml",
+      "sourceBlob": "7652cf53e9647fb7fd3a0ecf5238f290878a3bc1",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Beta Maṣāḥǝft project; individual record contributors credited in original TEI",
+      "availability": "catalog-only",
+      "blocks": []
+    },
+    {
+      "id": "LIT1265Dersan",
+      "category": "dersanat",
+      "title": "ድርሳን፡ በእንተ፡ ቅድስት፡ ፋሲካ፡",
+      "english": "Homily on the Holy Easter",
+      "source": "https://github.com/BetaMasaheft/Works/blob/master/1001-2000/LIT1265Dersan.xml",
+      "sourceBlob": "e997e2e791295bde43e80feb2a13a8c2f3385a4c",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Beta Maṣāḥǝft project; individual record contributors credited in original TEI",
+      "availability": "catalog-only",
+      "blocks": []
+    },
+    {
+      "id": "LIT2384Taamme",
+      "category": "miracles",
+      "title": "ተአምረ፡ ማርያም፡",
+      "english": "Miracles of Mary",
+      "source": "https://github.com/BetaMasaheft/Works/blob/master/2001-3000/LIT2384Taamme.xml",
+      "sourceBlob": "19084331c49a110f5fa06d244b888fb6af9fb583",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Beta Maṣāḥǝft project; individual record contributors credited in original TEI",
+      "availability": "catalog-only",
+      "blocks": []
+    },
+    {
+      "id": "LIT1405GadlaA",
+      "category": "gadlat",
+      "title": "ገድለ፡ አበከረዙን፡",
+      "english": "Vita of ʾAbakarazun",
+      "source": "https://github.com/BetaMasaheft/Works/blob/master/1001-2000/LIT1405GadlaA.xml",
+      "sourceBlob": "99bdddb2c161b62f629f04484c924df6c3a9f4f0",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Beta Maṣāḥǝft project; individual record contributors credited in original TEI",
+      "availability": "catalog-only",
+      "blocks": []
+    },
+    {
+      "id": "LIT6575TemhertaHaymanot",
+      "category": "geez",
+      "title": "ትምህርተ፡ ሃይማኖት፡ ርትዕት፡",
+      "english": "The Teaching of the Orthodox Faith",
+      "source": "https://github.com/BetaMasaheft/Works/blob/master/6001-7000/LIT6575TemhertaHaymanot.xml",
+      "sourceBlob": "574bb5183e7b6504c5758ced0c70a40a33c94b19",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Beta Maṣāḥǝft project; individual record contributors credited in original TEI",
+      "availability": "excerpt",
+      "blocks": [
+        {
+          "label": "Source excerpt",
+          "text": "ትምህርተ፡ ሃይማኖት፡ ርትዕት፡ ወፍኖተ፡ አምላክ፡ ጽይሕት፡ ዘጼሕዋ፡ ሐዋርያት፡ ወተለውዋ፡ ሊቃውንተ፡ ቤተ፡ ክርስቲያን፡ ርቱዓነ፡ ሃይማኖት፡ ትብል፡ ከመዝ፨ ነአምን፡ ወንትአምን፡ በልብ፡ ወበቃል፡ በአብ፡ ወወልድ፡ ወመንፈስ፡ ቅዱስ፡"
+        },
+        {
+          "label": "Source excerpt",
+          "text": "ክታርዮስ፡ ይቤ፡ አልቦ፡ ንስሐ፡ ለጊጉያን፡ እምድኅረ፡ ጥምቀት፨ ንሕነሰ፡ ንቤ፡ ቦንስሐ፡ ለአባስያን፡ ወስርየተ፡ ኃጢአት፡ ለአባስያን፨ ወባሕቱ፡ ኢየልቅ፡ ነገረ፡ ስሕተቶሙ፡ ለመናፍቃን፨"
+        }
+      ]
+    },
+    {
+      "id": "AG00001",
+      "category": "garima",
+      "title": "ʾAbbā Garimā Gospels I",
+      "english": "",
+      "source": "https://github.com/BetaMasaheft/Manuscripts/blob/master/AbbaGarima/AG00001.xml",
+      "sourceBlob": "27d0633fab245c088988100f9bcbe20edbd8b3f3",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Beta Maṣāḥǝft project; individual record contributors credited in original TEI",
+      "availability": "catalog-only",
+      "blocks": []
+    },
+    {
+      "id": "AG00002",
+      "category": "garima",
+      "title": "ʾAbbā Garimā Gospels II (III)",
+      "english": "",
+      "source": "https://github.com/BetaMasaheft/Manuscripts/blob/master/AbbaGarima/AG00002.xml",
+      "sourceBlob": "e381ee74b369a4c9ba95f3881f5f5d33be05b5bb",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Beta Maṣāḥǝft project; individual record contributors credited in original TEI",
+      "availability": "catalog-only",
+      "blocks": []
+    }
+  ]
+}
