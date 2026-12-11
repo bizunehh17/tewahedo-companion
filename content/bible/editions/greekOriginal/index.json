@@ -198,5 +198,75 @@
     "source": "greekOriginal",
     "file": "editions/greekOriginal/James.json",
     "number": 59
+  },
+  {
+    "id": "1_Peter",
+    "name": "1_Peter",
+    "usfm": "1PE",
+    "testament": "new",
+    "chapters_count": 5,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/1_Peter.json",
+    "number": 60
+  },
+  {
+    "id": "2_Peter",
+    "name": "2_Peter",
+    "usfm": "2PE",
+    "testament": "new",
+    "chapters_count": 3,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/2_Peter.json",
+    "number": 61
+  },
+  {
+    "id": "1_John",
+    "name": "1_John",
+    "usfm": "1JN",
+    "testament": "new",
+    "chapters_count": 5,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/1_John.json",
+    "number": 62
+  },
+  {
+    "id": "2_John",
+    "name": "2_John",
+    "usfm": "2JN",
+    "testament": "new",
+    "chapters_count": 1,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/2_John.json",
+    "number": 63
+  },
+  {
+    "id": "3_John",
+    "name": "3_John",
+    "usfm": "3JN",
+    "testament": "new",
+    "chapters_count": 1,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/3_John.json",
+    "number": 64
+  },
+  {
+    "id": "Jude",
+    "name": "Jude",
+    "usfm": "JUD",
+    "testament": "new",
+    "chapters_count": 1,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/Jude.json",
+    "number": 65
+  },
+  {
+    "id": "Revelation",
+    "name": "Revelation",
+    "usfm": "REV",
+    "testament": "new",
+    "chapters_count": 22,
+    "source": "greekOriginal",
+    "file": "editions/greekOriginal/Revelation.json",
+    "number": 66
   }
 ]
