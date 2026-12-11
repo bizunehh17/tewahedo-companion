@@ -243,5 +243,55 @@
     "source": "geez",
     "file": "editions/geez/2_John.json",
     "number": 63
+  },
+  {
+    "id": "3_John",
+    "name": "3_John",
+    "usfm": "3JN",
+    "testament": "new",
+    "chapters_count": 1,
+    "source": "geez",
+    "file": "editions/geez/3_John.json",
+    "number": 64
+  },
+  {
+    "id": "Jude",
+    "name": "Jude",
+    "usfm": "JUD",
+    "testament": "new",
+    "chapters_count": 1,
+    "source": "geez",
+    "file": "editions/geez/Jude.json",
+    "number": 65
+  },
+  {
+    "id": "Revelation",
+    "name": "Revelation",
+    "usfm": "REV",
+    "testament": "new",
+    "chapters_count": 22,
+    "source": "geez",
+    "file": "editions/geez/Revelation.json",
+    "number": 66
+  },
+  {
+    "id": "Genesis",
+    "name": "Genesis",
+    "usfm": "GEN",
+    "testament": "old",
+    "chapters_count": 50,
+    "source": "geez",
+    "file": "editions/geez/Genesis.json",
+    "number": 1
+  },
+  {
+    "id": "Exodus",
+    "name": "Exodus",
+    "usfm": "EXO",
+    "testament": "old",
+    "chapters_count": 40,
+    "source": "geez",
+    "file": "editions/geez/Exodus.json",
+    "number": 2
   }
 ]
