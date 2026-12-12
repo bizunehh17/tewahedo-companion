@@ -1,0 +1,41 @@
+name: Generate synthetic Fidel audio
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/generate-fidel-audio.yml'
+      - 'scripts/generate-fidel-audio.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: synthetic-fidel-audio
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Install open source speech engine
+        run: sudo apt-get update && sudo apt-get install -y espeak-ng
+      - name: Generate and validate WAV files
+        run: python3 scripts/generate-fidel-audio.py
+      - name: Run regression tests
+        run: node --test tests/language-academy.test.cjs tests/language-reader.test.cjs
+      - name: Commit generated audio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config http.version HTTP/1.1
+          git add content/audio/fidel/synthetic
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Add 238 labeled synthetic Amharic Fidel pronunciation clips"
+          for n in 1 2 3 4 5; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            sleep $((n*5))
+          done
+          exit 1

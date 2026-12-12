@@ -1,8 +1,8 @@
-const CACHE_NAME = 'tewahedo-v100';
+const CACHE_NAME = 'tewahedo-v101';
 const ASSETS = [
   "./content/audio/fsi/index.json",
   "./content/audio/fidel/lingualibre-index.json",
-  "./language-academy.js?v=100",
+  "./language-academy.js?v=101",
   "./language-academy.css?v=100",
   "./language-reader.js?v=94",
   "./content/languages/starter-dictionary.json",
@@ -332,7 +332,7 @@ const ASSETS = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(["./index.html","./language-academy.js?v=100","./language-academy.css?v=100","./content/courses/fidel.json","./courses.js?v=94","./language-reader.js?v=94","./assistant.js?v=92","./app.js?v=87","./architecture.js?v=94","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
+    await cache.addAll(["./index.html","./language-academy.js?v=101","./language-academy.css?v=100","./content/courses/fidel.json","./courses.js?v=94","./language-reader.js?v=94","./assistant.js?v=92","./app.js?v=87","./architecture.js?v=94","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
     await Promise.allSettled(ASSETS.map(async path=>{if(!await cache.match(path))await cache.add(path);}));
   }).then(() => self.skipWaiting()));
 });
@@ -350,6 +350,10 @@ self.addEventListener('fetch', event => {
   const theology = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/') && (url.pathname.includes('/Haymanote_Abew/') || url.pathname.includes('/Andimita_JSON/'));
   const melkiat = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/smaugustine/Malkea-Gubae/51f24af38930580bb13aebff2f6c0fb6de4ca45f/_works/');
   if (!local && !prayers && !seatat && !synax && !theology && !melkiat) return;
+  // Media requests often require HTTP byte ranges (Safari/iOS in particular).
+  // Let the browser/server handle them rather than returning an incompatible cached full response.
+  if (local && (req.destination === 'audio' || req.destination === 'video' || /\.(wav|mp3|m4a|ogg|mp4|webm)$/i.test(url.pathname) || req.headers.has('range'))) return;
+
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);
     const cached = await cache.match(req);
