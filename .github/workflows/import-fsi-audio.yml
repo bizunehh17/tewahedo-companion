@@ -29,13 +29,22 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config http.version HTTP/1.1
+          retry() {
+            local n
+            for n in 1 2 3 4 5; do
+              if "$@"; then return 0; fi
+              sleep $((n * 5))
+            done
+            return 1
+          }
           for batch in $(seq 0 12); do
-            git pull --rebase origin main
+            retry git pull --rebase origin main
             python3 scripts/import-fsi-audio.py --batch "$batch"
             python3 -c 'import json,pathlib,hashlib; d=json.load(open("content/audio/fsi/index.json")); assert all(hashlib.sha256((pathlib.Path("content")/r["localFile"]).read_bytes()).hexdigest()==r["sha256"] for r in d["records"] if r.get("localFile"))'
             git add content/audio/fsi
             if git diff --cached --quiet; then continue; fi
             git commit -m "Audio archive: Import historical FSI Amharic course batch $((batch+1))"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            retry git pull --rebase origin main
+            retry git push origin HEAD:main
           done

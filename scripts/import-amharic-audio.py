@@ -59,7 +59,13 @@ def main():
     catalog_path=OUT/"lingualibre-index.json"
     previous=json.loads(catalog_path.read_text()) if catalog_path.exists() else {}
     pages=previous.get("sourcePages") or sorted(pages,key=lambda p:p["pageid"])
-    records=list(previous.get("records",[])); skipped=list(previous.get("skipped",[])); failed=[]
+    records=list(previous.get("records",[])); failed=[]
+    source_ids={p["title"]:str(p["pageid"]) for p in pages}
+    skip_by_id={}
+    for r in previous.get("skipped",[]):
+        id=str(r.get("id") or source_ids.get(r["title"],""))
+        if id: skip_by_id[id]={**r,"id":id}
+    skipped=list(skip_by_id.values())
     done={str(r["id"]) for r in records}|{str(r.get("id")) for r in skipped}
     selected=[p for p in pages[args.batch*20:(args.batch+1)*20] if str(p["pageid"]) not in done]
     if not selected:
@@ -112,7 +118,7 @@ def main():
         elif is_imported(slot):
             slot.update(status="permission-pending",author=None,license=None,licenseUrl=None,source=None,url=None,offlineFile=None)
     dump(packfile,pack)
-    catalog={"source":"https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation-amh","categoryCount":len(pages),"imported":len(records),"letterFiles":sum(r["kind"]=="letter" for r in records),"uniqueFidelLetters":len(by_glyph),"wordFiles":sum(r["kind"]=="word" for r in records),"skipped":skipped,"failed":list(failure_map.values()),"sourcePages":pages,"records":records,"complete":len(records)+len(skipped)==len(pages)}
+    catalog={"source":"https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation-amh","categoryCount":len(pages),"imported":len(records),"letterFiles":sum(r["kind"]=="letter" for r in records),"uniqueFidelLetters":len(by_glyph),"wordFiles":sum(r["kind"]=="word" for r in records),"skipped":skipped,"failed":list(failure_map.values()),"sourcePages":pages,"records":records,"complete":{str(r["id"]) for r in records+skipped}=={str(p["pageid"]) for p in pages}}
     dump(OUT/"lingualibre-index.json",catalog)
     # Never delete prior files during incremental import.
     print(json.dumps({k:v for k,v in catalog.items() if k not in {"records","skipped"}},ensure_ascii=False))

@@ -7,10 +7,6 @@
   "wordFiles": 212,
   "skipped": [
     {
-      "title": "File:LL-Q28244 (amh)-BANFECE-ሲሶ.wav",
-      "reason": "Unrecognized transcription, missing author/license, restriction, or unsupported media type"
-    },
-    {
       "id": "132277998",
       "title": "File:LL-Q28244 (amh)-BANFECE-ሲሶ.wav",
       "reason": "Unrecognized transcription, missing author/license, restriction, or unsupported media type"
@@ -5017,5 +5013,5 @@
       "reviewStatus": "Source metadata checked; pronunciation not teacher-reviewed"
     }
   ],
-  "complete": false
+  "complete": true
 }
