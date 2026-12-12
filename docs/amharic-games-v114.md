@@ -1,0 +1,2 @@
+# Amharic game center
+Six playable free demos: memory, order, trace, picture match, word builder and numbers. Three additional Plus game entries are locked placeholders; the prior premium spelling/sentence functionality remains in the source but is not exposed by this new game center. No paid entitlement system exists. Scores and completion are stored locally. Tracing is not graded. Original draft examples require teacher review; emojis are symbolic prompts. CI and actual browser testing pending. No new paid services or App Store publication.

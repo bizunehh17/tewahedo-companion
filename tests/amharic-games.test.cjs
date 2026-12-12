@@ -1,0 +1,5 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');const {games,pictures,choices,memoryDeck,sequenceTokens}=require('../amharic-games.js');
+test('six free playable games and three planned Plus games',()=>{assert.equal(games.filter(g=>g.free).length,6);assert.equal(games.length,9);assert.equal(new Set(games.map(g=>g.id)).size,9);});
+test('memory deck has six pairs',()=>{const d=memoryDeck(['ሀ','ሁ','ሂ','ሃ','ሄ','ህ','ሆ']);assert.equal(d.length,12);assert.equal(new Set(d.map(x=>x.id)).size,12);for(const glyph of new Set(d.map(x=>x.glyph)))assert.equal(d.filter(x=>x.glyph===glyph).length,2);});
+test('word tokens reconstruct original and choices are unique',()=>{for(const [,word] of pictures){assert.equal(sequenceTokens(word).join(''),word);const c=choices(word,pictures.map(x=>x[1]));assert.equal(c.length,4);assert.equal(new Set(c).size,4);assert.ok(c.includes(word));}});
+test('membership permits free games and retains monthly price',()=>{const m=require('../academy-membership.js');assert.equal(m.modeAllowed('games'),true);assert.equal(m.policy.monthlyPriceCents,599);assert.equal(m.groupAllowed(1),false);});
