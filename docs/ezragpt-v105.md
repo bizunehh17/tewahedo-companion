@@ -1,0 +1,3 @@
+# EzraGPT v105 — Faith & Learning
+
+Two explicit modes with separate in-session conversations, bilingual suggestions, and direct entry from the faith and language home pages. Faith retains Bible verse, doctrine, calendar, manuscript and study-bank matching. Learning uses existing lexical lookup, exact Fidel family, Ethiopic numeral conversion, exact course title/week retrieval and practice navigation. Answers cite source and review status where available; unsupported questions do not receive invented responses. Existing course-local tutor and optional online beta remain; no new paid or online dependency. Conversation is not written to localStorage. Actual browser testing and new CI results pending. No App Store publication.

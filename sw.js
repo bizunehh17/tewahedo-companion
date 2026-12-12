@@ -1,14 +1,15 @@
-const CACHE_NAME = 'tewahedo-v104';
+const CACHE_NAME = 'tewahedo-v105';
 const ASSETS = [
+  "./ezra-learning.js?v=105",
   "./hibre-search.js?v=104",
   "./content/bible/all_books.json",
   "./content/references/eotc-sources.json",
-  "./hibreone.css?v=104",
+  "./hibreone.css?v=105",
   "./assets/icons/hibreone.svg",
   "./content/audio/fidel/synthetic/index.json",
   "./content/audio/fsi/index.json",
   "./content/audio/fidel/lingualibre-index.json",
-  "./language-academy.js?v=103",
+  "./language-academy.js?v=105",
   "./language-academy.css?v=103",
   "./language-reader.js?v=94",
   "./content/languages/starter-dictionary.json",
@@ -163,7 +164,7 @@ const ASSETS = [
   "./content/mezmur/catalog.json",
   "./content/churches/us-directory.json",
   "./content/churches/us-leadership.json",
-  "./assistant.js?v=92",
+  "./assistant.js?v=105",
   "./courses.js?v=103",
   "./feedback.js?v=57",
   "./content/courses/pillars.json",
@@ -201,7 +202,7 @@ const ASSETS = [
   "./content/heritage/synaxarium.json",
   "./seatat-reader.js?v=57",
   "./content/heritage/seatat.json",
-  "./architecture.js?v=104",
+  "./architecture.js?v=105",
   "./content/prayers/melkiat/mariam.json",
   "./content/prayers/melkiat/eyesus.json",
   "./content/prayers/melkiat/catalog.json",
@@ -338,7 +339,7 @@ const ASSETS = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(["./index.html","./hibre-search.js?v=104","./hibreone.css?v=104","./assets/icons/hibreone.svg","./language-academy.js?v=103","./language-academy.css?v=103","./content/courses/fidel.json","./courses.js?v=103","./language-reader.js?v=94","./assistant.js?v=92","./app.js?v=103","./architecture.js?v=104","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
+    await cache.addAll(["./index.html","./ezra-learning.js?v=105","./hibre-search.js?v=104","./hibreone.css?v=105","./assets/icons/hibreone.svg","./language-academy.js?v=105","./language-academy.css?v=103","./content/courses/fidel.json","./courses.js?v=103","./language-reader.js?v=94","./assistant.js?v=105","./app.js?v=103","./architecture.js?v=105","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
     await Promise.allSettled(ASSETS.map(async path=>{if(!await cache.match(path))await cache.add(path);}));
   }).then(() => self.skipWaiting()));
 });

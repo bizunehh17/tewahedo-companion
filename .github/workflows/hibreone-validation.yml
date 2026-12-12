@@ -7,6 +7,8 @@ on:
       - 'architecture.js'
       - 'hibreone.css'
       - 'hibre-search.js'
+      - 'assistant.js'
+      - 'ezra-learning.js'
       - 'sw.js'
       - 'manifest.json'
       - 'tests/**'
@@ -19,6 +21,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Syntax checks
-        run: node --check app.js && node --check architecture.js && node --check courses.js && node --check language-academy.js && node --check sw.js && node --check hibre-search.js
+        run: node --check app.js && node --check architecture.js && node --check courses.js && node --check language-academy.js && node --check sw.js && node --check hibre-search.js && node --check assistant.js && node --check ezra-learning.js
       - name: Regression tests
-        run: node --test tests/hibreone.test.cjs tests/language-academy.test.cjs tests/language-reader.test.cjs
+        run: node --test tests/hibreone.test.cjs tests/language-academy.test.cjs tests/language-reader.test.cjs tests/ezra-learning.test.cjs
