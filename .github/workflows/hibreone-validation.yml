@@ -14,6 +14,7 @@ on:
       - 'amharic-games.js'
       - 'amharic-guided.js'
       - 'ezra-kids.js'
+      - 'fidel-garden.js'
       - 'academy-membership.js'
       - 'language-academy.css'
       - 'scripts/check-fidel-wave.py'
@@ -30,8 +31,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Syntax checks
-        run: node --check app.js && node --check architecture.js && node --check courses.js && node --check language-academy.js && node --check sw.js && node --check hibre-search.js && node --check assistant.js && node --check ezra-learning.js && node --check hibre-shop.js && node --check amharic-games.js && node --check academy-membership.js && node --check amharic-guided.js && node --check ezra-kids.js
+        run: node --check app.js && node --check architecture.js && node --check courses.js && node --check language-academy.js && node --check sw.js && node --check hibre-search.js && node --check assistant.js && node --check ezra-learning.js && node --check hibre-shop.js && node --check amharic-games.js && node --check academy-membership.js && node --check amharic-guided.js && node --check ezra-kids.js && node --check fidel-garden.js
       - name: Check Fidel WAV signal and integrity
         run: python3 scripts/check-fidel-wave.py
       - name: Regression tests
-        run: node --test tests/hibreone.test.cjs tests/language-academy.test.cjs tests/language-reader.test.cjs tests/ezra-learning.test.cjs tests/amharic-games.test.cjs tests/amharic-guided.test.cjs tests/ezra-kids.test.cjs
+        run: node --test tests/hibreone.test.cjs tests/language-academy.test.cjs tests/language-reader.test.cjs tests/ezra-learning.test.cjs tests/amharic-games.test.cjs tests/amharic-guided.test.cjs tests/ezra-kids.test.cjs tests/fidel-garden.test.cjs
