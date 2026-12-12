@@ -1,8 +1,8 @@
-const CACHE_NAME = 'tewahedo-v121';
+const CACHE_NAME = 'tewahedo-v122';
 const ASSETS = [
-  "./vocabulary-review.js?v=121",
+  "./vocabulary-review.js?v=122",
   "./content/languages/family-vocabulary-review.json",
-  "./family-trivia.js?v=121",
+  "./family-trivia.js?v=122",
   "./amharic-path.js?v=118",
   "./fidel-garden.js?v=117",
   "./ezra-kids.js?v=116",
@@ -351,7 +351,7 @@ const ASSETS = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(["./index.html","./vocabulary-review.js?v=121","./family-trivia.js?v=121","./amharic-path.js?v=118","./fidel-garden.js?v=117","./ezra-kids.js?v=116","./amharic-guided.js?v=118","./amharic-games.js?v=114","./academy-membership.js?v=114","./ezra-learning.js?v=105","./hibre-search.js?v=104","./hibreone.css?v=112","./assets/icons/hibreone.svg","./language-academy.js?v=119","./language-academy.css?v=121","./content/courses/fidel.json","./courses.js?v=112","./language-reader.js?v=94","./assistant.js?v=105","./app.js?v=103","./architecture.js?v=109","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
+    await cache.addAll(["./index.html","./vocabulary-review.js?v=122","./family-trivia.js?v=122","./amharic-path.js?v=118","./fidel-garden.js?v=117","./ezra-kids.js?v=116","./amharic-guided.js?v=118","./amharic-games.js?v=114","./academy-membership.js?v=114","./ezra-learning.js?v=105","./hibre-search.js?v=104","./hibreone.css?v=112","./assets/icons/hibreone.svg","./language-academy.js?v=119","./language-academy.css?v=121","./content/courses/fidel.json","./courses.js?v=112","./language-reader.js?v=94","./assistant.js?v=105","./app.js?v=103","./architecture.js?v=109","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
     await Promise.allSettled(ASSETS.map(async path=>{if(!await cache.match(path))await cache.add(path);}));
   }).then(() => self.skipWaiting()));
 });
