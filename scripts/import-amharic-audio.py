@@ -1,7 +1,7 @@
 """Archive every eligible original WAV in the Lingua Libre Amharic category.
 No synthetic audio, no inferred license, no changed audio bytes.
 """
-import hashlib, json, pathlib, re, time, urllib.parse, urllib.request, urllib.error
+import argparse, hashlib, json, pathlib, re, time, urllib.parse, urllib.request, urllib.error
 from html.parser import HTMLParser
 
 ROOT=pathlib.Path("content")
@@ -52,9 +52,20 @@ def main():
     glyphs={g for f in pack["families"] for g in f["forms"]}
     pages=members()
     if not pages: raise RuntimeError("Empty upstream category; refusing to overwrite catalog")
-    records=[]; skipped=[]; failed=[]
-    for start in range(0,len(pages),20):
-        batch=pages[start:start+20]
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--batch",type=int,required=True)
+    args=parser.parse_args()
+    if args.batch<0: raise ValueError("Invalid batch")
+    catalog_path=OUT/"lingualibre-index.json"
+    previous=json.loads(catalog_path.read_text()) if catalog_path.exists() else {}
+    pages=previous.get("sourcePages") or sorted(pages,key=lambda p:p["pageid"])
+    records=list(previous.get("records",[])); skipped=list(previous.get("skipped",[])); failed=[]
+    done={str(r["id"]) for r in records}|{str(r.get("id")) for r in skipped}
+    selected=[p for p in pages[args.batch*20:(args.batch+1)*20] if str(p["pageid"]) not in done]
+    if not selected:
+        print("Batch already processed or beyond archive");return
+    for start in range(0,len(selected),20):
+        batch=selected[start:start+20]
         result=api(pageids="|".join(str(x["pageid"]) for x in batch),prop="imageinfo",iiprop="url|mime|size|sha1|extmetadata",iiextmetadatafilter="Artist|LicenseShortName|LicenseUrl|Attribution|Copyrighted|Restrictions")
         for page in result["query"]["pages"]:
             title=page["title"]; pid=page["pageid"]
@@ -65,11 +76,11 @@ def main():
                 author=plain(val("Artist")); credit=plain(val("Attribution"))
                 m=re.fullmatch(r"File:LL-Q28244 \(amh\)-([^-]+)-(.+)\.wav",title,re.IGNORECASE)
                 if not m or not author or license_url not in LICENSES or val("Restrictions").strip() or info["mime"] not in {"audio/wav","audio/x-wav","audio/vnd.wave","audio/wave"}:
-                    skipped.append({"title":title,"reason":"Unrecognized transcription, missing author/license, restriction, or unsupported media type"});continue
+                    skipped.append({"id":str(pid),"title":title,"reason":"Unrecognized transcription, missing author/license, restriction, or unsupported media type"});continue
                 transcript=m.group(2)
                 url=info["url"]
                 if urllib.parse.urlparse(url).scheme!="https" or urllib.parse.urlparse(url).hostname!="upload.wikimedia.org":
-                    skipped.append({"title":title,"reason":"Unrecognized media host"});continue
+                    skipped.append({"id":str(pid),"title":title,"reason":"Unrecognized media host"});continue
                 expected=int(info["sha1"],36) if len(info["sha1"])!=40 else int(info["sha1"],16)
                 name=f"lingualibre-{pid}.wav"; path=OUT/name
                 raw=path.read_bytes() if path.exists() else b""
@@ -80,11 +91,12 @@ def main():
                 path.write_bytes(raw)
                 records.append({"id":str(pid),"word":transcript,"kind":"letter" if transcript in glyphs else "word","author":author,"attribution":credit or author,"license":LICENSES[license_url],"licenseUrl":license_url+"/","source":info["descriptionurl"],"url":url,"offlineFile":"audio/fidel/"+name,"status":"open-license","file":title.removeprefix("File:"),"sha1":hashlib.sha1(raw).hexdigest(),"bytes":len(raw),"changes":"None; original bytes","reviewStatus":"Source metadata checked; pronunciation not teacher-reviewed"})
             except Exception as e:
-                failed.append({"title":title,"reason":str(e)})
+                failed.append({"id":str(pid),"title":title,"reason":str(e)})
         time.sleep(.5)
-    if failed:
-        print(json.dumps(failed,ensure_ascii=False));raise RuntimeError("Download or metadata failure; refusing to publish partial refresh")
-    if not records: raise RuntimeError("No eligible recordings; refusing to overwrite catalog")
+    if failed: print(json.dumps(failed,ensure_ascii=False))
+    failure_map={str(r["id"]):r for r in previous.get("failed",[]) if "id" in r}
+    for r in records+skipped: failure_map.pop(str(r.get("id")),None)
+    for r in failed: failure_map[str(r["id"])]=r
     records.sort(key=lambda r:(r["word"],r["id"]))
     # Preserve non-imported manually approved assets; replace only our own import.
     is_imported=lambda r: str(r.get("offlineFile") or "").startswith("audio/fidel/lingualibre-")
@@ -100,10 +112,8 @@ def main():
         elif is_imported(slot):
             slot.update(status="permission-pending",author=None,license=None,licenseUrl=None,source=None,url=None,offlineFile=None)
     dump(packfile,pack)
-    catalog={"source":"https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation-amh","categoryCount":len(pages),"imported":len(records),"letterFiles":sum(r["kind"]=="letter" for r in records),"uniqueFidelLetters":len(by_glyph),"wordFiles":sum(r["kind"]=="word" for r in records),"skipped":skipped,"records":records}
+    catalog={"source":"https://commons.wikimedia.org/wiki/Category:Lingua_Libre_pronunciation-amh","categoryCount":len(pages),"imported":len(records),"letterFiles":sum(r["kind"]=="letter" for r in records),"uniqueFidelLetters":len(by_glyph),"wordFiles":sum(r["kind"]=="word" for r in records),"skipped":skipped,"failed":list(failure_map.values()),"sourcePages":pages,"records":records,"complete":len(records)+len(skipped)==len(pages)}
     dump(OUT/"lingualibre-index.json",catalog)
-    referenced={r["offlineFile"] for r in records}
-    for path in OUT.glob("lingualibre-*.wav"):
-        if "audio/fidel/"+path.name not in referenced:path.unlink()
+    # Never delete prior files during incremental import.
     print(json.dumps({k:v for k,v in catalog.items() if k not in {"records","skipped"}},ensure_ascii=False))
 if __name__=="__main__": main()

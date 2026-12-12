@@ -14,24 +14,28 @@ concurrency:
 jobs:
   archive:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - name: Run language regression tests
         run: node --test tests/language-academy.test.cjs tests/language-reader.test.cjs
       - name: Ensure media tools
         run: |
           if ! command -v ffmpeg >/dev/null; then sudo apt-get update && sudo apt-get install -y ffmpeg; fi
-      - name: Import and compress original course recordings
-        run: python3 scripts/import-fsi-audio.py
-      - name: Save validated archive
+      - name: Import and commit each verified batch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content/audio/fsi
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m "Archive 61 FSI Amharic audio tracks with source attribution"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          for batch in $(seq 0 12); do
+            git pull --rebase origin main
+            python3 scripts/import-fsi-audio.py --batch "$batch"
+            python3 -c 'import json,pathlib,hashlib; d=json.load(open("content/audio/fsi/index.json")); assert all(hashlib.sha256((pathlib.Path("content")/r["localFile"]).read_bytes()).hexdigest()==r["sha256"] for r in d["records"] if r.get("localFile"))'
+            git add content/audio/fsi
+            if git diff --cached --quiet; then continue; fi
+            git commit -m "Audio archive: Import historical FSI Amharic course batch $((batch+1))"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          done

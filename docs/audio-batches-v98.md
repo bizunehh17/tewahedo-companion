@@ -1,0 +1,3 @@
+# Audio batches v98
+
+Lingua Libre: 20 source files per batch, snapshot saved in catalog, eligible originals verified and committed after each batch. FSI: 5 tracks per batch, 13 batches, maximum archive 300 MiB. Successful clips survive individual failures, failed IDs are recorded for reruns. GitHub workflow serializes each source; bot pushes may need a subsequent Pages rebuild. The first FSI job was blocked by tests showing 90 mapped to ፻ instead of ፺ because the tens array omitted ፶. Fixed the mapping and retained tests; new FSI workflow still gates on regression tests. No actual import completion claimed. No large unreviewed corpus or video imported.

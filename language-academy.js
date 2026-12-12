@@ -3,7 +3,7 @@ const labels={en:'English',am:'አማርኛ',gez:'ግዕዝ',om:'Afaan Oromoo',t
 const sections=[['fidel','ሀ','ፊደል','Alphabet & letter recognition'],['words','ቃ','ቃላት','Vocabulary flashcards'],['audio','♪','ድምፅ','Amharic recordings'],['fsi','◉','ንግግር','Conversation audio course'],['numbers','፩','ቁጥሮች','Ethiopic numbers'],['reading','ን','ንባብ','Read and understand'],['grammar','ሰ','ሰዋስው','Grammar & sentences'],['games','ጨ','ጨዋታ','Spelling & word games'],['placement','ም','ምዘና','Quick skill check'],['progress','✓','ውጤት','My learning progress']];
 const key='tewahedo.languageAcademy.v1';
 const normalize=s=>String(s??'').normalize('NFC').trim().toLowerCase().replace(/[፡።.!?,]+$/u,'').trim();
-const ones=['','፩','፪','፫','፬','፭','፮','፯','፰','፱'],tens=['','፲','፳','፴','፵','፷','፸','፹','፺','፻'];
+const ones=['','፩','፪','፫','፬','፭','፮','፯','፰','፱'],tens=['','፲','፳','፴','፵','፶','፷','፸','፹','፺'];
 function numeral(n){if(!Number.isInteger(n)||n<1||n>9999)return null;const small=v=>tens[Math.floor(v/10)]+ones[v%10];const h=Math.floor(n/100),r=n%100;return (h?(h===1?'':small(h))+'፻':'')+small(r);}
 function shuffled(a,random=Math.random){const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[b[i],b[j]]=[b[j],b[i]];}return b;}
 function options(correct,pool){return shuffled([correct,...shuffled([...new Set(pool)].filter(x=>x!==correct)).slice(0,3)]);}
