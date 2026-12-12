@@ -1,0 +1,9 @@
+(()=>{'use strict';
+const policy={freeGroups:1,freeLessons:2,restrictedCourses:['fidel','amharic-beginner'],premiumModes:['words','reading','grammar','games','audio','fsi']};
+const groupAllowed=i=>Number.isInteger(i)&&i>=0&&i<policy.freeGroups;
+const lessonAllowed=(id,i)=>!policy.restrictedCourses.includes(id)||(Number.isInteger(i)&&i>=0&&i<policy.freeLessons);
+const modeAllowed=mode=>!policy.premiumModes.includes(mode);
+if(typeof module!=='undefined'&&module.exports){module.exports={policy,groupAllowed,lessonAllowed,modeAllowed};return;}
+function panel(root){const box=document.createElement('section');box.className='card hb-membership';const add=(tag,t)=>{const el=document.createElement(tag);el.textContent=t;box.append(el);return el;};add('small','HIBRE ACADEMY PLUS · አባልነት');add('h2','Continue your Amharic learning');add('p','Your free preview includes 28 Fidel characters, practice exercises and the first two lessons of each introductory Amharic course. Full academy access will require an account and subscription.');add('p','Account registration and paid subscriptions are not yet active. Pricing has not been finalized. No payment is collected.');const back=add('button','Return to free preview');back.type='button';back.onclick=()=>{window.openAppSection?.('language-academy');window.openInteractiveAcademy?.('fidel');};root.append(box);}
+window.hibreMembership={policy,groupAllowed,lessonAllowed,modeAllowed,panel};
+})();

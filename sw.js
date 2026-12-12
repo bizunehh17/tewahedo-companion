@@ -1,5 +1,6 @@
-const CACHE_NAME = 'tewahedo-v111';
+const CACHE_NAME = 'tewahedo-v112';
 const ASSETS = [
+  "./academy-membership.js?v=112",
   "./content/shop/catalog.json",
   "./hibre-shop.js?v=111",
   "./content/textbooks/catalog.json",
@@ -7,12 +8,12 @@ const ASSETS = [
   "./hibre-search.js?v=104",
   "./content/bible/all_books.json",
   "./content/references/eotc-sources.json",
-  "./hibreone.css?v=111",
+  "./hibreone.css?v=112",
   "./assets/icons/hibreone.svg",
   "./content/audio/fidel/synthetic/index.json",
   "./content/audio/fsi/index.json",
   "./content/audio/fidel/lingualibre-index.json",
-  "./language-academy.js?v=108",
+  "./language-academy.js?v=112",
   "./language-academy.css?v=107",
   "./language-reader.js?v=94",
   "./content/languages/starter-dictionary.json",
@@ -168,7 +169,7 @@ const ASSETS = [
   "./content/churches/us-directory.json",
   "./content/churches/us-leadership.json",
   "./assistant.js?v=105",
-  "./courses.js?v=103",
+  "./courses.js?v=112",
   "./feedback.js?v=57",
   "./content/courses/pillars.json",
   "./content/courses/fidel.json",
@@ -342,7 +343,7 @@ const ASSETS = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(["./index.html","./ezra-learning.js?v=105","./hibre-search.js?v=104","./hibreone.css?v=111","./assets/icons/hibreone.svg","./language-academy.js?v=108","./language-academy.css?v=107","./content/courses/fidel.json","./courses.js?v=103","./language-reader.js?v=94","./assistant.js?v=105","./app.js?v=103","./architecture.js?v=109","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
+    await cache.addAll(["./index.html","./academy-membership.js?v=112","./ezra-learning.js?v=105","./hibre-search.js?v=104","./hibreone.css?v=112","./assets/icons/hibreone.svg","./language-academy.js?v=112","./language-academy.css?v=107","./content/courses/fidel.json","./courses.js?v=112","./language-reader.js?v=94","./assistant.js?v=105","./app.js?v=103","./architecture.js?v=109","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
     await Promise.allSettled(ASSETS.map(async path=>{if(!await cache.match(path))await cache.add(path);}));
   }).then(() => self.skipWaiting()));
 });
