@@ -1,0 +1,3 @@
+# Fidel playback v107
+
+Five repository WAV files were directly inspected as 16-bit mono PCM at 22050 Hz, with RMS 2070–2790 and peaks 14439–19703. The existing files are not silent, but their pronunciation and actual speaker output have not been verified. V107 adds gesture-unlocked Web Audio decoding with signal checks, native HTML audio fallback, playback-event-based highlighting, explicit volume/speed, native test player and stop-on-error behavior. Controls moved above the letter chart. The browser/device may still be muted. The automated WAV integrity check covers all 238 files, and browser listening tests remain necessary. No source files deleted, paid API or App Store changes.

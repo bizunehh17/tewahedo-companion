@@ -8,6 +8,9 @@ on:
       - 'hibreone.css'
       - 'hibre-search.js'
       - 'assistant.js'
+      - 'language-academy.js'
+      - 'language-academy.css'
+      - 'scripts/check-fidel-wave.py'
       - 'ezra-learning.js'
       - 'sw.js'
       - 'manifest.json'
@@ -22,5 +25,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Syntax checks
         run: node --check app.js && node --check architecture.js && node --check courses.js && node --check language-academy.js && node --check sw.js && node --check hibre-search.js && node --check assistant.js && node --check ezra-learning.js
+      - name: Check Fidel WAV signal and integrity
+        run: python3 scripts/check-fidel-wave.py
       - name: Regression tests
         run: node --test tests/hibreone.test.cjs tests/language-academy.test.cjs tests/language-reader.test.cjs tests/ezra-learning.test.cjs
