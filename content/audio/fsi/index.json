@@ -6,7 +6,7 @@
   "rightsReference": "https://www.langcen.cam.ac.uk/resources/langa/data/am_101.html",
   "units": 60,
   "trackCount": 61,
-  "localCount": 60,
+  "localCount": 61,
   "records": [
     {
       "id": "01",
@@ -855,9 +855,14 @@
       "volume": 2,
       "title": "Unit 60",
       "sourceUrl": "https://fsi-languages.yojik.eu/languages/FSI/Amharic/Basic/Volume%202%20new/FSI%20-%20Amharic%20Basic%20Course%20-%20Volume%202%20-%20Unit%2060.mp3",
-      "localFile": null
+      "localFile": "audio/fsi/unit-60.mp3",
+      "bytes": 4821307,
+      "sha256": "a257bbcbde401bd358280155ee9c16b0d2ec8b6ee2e1f6d4243305b38932b1f0",
+      "sourceSha256": "8dff91c2d56622e39da68b78103c61124ee39d1c3f62cbca4794861677d0b163",
+      "durationSeconds": 1606.96,
+      "changes": "Re-encoded to mono MP3, 22.05 kHz, 24 kbps; no intentional content edits."
     }
   ],
-  "localBytes": 220134122,
+  "localBytes": 224955429,
   "failed": []
 }
