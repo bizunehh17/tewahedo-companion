@@ -1,0 +1,5 @@
+# FSI Amharic conversation course v97
+
+61 indexed tracks across 60 numbered units. Unit 14 has two parts. Units 1–11 use the smaller original directory; units 12–60 use the newer encodings listed by Yojik. Source: https://fsi-languages.yojik.eu/languages/FSI/fsi-amharic.html. Cambridge language centre identifies the original recordings as public domain: https://www.langcen.cam.ac.uk/resources/langa/data/am_101.html. U.S. public domain is not a blanket worldwide rights guarantee; review before international distribution.
+
+In-app player supports lesson selection, speed, previous/next and local progress. Online source playback is a fallback until archived; playback not verified. Import job uses ffmpeg to compress each track, 300 MiB aggregate cap, stops on failure, and retains provenance and checksums. The seed catalog has zero local files. GitHub Pages rebuild after bot commits must be checked. No videos or large Dataset.ET corpus included; its 5.85 GB corpus is not a child-reviewed curriculum.
