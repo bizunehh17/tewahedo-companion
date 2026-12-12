@@ -1,0 +1,27 @@
+/* HibreOne international identity. Scoped surfaces keep the original reader styles intact. */
+:root{--hb-navy:#101f35;--hb-teal:#29c7ad;--hb-blue:#477ef0;--hb-gold:#e6bf76;--hb-cloud:#f4f8fa;--hb-slate:#53677c;--hb-sacred:#582f3b}
+body>header,.bottom-nav{background:#101f35;color:#fff;border-color:#314862}
+body>header .brand h1{color:#fff}body>header .brand p{color:#b7c9db}
+body>header .header-actions button{background:#18334d;color:#c5f3eb;border-color:#36536b}
+.brand-icon.hb-brand-icon{background:none;border-radius:12px;overflow:hidden}.hb-brand-icon svg{width:100%;height:100%}
+.bottom-nav>button[data-destination]{color:#b9cddd}.bottom-nav>button[data-destination].active{color:#29c7ad;background:#29c7ad12}.bottom-nav>button[data-destination].active small{color:#29c7ad}
+main:has(#panel-platform.active),main:has(#panel-learn.active){max-width:1100px}
+.hb-shell{max-width:1050px;margin:auto}.hb-shell h3{margin:1.15rem 0 .65rem;font-size:1.13rem}
+.hb-hero,.hb-subhero{border-radius:20px;padding:clamp(1.25rem,4vw,2.5rem);color:#fff;background:linear-gradient(135deg,#101f35,#183b54);border:1px solid #36536b;margin-bottom:1rem}
+.hb-hero{display:grid;grid-template-columns:1fr .38fr;gap:1.25rem;align-items:center}
+.hb-hero h2{font-size:clamp(2rem,5vw,3.25rem);line-height:1.16;letter-spacing:-.025em;margin:.65rem 0}
+.hb-hero p,.hb-subhero p{color:#d5e5ed;margin:.45rem 0}.hb-kicker{color:#8ee4d5;font-size:.72rem;font-weight:700;letter-spacing:.1em}
+.hb-mark svg{width:100%;max-width:170px;height:auto;display:block;margin:auto}
+.hb-divisions{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.hb-shell button.hb-division{position:relative;display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:.55rem;padding:clamp(1rem,3vw,1.6rem);color:#fff;border:1px solid #ffffff22;border-radius:18px;min-height:225px;white-space:normal;cursor:pointer}
+.hb-faith,.hb-shell button.hb-faith{background:linear-gradient(135deg,#582f3b,#38202d)}.hb-learn,.hb-shell button.hb-learn{background:linear-gradient(135deg,#174d65,#12364c)}
+.hb-faith .hb-kicker,.hb-faith .hb-symbol,.hb-faith .hb-cta{color:#e6bf76}.hb-learn .hb-symbol,.hb-learn .hb-cta{color:#8ee4d5}
+.hb-symbol{font-size:2.6rem;line-height:1.15}.hb-division strong{font-size:1.55rem}.hb-division>span:not(.hb-kicker):not(.hb-symbol):not(.hb-cta){color:#e5edf0}.hb-cta{margin-top:auto;font-weight:700;padding-top:.5rem}
+.hb-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:.7rem;margin-bottom:1rem}
+.hb-shell button.hb-tile{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:.3rem;border-radius:13px;border:1px solid var(--border);background:var(--surface);color:var(--text);padding:1rem;min-height:108px;white-space:normal;cursor:pointer}.hb-tile strong{font-size:1rem}.hb-tile>span[lang]{color:var(--muted);font-size:.85rem}.hb-tile small{color:var(--muted);font-size:.78rem}.hb-arrow{margin-top:auto;color:var(--accent);font-weight:700}.hb-note{color:var(--muted);font-size:.9rem}
+.hb-subhero h2{font-size:clamp(1.8rem,4vw,2.5rem);margin:.4rem 0}
+.hb-shell button:focus-visible{outline:3px solid #29c7ad;outline-offset:3px}
+html[data-hibre-section="platform"],html[data-hibre-section="learn"]{--bg:#101f35;--surface:#18334d;--surface2:#21445d;--border:#35536d;--text:#f4f8fa;--muted:#b7c9db;--accent:#29c7ad}
+html[data-theme="light"][data-hibre-section="platform"],html[data-theme="light"][data-hibre-section="learn"]{--bg:#f4f8fa;--surface:#fff;--surface2:#e8f3f4;--border:#c6d7df;--text:#101f35;--muted:#53677c;--accent:#117e72}
+html[data-hibre-section="platform"] body,html[data-hibre-section="learn"] body{background:var(--bg)}
+.la-amharic-shell .la-home-hero{background:linear-gradient(125deg,#101f35,#174d65)}.la-amharic-shell .la-academy-mark{background:#18334d;color:#29c7ad}.la-amharic-shell button.la-primary{background:#29c7ad;border-color:#29c7ad;color:#101f35}
+@media(max-width:600px){.hb-divisions{grid-template-columns:1fr}.hb-hero{grid-template-columns:1fr}.hb-mark svg{max-width:88px;margin:0}.hb-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hb-shell button.hb-division{min-height:190px}.hb-hero h2{font-size:2rem}}

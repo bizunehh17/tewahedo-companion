@@ -1,7 +1,7 @@
 // Tewahedo One - app logic
 const I18N = {
   en: {
-    appName:'Tewahedo One', appTagline:'EOTC Daily Guide',
+    appName:'HibreOne', appTagline:'Many languages. One heritage.',
     installText:'Install for offline use', installBtn:'Install', today:'Today', loading:'Loading…',
     mon:'Mon', tue:'Tue', wed:'Wed', thu:'Thu', fri:'Fri', sat:'Sat', sun:'Sun',
     bahireTitle:'ባሕረ ሐሳብ · Movable Feasts', ethYear:'Ethiopian Year', calculate:'Calculate',
@@ -12,7 +12,7 @@ const I18N = {
     noEntry:'No Gitsawe entry found for this date.'
   },
   am: {
-    appName:'Tewahedo One', appTagline:'የኢትዮጵያ ኦርቶዶክስ መመሪያ',
+    appName:'HibreOne', appTagline:'ብዙ ቋንቋዎች፣ አንድ ቅርስ',
     installText:'ከመስመር ውጭ ለመጠቀም ይጫኑ', installBtn:'ጫን', today:'ዛሬ', loading:'በመጫን ላይ…',
     mon:'ሰኞ', tue:'ማክሰኞ', wed:'ረቡዕ', thu:'ሐሙስ', fri:'አርብ', sat:'ቅዳሜ', sun:'እሁድ',
     bahireTitle:'ባሕረ ሐሳብ · ተንቀሳቃሽ በዓላት', ethYear:'የኢትዮጵያ ዓመት', calculate:'አስላ',

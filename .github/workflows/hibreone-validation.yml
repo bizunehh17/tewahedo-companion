@@ -1,0 +1,22 @@
+name: HibreOne validation
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'architecture.js'
+      - 'hibreone.css'
+      - 'manifest.json'
+      - 'tests/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Syntax checks
+        run: node --check app.js && node --check architecture.js && node --check courses.js && node --check language-academy.js && node --check sw.js
+      - name: Regression tests
+        run: node --test tests/hibreone.test.cjs tests/language-academy.test.cjs tests/language-reader.test.cjs

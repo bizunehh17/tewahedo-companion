@@ -1,9 +1,12 @@
-const CACHE_NAME = 'tewahedo-v102';
+const CACHE_NAME = 'tewahedo-v103';
 const ASSETS = [
+  "./hibreone.css?v=103",
+  "./assets/icons/hibreone.svg",
+  "./content/audio/fidel/synthetic/index.json",
   "./content/audio/fsi/index.json",
   "./content/audio/fidel/lingualibre-index.json",
-  "./language-academy.js?v=102",
-  "./language-academy.css?v=102",
+  "./language-academy.js?v=103",
+  "./language-academy.css?v=103",
   "./language-reader.js?v=94",
   "./content/languages/starter-dictionary.json",
   "./content/languages/qine-foundations.json",
@@ -158,7 +161,7 @@ const ASSETS = [
   "./content/churches/us-directory.json",
   "./content/churches/us-leadership.json",
   "./assistant.js?v=92",
-  "./courses.js?v=94",
+  "./courses.js?v=103",
   "./feedback.js?v=57",
   "./content/courses/pillars.json",
   "./content/courses/fidel.json",
@@ -195,7 +198,7 @@ const ASSETS = [
   "./content/heritage/synaxarium.json",
   "./seatat-reader.js?v=57",
   "./content/heritage/seatat.json",
-  "./architecture.js?v=102",
+  "./architecture.js?v=103",
   "./content/prayers/melkiat/mariam.json",
   "./content/prayers/melkiat/eyesus.json",
   "./content/prayers/melkiat/catalog.json",
@@ -208,7 +211,7 @@ const ASSETS = [
   "./content/textbooks/catalog.json",
   "./content/references/catalog.json",
   "./content/references/eotc-sources.json",
-  "./app.js?v=87",
+  "./app.js?v=103",
   "./quiz-bank.js?v=57",
   "./reference-quiz.js?v=57",
   "./content/quizzes/doctrine.json",
@@ -332,7 +335,7 @@ const ASSETS = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(["./index.html","./language-academy.js?v=102","./language-academy.css?v=102","./content/courses/fidel.json","./courses.js?v=94","./language-reader.js?v=94","./assistant.js?v=92","./app.js?v=87","./architecture.js?v=102","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
+    await cache.addAll(["./index.html","./hibreone.css?v=103","./assets/icons/hibreone.svg","./language-academy.js?v=103","./language-academy.css?v=103","./content/courses/fidel.json","./courses.js?v=103","./language-reader.js?v=94","./assistant.js?v=92","./app.js?v=103","./architecture.js?v=103","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
     await Promise.allSettled(ASSETS.map(async path=>{if(!await cache.match(path))await cache.add(path);}));
   }).then(() => self.skipWaiting()));
 });

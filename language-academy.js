@@ -41,14 +41,14 @@ const academyNav=[
 ];
 function academyHeader(shell,mode){
 const head=node('div',null,shell,'la-academy-header');const top=node('div',null,head,'la-academy-top');
-const brand=button(top,'',()=>open('home'),'la-academy-brand');node('span','ፊ',brand,'la-academy-mark');const name=node('span',null,brand);node('strong','Amharic Academy',name);node('small','የአማርኛ ቋንቋ ማዕከል · TEWAHEDO ONE',name);
-button(top,'← Tewahedo One',()=>window.openAppSection?.('today'),'la-exit');
+const brand=button(top,'',()=>open('home'),'la-academy-brand');node('span','ፊ',brand,'la-academy-mark');const name=node('span',null,brand);node('strong','Amharic Academy',name);node('small','የአማርኛ ቋንቋ ማዕከል · HIBRE ACADEMY',name);
+button(top,'← Hibre Academy',()=>window.openAppSection?.('learn'),'la-exit');
 const nav=node('nav',null,head,'la-academy-nav');nav.setAttribute('aria-label','Amharic Academy navigation');
 for(const [id,en,am] of academyNav){const item=button(nav,'',()=>open(id),'la-nav-item');node('strong',en,item);const sub=node('span',am,item);sub.lang='am';if(id===mode)item.setAttribute('aria-current','page');}
 }
 function home(p){
 const hero=node('section',null,p,'la-home-hero'),intro=node('div',null,hero,'la-home-intro');
-node('span','TEWAHEDO ONE · LANGUAGE & HERITAGE',intro,'la-eyebrow');
+node('span','HIBRE ACADEMY · LANGUAGE & HERITAGE',intro,'la-eyebrow');
 node('h1','አማርኛን በደስታ እንማር!',intro).lang='am';node('h2','Discover Amharic, one letter at a time.',intro);
 node('p','ፊደላትን፣ ቃላትን፣ ቁጥሮችንና ሰዋስውን በንባብ፣ በማዳመጥና በጨዋታ እንለማመድ።',intro).lang='am';
 node('p','Build confidence in reading, writing and listening through free interactive lessons and practice. For children, families and learners of all ages.',intro);
@@ -64,8 +64,8 @@ const lessons=node('section',null,p,'la-home-lessons');node('span','LEARN AT YOU
 const grid=node('div',null,lessons,'la-grid');
 const order=['fidel','words','numbers','reading','grammar','dictionary','games','audio','fsi','progress'];
 for(const [i,id] of order.entries()){const data=sections.find(x=>x[0]===id)||['dictionary','ቃ','መዝገበ ቃላት','Amharic–English dictionary'];const [,glyph,title,desc]=data;const tile=button(grid,'',()=>open(id),'la-tile la-home-tile');tile.dataset.tone=String(i%4);node('span',glyph,tile,'la-glyph');node('strong',title,tile).lang='am';node('span',desc,tile,'la-tile-desc');node('span','Explore →',tile,'la-tile-arrow');}
-const more=node('section',null,p,'la-home-more');node('h2','Explore the wider Tewahedo One library',more);node('p','Continue with other languages, full courses and heritage resources.',more);
-const tools=node('div',null,more,'la-tools');link(tools,'Multilingual dictionary','languages');link(tools,'Translation · ትርጉም','translate');link(tools,'Geʽez · ግዕዝ','geez-lexicon');link(tools,'Qine · ቅኔ','qine');link(tools,'Full courses & handwriting','courses');link(tools,'EzraGPT','assistant');notice(p);
+const more=node('section',null,p,'la-home-more');node('h2','Explore the wider HibreOne library',more);node('p','Continue with other languages, full courses and heritage resources.',more);
+const tools=node('div',null,more,'la-tools');link(tools,'Multilingual dictionary','languages');link(tools,'Translation · ትርጉም','translate');link(tools,'Geʽez · ግዕዝ','geez-lexicon');link(tools,'Qine · ቅኔ','qine');link(tools,'Full courses & handwriting','language-courses');link(tools,'EzraGPT','assistant');notice(p);
 }
 async function renderAcademyDictionary(p,token){
 const d=await words();if(token!==generation)return;
@@ -149,7 +149,7 @@ const card=node('section',null,exercises,'la-exercise');const i=Math.floor(Math.
 for(const glyph of shuffled(f.forms)){const b=button(opts,glyph,()=>{if(done||retry.locked())return;if(glyph===f.forms[i]){done=true;feedback.textContent='✓ Correct!';for(const x of opts.children)x.disabled=true;track(id,first);}else{first=false;retry.fail(b);}},'la-letter');}
 }
 for(const [i,f] of families.entries()){node('h4',f.base+' · Family '+(g*4+i+1),exercises);const holes=shuffled([0,1,2,3,4,5,6]);sequence(f,[holes[0]],i+'-one');sequence(f,holes.slice(1,3).sort((a,b)=>a-b),i+'-two');ordering(f,i+'-order');recognize(f,i+'-recognize');}
-const controls=node('div',null,body,'la-tools');button(controls,'New practice questions',()=>show(g));if(g>0)button(controls,'← Previous group',()=>show(g-1));if(g<groups.length-1)button(controls,'Next group →',()=>show(g+1));link(controls,'Full course & handwriting','courses');
+const controls=node('div',null,body,'la-tools');button(controls,'New practice questions',()=>show(g));if(g>0)button(controls,'← Previous group',()=>show(g-1));if(g<groups.length-1)button(controls,'Next group →',()=>show(g+1));link(controls,'Full course & handwriting','language-courses');
 }
 for(const [i,f] of groups.entries())button(nav,f[0].base+'–'+f[f.length-1].base,()=>show(i),'la-group');show(0);
 }
