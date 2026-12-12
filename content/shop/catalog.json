@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    {
+      "id": "books",
+      "name": "Books",
+      "am": "መጻሕፍት",
+      "description": "Theology, marriage, family and children's books",
+      "status": "catalog"
+    },
+    {
+      "id": "religious",
+      "name": "Religious items",
+      "am": "መንፈሳዊ ቁሳቁሶች",
+      "description": "Crosses, icons and other devotional items",
+      "status": "planned"
+    },
+    {
+      "id": "education",
+      "name": "Educational materials",
+      "am": "የትምህርት ቁሳቁሶች",
+      "description": "Flashcards, workbooks and learning resources",
+      "status": "planned"
+    },
+    {
+      "id": "culture",
+      "name": "Cultural products",
+      "am": "ባህላዊ ዕቃዎች",
+      "description": "Traditional clothing, crafts and heritage products",
+      "status": "planned"
+    },
+    {
+      "id": "gifts",
+      "name": "Gifts & accessories",
+      "am": "ስጦታዎች",
+      "description": "Gifts and HibreOne merchandise",
+      "status": "planned"
+    },
+    {
+      "id": "digital",
+      "name": "Digital products",
+      "am": "ዲጂታል ምርቶች",
+      "description": "Future licensed digital learning products",
+      "status": "planned"
+    }
+  ],
+  "products": [],
+  "note": "Proposed categories only; no non-book items listed for sale yet. Existing author books are sourced from content/textbooks/catalog.json. Add only owner-approved products with accurate pricing, availability and retailer details."
+}
