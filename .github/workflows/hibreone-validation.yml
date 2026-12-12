@@ -12,6 +12,9 @@ on:
       - 'assistant.js'
       - 'language-academy.js'
       - 'amharic-games.js'
+      - 'fidel-handwriting.js'
+      - 'fidel-handwriting.css'
+      - 'courses.js'
       - 'amharic-guided.js'
       - 'amharic-path.js'
       - 'family-trivia.js'
@@ -37,8 +40,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Syntax checks
-        run: node --check app.js && node --check architecture.js && node --check courses.js && node --check language-academy.js && node --check sw.js && node --check hibre-search.js && node --check assistant.js && node --check ezra-learning.js && node --check hibre-shop.js && node --check amharic-games.js && node --check academy-membership.js && node --check amharic-guided.js && node --check ezra-kids.js && node --check fidel-garden.js && node --check amharic-path.js && node --check family-trivia.js && node --check vocabulary-review.js && node --check vocabulary-path.js && node --check family-challenges.js
+        run: node --check app.js && node --check architecture.js && node --check courses.js && node --check language-academy.js && node --check sw.js && node --check hibre-search.js && node --check assistant.js && node --check ezra-learning.js && node --check hibre-shop.js && node --check amharic-games.js && node --check academy-membership.js && node --check amharic-guided.js && node --check ezra-kids.js && node --check fidel-garden.js && node --check amharic-path.js && node --check family-trivia.js && node --check vocabulary-review.js && node --check vocabulary-path.js && node --check family-challenges.js && node --check fidel-handwriting.js
       - name: Check Fidel WAV signal and integrity
         run: python3 scripts/check-fidel-wave.py
       - name: Regression tests
-        run: node --test tests/hibreone.test.cjs tests/language-academy.test.cjs tests/language-reader.test.cjs tests/ezra-learning.test.cjs tests/amharic-games.test.cjs tests/amharic-guided.test.cjs tests/ezra-kids.test.cjs tests/fidel-garden.test.cjs tests/amharic-path.test.cjs tests/family-trivia.test.cjs tests/vocabulary-review.test.cjs tests/vocabulary-path.test.cjs tests/family-challenges.test.cjs
+        run: node --test tests/hibreone.test.cjs tests/language-academy.test.cjs tests/language-reader.test.cjs tests/ezra-learning.test.cjs tests/amharic-games.test.cjs tests/amharic-guided.test.cjs tests/ezra-kids.test.cjs tests/fidel-garden.test.cjs tests/amharic-path.test.cjs tests/family-trivia.test.cjs tests/vocabulary-review.test.cjs tests/vocabulary-path.test.cjs tests/family-challenges.test.cjs tests/fidel-handwriting.test.cjs

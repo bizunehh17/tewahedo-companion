@@ -1,0 +1,2 @@
+# Five-family handwriting workspace
+35 independent tracing cells per full group; final group may be shorter. Course uses existing lesson scope, free game includes first five families. Desktop seven columns, smaller screens wrap. Independent undo/clear, guide toggle, color, pen width, pointer input, in-session drawings across pages. Counts drawn strokes, not accuracy. Drawings are not persisted on reload. Existing subscription policy otherwise unchanged. CI and device verification pending.
