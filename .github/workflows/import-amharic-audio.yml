@@ -1,0 +1,44 @@
+name: Import licensed Amharic audio
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import-amharic-audio.yml'
+      - 'scripts/import-amharic-audio.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: amharic-audio-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify and download original recordings
+        run: python3 scripts/import-amharic-audio.py
+      - name: Validate recorded metadata and local files
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, hashlib
+          root=pathlib.Path('content')
+          d=json.loads((root/'audio/fidel/lingualibre-index.json').read_text())
+          assert d['imported']==len(d['records'])>0
+          assert d['categoryCount']==d['imported']+len(d['skipped'])
+          for r in d['records']:
+              assert r['author'] and r['licenseUrl'] and r['source']
+              assert hashlib.sha1((root/r['offlineFile']).read_bytes()).hexdigest()==r['sha1']
+          PY
+      - name: Commit verified audio archive
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/audio/fidel content/courses/fidel.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Import licensed Lingua Libre Amharic recordings and attribution"
+          git pull --rebase origin main
+          git push origin HEAD:main
