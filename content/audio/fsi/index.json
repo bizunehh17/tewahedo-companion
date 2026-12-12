@@ -6,7 +6,7 @@
   "rightsReference": "https://www.langcen.cam.ac.uk/resources/langa/data/am_101.html",
   "units": 60,
   "trackCount": 61,
-  "localCount": 10,
+  "localCount": 15,
   "records": [
     {
       "id": "01",
@@ -155,7 +155,12 @@
       "volume": 1,
       "title": "Unit 11",
       "sourceUrl": "https://fsi-languages.yojik.eu/languages/FSI/Amharic/Basic/Volume%201/FSI%20-%20Amharic%20Basic%20Course%20-%20Volume%201%20-%20Unit%2011.mp3",
-      "localFile": null
+      "localFile": "audio/fsi/unit-11.mp3",
+      "bytes": 3442277,
+      "sha256": "1e66fb167907fe0153ca0926487db4c2d9f2f0487eba338c77ffcfb6b1d934d2",
+      "sourceSha256": "91bdeddf26cdc20408dceab3cfe54fbf511e521275bbf71f77b26772ec465f1b",
+      "durationSeconds": 1147.3,
+      "changes": "Re-encoded to mono MP3, 22.05 kHz, 24 kbps; no intentional content edits."
     },
     {
       "id": "12",
@@ -164,7 +169,12 @@
       "volume": 1,
       "title": "Unit 12",
       "sourceUrl": "https://fsi-languages.yojik.eu/languages/FSI/Amharic/Basic/Volume%201%20new/FSI%20-%20Amharic%20Basic%20Course%20-%20Volume%201%20-%20Unit%2012.mp3",
-      "localFile": null
+      "localFile": "audio/fsi/unit-12.mp3",
+      "bytes": 5925346,
+      "sha256": "fc0859f73704192332bb18b3274dabb3510d3c1b39629cd1565eb7ebcc44b184",
+      "sourceSha256": "dad7d265f82dabb25aa8c631636d0dd2aa4233905fc1cdd2a237cb19c329fa2c",
+      "durationSeconds": 1974.98,
+      "changes": "Re-encoded to mono MP3, 22.05 kHz, 24 kbps; no intentional content edits."
     },
     {
       "id": "13",
@@ -173,7 +183,12 @@
       "volume": 1,
       "title": "Unit 13",
       "sourceUrl": "https://fsi-languages.yojik.eu/languages/FSI/Amharic/Basic/Volume%201%20new/FSI%20-%20Amharic%20Basic%20Course%20-%20Volume%201%20-%20Unit%2013.mp3",
-      "localFile": null
+      "localFile": "audio/fsi/unit-13.mp3",
+      "bytes": 3689839,
+      "sha256": "9fa0412c19b44a5fd6d5d557332f532fbd1f0da0d92c22b579615d865d6d3ba0",
+      "sourceSha256": "846f2ff9bc3246b750ddcdb2a25c6eaa7aa3d5405b3346d93d6e012c4051bcc9",
+      "durationSeconds": 1229.8,
+      "changes": "Re-encoded to mono MP3, 22.05 kHz, 24 kbps; no intentional content edits."
     },
     {
       "id": "14A",
@@ -182,7 +197,12 @@
       "volume": 1,
       "title": "Unit 14A",
       "sourceUrl": "https://fsi-languages.yojik.eu/languages/FSI/Amharic/Basic/Volume%201%20new/FSI%20-%20Amharic%20Basic%20Course%20-%20Volume%201%20-%20Unit%2014A.mp3",
-      "localFile": null
+      "localFile": "audio/fsi/unit-14A.mp3",
+      "bytes": 3109999,
+      "sha256": "7e1e4bb8cb957a435a96e527e5b1080db452babc03fd8aedb38f1ffcf7a78f5a",
+      "sourceSha256": "7b60d7ceb576a5f93aada62a1f7269ce99c395cc06700a2cb29249fc21461735",
+      "durationSeconds": 1036.52,
+      "changes": "Re-encoded to mono MP3, 22.05 kHz, 24 kbps; no intentional content edits."
     },
     {
       "id": "14B",
@@ -191,7 +211,12 @@
       "volume": 1,
       "title": "Unit 14B",
       "sourceUrl": "https://fsi-languages.yojik.eu/languages/FSI/Amharic/Basic/Volume%201%20new/FSI%20-%20Amharic%20Basic%20Course%20-%20Volume%201%20-%20Unit%2014B.mp3",
-      "localFile": null
+      "localFile": "audio/fsi/unit-14B.mp3",
+      "bytes": 3423077,
+      "sha256": "c765a90be5eabad9cacf773a334c58404695f37a90f4186b6f8db1ba581dbaca",
+      "sourceSha256": "0cd80d61172b697cc823473115a2d2995806637b4e3e208e32fb39c20fc3442b",
+      "durationSeconds": 1140.88,
+      "changes": "Re-encoded to mono MP3, 22.05 kHz, 24 kbps; no intentional content edits."
     },
     {
       "id": "15",
@@ -608,6 +633,6 @@
       "localFile": null
     }
   ],
-  "localBytes": 45831801,
+  "localBytes": 65422339,
   "failed": []
 }
