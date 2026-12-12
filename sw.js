@@ -1,8 +1,8 @@
-const CACHE_NAME = 'tewahedo-v130';
+const CACHE_NAME = 'tewahedo-v131';
 const ASSETS = [
-  "./account-config.js?v=129",
-  "./hibre-account.js?v=129",
-  "./hibre-account.css?v=130",
+  "./account-config.js?v=131",
+  "./hibre-account.js?v=131",
+  "./hibre-account.css?v=131",
   "./fidel-handwriting.js?v=128",
   "./fidel-handwriting.css?v=128",
   "./family-challenges.js?v=125",
@@ -358,7 +358,7 @@ const ASSETS = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(["./index.html","./account-config.js?v=129","./hibre-account.js?v=129","./hibre-account.css?v=130","./fidel-handwriting.js?v=128","./fidel-handwriting.css?v=128","./family-challenges.js?v=125","./vocabulary-path.js?v=123","./vocabulary-review.js?v=122","./family-trivia.js?v=125","./amharic-path.js?v=118","./fidel-garden.js?v=117","./ezra-kids.js?v=116","./amharic-guided.js?v=130","./amharic-games.js?v=128","./academy-membership.js?v=130","./ezra-learning.js?v=105","./hibre-search.js?v=104","./hibreone.css?v=112","./assets/icons/hibreone.svg","./language-academy.js?v=125","./language-academy.css?v=121","./content/courses/fidel.json","./courses.js?v=128","./language-reader.js?v=94","./assistant.js?v=105","./app.js?v=103","./architecture.js?v=109","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
+    await cache.addAll(["./index.html","./account-config.js?v=131","./hibre-account.js?v=131","./hibre-account.css?v=131","./fidel-handwriting.js?v=128","./fidel-handwriting.css?v=128","./family-challenges.js?v=125","./vocabulary-path.js?v=123","./vocabulary-review.js?v=122","./family-trivia.js?v=125","./amharic-path.js?v=118","./fidel-garden.js?v=117","./ezra-kids.js?v=116","./amharic-guided.js?v=130","./amharic-games.js?v=128","./academy-membership.js?v=130","./ezra-learning.js?v=105","./hibre-search.js?v=104","./hibreone.css?v=112","./assets/icons/hibreone.svg","./language-academy.js?v=125","./language-academy.css?v=121","./content/courses/fidel.json","./courses.js?v=128","./language-reader.js?v=94","./assistant.js?v=105","./app.js?v=103","./architecture.js?v=109","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
     await Promise.allSettled(ASSETS.map(async path=>{if(!await cache.match(path))await cache.add(path);}));
   }).then(() => self.skipWaiting()));
 });
@@ -368,7 +368,7 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   const req = event.request;
   const url = new URL(req.url);
-  if (req.method !== 'GET') return;
+  if (req.method !== 'GET' || url.searchParams.get('hibre_auth') === '1') return;
   const local = url.origin === self.location.origin && url.href.startsWith(self.registration.scope);
   const prayers = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/EOTCOpenSource/store/main/prayers/wudasie-maryam/');
   const seatat = url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/abraham-sisay/Tewahedo-One-OCR-Dataset/516cc26298736e9205a260c67cd276d1b1beeae3/Seatat/app_json_plain/');
