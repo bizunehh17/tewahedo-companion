@@ -1,0 +1,2 @@
+# EzraGPT guided tutor
+Amharic-only contextual help in guided Fidel lessons: progressive hints, family review, existing pronunciation playback, encouragement, and score-based next-step recommendations. Hints count as assisted answers rather than first-attempt success. No free-text chat, microphone, personal data collection, external AI calls or paid dependency. Rule-based tutoring, not generative AI. Existing preview limits and $5.99 future membership unchanged. Browser testing and CI pending.
