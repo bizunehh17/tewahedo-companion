@@ -1,6 +1,2150 @@
 {
-  "generator": "eSpeak NG",
+  "generator": "eSpeak NG text-to-speech: 1.52.0  Data at: /usr/lib/x86_64-linux-gnu/espeak-ng-data",
   "source": "https://github.com/espeak-ng/espeak-ng",
+  "engineLicense": "GPL-3.0-or-later",
   "reviewStatus": "Synthetic pronunciation; native-speaker review pending",
-  "records": []
+  "records": [
+    {
+      "glyph": "ሀ",
+      "file": "audio/fidel/synthetic/u1200.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.891,
+      "sha256": "bb29a2bdcecdb2a94f090747d530b2985c84836ba20938511eb20bb0907451d7",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሁ",
+      "file": "audio/fidel/synthetic/u1201.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.899,
+      "sha256": "2f77db488e28fce5313dc6b5af37590e965f28d675405eb51f817cb74cad2150",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሂ",
+      "file": "audio/fidel/synthetic/u1202.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.856,
+      "sha256": "c81f92d54ec79a10625b8c8e73c8da8879486b0a3dde8fc46e6206000ab1fa1d",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሃ",
+      "file": "audio/fidel/synthetic/u1203.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.891,
+      "sha256": "bb29a2bdcecdb2a94f090747d530b2985c84836ba20938511eb20bb0907451d7",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሄ",
+      "file": "audio/fidel/synthetic/u1204.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.892,
+      "sha256": "1079d02c126f36c161f3edb98ae0e366797880614851c5486948c5b2e89d0f8a",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ህ",
+      "file": "audio/fidel/synthetic/u1205.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.83,
+      "sha256": "46e6d6e3b76cea421e1990dbb7cd32b47e55b77164e85e4595565d99d78b2ac3",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሆ",
+      "file": "audio/fidel/synthetic/u1206.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.894,
+      "sha256": "ed321d10e2fb5a0724145baaa54c4432cfc6d39fa9ec9161cd3da44211821792",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ለ",
+      "file": "audio/fidel/synthetic/u1208.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.871,
+      "sha256": "4d2e86605d1d372928ad2a1abbb9e281667538250b7e1c8222477ba9bae237e9",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሉ",
+      "file": "audio/fidel/synthetic/u1209.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.87,
+      "sha256": "b85d9d20e058b4f57683a44216f322e5fbebe0d509757da513fc92fa2739e83b",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሊ",
+      "file": "audio/fidel/synthetic/u120a.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.86,
+      "sha256": "489d82bab7d3ece4ba7f18760d12a208d92b0a16275f094bc6b1e6c7b7a8127f",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ላ",
+      "file": "audio/fidel/synthetic/u120b.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.872,
+      "sha256": "a506b060b99456c36ada34bf673d715d629346e6b853274372b5a00dc123e643",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሌ",
+      "file": "audio/fidel/synthetic/u120c.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.872,
+      "sha256": "c0c4af17309e3a0644525a107a56d8d77c62b0cbe8aae6b339c7ac74a3724e81",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ል",
+      "file": "audio/fidel/synthetic/u120d.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.839,
+      "sha256": "b4e92006e71bf4fd9d9425130f35ce0a8be84c551a6113ae61226eb6c17ce3bb",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሎ",
+      "file": "audio/fidel/synthetic/u120e.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.89,
+      "sha256": "617e2bb396ebdc6d60734f6def2d6c03057c6c0c044f50b2dd957cfb63128a5b",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሐ",
+      "file": "audio/fidel/synthetic/u1210.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.891,
+      "sha256": "bb29a2bdcecdb2a94f090747d530b2985c84836ba20938511eb20bb0907451d7",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሑ",
+      "file": "audio/fidel/synthetic/u1211.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.899,
+      "sha256": "2f77db488e28fce5313dc6b5af37590e965f28d675405eb51f817cb74cad2150",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሒ",
+      "file": "audio/fidel/synthetic/u1212.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.856,
+      "sha256": "c81f92d54ec79a10625b8c8e73c8da8879486b0a3dde8fc46e6206000ab1fa1d",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሓ",
+      "file": "audio/fidel/synthetic/u1213.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.891,
+      "sha256": "bb29a2bdcecdb2a94f090747d530b2985c84836ba20938511eb20bb0907451d7",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሔ",
+      "file": "audio/fidel/synthetic/u1214.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.892,
+      "sha256": "1079d02c126f36c161f3edb98ae0e366797880614851c5486948c5b2e89d0f8a",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሕ",
+      "file": "audio/fidel/synthetic/u1215.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.83,
+      "sha256": "46e6d6e3b76cea421e1990dbb7cd32b47e55b77164e85e4595565d99d78b2ac3",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሖ",
+      "file": "audio/fidel/synthetic/u1216.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.894,
+      "sha256": "ed321d10e2fb5a0724145baaa54c4432cfc6d39fa9ec9161cd3da44211821792",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "መ",
+      "file": "audio/fidel/synthetic/u1218.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.893,
+      "sha256": "4d289c277bce14762c9e3797500949f2197b155c5c42d097b2253d6600fa9c47",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሙ",
+      "file": "audio/fidel/synthetic/u1219.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.883,
+      "sha256": "9f7d5969ed91d30c51b681ca6570a80cbc338bb6552c08335956889c25e211ff",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሚ",
+      "file": "audio/fidel/synthetic/u121a.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.869,
+      "sha256": "5b412ddf095aebaf6d1b293365a9ebe785dcd9be6eef904eb2a25da968187bad",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ማ",
+      "file": "audio/fidel/synthetic/u121b.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.88,
+      "sha256": "4a477e2fcb0101b94e8733d40528c26b4f245c8365dda0d1a6c67883b9e8f075",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሜ",
+      "file": "audio/fidel/synthetic/u121c.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.893,
+      "sha256": "f56f59cf493c63484ef36d8f73784c5e1e90717ba3611e80fa0b51725b24313d",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ም",
+      "file": "audio/fidel/synthetic/u121d.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.846,
+      "sha256": "5a37c87a37c67e1b27d2ae4c9c14ca8d3ad9da924025fe91d6707ecca46246e2",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሞ",
+      "file": "audio/fidel/synthetic/u121e.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.882,
+      "sha256": "0739f45c954cde62d122f8e43e16c49cb1d5eebbfcedc67898b3582fee70ba5b",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሠ",
+      "file": "audio/fidel/synthetic/u1220.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.905,
+      "sha256": "bb41933389f0d1a8971cc3d1e9e6d6b2031d9852911eccea98386ffd42d230d4",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሡ",
+      "file": "audio/fidel/synthetic/u1221.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.905,
+      "sha256": "747e1304ba66cc97110f1c35f31ab20914cb3b1fd300cad1c20f717812fbe84e",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሢ",
+      "file": "audio/fidel/synthetic/u1222.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.881,
+      "sha256": "67e7a9c6d42c0bfc91af065a96ab341d917539cbabbfde0fbf588f828ccebb73",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሣ",
+      "file": "audio/fidel/synthetic/u1223.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.905,
+      "sha256": "e7fb653c73ad0ddfa34b6861371460176b197b47be418e0ce8163125396640eb",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሤ",
+      "file": "audio/fidel/synthetic/u1224.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.905,
+      "sha256": "0589c29aa917bb5d450dcdf08e579d5bc4f762d8ec89451ee18a8d02203b5de8",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሥ",
+      "file": "audio/fidel/synthetic/u1225.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.859,
+      "sha256": "bdd74077b8108c9d0d8f06ec930d2d952bf849630c93dd966f26f02710cbb37a",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሦ",
+      "file": "audio/fidel/synthetic/u1226.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.905,
+      "sha256": "922deb370a331a1f20d108fb6596d3780eba141e7baad38422f3834ccf495b60",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ረ",
+      "file": "audio/fidel/synthetic/u1228.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.901,
+      "sha256": "f779f5dc96945d5aa7ea21cbdca971959a22645ed3d8b0215f59a7b300a83a40",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሩ",
+      "file": "audio/fidel/synthetic/u1229.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.901,
+      "sha256": "a1a63724f230ff0abadea9dd70f348e3db191aa3033d5ce6cb1d6b35b6516e98",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሪ",
+      "file": "audio/fidel/synthetic/u122a.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.878,
+      "sha256": "32774cd288c6e4fd6773e51814069a0d16b2df21cb52cadb6e2e3e700ab6c171",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ራ",
+      "file": "audio/fidel/synthetic/u122b.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.901,
+      "sha256": "9294f64c1fef3a15d675e5dcc19a149e38e1c50d37e132e21638e936c955bf0d",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሬ",
+      "file": "audio/fidel/synthetic/u122c.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.901,
+      "sha256": "665709aeebd3501c4c5da106751a5e1b11a2308f37b470b20142cf78be2a4069",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ር",
+      "file": "audio/fidel/synthetic/u122d.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.869,
+      "sha256": "131d060a9a9a9d361c2c1c19a532079d0b0ac458e91adde657d192f06f6ec8cc",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሮ",
+      "file": "audio/fidel/synthetic/u122e.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.901,
+      "sha256": "18ddae439aee6f4c69c17107071a8a8eaa154e7f3fa2fadcdb75bf5412a25cc3",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሰ",
+      "file": "audio/fidel/synthetic/u1230.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.905,
+      "sha256": "bb41933389f0d1a8971cc3d1e9e6d6b2031d9852911eccea98386ffd42d230d4",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሱ",
+      "file": "audio/fidel/synthetic/u1231.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.905,
+      "sha256": "747e1304ba66cc97110f1c35f31ab20914cb3b1fd300cad1c20f717812fbe84e",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሲ",
+      "file": "audio/fidel/synthetic/u1232.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.881,
+      "sha256": "67e7a9c6d42c0bfc91af065a96ab341d917539cbabbfde0fbf588f828ccebb73",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሳ",
+      "file": "audio/fidel/synthetic/u1233.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.905,
+      "sha256": "e7fb653c73ad0ddfa34b6861371460176b197b47be418e0ce8163125396640eb",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሴ",
+      "file": "audio/fidel/synthetic/u1234.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.905,
+      "sha256": "0589c29aa917bb5d450dcdf08e579d5bc4f762d8ec89451ee18a8d02203b5de8",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ስ",
+      "file": "audio/fidel/synthetic/u1235.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.859,
+      "sha256": "bdd74077b8108c9d0d8f06ec930d2d952bf849630c93dd966f26f02710cbb37a",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሶ",
+      "file": "audio/fidel/synthetic/u1236.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.905,
+      "sha256": "922deb370a331a1f20d108fb6596d3780eba141e7baad38422f3834ccf495b60",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሸ",
+      "file": "audio/fidel/synthetic/u1238.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.93,
+      "sha256": "257014bcd6ff996aed03aaee82d1ca00504740545fd06126b51a989e0d7b769c",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሹ",
+      "file": "audio/fidel/synthetic/u1239.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.93,
+      "sha256": "c0c40caea1d81d50b09ba9a5fa894ae34c37cb530b34f711a2098b4eae941bf0",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሺ",
+      "file": "audio/fidel/synthetic/u123a.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.907,
+      "sha256": "9e8de79ce0b0fb0d2b1de4e397bece161dc7e652e7652c191ebe12df611e7f78",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሻ",
+      "file": "audio/fidel/synthetic/u123b.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.93,
+      "sha256": "def83f79aa897244d1f06a85672239471a89b0c6e5b7f9c174f380d8f5b24622",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሼ",
+      "file": "audio/fidel/synthetic/u123c.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.93,
+      "sha256": "7547eda76a25a278803776e6fe9c65c6a6683ecd35aa563879b9788e2d90cd2b",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሽ",
+      "file": "audio/fidel/synthetic/u123d.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.884,
+      "sha256": "7eb745f0e906d7abdd82cad598fbb98e9439a256f6700b1dd0d7b395cf58f4fd",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ሾ",
+      "file": "audio/fidel/synthetic/u123e.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.93,
+      "sha256": "2b71d281021242ba15a210feea7ba962614662a060c43f6e5a4b8dd91115765e",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቀ",
+      "file": "audio/fidel/synthetic/u1240.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.961,
+      "sha256": "4ceab0e33f5173691e7bd75dc132bd27e9ce789b15d8acbd8c322d7c8d4653a0",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቁ",
+      "file": "audio/fidel/synthetic/u1241.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.961,
+      "sha256": "f23e5566b82c52320f4dc6b0dec400b7e7ce405c12c9f2ef3ffc556bd7013a84",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቂ",
+      "file": "audio/fidel/synthetic/u1242.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.938,
+      "sha256": "b347da333a2e2cd8cf414d286f6d1682f823a7ef13770e0c62a74a0976931539",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቃ",
+      "file": "audio/fidel/synthetic/u1243.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.961,
+      "sha256": "dc992af166b405b557792dfc95db63ad76566dbb51eff320907159c5f8ca57f7",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቄ",
+      "file": "audio/fidel/synthetic/u1244.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.961,
+      "sha256": "87acd5a47e826965126d18149e8201dd942c952c9bd424c6ab98032a6f7395ad",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቅ",
+      "file": "audio/fidel/synthetic/u1245.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.915,
+      "sha256": "f13b97238c1b37762d07e3d8b8384ad16ee3c9200922d2ae1957936e746b5018",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቆ",
+      "file": "audio/fidel/synthetic/u1246.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.961,
+      "sha256": "6b53eb1c5424ce2bf330886a57f29bd26ddd4fa0ea33eee565f03da76d920ffe",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "በ",
+      "file": "audio/fidel/synthetic/u1260.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.865,
+      "sha256": "af53062faf918300b12ee9c0e4e7c66960d62812a099e196cc843b9104d4dbff",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቡ",
+      "file": "audio/fidel/synthetic/u1261.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.865,
+      "sha256": "b0b7e2f8bb8050ffe229cb6ca72831492ab24cac3e9bd373ba8ba7799b76c072",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቢ",
+      "file": "audio/fidel/synthetic/u1262.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.84,
+      "sha256": "32e092c8767ee8feb7f44c3e3cd603c86ca71d0dca4326d5367c7928cab98123",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ባ",
+      "file": "audio/fidel/synthetic/u1263.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.865,
+      "sha256": "0d63abb33a03149ab6dab9919ca45677187cba7ee3a9b7afcea560409211434f",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቤ",
+      "file": "audio/fidel/synthetic/u1264.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.854,
+      "sha256": "32037841735a9cbd5302480975c1ff09272513f67fe4db1471541053233a13f4",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ብ",
+      "file": "audio/fidel/synthetic/u1265.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.82,
+      "sha256": "df729174ea652dbc983e83392f601c689c41720b2aba02f592081214cee42b0d",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቦ",
+      "file": "audio/fidel/synthetic/u1266.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.865,
+      "sha256": "26c4982f0347dd575b488258b8222e96de01540ae36b20c8aabb58f7de1489de",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቨ",
+      "file": "audio/fidel/synthetic/u1268.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.922,
+      "sha256": "bf72882592a055b7a1e09d36e143f0f12e6ee99cf0444d9b3daa68e24c93ff76",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቩ",
+      "file": "audio/fidel/synthetic/u1269.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.922,
+      "sha256": "f42220a48465bd31a337bc618253d6f11f87500c4b912571f80b98edbf19ee97",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቪ",
+      "file": "audio/fidel/synthetic/u126a.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.899,
+      "sha256": "a31ff40ef9479a047817dc437d15b5ca2fa26c0c5246075d7ca623e66d107fe1",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቫ",
+      "file": "audio/fidel/synthetic/u126b.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.922,
+      "sha256": "acc2f3d6ed943d0871bfa04162a2d15fde21ce8287001f4ec41b36a5586056d3",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቬ",
+      "file": "audio/fidel/synthetic/u126c.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.922,
+      "sha256": "c50e7464cd21e3194bee95a93da106059b1fba239feadf39dcc54f3a61c9ef22",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቭ",
+      "file": "audio/fidel/synthetic/u126d.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.889,
+      "sha256": "f30079d8c3f3a437ccc0e1e5dd404d2c2f70fad0cb544df4c5fd5bb822b4d1aa",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቮ",
+      "file": "audio/fidel/synthetic/u126e.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.922,
+      "sha256": "87fd6485df6a2551fdaa4cec07e4d3f1569b565ca7819402b704b8701dca8688",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ተ",
+      "file": "audio/fidel/synthetic/u1270.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.895,
+      "sha256": "8a213e2b6a91fbbf78c4b3de5074e2aa3ff71bafa6f1985dd67176ea0bdd0213",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቱ",
+      "file": "audio/fidel/synthetic/u1271.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.896,
+      "sha256": "9a8720cddf59fb91a30cc305941ff1a4074b0b34302c331d4ab7ee1b372a9a22",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቲ",
+      "file": "audio/fidel/synthetic/u1272.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.872,
+      "sha256": "39bc6faf1609c6cffde808dc8cc8fe1d36d12f0ba55af336f6df61079a45d70a",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ታ",
+      "file": "audio/fidel/synthetic/u1273.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.895,
+      "sha256": "f83d644298ee1c253fa4f5e5fde588133146946a246a663c795c09fb221c61fa",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቴ",
+      "file": "audio/fidel/synthetic/u1274.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.895,
+      "sha256": "71a1afd36ad41d65dde246ea45b2674ee3f889cdc730880a87b850d349dba7b2",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ት",
+      "file": "audio/fidel/synthetic/u1275.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.85,
+      "sha256": "5dfdc5246aa75c79d88dc2e5cbb5fcd054a3d6289c3e878fa50e113e93cf892c",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቶ",
+      "file": "audio/fidel/synthetic/u1276.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.895,
+      "sha256": "4737abeae94346ace750c09f2204a447905393db8249674b40e68adbc7ef1f20",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቸ",
+      "file": "audio/fidel/synthetic/u1278.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.919,
+      "sha256": "fefbdb0949320940e05be1edf06a821632cfcdb907339bf972b8cbe06f384168",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቹ",
+      "file": "audio/fidel/synthetic/u1279.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.919,
+      "sha256": "31c60ff7325160df1d0be0af43bbb2be07fe1af65f32922aa684c9f097fd48dd",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቺ",
+      "file": "audio/fidel/synthetic/u127a.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.896,
+      "sha256": "439c5b4116e4c688fd36bbedd04c27432b1b7ef40bef27ed4a9ec4ca81c6fe6c",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቻ",
+      "file": "audio/fidel/synthetic/u127b.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.919,
+      "sha256": "5c1a5fcb855b066e16f2be7cdc8a5b8ce6f571c044485eea1d0cbd34234c3c2f",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቼ",
+      "file": "audio/fidel/synthetic/u127c.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.919,
+      "sha256": "8380ef81b86f989b83fc0ff41f8bcafcebc5cbc58f8da7889cbdb08b7163fa99",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ች",
+      "file": "audio/fidel/synthetic/u127d.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.873,
+      "sha256": "b39fa3ddff348072410818efae79405e37a3e504473a774a76cf325499f569a8",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ቾ",
+      "file": "audio/fidel/synthetic/u127e.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.919,
+      "sha256": "a56323e3aea37aeb54607ab60af93dc299d7d06bd82427f9644a5dc1e1f93cd6",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኀ",
+      "file": "audio/fidel/synthetic/u1280.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.891,
+      "sha256": "bb29a2bdcecdb2a94f090747d530b2985c84836ba20938511eb20bb0907451d7",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኁ",
+      "file": "audio/fidel/synthetic/u1281.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.899,
+      "sha256": "2f77db488e28fce5313dc6b5af37590e965f28d675405eb51f817cb74cad2150",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኂ",
+      "file": "audio/fidel/synthetic/u1282.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.856,
+      "sha256": "c81f92d54ec79a10625b8c8e73c8da8879486b0a3dde8fc46e6206000ab1fa1d",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኃ",
+      "file": "audio/fidel/synthetic/u1283.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.891,
+      "sha256": "bb29a2bdcecdb2a94f090747d530b2985c84836ba20938511eb20bb0907451d7",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኄ",
+      "file": "audio/fidel/synthetic/u1284.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.892,
+      "sha256": "1079d02c126f36c161f3edb98ae0e366797880614851c5486948c5b2e89d0f8a",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኅ",
+      "file": "audio/fidel/synthetic/u1285.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.83,
+      "sha256": "46e6d6e3b76cea421e1990dbb7cd32b47e55b77164e85e4595565d99d78b2ac3",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኆ",
+      "file": "audio/fidel/synthetic/u1286.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.894,
+      "sha256": "ed321d10e2fb5a0724145baaa54c4432cfc6d39fa9ec9161cd3da44211821792",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ነ",
+      "file": "audio/fidel/synthetic/u1290.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.871,
+      "sha256": "e4b5e33afb9303d814cbf2a3276a346402f72d46d84e04ea03e37332d78da9bc",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኑ",
+      "file": "audio/fidel/synthetic/u1291.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.88,
+      "sha256": "68b71a06db623262db080a3044b950d23dae961aa37a4dcf8c42c3985557993e",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኒ",
+      "file": "audio/fidel/synthetic/u1292.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.869,
+      "sha256": "b84f132e97ab456186ef92665f7a188cc3fa592c30ac2f5e2d0ed90d38dbb48a",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ና",
+      "file": "audio/fidel/synthetic/u1293.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.89,
+      "sha256": "b479aa80756abcfe753ba0d46fc1812294de7dc9721f44561e1c9c4cbe109840",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኔ",
+      "file": "audio/fidel/synthetic/u1294.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.904,
+      "sha256": "529a379f50b208c1013fe31f4458dfec7a6ed7d3f7b79bef0238587e2d9768cd",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ን",
+      "file": "audio/fidel/synthetic/u1295.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.839,
+      "sha256": "9bb603ed7799c2642d29a712f07cd20750d89fbe0332c4ed3e31209cd1b98b18",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኖ",
+      "file": "audio/fidel/synthetic/u1296.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.893,
+      "sha256": "210b642285f2b6550ae93519b98a3d401d1ac78ab01c76a42f616785e0aa45a9",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኘ",
+      "file": "audio/fidel/synthetic/u1298.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.943,
+      "sha256": "618487221705f03f6554d39c71a80b9b36d1e936e0c6908fdc5fbc872bc3ed85",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኙ",
+      "file": "audio/fidel/synthetic/u1299.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.944,
+      "sha256": "83376e98c6d77138b6468343fc40200dd68a454c0952c088f0a51a5ff43387de",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኚ",
+      "file": "audio/fidel/synthetic/u129a.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.899,
+      "sha256": "961d5e237e69e48e5d1978cb54204507062831e969a8e8ba42c88b2462c3011f",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኛ",
+      "file": "audio/fidel/synthetic/u129b.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.964,
+      "sha256": "85f8c8c61b078aec44917d5f5ea336bba873314bf61d95b58baaa62e600e55d0",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኜ",
+      "file": "audio/fidel/synthetic/u129c.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.943,
+      "sha256": "738640d029b8d47d9c402238b493048f35d4bcf49b003b0f71d2fea6c58ebca7",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኝ",
+      "file": "audio/fidel/synthetic/u129d.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.91,
+      "sha256": "6ec4b9f159d9ae54c20384b55ca083d43866a192c3f3cbecf21ec18fae538360",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኞ",
+      "file": "audio/fidel/synthetic/u129e.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.963,
+      "sha256": "f31e374352a13735d598b95a8075e423a0147e64a9a067caf6189eb660508d07",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "አ",
+      "file": "audio/fidel/synthetic/u12a0.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.867,
+      "sha256": "5c30e73802d3c7ed187c8e1b064507c673b3eb70814a12c3c922880a72fa52ee",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኡ",
+      "file": "audio/fidel/synthetic/u12a1.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.867,
+      "sha256": "40824cdf93e0e1c61bce8b8099a4c7e93da245edb2f4b188a17994860fb692a5",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኢ",
+      "file": "audio/fidel/synthetic/u12a2.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.844,
+      "sha256": "de799446ea734b2e9d3a27028d937d6e6338b1112e0e345a63cf74a8902439fe",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኣ",
+      "file": "audio/fidel/synthetic/u12a3.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.867,
+      "sha256": "5c30e73802d3c7ed187c8e1b064507c673b3eb70814a12c3c922880a72fa52ee",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኤ",
+      "file": "audio/fidel/synthetic/u12a4.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.867,
+      "sha256": "a4d4fe5de04e5eefae62397c5cbe4a973a0783728269efa7b7095af3ca59c4b9",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "እ",
+      "file": "audio/fidel/synthetic/u12a5.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.822,
+      "sha256": "7fc3af01a434c198f51b58fef422f70e2368d1f62158fb2567047391272393d1",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኦ",
+      "file": "audio/fidel/synthetic/u12a6.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.867,
+      "sha256": "56d2f033a92bff4fd228f4e88be0a69239b182d4a178ce3efe6811e1de2f7da0",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ከ",
+      "file": "audio/fidel/synthetic/u12a8.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.903,
+      "sha256": "78263a1a9250b015c38626a60dc91f686612e2d17fabd3f1778dbe88698b48e3",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኩ",
+      "file": "audio/fidel/synthetic/u12a9.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.903,
+      "sha256": "8f8abd3c8a74b1763ed8a5407861fc52a6306232b90ea84450d44afd631eebad",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኪ",
+      "file": "audio/fidel/synthetic/u12aa.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.89,
+      "sha256": "032d69d9c465991e0d31e31644dc2f86344b8ff1ec4e8b8f39af563176894d99",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ካ",
+      "file": "audio/fidel/synthetic/u12ab.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.903,
+      "sha256": "cc09aee57089edc887629ea06047319fab2d34efac680b02b73ea21aac6efb2e",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኬ",
+      "file": "audio/fidel/synthetic/u12ac.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.903,
+      "sha256": "ca56e8fd0601b4303195a30a92b8fe5dfbb618609ed706b08c7e40581cc85e5c",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ክ",
+      "file": "audio/fidel/synthetic/u12ad.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.857,
+      "sha256": "43cebb4e1209f0df95a8e8fb1eb158cefbc2e2b57f2fdebef48ac8e78ff0d2a9",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኮ",
+      "file": "audio/fidel/synthetic/u12ae.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.903,
+      "sha256": "98bc90cc991a02a3a39804f72cccecd6d322e5e28214e11806dc56a15255cb16",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኸ",
+      "file": "audio/fidel/synthetic/u12b8.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.876,
+      "sha256": "ce97f043d5bc4e4e53f78e083a7d59e47fec074b377b1949970ae05d876b93fe",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኹ",
+      "file": "audio/fidel/synthetic/u12b9.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.899,
+      "sha256": "2f77db488e28fce5313dc6b5af37590e965f28d675405eb51f817cb74cad2150",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኺ",
+      "file": "audio/fidel/synthetic/u12ba.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.856,
+      "sha256": "c81f92d54ec79a10625b8c8e73c8da8879486b0a3dde8fc46e6206000ab1fa1d",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኻ",
+      "file": "audio/fidel/synthetic/u12bb.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.891,
+      "sha256": "bb29a2bdcecdb2a94f090747d530b2985c84836ba20938511eb20bb0907451d7",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኼ",
+      "file": "audio/fidel/synthetic/u12bc.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.892,
+      "sha256": "1079d02c126f36c161f3edb98ae0e366797880614851c5486948c5b2e89d0f8a",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኽ",
+      "file": "audio/fidel/synthetic/u12bd.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.83,
+      "sha256": "46e6d6e3b76cea421e1990dbb7cd32b47e55b77164e85e4595565d99d78b2ac3",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ኾ",
+      "file": "audio/fidel/synthetic/u12be.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.894,
+      "sha256": "ed321d10e2fb5a0724145baaa54c4432cfc6d39fa9ec9161cd3da44211821792",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ወ",
+      "file": "audio/fidel/synthetic/u12c8.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.893,
+      "sha256": "fa5bb682747b9e3a9722118551ae56b11dd10918eab867424efd80909fb539fc",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዉ",
+      "file": "audio/fidel/synthetic/u12c9.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.883,
+      "sha256": "1a4e888a8a83ccd3b5b67a18a0719cfc1f44a1a73b33b3c1167399984e14ea1f",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዊ",
+      "file": "audio/fidel/synthetic/u12ca.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.87,
+      "sha256": "bb3263e2d7c1e5b7cd8d22286363e7c0b3130b55570b73af6b79a21cdce1fa86",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዋ",
+      "file": "audio/fidel/synthetic/u12cb.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.881,
+      "sha256": "5aeee1fa045516043fc63d0d6472749bcffdf5c198f1ff5168e8cd5030bcd063",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዌ",
+      "file": "audio/fidel/synthetic/u12cc.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.881,
+      "sha256": "326e4ff9a757046db68b513c54b984b593b261344ea29967a195d141df863181",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ው",
+      "file": "audio/fidel/synthetic/u12cd.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.847,
+      "sha256": "137d0d6475a09cdc23f6220cab892f4c434e072254688644f505ef1ec3fd3fad",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዎ",
+      "file": "audio/fidel/synthetic/u12ce.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.88,
+      "sha256": "7ca7dd85f0f2d6b6970bf143507ed8aaa0577b1922b9a0a63b320a03c37aa96c",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዐ",
+      "file": "audio/fidel/synthetic/u12d0.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.867,
+      "sha256": "5c30e73802d3c7ed187c8e1b064507c673b3eb70814a12c3c922880a72fa52ee",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዑ",
+      "file": "audio/fidel/synthetic/u12d1.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.867,
+      "sha256": "40824cdf93e0e1c61bce8b8099a4c7e93da245edb2f4b188a17994860fb692a5",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዒ",
+      "file": "audio/fidel/synthetic/u12d2.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.844,
+      "sha256": "de799446ea734b2e9d3a27028d937d6e6338b1112e0e345a63cf74a8902439fe",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዓ",
+      "file": "audio/fidel/synthetic/u12d3.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.867,
+      "sha256": "5c30e73802d3c7ed187c8e1b064507c673b3eb70814a12c3c922880a72fa52ee",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዔ",
+      "file": "audio/fidel/synthetic/u12d4.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.867,
+      "sha256": "a4d4fe5de04e5eefae62397c5cbe4a973a0783728269efa7b7095af3ca59c4b9",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዕ",
+      "file": "audio/fidel/synthetic/u12d5.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.822,
+      "sha256": "7fc3af01a434c198f51b58fef422f70e2368d1f62158fb2567047391272393d1",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዖ",
+      "file": "audio/fidel/synthetic/u12d6.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.867,
+      "sha256": "56d2f033a92bff4fd228f4e88be0a69239b182d4a178ce3efe6811e1de2f7da0",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዘ",
+      "file": "audio/fidel/synthetic/u12d8.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.912,
+      "sha256": "548d2472cbfbb43837e5fd36e7826c35f8585f605c30812a94a5cc68f9576ff5",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዙ",
+      "file": "audio/fidel/synthetic/u12d9.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.912,
+      "sha256": "cb92c22c7221d4bd889e679aa6bf30419041d5832209343e0b4baf873d20a015",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዚ",
+      "file": "audio/fidel/synthetic/u12da.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.889,
+      "sha256": "69b173d6a47f06a94725a8ecd0ed03b84f230158bfd1202f13119245a7ae04bf",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዛ",
+      "file": "audio/fidel/synthetic/u12db.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.912,
+      "sha256": "12a62d103b96d59c89494f00a25b32cb3612ebc1a2f8b4f2040973f17b87f100",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዜ",
+      "file": "audio/fidel/synthetic/u12dc.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.912,
+      "sha256": "bef393861c32a0b6f6f56dfcfd476d652a6d7a4c79757bdd58b0e1835473a970",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዝ",
+      "file": "audio/fidel/synthetic/u12dd.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.867,
+      "sha256": "e2da16c167bcc50b58a83b3c7e342c5ff996d87002a407f71c5a64b954469c92",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዞ",
+      "file": "audio/fidel/synthetic/u12de.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.912,
+      "sha256": "cb1402d0c8b774bfd88a722f8823cac9e356593c4491b1930b1ae32b192560a0",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዠ",
+      "file": "audio/fidel/synthetic/u12e0.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.914,
+      "sha256": "9a23724d1035f08be4850380e97c5655560aa0e669779f1c51549a78a69f1477",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዡ",
+      "file": "audio/fidel/synthetic/u12e1.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.901,
+      "sha256": "9294f60900dd8ce6a5614f56f3072816c845bede5cc2fad9ae479a8acd6d4db6",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዢ",
+      "file": "audio/fidel/synthetic/u12e2.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.891,
+      "sha256": "3b751992fe6732ed4085f1aa6dc69167b3ee905ef086bd464a0df9f51d09d047",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዣ",
+      "file": "audio/fidel/synthetic/u12e3.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.914,
+      "sha256": "70beaa28b7b9f8fccd1298cc22a38c86b4af61feb70ec66231bad9b1872fe811",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዤ",
+      "file": "audio/fidel/synthetic/u12e4.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.914,
+      "sha256": "489d802fc4d09c0485de08db7fdf63397cc942fc0e30124b6a0e70ee57ae28f5",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዥ",
+      "file": "audio/fidel/synthetic/u12e5.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.868,
+      "sha256": "d26ef2e43f566fec7106cde8db577c3827cbb122ff301ff26898da02d53487fc",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዦ",
+      "file": "audio/fidel/synthetic/u12e6.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.914,
+      "sha256": "d2338cd6eb311cee531649b211e28f7b2c0739e476d226dddbfca05da3b33af6",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "የ",
+      "file": "audio/fidel/synthetic/u12e8.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.902,
+      "sha256": "9d74d1ca311f6d3f9328c3a3ea3242dd8895ba6db8c0f23f8628c74e0de3db13",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዩ",
+      "file": "audio/fidel/synthetic/u12e9.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.86,
+      "sha256": "f8970cd14f0eb860732c9e34319e5ca3d36db982cc3b39ab9257f23e9714ac16",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዪ",
+      "file": "audio/fidel/synthetic/u12ea.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.861,
+      "sha256": "5a0c8aebd892cb88b1942f760de55e7714482ca2d73bf0e76b6e949ec4eaa908",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ያ",
+      "file": "audio/fidel/synthetic/u12eb.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.881,
+      "sha256": "abdc71c421aeab91a25008817dffcc8d3514f5915e41685be67864e2d9d8acd1",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዬ",
+      "file": "audio/fidel/synthetic/u12ec.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.903,
+      "sha256": "9c5484f246f2aa584fbcb6594ff705ea7e23c2935364412c4107aabeb2357cad",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ይ",
+      "file": "audio/fidel/synthetic/u12ed.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.869,
+      "sha256": "6397fb6f48fea56ccc69b3868829969381569ffe94d1a2da05b50f59995092f9",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዮ",
+      "file": "audio/fidel/synthetic/u12ee.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.913,
+      "sha256": "2fd41706bf76baf788ed045c2bdda739c26d002ec0564bde6f32d020f17d1f3b",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ደ",
+      "file": "audio/fidel/synthetic/u12f0.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.833,
+      "sha256": "30fc944c1a41cbb88eb9ed4aa7d2556c6258887c263bb79893b8d59fa0291c49",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዱ",
+      "file": "audio/fidel/synthetic/u12f1.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.833,
+      "sha256": "42688cae74160567b694c6b05310cfa5c273a7ca141e08d2023e8d75802772a6",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዲ",
+      "file": "audio/fidel/synthetic/u12f2.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.81,
+      "sha256": "eba6f5fb1e22f7b3a04473d68b6deba9b36c9b42a61037ada2b096826647cc43",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዳ",
+      "file": "audio/fidel/synthetic/u12f3.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.833,
+      "sha256": "f6ae606ba2dd9aec3b27a56eb2f0e17a5d40670d44cfc3dac2f28033d0c100fd",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዴ",
+      "file": "audio/fidel/synthetic/u12f4.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.833,
+      "sha256": "fb69c9d81ef1a7cbd70041a5cf2ae029c7e79cd04819193b6435b2e266025d0b",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ድ",
+      "file": "audio/fidel/synthetic/u12f5.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.787,
+      "sha256": "ad8b7ac3ab8ee6979749fa1952be068790301752d7c35d3cdb927a794a8e664d",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ዶ",
+      "file": "audio/fidel/synthetic/u12f6.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.833,
+      "sha256": "530b467e7493e9c2d5f34789921bcb7d4fc9d5bb24cec57ca96ddc32736c4c00",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጀ",
+      "file": "audio/fidel/synthetic/u1300.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.854,
+      "sha256": "ceacac5fd0efc6e4c18d2327b5af248b798af5e76300a2003e5a23c1bfd0809a",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጁ",
+      "file": "audio/fidel/synthetic/u1301.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.855,
+      "sha256": "75eb757973c40a7090bc6cd3caa908c3921926d9695a2aa92af114c1494d6279",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጂ",
+      "file": "audio/fidel/synthetic/u1302.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.832,
+      "sha256": "fa2aa0fbd6cdb535cbcce90e7440a9758fa8f14588c1670c90c454418cfd7749",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጃ",
+      "file": "audio/fidel/synthetic/u1303.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.854,
+      "sha256": "ae4ba72f1871ee552243b0a1caf3bcd491dd3cfe28325f07d62b8c983a309274",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጄ",
+      "file": "audio/fidel/synthetic/u1304.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.854,
+      "sha256": "2950e5fba1ea2600749b51cf062f3c2eb1728be112e5837873787c12b42b45e3",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጅ",
+      "file": "audio/fidel/synthetic/u1305.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.809,
+      "sha256": "36b861fe291c0f27cb50a57d12d73438e177b3a65ceabdc20992521c63983daf",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጆ",
+      "file": "audio/fidel/synthetic/u1306.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.854,
+      "sha256": "0513a442c70c4c205807b94dcfb2f2b3dd9077ceda26d2df8309e44a45cce1dc",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ገ",
+      "file": "audio/fidel/synthetic/u1308.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.845,
+      "sha256": "1922c3bd30180f24f5f9cd17b5e4f8239b51d25eeb4901743318e51b22227eaf",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጉ",
+      "file": "audio/fidel/synthetic/u1309.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.832,
+      "sha256": "86dbd318c0bb68e8cc11fa292f921cc08a223863d03534e934895c2f38c64ae9",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጊ",
+      "file": "audio/fidel/synthetic/u130a.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.822,
+      "sha256": "5166232d74a6f5f1509fc373566032e19f886ed5acd5d8aa6f794e7f46660820",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጋ",
+      "file": "audio/fidel/synthetic/u130b.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.831,
+      "sha256": "ff09ea0c3903817b4b07a1c1ed12694f6d72b9afdb56f3b6b787149a7757a03f",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጌ",
+      "file": "audio/fidel/synthetic/u130c.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.845,
+      "sha256": "8a809558ba2e475092c2159b3c045a25ae8f214fa391e7962009446fb9d2d4f7",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ግ",
+      "file": "audio/fidel/synthetic/u130d.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.799,
+      "sha256": "a4fdcfa21e4f63f0476115e9c0d1ece1d8d7ad804fea1703cc4b3d36937d41c3",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጎ",
+      "file": "audio/fidel/synthetic/u130e.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.831,
+      "sha256": "d3b98710ea9ca08fd3d7daf6af8c7f866f9140a3fd57d0813a8f3ac16407634c",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጠ",
+      "file": "audio/fidel/synthetic/u1320.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.904,
+      "sha256": "0bf1147052448309a2ce8ac3a2000db8c1bd64d83519fc0364591be38613b373",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጡ",
+      "file": "audio/fidel/synthetic/u1321.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.904,
+      "sha256": "aba281979f7defdba1484d16921c78ca6376267429173e1c64e70f61b9cc2dbf",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጢ",
+      "file": "audio/fidel/synthetic/u1322.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.881,
+      "sha256": "01b07685132b12d0f84750de93270669e3c1f558c8fe10b2138fd80df8761a8f",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጣ",
+      "file": "audio/fidel/synthetic/u1323.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.904,
+      "sha256": "ddb118614b67f887bcb644fcf5841302c1b33e0fb252a1579517fcf7d0e70a58",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጤ",
+      "file": "audio/fidel/synthetic/u1324.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.904,
+      "sha256": "4d9f4fe4e328a6bdef6c2b49e06d88e0df5d2c2b65ec84aaf6c1a9e2ca5eb523",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጥ",
+      "file": "audio/fidel/synthetic/u1325.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.858,
+      "sha256": "792ba4872b9b50e323b98efd118631eea4ba82e7c5d9cf2432326ad3bfad878f",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጦ",
+      "file": "audio/fidel/synthetic/u1326.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.904,
+      "sha256": "89076077ba4843222c9b8a8591059fda77c2be19ed5e97ffa5e9ae536c4e0661",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጨ",
+      "file": "audio/fidel/synthetic/u1328.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.927,
+      "sha256": "f6ac0b4ab70db2df9af3c46dcfec36b17c70495f0ef78a575359f628c1364193",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጩ",
+      "file": "audio/fidel/synthetic/u1329.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.927,
+      "sha256": "265ac285a429cf3e249e4ef3d2c4040b8137aaafa23757d7c954dd46cad2d859",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጪ",
+      "file": "audio/fidel/synthetic/u132a.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.903,
+      "sha256": "6d0e8523be032f9bc41cac0d9da2b18d2ed9c34c0af52415d5624521da744934",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጫ",
+      "file": "audio/fidel/synthetic/u132b.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.927,
+      "sha256": "649d972263c78159c2ded70f0b4346c9666cbc8540db8dc2ec6904082de52277",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጬ",
+      "file": "audio/fidel/synthetic/u132c.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.927,
+      "sha256": "33cf43ca503523dd3a3faa8ee26d99a6cc68add3ff36b486684b60afe5790c09",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጭ",
+      "file": "audio/fidel/synthetic/u132d.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.881,
+      "sha256": "80e9ce44ffab657b89f501659c3a3cfca5e33c09a0d053c6fe3eda7128fc9bab",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጮ",
+      "file": "audio/fidel/synthetic/u132e.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.927,
+      "sha256": "32e80ecb3a916f4c3f8d15c7980a7f96502b512831d966e546c9bf070549ac84",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጰ",
+      "file": "audio/fidel/synthetic/u1330.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.908,
+      "sha256": "a2ca8703e58d676ac04b5e48652b803d6d2117cedafd06ee810988a3d80b721d",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጱ",
+      "file": "audio/fidel/synthetic/u1331.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.909,
+      "sha256": "5bb32c58ed6260e82091e28772f4406997387e03c03c977aa0008da8c776930d",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጲ",
+      "file": "audio/fidel/synthetic/u1332.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.885,
+      "sha256": "55e285493382f6287b76a5ccd144fb74f6ca244615ddc1482dac859a267ec6b8",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጳ",
+      "file": "audio/fidel/synthetic/u1333.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.908,
+      "sha256": "f788a2f93245e1537bd2511ff86749809e1e8459396e775077fb5f627dd786b0",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጴ",
+      "file": "audio/fidel/synthetic/u1334.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.908,
+      "sha256": "dbb63be1e4c798762218c2be9c91ca531df7aab0530736588ca9d92961e4b8f2",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጵ",
+      "file": "audio/fidel/synthetic/u1335.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.863,
+      "sha256": "9e598daa75c257c7b637d8d91142f192650294a9d8a6830919714cbbf3bf3f9b",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጶ",
+      "file": "audio/fidel/synthetic/u1336.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.908,
+      "sha256": "bd077a90f015ddb12725a6d84742b3f74fe641f2db38f6ee81327b2dafb4931d",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጸ",
+      "file": "audio/fidel/synthetic/u1338.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 1.008,
+      "sha256": "f3c509be37a2256478acac13d3f49c45d405997f50a019061a85cfacc5a32be2",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጹ",
+      "file": "audio/fidel/synthetic/u1339.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 1.008,
+      "sha256": "c4f34fc828b50f4e594f03b2f8346f069f0c0872b418c4515f0822e0775c957c",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጺ",
+      "file": "audio/fidel/synthetic/u133a.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.984,
+      "sha256": "af001b03605bc0a1a9801fd070087bb0161f929222d118a2c9ca51358075e24b",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጻ",
+      "file": "audio/fidel/synthetic/u133b.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 1.008,
+      "sha256": "c16d8c1b2333c58b1edd6171d8768bf6e0c1ba692ceb3adecb8cbbd1494edbd9",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጼ",
+      "file": "audio/fidel/synthetic/u133c.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 1.008,
+      "sha256": "f5840607c7af62a57bc08c116a10f8bc12da2f6408911daadf392d294eef3271",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጽ",
+      "file": "audio/fidel/synthetic/u133d.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.962,
+      "sha256": "93e7285cf78c629383115d498bd7f5479db5f9541ce957429ab47fbe462c2dc7",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ጾ",
+      "file": "audio/fidel/synthetic/u133e.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 1.008,
+      "sha256": "d09e112d8ed6d693330497fa57f0f725625971b955446c27c87dbc86f8fed001",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፀ",
+      "file": "audio/fidel/synthetic/u1340.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 1.008,
+      "sha256": "f3c509be37a2256478acac13d3f49c45d405997f50a019061a85cfacc5a32be2",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፁ",
+      "file": "audio/fidel/synthetic/u1341.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 1.008,
+      "sha256": "c4f34fc828b50f4e594f03b2f8346f069f0c0872b418c4515f0822e0775c957c",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፂ",
+      "file": "audio/fidel/synthetic/u1342.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.984,
+      "sha256": "af001b03605bc0a1a9801fd070087bb0161f929222d118a2c9ca51358075e24b",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፃ",
+      "file": "audio/fidel/synthetic/u1343.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 1.008,
+      "sha256": "c16d8c1b2333c58b1edd6171d8768bf6e0c1ba692ceb3adecb8cbbd1494edbd9",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፄ",
+      "file": "audio/fidel/synthetic/u1344.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 1.008,
+      "sha256": "f5840607c7af62a57bc08c116a10f8bc12da2f6408911daadf392d294eef3271",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፅ",
+      "file": "audio/fidel/synthetic/u1345.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.962,
+      "sha256": "93e7285cf78c629383115d498bd7f5479db5f9541ce957429ab47fbe462c2dc7",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፆ",
+      "file": "audio/fidel/synthetic/u1346.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 1.008,
+      "sha256": "d09e112d8ed6d693330497fa57f0f725625971b955446c27c87dbc86f8fed001",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፈ",
+      "file": "audio/fidel/synthetic/u1348.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.908,
+      "sha256": "22cd66c8af37a56759c37e961ca963a4bb3cdd14bb2c04795f4523abf18c1036",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፉ",
+      "file": "audio/fidel/synthetic/u1349.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.909,
+      "sha256": "9ed6482b6375c10286cd204ab9f5ed5925c84f2d6c38043474ca306ab18008b5",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፊ",
+      "file": "audio/fidel/synthetic/u134a.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.885,
+      "sha256": "5bc3fe54b3d988881060933e182662c9ba7b145fac9cb1c7aab62502edb02405",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፋ",
+      "file": "audio/fidel/synthetic/u134b.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.908,
+      "sha256": "c13f91498d9d3d81f9d144f83a68061882365ccf6a35af1aa8ed83e070d417b3",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፌ",
+      "file": "audio/fidel/synthetic/u134c.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.909,
+      "sha256": "3de6c004096148eb5e395fdc8adf4280e68587244b6ad4b99a11b2b48ebcc821",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፍ",
+      "file": "audio/fidel/synthetic/u134d.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.863,
+      "sha256": "00f5a1831dfba45511d838d2937ec842bb0c42865281c96a389d157b4b4f3d16",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፎ",
+      "file": "audio/fidel/synthetic/u134e.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.908,
+      "sha256": "9b655418a6850356cbe7071ffbab287ded40d3ad0d435865f772a25769cd90c7",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፐ",
+      "file": "audio/fidel/synthetic/u1350.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.886,
+      "sha256": "cd1667bbea2fddc7c1eb01ab33a9daa19d5b93ad93f5fcf7a22df0e87c1c8952",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፑ",
+      "file": "audio/fidel/synthetic/u1351.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.887,
+      "sha256": "57f761df148e0559000431308f8b3d6786594071bef738ec5e7e77c89d020968",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፒ",
+      "file": "audio/fidel/synthetic/u1352.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.863,
+      "sha256": "3fc7d2cc6558c7519d82b32e4e029d79c483e59a11b1c420f1b4294438cb3222",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፓ",
+      "file": "audio/fidel/synthetic/u1353.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.886,
+      "sha256": "537c27043ef2f80288d983f6f5504895d174465f886e69ec914def4296bc5a16",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፔ",
+      "file": "audio/fidel/synthetic/u1354.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.886,
+      "sha256": "e7c8356b226bc3d44bf3de9394fa62bee2fcaea602809f5b3a3b65b3d71122cb",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፕ",
+      "file": "audio/fidel/synthetic/u1355.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.841,
+      "sha256": "b2251cd0947d4876143f5e0695ae1ec11559674e53a23b3ea2508a9779d505e2",
+      "reviewStatus": "Not teacher-reviewed"
+    },
+    {
+      "glyph": "ፖ",
+      "file": "audio/fidel/synthetic/u1356.wav",
+      "kind": "synthetic",
+      "generator": "eSpeak NG Amharic",
+      "durationSeconds": 0.886,
+      "sha256": "4138a02be1be6e1c77f4bef991f8b0e69084d966a49cd17ab412510006773949",
+      "reviewStatus": "Not teacher-reviewed"
+    }
+  ]
 }
