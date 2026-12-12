@@ -1,5 +1,5 @@
 {
-  "name": "HibreOne — Faith, Language & Heritage",
+  "name": "HibreOne \u2014 Faith, Language & Heritage",
   "short_name": "HibreOne",
   "description": "Tewahedo One and Hibre Academy in one digital heritage platform",
   "start_url": "./index.html",
@@ -15,16 +15,16 @@
       "purpose": "any"
     },
     {
-      "src": "assets/icons/icon-192.png",
+      "src": "assets/icons/hibreone-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "assets/icons/icon-512.png",
+      "src": "assets/icons/hibreone-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ],
   "lang": "en",
