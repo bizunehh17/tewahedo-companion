@@ -114,7 +114,7 @@
     footer { text-align:center; padding:1.5rem 1rem; color:var(--muted); font-size:0.75rem; }
     footer a { color:var(--accent); text-decoration:none; }
    .library-tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem} #libraryView button,#libraryView input,#libraryView select,#libraryView textarea{background:var(--surface2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:.6rem;margin:.25rem} #libraryView textarea,#libraryView input{width:95%} #libraryView img{max-width:100%} .library-paragraph{line-height:1.8;margin:1rem 0} .study-highlight{background:#e6c86c;color:#171717;border-radius:4px} .kidase-choice{display:block;width:100%;text-align:left;margin:.5rem 0;padding:.8rem;color:var(--text);background:var(--surface2);border:1px solid var(--border);border-radius:8px}.kidase-entry{padding:1rem 0;border-bottom:1px solid var(--border)}.kidase-entry p{white-space:pre-wrap;margin:.25rem 0 .75rem}.kidase-entry small{display:block;color:var(--accent)}#kidaseReader button,#kidaseReader select{padding:.5rem;margin:.3rem;background:var(--surface2);color:var(--text);border:1px solid var(--border);border-radius:6px}.kidase-controls{display:flex;flex-wrap:wrap}</style>
-<link rel="stylesheet" href="ui.css?v=57" /><link rel="stylesheet" href="language-academy.css?v=121" /><link rel="stylesheet" href="fidel-handwriting.css?v=128" /><link rel="stylesheet" href="hibreone.css?v=112" /><link rel="icon" type="image/svg+xml" href="assets/icons/hibreone.svg" />
+<link rel="stylesheet" href="ui.css?v=57" /><link rel="stylesheet" href="language-academy.css?v=121" /><link rel="stylesheet" href="fidel-handwriting.css?v=128" /><link rel="stylesheet" href="hibre-account.css?v=129" /><link rel="stylesheet" href="hibreone.css?v=112" /><link rel="icon" type="image/svg+xml" href="assets/icons/hibreone.svg" />
 <meta name="apple-mobile-web-app-capable" content="yes"/>
 <meta name="apple-mobile-web-app-title" content="Tewahedo One"/>
 </head>
@@ -128,7 +128,7 @@
           <p class="geez">ኅብረ · Many languages. One heritage.</p>
         </div>
       </div>
-      <div class="header-actions"><button id="themeToggle" type="button" aria-label="Change reading theme">◐</button><button class="lang-btn" id="langToggle">አማ / EN</button></div>
+      <div class="header-actions"><button id="hibreSignIn" type="button">Sign in · ግባ</button><button id="hibreSignUp" type="button">Sign up · መለያ ፍጠር</button><button id="themeToggle" type="button" aria-label="Change reading theme">◐</button><button class="lang-btn" id="langToggle">አማ / EN</button></div>
     </div>
   </header>
   <main>
@@ -211,7 +211,7 @@
 <script src="kidase-reader.js?v=57"></script><script src="ui.js?v=57"></script><script src="melkiat-reader.js?v=57"></script><script src="architecture.js?v=109"></script><script src="seatat-reader.js?v=57"></script><script src="synax-reader.js?v=57"></script><script src="theology-reader.js?v=57"></script><script src="heritage-pdf.js?v=64"></script><script src="daily-reader.js?v=91"></script><script>
 (function(){const banner=document.getElementById('gabrielFeastBanner');const now=new Date();const day=now.getFullYear()*10000+(now.getMonth()+1)*100+now.getDate();if(day>=20261207&&day<=20261228)banner.hidden=false;if(day>=20261207&&day<=20270102)document.getElementById('tekleFeastBanner').hidden=false;document.getElementById('tekleFeastRead').addEventListener('click',()=>{setTimeout(()=>window.openTekleMahlet?.(),0);});document.getElementById('gabrielFeastRead').addEventListener('click',()=>{setTimeout(()=>window.openGabrielMahlet?.(),0);});})();
 </script>
-<script src="academy-membership.js?v=114"></script><script src="fidel-handwriting.js?v=128"></script><script src="amharic-games.js?v=128"></script><script src="ezra-kids.js?v=116"></script><script src="fidel-garden.js?v=117"></script><script src="amharic-path.js?v=118"></script><script src="amharic-guided.js?v=127"></script><script src="vocabulary-review.js?v=122"></script><script src="vocabulary-path.js?v=123"></script><script src="family-challenges.js?v=125"></script><script src="family-trivia.js?v=125"></script><script src="language-academy.js?v=125"></script><script src="language-reader.js?v=94"></script>
+<script src="account-config.js?v=129"></script><script src="hibre-account.js?v=129"></script><script src="academy-membership.js?v=129"></script><script src="fidel-handwriting.js?v=128"></script><script src="amharic-games.js?v=128"></script><script src="ezra-kids.js?v=116"></script><script src="fidel-garden.js?v=117"></script><script src="amharic-path.js?v=118"></script><script src="amharic-guided.js?v=129"></script><script src="vocabulary-review.js?v=122"></script><script src="vocabulary-path.js?v=123"></script><script src="family-challenges.js?v=125"></script><script src="family-trivia.js?v=125"></script><script src="language-academy.js?v=125"></script><script src="language-reader.js?v=94"></script>
 <script src="ezra-learning.js?v=105"></script><script src="assistant.js?v=105"></script>
 <script src="daily-welcome.js?v=57"></script>
 <script src="courses.js?v=128"></script>
