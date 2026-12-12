@@ -1,0 +1,3 @@
+# Fidel offline audio v108
+
+V107 passed deployment and validation, including all 238 synthetic WAV checks (RMS 1798–3112). V108 adds optional per-group audio downloads in a separate persistent Cache Storage namespace, cached response lookup before network decoding, progress and retry status, and a 2.5-second bounded Web Audio unlock with native fallback. Downloads are explicit, not automatic. Browser storage can be evicted. Native range-based streaming still requires a connection; offline playback uses Web Audio. Existing recordings and progress unchanged. No device speaker or offline browser test performed. No App Store publication.
