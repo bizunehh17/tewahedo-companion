@@ -74,9 +74,34 @@ const exercises=node('div',null,body);let scores=new Map(),count=0;
 function track(id,ok){if(scores.has(id))return;scores.set(id,ok);count++;summary.textContent=count+' / '+total+' completed · '+[...scores.values()].filter(Boolean).length+' correct on first attempt';if(count===total)record('fidel-group-'+g,[...scores.values()].filter(Boolean).length,total);}
 const total=families.length*4;
 const summary=node('p','0 / '+total+' completed',exercises,'la-note');summary.setAttribute('aria-live','polite');
-function sequence(f,holes,id){const card=node('section',null,exercises,'la-exercise');node('h4','Fill '+(holes.length===1?'the missing letter':'the missing letters')+' · ፊደሉን ሙላ',card);const row=node('div',null,card,'la-sequence');const blanks=[];for(const [i,glyph] of f.forms.entries()){const cell=node('span',holes.includes(i)?'□':glyph,row,holes.includes(i)?'la-blank':'la-seq-letter');if(holes.includes(i))blanks.push({cell,glyph});}const opts=node('div',null,card,'la-options');const feedback=node('p','',card);feedback.setAttribute('aria-live','polite');let pos=0,first=true;for(const glyph of shuffled(f.forms))button(opts,glyph,()=>{if(pos>=blanks.length)return;if(glyph===blanks[pos].glyph){blanks[pos].cell.textContent=glyph;blanks[pos].cell.classList.add('la-filled');pos++;if(pos===blanks.length){feedback.textContent='✓ ጎበዝ! Correct!';for(const b of opts.children)b.disabled=true;track(id,first);}else feedback.textContent='Correct. Fill the next blank.';}else{first=false;feedback.textContent='Try again · እንደገና ሞክር';}},'la-letter');}
-function ordering(f,id){const card=node('section',null,exercises,'la-exercise');node('h4','Put the seven letters in order · ፊደላትን በቅደም ተከተል አስቀምጥ',card);const row=node('div',null,card,'la-sequence');const cells=f.forms.map(()=>node('span','□',row,'la-blank'));const opts=node('div',null,card,'la-options'),feedback=node('p','',card);feedback.setAttribute('aria-live','polite');let i=0,first=true;for(const glyph of shuffled(f.forms)){const b=button(opts,glyph,()=>{if(i>=7)return;if(glyph!==f.forms[i]){first=false;feedback.textContent='Try the next letter in order.';return;}cells[i].textContent=glyph;cells[i].classList.add('la-filled');b.disabled=true;i++;if(i===7){feedback.textContent='✓ ጎበዝ!';track(id,first);}},'la-letter');}}
-function recognize(f,id){const card=node('section',null,exercises,'la-exercise');const i=Math.floor(Math.random()*7);node('h4','Choose order '+(i+1)+' · '+orders[i]+' · '+f.base,card);const opts=node('div',null,card,'la-options'),feedback=node('p','',card);feedback.setAttribute('aria-live','polite');let first=true;for(const glyph of shuffled(f.forms)){button(opts,glyph,()=>{if(glyph===f.forms[i]){feedback.textContent='✓ Correct!';for(const b of opts.children)b.disabled=true;track(id,first);}else{first=false;feedback.textContent='Try again.';}},'la-letter');}}
+// A retry resets only the wrong selection, preserving earlier correct answers.
+function retryControl(card,opts,feedback){
+const retry=button(card,'↻ Try again · እንደገና ሞክር',()=>reset(),'la-button la-retry');
+retry.hidden=true;let wrong=null,previous=[];
+function reset(){
+if(!wrong)return;wrong.classList.remove('la-incorrect');
+for(const [b,disabled] of previous)b.disabled=disabled;
+wrong=null;previous=[];retry.hidden=true;
+feedback.textContent='Choose another letter · ሌላ ፊደል ምረጥ';feedback.classList.remove('la-error');
+const next=[...opts.children].find(b=>!b.disabled);if(next)next.focus();
+}
+return {fail(b){if(wrong)return;wrong=b;previous=[...opts.children].map(x=>[x,x.disabled]);b.classList.add('la-incorrect');for(const x of opts.children)x.disabled=true;feedback.textContent='Not quite. Try again! · እንደገና ሞክር';feedback.classList.add('la-error');retry.hidden=false;retry.focus();},locked(){return !!wrong;}};
+}
+function sequence(f,holes,id){
+const card=node('section',null,exercises,'la-exercise');node('h4','Fill '+(holes.length===1?'the missing letter':'the missing letters')+' · ፊደሉን ሙላ',card);
+const row=node('div',null,card,'la-sequence'),blanks=[];
+for(const [i,glyph] of f.forms.entries()){const cell=node('span',holes.includes(i)?'□':glyph,row,holes.includes(i)?'la-blank':'la-seq-letter');if(holes.includes(i))blanks.push({cell,glyph});}
+const opts=node('div',null,card,'la-options'),feedback=node('p','',card);feedback.setAttribute('aria-live','polite');const retry=retryControl(card,opts,feedback);let pos=0,first=true;
+for(const glyph of shuffled(f.forms)){const b=button(opts,glyph,()=>{if(retry.locked()||pos>=blanks.length)return;if(glyph!==blanks[pos].glyph){first=false;retry.fail(b);return;}blanks[pos].cell.textContent=glyph;blanks[pos].cell.classList.add('la-filled');b.disabled=true;pos++;if(pos===blanks.length){feedback.textContent='✓ ጎበዝ! Correct!';for(const x of opts.children)x.disabled=true;track(id,first);}else feedback.textContent='Correct. Fill the next blank.';},'la-letter');}
+}
+function ordering(f,id){
+const card=node('section',null,exercises,'la-exercise');node('h4','Put the seven letters in order · ፊደላትን በቅደም ተከተል አስቀምጥ',card);const row=node('div',null,card,'la-sequence');const cells=f.forms.map(()=>node('span','□',row,'la-blank'));const opts=node('div',null,card,'la-options'),feedback=node('p','',card);feedback.setAttribute('aria-live','polite');const retry=retryControl(card,opts,feedback);let i=0,first=true;
+for(const glyph of shuffled(f.forms)){const b=button(opts,glyph,()=>{if(retry.locked()||i>=7)return;if(glyph!==f.forms[i]){first=false;retry.fail(b);return;}cells[i].textContent=glyph;cells[i].classList.add('la-filled');b.disabled=true;i++;if(i===7){feedback.textContent='✓ ጎበዝ!';track(id,first);}else feedback.textContent='Correct. Choose the next letter.';},'la-letter');}
+}
+function recognize(f,id){
+const card=node('section',null,exercises,'la-exercise');const i=Math.floor(Math.random()*7);node('h4','Choose order '+(i+1)+' · '+orders[i]+' · '+f.base,card);const opts=node('div',null,card,'la-options'),feedback=node('p','',card);feedback.setAttribute('aria-live','polite');const retry=retryControl(card,opts,feedback);let first=true,done=false;
+for(const glyph of shuffled(f.forms)){const b=button(opts,glyph,()=>{if(done||retry.locked())return;if(glyph===f.forms[i]){done=true;feedback.textContent='✓ Correct!';for(const x of opts.children)x.disabled=true;track(id,first);}else{first=false;retry.fail(b);}},'la-letter');}
+}
 for(const [i,f] of families.entries()){node('h4',f.base+' · Family '+(g*4+i+1),exercises);const holes=shuffled([0,1,2,3,4,5,6]);sequence(f,[holes[0]],i+'-one');sequence(f,holes.slice(1,3).sort((a,b)=>a-b),i+'-two');ordering(f,i+'-order');recognize(f,i+'-recognize');}
 const controls=node('div',null,body,'la-tools');button(controls,'New practice questions',()=>show(g));if(g>0)button(controls,'← Previous group',()=>show(g-1));if(g<groups.length-1)button(controls,'Next group →',()=>show(g+1));link(controls,'Full course & handwriting','courses');
 }
