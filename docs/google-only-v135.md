@@ -1,0 +1,2 @@
+# Google-only sign-in
+Google remains enabled for the previously verified adult account pilot. Microsoft sign-in is disabled and hidden in the HibreOne client; the existing integration remains available for later reactivation. Email OTP and public registration remain disabled. Supabase provider settings were not modified. No new paid service or domain was ordered. Use https://bizunehh17.github.io/tewahedo-companion/?account_pilot=1 to test.
