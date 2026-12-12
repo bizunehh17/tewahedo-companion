@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "categories": [
     {
       "id": "books",
@@ -45,5 +45,20 @@
     }
   ],
   "products": [],
-  "note": "Proposed categories only; no non-book items listed for sale yet. Existing author books are sourced from content/textbooks/catalog.json. Add only owner-approved products with accurate pricing, availability and retailer details."
+  "note": "Proposed categories only; no non-book items listed for sale yet. Existing author books are sourced from content/textbooks/catalog.json. Add only owner-approved products with accurate pricing, availability and retailer details.",
+  "sellers": [
+    {
+      "id": "hibreone",
+      "name": "HibreOne",
+      "status": "pending-merchant-setup"
+    }
+  ],
+  "checkout": {
+    "enabled": false,
+    "providers": [
+      "stripe",
+      "paypal"
+    ],
+    "note": "Only owner-approved hosted product links. Never store API secrets or customer payment details here."
+  }
 }

@@ -7,6 +7,8 @@ on:
       - 'architecture.js'
       - 'hibreone.css'
       - 'hibre-search.js'
+      - 'hibre-shop.js'
+      - 'content/shop/**'
       - 'assistant.js'
       - 'language-academy.js'
       - 'language-academy.css'
@@ -24,7 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Syntax checks
-        run: node --check app.js && node --check architecture.js && node --check courses.js && node --check language-academy.js && node --check sw.js && node --check hibre-search.js && node --check assistant.js && node --check ezra-learning.js
+        run: node --check app.js && node --check architecture.js && node --check courses.js && node --check language-academy.js && node --check sw.js && node --check hibre-search.js && node --check assistant.js && node --check ezra-learning.js && node --check hibre-shop.js
       - name: Check Fidel WAV signal and integrity
         run: python3 scripts/check-fidel-wave.py
       - name: Regression tests
