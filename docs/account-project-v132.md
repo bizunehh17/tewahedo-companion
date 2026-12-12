@@ -1,0 +1,2 @@
+# HibreOne project connection
+Owner supplied the Supabase project URL and public publishable key; both are configured in account-config.js. Administrative access has not been granted or verified. Authentication remains disabled until the privacy notice, provider credentials, redirects and security controls have been configured and tested. No email, Google, Microsoft, payment, or cloud progress service is activated by this commit. Never expose secret/service-role credentials. See docs/social-auth-v131.md and docs/account-setup-v129.md.
