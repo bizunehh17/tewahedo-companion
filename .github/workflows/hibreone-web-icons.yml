@@ -1,0 +1,60 @@
+name: HibreOne web installation icons
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/hibreone-web-icons.yml'
+      - 'assets/icons/hibreone.svg'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hibreone-web-icons
+  cancel-in-progress: false
+jobs:
+  icons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Render new logo to web installation PNGs
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y librsvg2-bin
+          for size in 180 192 512; do
+            rsvg-convert -w "$size" -h "$size" assets/icons/hibreone.svg -o "assets/icons/hibreone-$size.png"
+          done
+          python3 - <<'PY'
+          import struct
+          from pathlib import Path
+          for size in (180,192,512):
+              p=Path(f'assets/icons/hibreone-{size}.png')
+              b=p.read_bytes()
+              assert b[:8]==b'\x89PNG\r\n\x1a\n'
+              assert struct.unpack('>II',b[16:24])==(size,size)
+          PY
+      - name: Apply new icons without deleting legacy assets
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('manifest.json')
+          m=json.loads(p.read_text())
+          m['icons']=[{'src':'assets/icons/hibreone.svg','sizes':'any','type':'image/svg+xml','purpose':'any'}]+[{'src':f'assets/icons/hibreone-{n}.png','sizes':f'{n}x{n}','type':'image/png','purpose':'any'} for n in (192,512)]
+          p.write_text(json.dumps(m,indent=2)+'\n')
+          h=Path('index.html')
+          h.write_text(h.read_text().replace('rel="apple-touch-icon" href="assets/icons/icon-192.png"','rel="apple-touch-icon" href="assets/icons/hibreone-180.png"'))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config http.version HTTP/1.1
+          git add assets/icons/hibreone-*.png manifest.json index.html
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Add HibreOne web installation icons"
+          for n in 1 2 3 4 5; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            sleep $((n*5))
+          done
+          exit 1
