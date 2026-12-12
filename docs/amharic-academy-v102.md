@@ -1,0 +1,3 @@
+# Amharic Academy v102
+
+Dedicated academy panel, bilingual persistent navigation, original green/gold/ivory home design with typographic Fidel motif, direct alphabet/word/number/reading/grammar/dictionary/game/audio/conversation/assessment/progress navigation, return to main app. Amharic-English dictionary is a searchable view of the existing starter dataset, not a new large corpus. Existing multilingual language center remains separate. Existing audio, Fidel retry behavior, and local learning progress retained. No copied branding, photos, subscriptions or accounts. Responsive rules support desktop and small screens; actual browser/iOS layout testing still pending.

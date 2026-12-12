@@ -25,7 +25,7 @@ const question=row=>({prompt:row[0],correct:row[1],choices:shuffled(row.slice(1)
 const mathQuestion=n=>({prompt:'Which Ethiopic numeral means '+n+'?',correct:numeral(n),choices:options(numeral(n),[numeral(n+1),numeral(n+2),numeral(Math.max(1,n-1)),numeral(n+10)])});
 const pure={numeral,normalize,options,vocabQuestions,grammar,stories};
 if(typeof module!=='undefined'&&module.exports){module.exports=pure;return;}
-const rootId='languageView';let generation=0,memory={};let dataset,fidel;
+const rootId='amharicAcademyView';let generation=0,memory={};let dataset,fidel;
 function state(){try{const raw=JSON.parse(localStorage.getItem(key)||'{}');return raw&&typeof raw==='object'&&!Array.isArray(raw)?raw:memory;}catch{return memory;}}
 function record(id,score,total){const s=state(),old=s[id]||{};s[id]={attempts:(Number(old.attempts)||0)+1,best:Math.max(Number(old.best)||0,total?Math.round(score*100/total):0),last:new Date().toISOString().slice(0,10)};memory=s;try{localStorage.setItem(key,JSON.stringify(s));}catch{}}
 function node(tag,text,parent,cls){const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;if(parent)parent.append(e);return e;}
@@ -36,7 +36,45 @@ function words(){return dataset||(dataset=load('./content/languages/starter-dict
 function letters(){return fidel||(fidel=load('./content/courses/fidel.json').catch(e=>{fidel=null;throw e}));}
 function notice(p){node('p','Original learning activities and draft vocabulary; language teachers should review. No paid service or account is required.',p,'la-note');}
 function link(p,title,dest){button(p,title,()=>window.openAppSection?.(dest));}
-function home(p){const hero=node('div',null,p,'la-hero');node('span','TEWAHEDO ONE · LEARNING ACADEMY',hero,'la-eyebrow');node('h2','የቋንቋና ሥነ ጽሑፍ ማዕከል',hero);node('p','Learn, practice and grow · በደስታ እንማር',hero);const grid=node('div',null,p,'la-grid');for(const [id,glyph,title,desc] of sections){const b=button(grid,'',()=>open(id),'la-tile');node('span',glyph,b,'la-glyph');node('strong',title,b);node('span',desc,b,'la-tile-desc');}const tools=node('div',null,p,'la-tools');link(tools,'Dictionary · መዝገበ ቃላት','languages');link(tools,'Translation · ትርጉም','translate');link(tools,'Geʽez · ግዕዝ','geez-lexicon');link(tools,'Qine · ቅኔ','qine');link(tools,'Full courses & handwriting','courses');link(tools,'EzraGPT','assistant');notice(p);}
+const academyNav=[
+ ['home','Home','መነሻ'],['fidel','Alphabet','ፊደል'],['words','Words','ቃላት'],['numbers','Numbers','ቁጥሮች'],['reading','Reading','ንባብ'],['grammar','Grammar','ሰዋስው'],['dictionary','Dictionary','መዝገበ ቃላት'],['games','Games','ጨዋታ'],['audio','Audio','ድምፅ'],['fsi','Conversation','ንግግር'],['placement','Assessment','ምዘና'],['progress','Progress','ውጤት']
+];
+function academyHeader(shell,mode){
+const head=node('div',null,shell,'la-academy-header');const top=node('div',null,head,'la-academy-top');
+const brand=button(top,'',()=>open('home'),'la-academy-brand');node('span','ፊ',brand,'la-academy-mark');const name=node('span',null,brand);node('strong','Amharic Academy',name);node('small','የአማርኛ ቋንቋ ማዕከል · TEWAHEDO ONE',name);
+button(top,'← Tewahedo One',()=>window.openAppSection?.('today'),'la-exit');
+const nav=node('nav',null,head,'la-academy-nav');nav.setAttribute('aria-label','Amharic Academy navigation');
+for(const [id,en,am] of academyNav){const item=button(nav,'',()=>open(id),'la-nav-item');node('strong',en,item);const sub=node('span',am,item);sub.lang='am';if(id===mode)item.setAttribute('aria-current','page');}
+}
+function home(p){
+const hero=node('section',null,p,'la-home-hero'),intro=node('div',null,hero,'la-home-intro');
+node('span','TEWAHEDO ONE · LANGUAGE & HERITAGE',intro,'la-eyebrow');
+node('h1','አማርኛን በደስታ እንማር!',intro).lang='am';node('h2','Discover Amharic, one letter at a time.',intro);
+node('p','ፊደላትን፣ ቃላትን፣ ቁጥሮችንና ሰዋስውን በንባብ፣ በማዳመጥና በጨዋታ እንለማመድ።',intro).lang='am';
+node('p','Build confidence in reading, writing and listening through free interactive lessons and practice. For children, families and learners of all ages.',intro);
+const actions=node('div',null,intro,'la-home-actions');button(actions,'Start learning · ጀምር →',()=>open('fidel'),'la-primary');button(actions,'Browse lessons · ትምህርቶች',()=>p.querySelector('.la-home-lessons')?.scrollIntoView({behavior:'smooth',block:'start'}),'la-secondary');
+const art=node('div',null,hero,'la-home-art');art.setAttribute('aria-hidden','true');
+const motif=node('div',null,art,'la-art-motif');node('span','ሀ',motif,'la-art-large');node('span','ለ',motif,'la-art-mid');node('span','መ',motif,'la-art-small');
+const speech=node('div',null,art,'la-art-speech');node('strong','ሰላም!',speech);node('span','Hello!',speech);
+node('p','ፊደል  •  ቃላት  •  ንባብ',art,'la-art-label');
+const strip=node('div',null,p,'la-home-strip');for(const [big,small] of [['34','Fidel families'],['136','Fidel activities'],['Free','No subscription']]){const stat=node('div',null,strip);node('strong',big,stat);node('span',small,stat);}
+const assessment=node('section',null,p,'la-home-assessment'),copy=node('div',null,assessment);node('span','START AT YOUR LEVEL · ምዘና',copy,'la-kicker');node('h2','Find your starting point',copy);node('p','አጭር የደረጃ ምዘና · Ten practice questions with immediate results and a suggested learning path.',copy);
+button(assessment,'Take the quick check →',()=>open('placement'),'la-primary');
+const lessons=node('section',null,p,'la-home-lessons');node('span','LEARN AT YOUR OWN PACE',lessons,'la-kicker');node('h2','Choose your next lesson · ትምህርት ምረጥ',lessons);
+const grid=node('div',null,lessons,'la-grid');
+const order=['fidel','words','numbers','reading','grammar','dictionary','games','audio','fsi','progress'];
+for(const [i,id] of order.entries()){const data=sections.find(x=>x[0]===id)||['dictionary','ቃ','መዝገበ ቃላት','Amharic–English dictionary'];const [,glyph,title,desc]=data;const tile=button(grid,'',()=>open(id),'la-tile la-home-tile');tile.dataset.tone=String(i%4);node('span',glyph,tile,'la-glyph');node('strong',title,tile).lang='am';node('span',desc,tile,'la-tile-desc');node('span','Explore →',tile,'la-tile-arrow');}
+const more=node('section',null,p,'la-home-more');node('h2','Explore the wider Tewahedo One library',more);node('p','Continue with other languages, full courses and heritage resources.',more);
+const tools=node('div',null,more,'la-tools');link(tools,'Multilingual dictionary','languages');link(tools,'Translation · ትርጉም','translate');link(tools,'Geʽez · ግዕዝ','geez-lexicon');link(tools,'Qine · ቅኔ','qine');link(tools,'Full courses & handwriting','courses');link(tools,'EzraGPT','assistant');notice(p);
+}
+async function renderAcademyDictionary(p,token){
+const d=await words();if(token!==generation)return;
+node('h2','መዝገበ ቃላት · Amharic–English dictionary',p);node('p',d.notice,p,'la-note');
+const label=node('label','Search a word in Amharic or English',p),input=node('input',null,label);input.type='search';input.placeholder='ውኃ / water';input.setAttribute('aria-label','Search Amharic or English');input.style.width='100%';
+const status=node('p','',p);status.setAttribute('aria-live','polite');const results=node('div',null,p);
+function draw(){results.replaceChildren();const q=normalize(input.value);const hits=[...d.entries,...d.phrases].filter(r=>r.terms.am&&r.terms.en&&(!q||normalize(r.terms.am).includes(q)||normalize(r.terms.en).includes(q)));status.textContent=hits.length+' matching entries';for(const r of hits){const c=node('div',null,results,'la-dictionary-row');node('strong',r.terms.am,c).lang='am';node('span',r.terms.en,c).lang='en';}if(!hits.length)node('p','No matching entry in the starter dictionary.',results);}
+input.addEventListener('input',draw);draw();
+}
 function quiz(p,id,qs,onBack){p.replaceChildren();if(!qs.length){node('p','No questions available for this selection.',p);button(p,'Back',onBack);return;}let i=0,score=0;function draw(){p.replaceChildren();const bar=node('progress',null,p);bar.max=qs.length;bar.value=i;bar.setAttribute('aria-label','Quiz progress');if(i===qs.length){record(id,score,qs.length);node('h3','ውጤት · '+score+' / '+qs.length,p);node('p',id==='placement'?(score>=8?'Suggested next step: elementary practice.':score>=5?'Suggested next step: beginner review.':'Suggested next step: start with Fidel and basic words.')+' This short check is not a validated placement examination.':'Practice complete! ጎበዝ!',p);button(p,'Try again',()=>quiz(p,id,shuffled(qs),onBack));button(p,'Back',onBack);return;}const q=qs[i];node('p','Question '+(i+1)+' of '+qs.length,p,'la-note');node('h3',q.prompt,p);const grid=node('div',null,p,'la-options'),feedback=node('p','',p);feedback.setAttribute('aria-live','polite');let answered=false;for(const v of q.choices){button(grid,v,()=>{if(answered)return;answered=true;const correct=v===q.correct;if(correct)score++;for(const b of grid.children){b.disabled=true;if(b.textContent===q.correct)b.classList.add('la-correct');}feedback.textContent=correct?'✓ ትክክል! Correct.':'Answer: '+q.correct;button(p,'Next →',()=>{i++;draw();});});}}draw();}
 async function renderFidel(p,token){
 const d=await letters();const fallback=await load('./content/audio/fidel/synthetic/index.json').catch(()=>({records:[]}));if(token!==generation)return;
@@ -163,6 +201,6 @@ input.addEventListener('input',()=>{page=0;draw();});filter.addEventListener('ch
 const panel=p.closest('.panel');const observer=new MutationObserver(()=>{if(!p.isConnected||(panel&&!panel.classList.contains('active'))){if(player)player.pause();observer.disconnect();}});observer.observe(document.getElementById(rootId),{childList:true});if(panel)observer.observe(panel,{attributes:true,attributeFilter:['class']});
 }
 function progress(p){node('h2','ውጤት · Learning progress',p);node('p','Progress is stored on this device only. It is not an account or school record.',p,'la-note');const s=state(),names={...Object.fromEntries(sections.map(x=>[x[0],x[2]])),spelling:'Spelling',sentence:'Sentence order','listening-word':'Word listening','listening-letter':'Fidel listening'};for(const k of Object.keys(s))if(/^fidel-group-[0-8]$/.test(k))names[k]='Fidel group '+(Number(k.split('-').pop())+1);const ids=Object.keys(s).filter(k=>names[k]&&s[k]?.attempts);if(!ids.length)node('p','Complete an activity to see your results here.',p);for(const id of ids){const r=s[id];node('p',names[id]+' · '+r.attempts+' attempts · Best '+r.best+'% · '+r.last,p,'la-detail');}button(p,'Clear this device’s learning progress',()=>{if(!window.confirm('Clear Language Academy practice results on this device?'))return;memory={};try{localStorage.removeItem(key);}catch{}open('progress');});}
-async function open(mode='home'){const root=document.getElementById(rootId);if(!root)return;const token=++generation;root.replaceChildren();const shell=node('div',null,root,'la-shell');if(mode==='home'){home(shell);return;}button(shell,'← Language Academy · ተመለስ',()=>open('home'));const p=node('div',null,shell);try{if(mode==='fidel')await renderFidel(p,token);else if(mode==='words')await renderWords(p,token);else if(mode==='audio')await renderAudio(p,token);else if(mode==='fsi')await renderFsi(p,token);else if(mode==='numbers')renderNumbers(p);else if(mode==='reading')renderReading(p);else if(mode==='grammar')renderGrammar(p);else if(mode==='games')await renderGames(p,token);else if(mode==='placement')await placement(p,token);else if(mode==='progress')progress(p);else home(p);}catch(e){if(token===generation){p.replaceChildren();node('p','Learning resources unavailable. Connect once to download the offline content.',p);button(p,'Retry',()=>open(mode));}}}
+async function open(mode='home'){const root=document.getElementById(rootId);if(!root)return;const token=++generation;root.replaceChildren();const shell=node('div',null,root,'la-shell la-amharic-shell');academyHeader(shell,mode);const p=node('div',null,shell,'la-academy-content');window.scrollTo(0,0);if(mode==='home'){home(p);return;}try{if(mode==='fidel')await renderFidel(p,token);else if(mode==='words')await renderWords(p,token);else if(mode==='dictionary')await renderAcademyDictionary(p,token);else if(mode==='audio')await renderAudio(p,token);else if(mode==='fsi')await renderFsi(p,token);else if(mode==='numbers')renderNumbers(p);else if(mode==='reading')renderReading(p);else if(mode==='grammar')renderGrammar(p);else if(mode==='games')await renderGames(p,token);else if(mode==='placement')await placement(p,token);else if(mode==='progress')progress(p);else home(p);}catch(e){if(token===generation){p.replaceChildren();node('p','Learning resources unavailable. Connect once to download the offline content.',p);button(p,'Retry',()=>open(mode));}}}
 window.openInteractiveAcademy=open;
 })();
