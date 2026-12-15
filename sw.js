@@ -1,8 +1,10 @@
-const CACHE_NAME = 'tewahedo-v158';
+const CACHE_NAME = 'tewahedo-v159';
 const ASSETS = [
+  "./academy-growth.js?v=159",
+  "./academy-growth.css?v=159",
   "./amharic-skills.js?v=156",
   "./account-config.js?v=139",
-  "./hibre-account.js?v=155",
+  "./hibre-account.js?v=159",
   "./hibre-account.css?v=155",
   "./fidel-handwriting.js?v=128",
   "./fidel-handwriting.css?v=128",
@@ -16,7 +18,7 @@ const ASSETS = [
   "./ezra-kids.js?v=116",
   "./amharic-guided.js?v=130",
   "./amharic-games.js?v=128",
-  "./academy-membership.js?v=139",
+  "./academy-membership.js?v=159",
   "./content/shop/catalog.json",
   "./hibre-shop.js?v=111",
   "./content/textbooks/catalog.json",
@@ -29,7 +31,7 @@ const ASSETS = [
   "./content/audio/fidel/synthetic/index.json",
   "./content/audio/fsi/index.json",
   "./content/audio/fidel/lingualibre-index.json",
-  "./language-academy.js?v=156",
+  "./language-academy.js?v=159",
   "./language-academy.css?v=158",
   "./language-reader.js?v=94",
   "./content/languages/starter-dictionary.json",
@@ -359,7 +361,7 @@ const ASSETS = [
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(async cache => {
-    await cache.addAll(["./index.html","./account-config.js?v=139","./hibre-account.js?v=155","./hibre-account.css?v=155","./fidel-handwriting.js?v=128","./fidel-handwriting.css?v=128","./family-challenges.js?v=125","./vocabulary-path.js?v=123","./vocabulary-review.js?v=122","./family-trivia.js?v=125","./amharic-path.js?v=118","./fidel-garden.js?v=117","./ezra-kids.js?v=116","./amharic-guided.js?v=130","./amharic-games.js?v=128","./academy-membership.js?v=139","./ezra-learning.js?v=145","./hibre-search.js?v=104","./hibreone.css?v=157","./assets/icons/hibreone.svg","./language-academy.js?v=156","./language-academy.css?v=158","./content/courses/fidel.json","./courses.js?v=157","./language-reader.js?v=94","./assistant.js?v=145","./app.js?v=103","./architecture.js?v=157","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
+    await cache.addAll(["./index.html","./academy-growth.js?v=159","./academy-growth.css?v=159","./account-config.js?v=139","./hibre-account.js?v=159","./hibre-account.css?v=155","./fidel-handwriting.js?v=128","./fidel-handwriting.css?v=128","./family-challenges.js?v=125","./vocabulary-path.js?v=123","./vocabulary-review.js?v=122","./family-trivia.js?v=125","./amharic-path.js?v=118","./fidel-garden.js?v=117","./ezra-kids.js?v=116","./amharic-guided.js?v=130","./amharic-games.js?v=128","./academy-membership.js?v=159","./ezra-learning.js?v=145","./hibre-search.js?v=104","./hibreone.css?v=157","./assets/icons/hibreone.svg","./language-academy.js?v=159","./language-academy.css?v=158","./content/courses/fidel.json","./courses.js?v=157","./language-reader.js?v=94","./assistant.js?v=145","./app.js?v=103","./architecture.js?v=157","./ui.css?v=57","./content/languages/starter-dictionary.json","./content/languages/qine-foundations.json"]);
     await Promise.allSettled(ASSETS.map(async path=>{if(!await cache.match(path))await cache.add(path);}));
   }).then(() => self.skipWaiting()));
 });

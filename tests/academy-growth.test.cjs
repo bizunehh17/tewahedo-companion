@@ -1,0 +1,9 @@
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const {plans,offer,validCode,validRoute}=require('../academy-growth.js');
+const read=f=>fs.readFileSync(path.join(__dirname,'..',f),'utf8');
+test('monthly plans use approved rates and learner counts',()=>assert.deepEqual(plans.map(p=>[p.id,p.price,p.learners]),[['individual',699,1],['family',999,4]]));
+test('growth offers use approved trial and discount terms',()=>assert.deepEqual(offer,{trialDays:7,referralPercent:20,partnerPercent:20}));
+test('referrals accept UUIDs and reject personal data and scripts',()=>{assert.equal(validCode('aabbccdd-1234-5678-90ab-aabbccddee01'),true);for(const x of ['','<script>','adult@example.com','../',null])assert.equal(validCode(x),false);});
+test('landing routes allow only known destinations',()=>{for(const x of ['academy','faith','partners','referrals'])assert.equal(validRoute(x),true);assert.equal(validRoute('javascript:alert(1)'),false);});
+test('growth is cached and checkout is not represented as active',()=>{const index=read('index.html'),sw=read('sw.js'),js=read('academy-growth.js');assert.match(index,/id="hibre-growth"/);for(const asset of ['academy-growth.js?v=159','academy-growth.css?v=159']){assert.ok(index.includes(asset));assert.ok(sw.includes(asset));}assert.match(js,/Checkout is not yet active/);assert.match(index,/Faith resources remain free/);});
+test('partner application form and local referral state are private by design',()=>{const js=read('academy-growth.js');assert.match(js,/Do not enter children/);assert.match(js,/Application received. Status: pending review/);assert.match(js,/No discount has been granted/);assert.match(read('hibre-account.js'),/Authorization:'Bearer '\+token/);});

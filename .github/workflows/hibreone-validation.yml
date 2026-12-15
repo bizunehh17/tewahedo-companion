@@ -1,6 +1,8 @@
 name: HibreOne validation
 on:
   push:
+    branches: [main, academy-growth-v159]
+  pull_request:
     branches: [main]
   workflow_dispatch:
 permissions:
