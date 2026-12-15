@@ -2,38 +2,6 @@ name: HibreOne validation
 on:
   push:
     branches: [main]
-    paths:
-      - 'index.html'
-      - 'architecture.js'
-      - 'hibreone.css'
-      - 'hibre-search.js'
-      - 'hibre-shop.js'
-      - 'content/shop/**'
-      - 'assistant.js'
-      - 'language-academy.js'
-      - 'amharic-games.js'
-      - 'fidel-handwriting.js'
-      - 'fidel-handwriting.css'
-      - 'courses.js'
-      - 'amharic-guided.js'
-      - 'amharic-path.js'
-      - 'family-trivia.js'
-      - 'family-challenges.js'
-      - 'vocabulary-review.js'
-      - 'vocabulary-path.js'
-      - 'content/languages/family-vocabulary-review.json'
-      - 'ezra-kids.js'
-      - 'fidel-garden.js'
-      - 'academy-membership.js'
-      - 'account-config.js'
-      - 'hibre-account.js'
-      - 'hibre-account.css'
-      - 'language-academy.css'
-      - 'scripts/check-fidel-wave.py'
-      - 'ezra-learning.js'
-      - 'sw.js'
-      - 'manifest.json'
-      - 'tests/**'
   workflow_dispatch:
 permissions:
   contents: read
@@ -43,8 +11,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Syntax checks
-        run: node --check app.js && node --check architecture.js && node --check courses.js && node --check language-academy.js && node --check sw.js && node --check hibre-search.js && node --check assistant.js && node --check ezra-learning.js && node --check hibre-shop.js && node --check amharic-games.js && node --check academy-membership.js && node --check amharic-guided.js && node --check ezra-kids.js && node --check fidel-garden.js && node --check amharic-path.js && node --check family-trivia.js && node --check vocabulary-review.js && node --check vocabulary-path.js && node --check family-challenges.js && node --check fidel-handwriting.js && node --check account-config.js && node --check hibre-account.js
+        run: for file in *.js; do node --check "$file" || exit 1; done
       - name: Check Fidel WAV signal and integrity
         run: python3 scripts/check-fidel-wave.py
       - name: Regression tests
-        run: node --test tests/hibreone.test.cjs tests/language-academy.test.cjs tests/language-reader.test.cjs tests/ezra-learning.test.cjs tests/amharic-games.test.cjs tests/amharic-guided.test.cjs tests/ezra-kids.test.cjs tests/fidel-garden.test.cjs tests/amharic-path.test.cjs tests/family-trivia.test.cjs tests/vocabulary-review.test.cjs tests/vocabulary-path.test.cjs tests/family-challenges.test.cjs tests/fidel-handwriting.test.cjs tests/hibre-account.test.cjs
+        run: node --test tests/*.test.cjs
