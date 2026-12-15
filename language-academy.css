@@ -27,7 +27,7 @@ main:has(#panel-amharic-academy.active){max-width:1240px;width:100%;padding:clam
 .la-home-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
 .la-amharic-shell button.la-primary,.la-amharic-shell button.la-secondary{min-height:46px;padding:.7rem 1.1rem;border-radius:11px;font-weight:700;white-space:normal}
 .la-amharic-shell button.la-primary{background:#f4cb7b;color:#2e2515;border:1px solid #f4cb7b}
-.la-amharic-shell button.la-secondary{background:transparent;color:#fffdf3;border:1px solid #d7e8da}
+.la-amharic-shell button.la-secondary{background:#eef5ec;color:#193f38;border:1px solid #b7c9bc}.la-amharic-shell .la-home-hero button.la-secondary{background:transparent;color:#fffdf3;border:1px solid #d7e8da}
 .la-home-art{position:relative;min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.85rem;background:#ffffff0c;border:1px solid #ffffff30;border-radius:18px;padding:1.1rem}
 .la-art-motif{display:flex;align-items:center;justify-content:center;gap:.4rem;transform:rotate(-4deg)}
 .la-art-motif span{display:grid;place-items:center;border-radius:16px;box-shadow:0 8px 20px #102e2840;font-weight:700;line-height:1}
@@ -74,3 +74,6 @@ main:has(#panel-amharic-academy.active){max-width:1240px;width:100%;padding:clam
 
 /* Hibre daily learning */
 .hm-hero{display:block;background:#193f38;color:#fff;padding:clamp(1rem,4vw,1.5rem);border-radius:18px;margin:.75rem 0}.hm-hero h3,.hm-hero p{color:#fff!important;margin:.4rem 0}.hm-hero progress{display:block;width:100%;height:12px;accent-color:#9be0b7}.hm-task{display:grid;gap:.45rem;margin:.75rem 0;padding:1rem;background:var(--surface,#fff);color:var(--text,#193f38);border:1px solid var(--border,#b5ccc1);border-radius:16px}.hm-task p{margin:.1rem 0}.hm-task button{min-height:48px;justify-self:start}.hm-task strong{overflow-wrap:anywhere}
+
+/* Visible lesson navigation on the Academy's light surface. */
+.la-amharic-shell .la-nav-more button.la-secondary{background:#eef5ec;color:#193f38;border:1px solid #b7c9bc;font-size:clamp(.9rem,1.25vw,1.05rem);line-height:1.5;min-height:52px}.la-amharic-shell .la-nav-more button.la-secondary:hover{background:#dbece0;color:#14372e}.la-amharic-shell .la-nav-more button.la-secondary[aria-current=page]{background:#193f38;color:#fff;border-color:#193f38}.la-amharic-shell .la-nav-more button.la-secondary:focus-visible{outline:3px solid #147e70;outline-offset:2px}
