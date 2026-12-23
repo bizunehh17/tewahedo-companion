@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tewahedo-v158';
+const CACHE_NAME = 'tewahedo-v158-directory2';
 const ASSETS = [
   "./amharic-skills.js?v=156",
   "./account-config.js?v=139",
@@ -180,7 +180,7 @@ const ASSETS = [
   "./",
   "./index.html",
   "./mezmur.js?v=5",
-  "./church-directory.js?v=1",
+  "./church-directory.js?v=2",
   "./content/mezmur/catalog.json",
   "./content/churches/us-directory.json",
   "./content/churches/us-leadership.json",

@@ -3,18 +3,18 @@
   "source": "US Ethiopian Orthodox Church Directory workbook, December 2026; reported roles, not independently reverified",
   "stats": {
     "churches": 344,
-    "withLeadership": 74,
-    "leadershipRows": 317,
+    "withLeadership": 75,
+    "leadershipRows": 326,
     "withPresident": 15,
     "withDirector": 22,
     "withCouncil": 27,
     "skipped": 279,
     "corporateChurches": 64,
-    "parishChurches": 4,
-    "officialRosterChurches": 4,
+    "parishChurches": 5,
+    "officialRosterChurches": 5,
     "corporateRows": 260,
-    "parishRows": 30,
-    "otherRows": 27
+    "parishRows": 38,
+    "otherRows": 28
   },
   "records": {
     "US-AL-07147DB2": {
@@ -3223,6 +3223,15 @@
           "evidence": "Official parish roster",
           "body": "other",
           "verification": "Official parish roster reference; verify current membership"
+        },
+        {
+          "name": "Melake Berhan Merigeta Senay Alimaw",
+          "role": "Head priest",
+          "period": "Term not published",
+          "evidence": "Parish leadership page",
+          "source": "https://holytrinityeotccharlotte.org/clergy-%E1%8A%AB%E1%88%85%E1%8A%93%E1%89%B5/",
+          "body": "other",
+          "verification": "Workbook source reference; term as reported"
         }
       ],
       "council": {
@@ -4230,13 +4239,86 @@
       }
     },
     "US-WA-SJB2026": {
-      "leaders": [],
+      "leaders": [
+        {
+          "name": "Fr Girum Kassie",
+          "role": "Chairman",
+          "period": "Term not published",
+          "evidence": "Official parish council roster",
+          "source": "https://dssjb.com/about",
+          "body": "parish",
+          "verification": "Parish website reviewed December 23, 2026"
+        },
+        {
+          "name": "Mikiyas Abera",
+          "role": "Vice Chairman",
+          "period": "Term not published",
+          "evidence": "Official parish council roster",
+          "source": "https://dssjb.com/about",
+          "body": "parish",
+          "verification": "Parish website reviewed December 23, 2026"
+        },
+        {
+          "name": "Emebet Juffar",
+          "role": "Secretary",
+          "period": "Term not published",
+          "evidence": "Official parish council roster",
+          "source": "https://dssjb.com/about",
+          "body": "parish",
+          "verification": "Parish website reviewed December 23, 2026"
+        },
+        {
+          "name": "Betelehem Zewdu",
+          "role": "Treasury",
+          "period": "Term not published",
+          "evidence": "Official parish council roster",
+          "source": "https://dssjb.com/about",
+          "body": "parish",
+          "verification": "Parish website reviewed December 23, 2026"
+        },
+        {
+          "name": "Abonesh Buze",
+          "role": "Finance",
+          "period": "Term not published",
+          "evidence": "Official parish council roster",
+          "source": "https://dssjb.com/about",
+          "body": "parish",
+          "verification": "Parish website reviewed December 23, 2026"
+        },
+        {
+          "name": "Serkalem Teklu",
+          "role": "Public Relations",
+          "period": "Term not published",
+          "evidence": "Official parish council roster",
+          "source": "https://dssjb.com/about",
+          "body": "parish",
+          "verification": "Parish website reviewed December 23, 2026"
+        },
+        {
+          "name": "Yohannes",
+          "role": "Building Administration",
+          "period": "Term not published",
+          "evidence": "Official parish council roster",
+          "source": "https://dssjb.com/about",
+          "body": "parish",
+          "verification": "Parish website reviewed December 23, 2026"
+        },
+        {
+          "name": "Gebrela Teka",
+          "role": "Social Media Manager",
+          "period": "Term not published",
+          "evidence": "Official parish council roster",
+          "source": "https://dssjb.com/about",
+          "body": "parish",
+          "verification": "Parish website reviewed December 23, 2026"
+        }
+      ],
       "council": {
         "status": "Named council or officers",
         "period": "Term unspecified",
         "source": "https://dssjb.com/about",
-        "checked": "2026-12-06",
-        "verification": "Imported council evidence; independent review pending"
+        "checked": "2026-12-23",
+        "verification": "Council roster published on parish website"
       }
     },
     "US-WA-A2D10B16": {
