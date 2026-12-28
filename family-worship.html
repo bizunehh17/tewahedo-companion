@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Family worship &amp; stories · Tewahedo One</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fbf8f0;color:#232c3c;font:17px/1.55 system-ui,sans-serif}
+header{background:#101f35;color:white}
+header div,main{width:min(1100px,92%);margin:auto}
+header div,nav,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header div{padding:16px 0}header a{color:white;text-decoration:none;font-weight:650}
+button,select,.save{font:600 15px/1.3 system-ui;color:inherit;border:1px solid #bdb5aa;background:transparent;padding:11px 16px;border-radius:24px;cursor:pointer;min-height:44px;text-decoration:none}
+button:hover,button[aria-pressed=true],.primary,.save:hover{background:#582f3b;color:white}
+:focus-visible{outline:3px solid #ce780b;outline-offset:3px}
+main{padding:32px 0 70px}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.12;margin:.4em 0}
+h1{font-size:clamp(36px,5vw,58px);font-weight:500;letter-spacing:-1px}
+h2{font-size:32px}h3{font-size:25px}
+.hero{background:#582f3b;color:#fff8e8;display:grid;grid-template-columns:1.3fr 1fr;border-radius:22px;overflow:hidden;align-items:center}
+.hero div{padding:clamp(22px,4vw,44px)}
+.hero button{background:#ffdb93;color:#352332;border:0}
+.hero svg{width:100%;height:100%;min-height:250px}
+small{font-size:12px;letter-spacing:1.5px;font-weight:bold;text-transform:uppercase;color:#87531d}
+.hero small{color:#ffdb93}
+nav{justify-content:start;margin:28px 0 20px}
+#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.tile{border-radius:18px;padding:0;text-align:left;overflow:hidden;background:white;border:1px solid #e7dfd3;display:flex;flex-direction:column}
+.tile:hover{color:inherit;background:#fffaf0;border-color:#a57033}
+.tile svg{width:100%;height:145px}
+.tile div{padding:20px}
+.tile p{font-weight:400;line-height:1.5;margin-bottom:0}
+dialog{border:none;border-radius:20px;padding:0;width:min(690px,96%);max-height:92dvh;background:#fffdf7;color:inherit}
+dialog::backdrop{background:#101f35c9}
+.bar{position:sticky;top:0;background:#fffdf7;padding:12px 20px;z-index:1}
+#lesson{padding:0 24px 28px}
+#lesson svg{display:block;width:100%;border-radius:14px;margin-bottom:16px}
+details,.note,fieldset{padding:16px;border:1px solid #ded4bf;border-radius:13px;margin-top:14px}
+summary{font-weight:bold;cursor:pointer}
+details p:last-child{margin-bottom:0}
+.note{background:#f7f0e2}
+audio[hidden]{display:none}audio{max-width:100%;display:block;margin:10px 0}
+label{display:block;padding:7px 0}
+input{max-width:100%}
+#lesson button{margin:4px 4px 4px 0}
+.F{font-size:26px}
+#lesson .sun{animation:rise 6s ease both}
+#lesson .bird{animation:fly 7s ease-in-out infinite alternate}
+#lesson .leaf{animation:turn 4s ease-in-out infinite alternate;transform-origin:center}
+#lesson .climber{animation:climb 4s ease both}
+@keyframes climb{from{translate:0 32px}50%{translate:0 6px}70%{translate:0 14px}to{translate:0 0}}
+@keyframes rise{from{transform:translateY(70px)}}
+@keyframes fly{from{transform:translate(-55px,19px)}to{transform:translate(92px,-14px)}}
+@keyframes turn{from{transform:scaleX(.03)}to{transform:scaleX(1)}}
+.still *{animation:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+@media(max-width:680px){.hero{grid-template-columns:1fr}.hero svg{min-height:0;height:160px;grid-row:1}main{padding-top:18px}#lesson{padding:0 15px 20px}nav{gap:6px}nav button{padding:9px 12px}}
+@media print{header,main,.bar,button,.private{display:none!important}dialog[open]{position:static;max-height:none;width:100%;overflow:visible}dialog::backdrop{background:white}}
+</style>
+</head>
+<body>
+<header><div><a href="./index.html">← Tewahedo One</a><a class="save" href="./family-worship.html" download>Save offline ↓</a></div></header>
+<main>
+<section class="hero"><div><small lang="am">የቤተሰብ ጸሎት · ታሪኮች</small>
+<h1>Family worship<br>&amp; stories</h1>
+<p>Follow the Kidase, learn a prayer or gather around a story. Start together, one response at a time.</p>
+<button onclick="openLesson(0)">Explore the Kidase →</button></div></section>
+<nav aria-label="Filter activities"></nav><section id="grid" aria-label="Activities"></section>
+<p class="note">Save offline downloads this illustrated guide as one HTML file. Open it in a browser without a connection. External sources and device voices depend on availability. Private recordings are never included.</p>
+</main>
+<dialog aria-labelledby="title"><div class="row bar"><small id="kind"></small><button onclick="modal.close()">Close ×</button></div><article id="lesson"></article></dialog>
+<script>
+const $=s=>document.querySelector(s),modal=$('dialog'),lesson=$('#lesson')
+function figure(x,y,color,scale=1){
+ return `<g transform="translate(${x} ${y}) scale(${scale})"><path fill="#2e2031" d="M-14 47h8v13h-8zm20 0h8v13H6z"/>
+ <path fill="${color}" stroke="#432338" stroke-width="3" d="M-10 3Q-18 4-24 49Q0 56 24 49Q18 4 10 3Z"/>
+ <path fill="none" stroke="#d99342" stroke-width="4" d="M-20 41Q0 46 20 41M-10 6L16 35"/>
+ <circle cy="-10" r="15" fill="#8c452d"/><path fill="#2b2031" d="M-15-6Q-24-32 0-30Q21-31 15-6L8-17Q0-11-9-15Z"/>
+ <path stroke="#281b27" stroke-width="3" d="M-5-10v3m10-3v3"/></g>`
+}
+function vignette(type,phase){
+ const child=figure(296,169,'#f4bf44',.77),adult=figure(350,149,'#fff6dd')
+ switch(type){
+ case 'tree': return figure(292,155,'#faf0ce',.85)
+ case 'teacher': return adult+child+figure(249,168,'#bce1ce',.7)
+ case 'bread':return child+[0,1,2,3,4].map(i=>`<ellipse cx="${130+29*i}" cy="${177-10*(i%2)}" rx="21" ry="14" fill="#f5c769" stroke="#753820" stroke-width="3"/>`).join('')+'<path d="M101 179h173l-21 40H122Z" fill="#bc622e" stroke="#642733" stroke-width="4"/>'
+ case 'road':return '<g transform="translate(195 203) rotate(-78)">'+figure(0,0,'#81b5af',.75)+'</g>'+figure(phase?282:380,145,'#fff0ba')
+ case 'bishop':return figure([95,240,363][phase%3],141,'#fff5df',1.2)
+ case 'family':return child+adult
+ default:return ''
+ }
+}
+function art(type,phase=0){
+ const [sky,hill,land]=[['#ecc486','#b65139','#682b36'],['#baded4','#347973','#163950'],['#e9b2a4','#994554','#442a47']][phase%3]
+ const book=['book','bread','teacher'].includes(type)
+ return `<svg viewBox="0 0 500 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+ <rect width="500" height="240" fill="${sky}"/>
+ <circle class="sun" cx="${phase%2?128:365}" cy="78" r="53" fill="#ffeaad"/>
+ <path d="M0 155L80 62 128 120 205 76 291 137 393 97 500 155V240H0" fill="${hill}"/>
+ <path d="M0 148Q140 116 290 181T500 131V240H0" fill="${land}"/>
+ <path d="M207 240Q361 176 221 147Q393 174 297 240" fill="#ebb765"/>
+ <g fill="#201f37" class="bird"><path d="M88 54q12-2 17 8q6-12 19-11q-13 4-18 17q-8-12-18-14m48 27q8-2 12 5q4-8 13-7l-13 12z"/></g>
+ ${[58,102,403,443].map((x,i)=>`<path d="M${x} ${192+i%2*19}v-65m-20 37l20-72 20 72Z" stroke="#24293a" stroke-width="5" fill="#24293a"/>`).join('')}
+ ${type==='tree'?`<path fill="#502c26" d="M191 214L216 75H238L250 214Z"/><g fill="#23544d"><circle cx="180" cy="70" r="53"/><circle cx="246" cy="58" r="60"/><circle cx="280" cy="93" r="44"/></g><g class="climber" transform="translate(222 ${[190,143,96][phase%3]})" fill="#ffdc77"><circle r="6"/><circle cy="-9" r="6"/><circle cy="-18" r="7"/></g>`:book?`<g stroke="#4c2833" stroke-width="5" fill="#fff1c4"><path d="M250 83Q197 50 129 67V180Q187 166 250 197Q307 166 371 180V67Q300 52 250 83Z"/><path class="leaf" d="M250 83L333 40V158L250 197Z"/><path d="M150 96l75 10m-75 13 75 10m-75 13 75 10" stroke="#ae5034"/></g>`:`<g stroke="#382338" stroke-width="4"><path fill="#ffe5ab" d="M174 103H326V158Q250 181 174 158Z"/><path fill="#a44231" d="M143 110L250 48 357 110Z"/><path d="M250 48V17M237 30H263" stroke-width="7"/><path fill="#462736" d="M232 168V135a18 18 0 0 1 36 0V168M193 126h13v17h-13zM294 126h13v17h-13z"/></g>`}
+ ${vignette(type,phase)} </svg>`
+}
+$('.hero').insertAdjacentHTML('beforeend',art('family',0))
+const cards=[]
+function add(group,title,desc,render,type='church'){
+ cards.push({group,title,desc,render,type})
+}
+function detail(title,body){return `<details><summary>${title}</summary><p>${body}</p></details>`}
+function quiz(question,choices,right,why){
+ return `<fieldset><legend>${question}</legend>${choices.map((x,i)=>`<button onclick="answer(this,${i===right})">${x}</button>`).join('')}<p role="status"></p><template>${why}</template></fieldset>`
+}
+function answer(btn,ok){
+ const box=btn.parentElement
+ box.querySelector('p').textContent=ok?box.querySelector('template').content.textContent:'Think back to the story and try again.'
+}
+add('Worship','Inside the Kidase','Four moments in the Divine Liturgy to notice together.',()=>`
+<p>A family listening guide. Follow your parish priest for the order and proper responses.</p>
+${detail('1 · Gathering in prayer','We come before God as one community. Listen for the deacon’s invitation to pray. Ask a parent who is speaking and who responds.')}
+${detail('2 · Hearing the Gospel','We listen to the words and deeds of Christ. Remember one person or action in the reading and tell your family afterward.')}
+${detail('3 · Giving thanks','The anaphora is the central Eucharistic prayer. Listen for words of thanksgiving. Ask your priest what the congregation affirms when it answers Amen.')}
+${detail('4 · Communion and dismissal','The Church receives the Eucharist as the Body and Blood of Christ. Ask your priest about preparation. At home, choose one act of kindness to carry into the week.')}
+${quiz('When do we hear about the words and deeds of Christ?',['Gospel reading','Dismissal'],0,'Yes. What detail will you listen for next Sunday?')}
+<button onclick="openLesson(1)">Practice a prayer →</button>`)
+const prayers=[
+ ['አቡነ ዘበሰማያት','A-bu-ne · ze-be-se-ma-yat','አባታችን ሆይ በሰማያት የምትኖር','Our Father in heaven'],
+ ['ይትቀደስ ስምከ','yit-qe-des · si-mik','ስምህ ይቀደስ','Hallowed be your name'],
+ ['ትምጻእ መንግሥትከ','tim-tsa · meng-is-ti-ke','መንግሥትህ ትምጣ','Your kingdom come']
+]
+function voiceBox(key,role){
+ return `<section class="private note"><b>${role}</b>
+ <p>Adults only. With permission, record here or choose an audio file. Playback stays on this device. Download your own copy before leaving this lesson.</p>
+ <button data-record onclick="record(this)">Record</button>
+ <label>Choose audio <input type="file" accept="audio/*" onchange="if(this.files[0])playFile(this,this.files[0])"></label>
+ <div role="status"></div><audio hidden controls></audio><a hidden download="${key}">Save audio</a>
+ <button hidden onclick="discard(this.closest('section'))">Remove</button></section>`
+}
+let recorder,request=0
+function discard(box){
+ const player=box.querySelector('audio')
+ player.pause()
+ if(player.src)URL.revokeObjectURL(player.src)
+ player.removeAttribute('src')
+ player.hidden=box.querySelector('a').hidden=box.querySelector('button:last-child').hidden=true
+ box.querySelector('input').value=''
+}
+function playFile(control,file){
+ const box=control.closest('section'),player=box.querySelector('audio'),a=box.querySelector('a')
+ discard(box)
+ a.download=a.download.split('.')[0]+'.'+(file.type.split('/')[1]?.split(';')[0]||'webm')
+ player.src=a.href=URL.createObjectURL(file)
+ player.hidden=a.hidden=box.querySelector('button:last-child').hidden=false
+ box.querySelector('[role=status]').textContent='Ready to replay.'
+}
+async function record(btn){
+ if(recorder){recorder.stop();return}
+ const id=++request,box=btn.closest('section'),status=box.querySelector('[role=status]')
+ let stream
+ btn.disabled=true
+ try{
+  if(!window.MediaRecorder)throw Error()
+  stream=await navigator.mediaDevices.getUserMedia({audio:true})
+  if(id!==request){stream.getTracks().forEach(t=>t.stop());return}
+  const r=new MediaRecorder(stream),parts=[]
+  r.ondataavailable=e=>parts.push(e.data)
+  r.onstop=()=>{
+   stream.getTracks().forEach(t=>t.stop())
+   if(id!==request)return
+   recorder=null
+   btn.textContent='Record'
+   box.querySelector('input').disabled=false
+   playFile(btn,new Blob(parts,{type:r.mimeType}))
+  }
+  r.start();recorder=r;btn.textContent='Stop recording';status.textContent='Recording…'
+  box.querySelector('input').disabled=true
+ }catch{
+  stream?.getTracks().forEach(t=>t.stop())
+  status.textContent='Microphone unavailable. Use your phone recorder and choose the file instead.'
+ }finally{btn.disabled=false}
+}
+add('Worship','Our Father · አቡነ','Practice three Ge’ez phrases with a reader.',()=>`
+<p>From Daily Prayer, section 3. Tap a phrase for a reading aid and meanings. These approximate syllables are for practice with a teacher.</p>
+${prayers.map(([g,r,a,e])=>detail('<span class="F" lang="gez">'+g+'</span>',r+'<br><span lang="am">'+a+'</span><br>'+e)).join('')}
+${voiceBox('abune','Record a Ge’ez reader, then listen and repeat')}
+${quiz('Which phrase refers to the kingdom?',[prayers[0][0],prayers[2][0]],1,'መንግሥትከ means “your kingdom.”')}`,'book')
+add('Family','A Sunday together','Take turns as listener, storyteller and helper.',()=>`
+<p>Choose an adult and a child. Switch roles the next week. Check each activity as you go.</p>
+${['Before church · Ask an elder which response they learned first.','During worship · Listen together for Amen and follow the congregation’s lead.','After church · Let the child retell the Gospel in three sentences.','At home · An adult shares a memory. Choose someone to help together.'].map(t=>`<label><input type="checkbox" onchange="countSteps()"> ${t}</label>`).join('')}
+<p role="status">0 of 4 activities</p><button onclick="openLesson(2)">Start again</button>`,'family')
+function countSteps(){
+ lesson.querySelector('[role=status]').textContent=lesson.querySelectorAll(':checked').length+' of 4 activities'
+}
+add('Family','The parish teaching table','A 20-minute class for clergy, parents and Sunday school.',()=>`
+<p>Facilitator guide · Ask your parish priest to lead and adapt the theological discussion.</p>
+${detail('Priest · 5 minutes','Read Matthew 6:9–13 together. Why do we say “our” rather than “my”? Explain how the Church prays together. Invite a question about forgiveness.')}
+${detail('Sunday school teacher · 10 minutes','Prepare three phrase cards from Our Father. Read each aloud with a fluent reader. Pair older and younger learners to match Ge’ez with Amharic or English. Ask each pair to explain one line.')}
+${detail('Parents · 5 minutes','Take one phrase home. Before a meal, ask who else is included in “our daily bread.” Plan one way to share with someone this week.')}
+<button onclick="lesson.querySelectorAll('details').forEach(x=>x.open=true);window.print()">Print lesson plan</button>
+${voiceBox('teaching','Listen to your priest’s explanation')}`,'teacher')
+let frame=0,playing=false,timer,language=0,current
+function stop(){
+ clearTimeout(timer);playing=false
+ window.speechSynthesis?.cancel()
+}
+function story(group,title,desc,source,frames,question,artwork){
+ const render=()=>`<div id="scene"></div><div class="row"><select aria-label="Caption language" onchange="language=Number(this.value);showFrame(false)"><option>English</option><option>አማርኛ</option></select>
+ <button onclick="narrate()">Read aloud</button></div><div role="status" id="speech"></div>
+ <div id="controls" class="row"><button onclick="frame--;showFrame(false)">← Back</button><button class="primary" onclick="if(!playing && frame===current.frames.length-1)frame=0;showFrame(!playing)" id="play"></button><button onclick="frame++;showFrame(false)">Next →</button></div>
+ <div id="ending" hidden>${question}</div><p>${source}</p>`
+ add(group,title,desc,render,artwork)
+ cards.at(-1).frames=frames
+}
+function showFrame(auto){
+ stop();playing=auto
+ const [en,am,gez]=current.frames[frame]
+ $('#scene').innerHTML=art(current.type,frame)+`<small>Chapter ${frame+1} / ${current.frames.length}</small><p lang="${language?'am':'en'}">${language?am:en}</p>`+(gez?`<p class="F" lang="gez">${gez}</p>`:'')
+ $('#scene').classList.toggle('still',!auto)
+ $('#speech').textContent=''
+ const last=frame===current.frames.length-1
+ $('#ending').hidden=!last
+ $('#controls button').disabled=!frame
+ $('#controls button:last-child').disabled=last
+ $('#play').textContent=auto?'Pause':last?'Replay':'Play story'
+ if(auto)timer=setTimeout(()=>{if(last)showFrame(false);else{frame++;showFrame(true)}},9000)
+}
+function narrate(){
+ showFrame(false)
+ const locale=language?'am':'en',voice=window.speechSynthesis?.getVoices().find(v=>v.lang.startsWith(locale)&&v.localService)
+ if(!voice){$('#speech').textContent='No local voice for this language. Read the caption together.';return}
+ const u=new SpeechSynthesisUtterance(current.frames[frame][language])
+ u.voice=voice;u.lang=voice.lang;window.speechSynthesis.speak(u)
+}
+story('Saints','Yared and the little creature','An animated story about trying again.','Ethiopian church tradition · A devotional retelling.',[
+ ['Tradition tells of a young Yared struggling with his lessons. He went outside to rest beneath a tree.','በትውፊት እንደሚነገረው ቅዱስ ያሬድ ትምህርቱ ከብዶት ከዛፍ ሥር አረፈ።'],
+ ['He watched a tiny creature climb, fall and start again. At last it reached its goal.','አንድ ትንሽ ፍጡር ሲወጣና ሲወድቅ አየ። ደጋግሞ ሞክሮ በመጨረሻ ደረሰ።'],
+ ['Yared returned to his teacher. Today the Church remembers him for the sacred chant called zema.','ያሬድ ወደ መምህሩ ተመለሰ። ቤተ ክርስቲያን በቅዱስ ዜማው ታስበዋለች።']
+],quiz('What helped Yared?',['Trying again','Avoiding lessons'],0,'Choose one difficult word to practise together.'),'tree')
+story('Saints','Abba Salama in Aksum','How a visitor became a bishop.','Frumentius · Rufinus, Church History 10.9. Retold for families.',[
+ ['Two young travelers, Frumentius and Aedesius, came to the royal court of Aksum.','ፍሬምናጦስና ኤዴስዮስ ወደ አክሱም ቤተ መንግሥት መጡ።'],
+ ['Frumentius encouraged visiting Christians to gather for prayer. Later he traveled to Alexandria.','ፍሬምናጦስ ክርስቲያኖች ለጸሎት እንዲሰበሰቡ አበረታታ። በኋላ ወደ እስክንድርያ ሄደ።'],
+ ['Athanasius ordained him bishop. He returned to Aksum and is remembered as Abba Salama.','አትናቴዎስ ኤጲስ ቆጶስ አድርጎ ሾመው። ወደ አክሱም ተመለሰ። አባ ሰላማ ተብሎ ይታወቃል።']
+],quiz('Where did he return?',['Aksum','Rome'],0,'Yes. Find Aksum on a map with an elder.'),'bishop')
+story('Bible','Who was a neighbor?','Walk the road from Jerusalem to Jericho.','Luke 10:25–37 · Retold for children.',[
+ ['A traveler was hurt on the road. Two people saw him and passed by.','አንድ መንገደኛ ቆሰለ። ሁለት ሰዎች አይተውት አለፉ።'],
+ ['A Samaritan stopped, cared for his wounds and took him to an inn.','ሳምራዊው ቆመ። ቁስሉን አስሮ ወደ እንግዳ ማረፊያ ወሰደው።'],
+ ['Jesus asked which person had been a neighbor. Think about what each person did.','ኢየሱስ ለቆሰለው ሰው ባልንጀራ የሆነው ማን ነው ብሎ ጠየቀ።']
+],quiz('Who showed mercy?',['The person who passed by','The Samaritan'],1,'He stopped to help. Who could you help safely with an adult?'),'road')
+story('Bible','Lunch for a crowd','A boy brings barley loaves and fish.','John 6:1–13 · Retold for children.',[
+ ['A crowd followed Jesus. Where could they find enough bread?','ብዙ ሕዝብ ኢየሱስን ተከተለ። የሚበቃ እንጀራ ከየት ይገኛል?'],
+ ['Andrew pointed out a boy with five barley loaves and two fish.','እንድርያስ አምስት የገብስ እንጀራና ሁለት ዓሣ ያለውን ልጅ አሳየ።'],
+ ['Jesus gave thanks. Everyone ate, and the disciples collected twelve baskets of pieces.','ኢየሱስ አመሰገነ። ሁሉም በሉ። ደቀ መዛሙርቱ አሥራ ሁለት መሶብ ቁርስራሽ ሰበሰቡ።']
+],quiz('How many loaves did the boy bring?',['Five','Twelve'],0,'Five loaves. Twelve was the number of baskets left over.'),'bread')
+story('Heritage','From Aksum to Lalibela','Illustrated documentary · Two landscapes of faith.','Sources · UNESCO World Heritage Centre, <a href="https://whc.unesco.org/en/list/15/">Aksum</a> and <a href="https://whc.unesco.org/en/list/18/">Lalibela</a>. Illustrations are symbolic.',[
+ ['Aksum was a center of trade. In the fourth century, Christianity took root at the royal court under King Ezana.','አክሱም የንግድ ማዕከል ነበረች። በአራተኛው ክፍለ ዘመን በንጉሥ ኢዛና ዘመን ክርስትና በቤተ መንግሥቱ ሥር ሰደደ።'],
+ ['Centuries later at Lalibela, builders carved churches down into the rock. Paths and trenches connect the buildings.','ከብዙ ዘመናት በኋላ በላሊበላ ከዓለት የተፈለፈሉ አብያተ ክርስቲያናት ተሠሩ። መንገዶችና ቦዮች ያገናኟቸዋል።'],
+ ['Pilgrims still gather in these churches. What would a visitor miss by looking only at the stone?','ዛሬም ምእመናን በእነዚህ አብያተ ክርስቲያናት ይሰበሰባሉ። ድንጋዩን ብቻ የሚያይ ሰው ምን ይቀርበታል?']
+],'<p>Ask a family member about a church they remember visiting.</p>','church')
+story('Heritage','A prayer on parchment','Illustrated documentary · Monasteries, scribes and the written word.','Further reading · <a href="https://betamasaheft.eu/">Beta maṣāḥəft</a>. Prayer text from Daily Prayer §3. Illustrations are symbolic.',[
+ ['In Ethiopian monasteries, readers and scribes helped carry Ge’ez texts between generations. Look at the first words of the Lord’s Prayer.','በኢትዮጵያ ገዳማት ጸሐፍትና አንባብያን የግዕዝ ጽሑፎችን ለትውልድ አስተላለፉ።','አቡነ ዘበሰማያት'],
+ ['A scribe might rule lines on parchment before writing in ink. Notice the space between these words.','ጸሐፊው በቀለም ከመጻፉ በፊት ብራናውን ያሰምራል። የቃላቱን ክፍተት ተመልከቱ።','ይትቀደስ ስምከ'],
+ ['A digital copy shows the letters. A reader can show us where to pause. Try this line with someone who knows the prayer.','የዲጂታል ቅጂ ፊደላቱን ያሳያል። አንባቢው የት እንደምናቆም ያስተምረናል።','ትምጻእ መንግሥትከ']
+],'<button onclick="openLesson(1)">Practice all three lines</button>','book')
+add('Family','Voices of faith','Record or play a personal testimony from a priest or believer.',()=>`
+<p>Ask an adult to tell one memory in their preferred language. Let them decide what to share. Avoid names of children or private pastoral matters.</p>
+${detail('Ask a priest','Which moment in the Kidase did you first understand as a child? How would you explain it today?')}
+${detail('Ask a believer','Who taught you your first prayer? What do you remember about that day?')}
+${voiceBox('testimony','Private listening room')}
+<p>Listen together. What would you ask next? Obtain separate permission before sharing a saved file.</p>`,'family')
+function cleanup(){
+ stop();request++
+ if(recorder){
+  if(recorder.state!=='inactive')recorder.stop()
+  recorder.stream.getTracks().forEach(t=>t.stop())
+  recorder=null
+ }
+ lesson.querySelectorAll('.private').forEach(discard)
+}
+function openLesson(index){
+ cleanup();current=cards[index];frame=0
+ $('#kind').textContent=current.group
+ lesson.innerHTML='<h2 id="title" tabindex="-1">'+current.title+'</h2>'+current.render()
+ if(current.frames){
+  lesson.querySelector('select').selectedIndex=language
+  showFrame(false)
+ }
+ if(!modal.open)modal.showModal()
+ modal.scrollTop=0
+ $('#title').focus({preventScroll:true})
+}
+modal.onclose=cleanup
+window.addEventListener('pagehide',cleanup)
+function filter(group){
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===group))
+ $('#grid').innerHTML=cards.map((c,i)=>group==='All'||group===c.group?
+ `<button class="tile" onclick="openLesson(${i})">${art(c.type,i+1)}<div><small>${c.group} ↗</small><h3>${c.title}</h3><p>${c.desc}</p></div></button>`:'').join('')
+}
+for(const group of new Set(['All',...cards.map(c=>c.group)])){
+ const b=document.createElement('button')
+ b.textContent=group;b.onclick=()=>filter(group);$('nav').append(b)
+}
+filter('All')
+if(location.protocol==='https:'||location.hostname==='localhost')navigator.serviceWorker?.register('./sw.js',{updateViaCache:'none'}).catch(()=>{})
+</script>
+</body></html>
