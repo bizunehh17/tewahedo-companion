@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tewahedo-v159-family';
+const CACHE_NAME = 'tewahedo-v160-illustrations';
 const ASSETS = [
   "./amharic-skills.js?v=156",
   "./account-config.js?v=139",
